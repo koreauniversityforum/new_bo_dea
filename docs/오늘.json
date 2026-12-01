@@ -1,31 +1,31 @@
 {
- "date": "2026-11-30",
- "generated_at": "2026-11-30T12:52:43+09:00",
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T20:23:48+09:00",
  "mode": "daily",
- "window_start": "2026-11-29T00:00:00+09:00",
- "window_end": "2026-11-29T23:59:59+09:00",
+ "window_start": "2026-11-30T00:00:00+09:00",
+ "window_end": "2026-11-30T23:59:59+09:00",
  "outro": true,
  "items": [
   {
-   "title": "이 대통령 “핵심 지역 부동산 가격, 놀랄 정도로 하락…매물도 늘고 있어”",
-   "source": "KBS",
-   "url": "https://n.news.naver.com/article/056/0012303319",
-   "published_at": "2026-11-29T16:38:14+09:00",
+   "title": "이 대통령, 기자단 산행서 등산화 밑창 '뚝'…골프 실력 묻자 \"난 백돌이\"",
+   "source": "MBN",
+   "url": "https://n.news.naver.com/article/057/0001980419",
+   "published_at": "2026-11-30T08:37:10+09:00",
    "section_id": "100",
-   "view_rank": 4,
+   "view_rank": 2,
    "selection": "정치",
-   "summary": "이재명 대통령은 최근 주택시장 동향과 관련해 \"핵심 지역이라고 불리는 지역들이 정말 놀라울 정도로 많이 떨어지는 게 사실\"이라고 밝혔습니다. 이 대통령은 전월세 문제에…",
-   "summary_long": "이재명 대통령은 최근 주택시장 동향과 관련해 \"핵심 지역이라고 불리는 지역들이 정말 놀라울 정도로 많이 떨어지는 게 사실\"이라고 밝혔습니다. 이 대통령은 오늘(29일) 출입기자단과 청와대 인근 북악산을 등산하면서 질의응답 과정을 가졌습니다. 이 대통령은 \"자료를 한번 봐보면 정말 황당할 정도로 떨어지고 있다\"며 \"쉬쉬하고 있는 거지.\n\n특히 \"매물 팔겠다고 내놓은 게 많고 증가 속도도 엄청 빠르다\"며 \"막 싸게 내놓고 사야 될 것인데 안 사서 매물은 쌓이고 거래는 안 되고 있다\"고 지적했습니다. 이 대통령은 \"대한민국의 부동산이 고평가돼 위험한 폭탄돌리기를 하고 있다는 생각은 변함이 없다. 이 대통령은 전월세 문제에 대해서 \"지금 전세·월세 물량이 늘어나고 있다\"며 \"2022년부터 인허가 착공 물량이 확 줄었는데 지금은 인허기와 착공을 권장하는 정도가 아니고 모든 방법을 총동원해 (촉진을) 하고 있다\"고 밝혔습니다.",
+   "summary": "이재명 대통령이 어제 청와대 출입 기자들과 북악산에 올라 즉석 간담회를 하던 도중 오래된 등산화의 밑창이 떨어진 것을 발견한 모습. 이재명 대통령이 취임 후 처음으로…",
+   "summary_long": "이재명 대통령이 어제(29일) 청와대 출입 기자들과 북악산에 올라 즉석 간담회를 하던 도중 오래된 등산화의 밑창이 떨어진 것을 발견한 모습. 이재명 대통령이 취임 후 처음으로 출입기자단과 산행을 하고 점심식사를 하며 격의 없는 소통에 나섰습니다. 이 대통령은 어제(29일) 오전 청와대 인근 북악산에서 약 130명과 산행했습니다.\n\n이날 이 대통령은 산행 도중 마주친 시민들과 악수를 하고 기념사진을 찍는 등 행보를 이어갔습니다. 이후 넓은 데크로 자리를 옮겨 의자에 앉은 이 대통령은 기자들과 즉석 질의응답을 시작했습니다. 기자들의 질문에 답하던 이 대통령은 왼쪽 등산화 밑창이 떨어진 것을 발견하고 \"신발이 떨어졌네?",
    "quotes": [
-    "대한민국의 부동산이 고평가돼 위험한 폭탄돌리기를 하고 있다는 생각은 변함이 없다. 폭탄이 터졌을 때, 끝물이 됐을 때 사람들이 입는 피해를 줄이는 게 제 사명",
-    "2022년부터 인허가 착공 물량이 확 줄었는데 지금은 인허기와 착공을 권장하는 정도가 아니고 모든 방법을 총동원해 (촉진을) 하고 있다",
-    "전·월세 문제는 하여튼 현상적으로는 어려운 게 사실이기 때문에 실무 부처에서 안을 좀 만들어 보라고 했다"
+    "국제회의 일정도 앞뒤로 빼곡할 텐데 할 수 있을지 모르겠다",
+    "신발이 떨어졌네? 이게 하도 오래돼서",
+    "구력이라는 게 있어서 잘 안 된다"
    ],
-   "press": "KBS",
-   "photo": "01.png",
+   "press": "MBN",
+   "photo": "01.jpg",
    "quoted": {
-    "quote": "대한민국의 부동산이 고평가돼 위험한 폭탄돌리기를 하고 있다는 생각은 변함이 없다. 폭탄이 터졌을 때, 끝물이 됐을 때 사람들이 입는 피해를 줄이는 게 제 사명",
-    "n": 10,
+    "quote": "국제회의 일정도 앞뒤로 빼곡할 텐데 할 수 있을지 모르겠다",
+    "n": 4,
     "verified": 0,
     "items": [
      {
@@ -34,193 +34,245 @@
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DTVdpa3RUMTdRR0hPbFY4NEtCaEhaUkN4TEdBeW1IVUJjUE9fbFBJZDJCbF9leng5ZnRvSWxNMXQzUC1kVU1NdE93MDF4eUx1Z3gxUU5mQmZ1YTlrSlhndtIBYEFVX3lxTE5DTVdpa3RUMTdRR0hPbFY4NEtCaEhaUkN4TEdBeW1IVUJjUE9fbFBJZDJCbF9leng5ZnRvSWxNMXQzUC1kVU1NdE93MDF4eUx1Z3gxUU5mQmZ1YTlrSlhndg?oc=5"
      },
      {
-      "press": "조선일보",
-      "title": "李대통령 \"핵심지 집값 수십억씩 떨어져\"",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOGhoMDhCeGZsbk1hY2RmYUs0RjlDU2pjcGpDNzdxdlJ6N3poRnhqVzU4WWU5WW5zSnBLVkFFcUJNXzZ1X21oVkxUdFQ3UGM3S3V4NlRRenN1N3NUNlNCWDBVQUlibVJyWDFoUkhGYXFiaE5xanhhckJ5OG5XOTNKZ2YzWVg1T2M0M3pNQ3NDTHU?oc=5"
+      "press": "SBS 뉴스",
+      "title": "이 대통령 \"핵심지 부동산 놀랄 정도 떨어져…전월세 장기적 안정\"",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00eGxJOGxScmpNckRZZ0ZHQ1Rqemh6YnRKWFYxNVQxeVpWd2cxcERVYmVjd0t0UVY5OGtMa3dPZnRNOV96SGdxaFVoMGE5bkRQMjJsUGJ4YmRULVc0YjVHWVhuOWpmZkNQb2c?oc=5"
      },
      {
-      "press": "국제신문",
-      "title": "이 대통령 \"부동산 핵심지 놀랄 정도로 하락...폭락에 대비\"",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc3U3VkF5OExORm1LTzFMeGhKZk1xYzVjU0FXaWNudDQ5RGw4VDlzQkNJaVdsU1ZxYmRuNl9aWktTXzE4WDRPRDRNd29HMkF0NHZQM1BtSm5jcTJYd19YWmZBMXNmVk9CNFYyNUZRdXpKakVHbWtTNkFic2pVazJzcHhqbjJmVG1McE5sUkt3?oc=5"
+      "press": "헤럴드경제",
+      "title": "‘난 백돌이’ 고백에 등산화 밑창 해프닝까지…李대통령의 북악산 간담회",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkMXlGRm5CVVJXWlhsN2NqTi04Z05nYXpxbzhRU1VHYW5tYlZiT1N5bW02UGpiTmJpV0VUSkNLUUJFcGJhaFZwRE9VWXZqNm05Y0tQWXln?oc=5"
      },
      {
-      "press": "진일보 | 전남일보",
-      "title": "이 대통령 \"핵심지역 부동산 놀랄정도 떨어져…전월세 대책 준비중\"",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GWDJnd3hYYkFPbEN5RG8ySHFaZHc4bjJRdzhKQTNfakxUd0dwUC1lSERwbG5OX1pIN1JKZGJXVjRnLWZUUFhfQnpCSmgtS0ExUnRKNW1nS0ZLdnE2a3lOQk9zZ1FMa1pWQ09XaUJuZw?oc=5"
-     },
-     {
-      "press": "기호일보",
-      "title": "이 대통령 “핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정”",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5EU3ZEQVB5eGdqUEhLdE5hbXRMR3RmeGlCT3RwNlJxRENhMVNDOGRBdW43djVKckxrbEo1Z0dhaTc1NWZnLUZIZDRTWE5raVJycGNLT2E2X1lFMHZwTmxtcjNFVkxJTzh3RHU0YldYTQ?oc=5"
-     },
-     {
-      "press": "JTBC",
-      "title": "이 대통령 \"핵심 지역 집값 수십억씩 떨어져\"…폭락 대비 공공 매입 검토",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vZnA1dXgyWlJMUS16MWRhOVItNU0tUkNXNmJjczZZbjljTWhraVRaNVlSZ0pkX295NzhMTXVBLTFPZFIxd2w1NjBIMTdhSFhRZW5OVA?oc=5"
+      "press": "https://www.ppss.kr/",
+      "title": "이재명 대통령, 취임 후 첫 기자단 산행…'난 백돌이' 북악산에서 나눈 국정 이야기",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Nb3o3eXBLaWZGN1hyZFo5UkR2ekdmWDlBdEZXdEx4UEJvX2R2THVMcEE1Q0p4SUdadWF3dUpSRVlyZVdlMHdMVC1CVTJMTUxhQXEzY0RVdDBONFY2TGVEcmZtUUc?oc=5"
      }
     ]
    }
   },
   {
-   "title": "“귀 닫은 李정부, 허수아비로 남을 수 없어” 민간 사개위원 사임",
-   "source": "조선일보",
-   "url": "https://n.news.naver.com/article/023/0004012325",
-   "published_at": "2026-11-29T13:00:11+09:00",
+   "title": "한동훈 제명 놓고 국민의힘 최고위 충돌…“윽박지르니 통합 되겠나”",
+   "source": "전자신문",
+   "url": "https://n.news.naver.com/article/030/0003491429",
+   "published_at": "2026-11-30T14:53:12+09:00",
    "section_id": "100",
-   "view_rank": 4,
+   "view_rank": 2,
    "selection": "정치",
-   "summary": "이재명 대통령이 27일 청와대에서 열린 사회대개혁위원회 출범 1주년 간담회에 입장하고 있다. 최 대표는 27일 자신의 페이스북에 글을 올려 “오늘 청와대에서 열린 이…",
-   "summary_long": "대통령 주재 사개위 1주년 간담회도 불참. 이재명 대통령이 27일 청와대에서 열린 사회대개혁위원회 출범 1주년 간담회에 입장하고 있다. 최 대표는 이재명 정부의 환경 정책 기조를 “귀 닫고 폭주하는 기관차”에 비유하며, 지난 1년간의 위원회 활동을 “시간 낭비”라고 주장했다.\n\n최 대표는 27일 자신의 페이스북에 글을 올려 “오늘 청와대에서 열린 이 대통령과 사회대개혁위원회 1주년 간담회에 참석하지 않았다”며 “사회대개혁위원회 사임도 공식적으로 밝힌다”고 적었다. 비록 이재명이 대한민국의 대통령이지만 이재명은 더 이상 내 마음속에 대통령은 아니다”라며 “사회대개혁위원회와 함께한 1년, 내겐 그저 시간 낭비에 불과했다”고 비판했다. 이날 1주년 간담회에서 이 대통령은 “사회대개혁위원회를 대통령 직속 위원회로 전환하고, 사무국 인력도 통상적인 위원회 수준으로 확충하라”고 지시했다.",
-   "quotes": [
-    "귀 닫고, 눈 감은 이재명과 청와대 간담회에서 말싸움하고 싶지 않았으며, 환경 시민 단체들이 환경 비상 시국 회의를 개최할 만큼 이재명의 환경 인식은 극히 저렴하고, 귀 닫고 폭주하는 이재명 정부에서 사회대개혁위원회에 내가 더 있는다 해서 바꿔낼 수 있는 일이 단 하나도 없기 때문",
-    "국립공원 케이블카, 양수발전소, 신공항 등 시민사회단체에서 많은 요구를 해왔고 오색 케이블카, 홍천 양수발전소 등 몇몇 사안은 그리 어려운 문제도 아니었다",
-    "다만 이들은 환경 같은 시민사회 아젠다보다는 중앙 정치 이슈에 매몰된 측면이 강하다. 시민운동가 입장에서는 지향점이 전혀 다르다고 느낄 수 있다"
-   ],
-   "press": "조선일보",
-   "photo": "02.jpg",
-   "quoted": {
-    "quote": "다만 이들은 환경 같은 시민사회 아젠다보다는 중앙 정치 이슈에 매몰된 측면이 강하다. 시민운동가 입장에서는 지향점이 전혀 다르다고 느낄 수 있다",
-    "n": 2,
-    "verified": 0,
-    "items": [
-     {
-      "press": "조선일보",
-      "title": "\"귀 닫은 李정부, 허수아비로 남을 수 없어\" 민간 사개위원 사임",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdTB1ZE9fU0FHZS1HYk1uNWxJWTF5YlZ6TzFRVFpzZHlhOFk5anVJaVJubHlsaU5XUGhkZzBOQlZBVmN0V18tbGFBMFg1UVE2R3Q4Xzg2U3lvaWpENHNHWWxLcDR3YUNDODNRczNfTEwzSGh5UjVxZ1dNQktIWnpZMmdJclBmbFBEVDZNYk9UZGI?oc=5"
-     },
-     {
-      "press": "뉴데일리",
-      "title": "李정부에 등 돌린 사개위 민간위원 … \"귀 닫은 폭주 기관차\"",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbm5DTGdPSjkxRnJQakpLSklrVDdvNTBQY0ttMFRZNFdBYTk0N3A4V3NnSmhWbzhXS2lTUWRrcVJ5U282bXZrZDZxREVjclFiSHljTWlUcFJBRW5kRzU1aHJ0LTRFUzA4MzlmQXRQcGF6Z0NRTVlwcGl5VWt1MmJrctIBgAFBVV95cUxPbm5DTGdPSjkxRnJQakpLSklrVDdvNTBQY0ttMFRZNFdBYTk0N3A4V3NnSmhWbzhXS2lTUWRrcVJ5U282bXZrZDZxREVjclFiSHljTWlUcFJBRW5kRzU1aHJ0LTRFUzA4MzlmQXRQcGF6Z0NRTVlwcGl5VWt1MmJrcg?oc=5"
-     }
-    ]
-   }
-  },
-  {
-   "title": "“야근 때 밥 줬으니 식사비 과세” 주장한 수험생… 법원 “오답 맞다”",
-   "source": "조선비즈",
-   "url": "https://n.news.naver.com/article/366/0001207960",
-   "published_at": "2026-11-29T09:01:10+09:00",
-   "section_id": "102",
-   "view_rank": 1,
-   "selection": "경제·시사",
-   "summary": "야근 때 회사에서 별도로 식사를 제공받더라도 매달 받는 식사비는 비과세 대상이라는 법원 판단이 나왔다. A씨는 야근 때라도 회사에서 식사를 제공받았다면 매달 받는…",
-   "summary_long": "야근 때 회사에서 별도로 식사를 제공받더라도 매달 받는 식사비는 비과세 대상이라는 법원 판단이 나왔다. 야근 때 비정기적으로 제공받는 식사와 정기적인 사내급식은 다르다는 취지다. 매달 25만원의 식사비를 받는 직장인이 야근 때 별도로 연간 50만원 상당의 식사를 제공받는 경우 총급여액과 근로소득금액을 계산하는 문제였다.\n\nA씨는 야근 때라도 회사에서 식사를 제공받았다면 매달 받는 식사비는 비과세 대상에서 제외해야 한다고 주장했다. 비과세 대상에서 제외되는 근로자는 사내급식처럼 정기적으로 식사를 제공받는 경우를 의미한다는 것이다. 회사에서 한 번 식사를 제공받았다는 이유로 매달 지급되는 식사비의 비과세 혜택까지 없애는 것은 외식비 부담을 줄이려는 입법 취지에도 맞지 않는다고 설명했다.",
-   "press": "조선비즈",
-   "photo": "03.jpg"
-  },
-  {
-   "title": "“40대 이상은 후드티·아이폰 금지, 성수도 오지마”…도 넘은 ‘영포티’ 조롱",
-   "source": "매일경제",
-   "url": "https://n.news.naver.com/article/009/0005770362",
-   "published_at": "2026-11-29T11:30:06+09:00",
-   "section_id": "102",
-   "view_rank": 1,
-   "selection": "경제·시사",
-   "summary": "젊은 세대의 취향을 따라 하는 중년을 조롱하는 이른바 ‘영포티’ 논란이 이제는 무엇을 입고 어디에 가는지까지 따지는 세대 간 취향 전쟁으로 번지고 있다. 젊은 층이…",
-   "summary_long": "SNS서 퍼지는 ‘영포티 금지 목록’. ‘영포티’ 조롱에 40대 취향도 도마. “40대 이상은 후드티 금지, 성수동 출입 금지, 유니클로·크록스·아이폰도 금지.”\n\n젊은 세대의 취향을 따라 하는 중년을 조롱하는 이른바 ‘영포티’ 논란이 이제는 무엇을 입고 어디에 가는지까지 따지는 세대 간 취향 전쟁으로 번지고 있다. 젊은 층이 선호하는 브랜드와 장소까지 영포티의 상징으로 묶이면서 개인의 소비 취향이 세대 전체를 평가하는 잣대가 되고 있다는 지적이 나온다. 한국리서치가 2026년 2월 전국 성인 1000명을 대상으로 실시한 세대인식조사에서 응답자의 83%는 우리 사회의 세대 갈등이 심각하다고 답했다.",
-   "quotes": [
-    "작성자 나이는 알 수 없지만 특정 연령대를 이런 식으로 조롱하는 행동이 더 꼰대스럽다",
-    "40대 이상은 후드티 금지, 성수동 출입 금지, 유니클로·크록스·아이폰도 금지",
-    "영포티에 대한 부정적 이미지가 있는 만큼 농담으로 받아들이면 된다"
-   ],
-   "press": "매일경제",
-   "photo": "04.png",
-   "quoted": {
-    "quote": "40대 이상은 후드티 금지, 성수동 출입 금지, 유니클로·크록스·아이폰도 금지",
-    "n": 3,
-    "verified": 0,
-    "items": [
-     {
-      "press": "매일경제",
-      "title": "“40대 이상은 후드티·아이폰 금지, 성수도 오지마”…도 넘은 ‘영포티’ 조롱",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lbHJGUDVqV3dnaXhyZ3hJV2R2ajFtMzlPSVhkNndacG1MTklSSnRWRFRZX1JKb0hYMmxSY1JXQ0R0WkNWMHd5RmRjZG5LQWRTcF9WcQ?oc=5"
-     },
-     {
-      "press": "헤럴드경제",
-      "title": "“영포티, 후드티 금지”…복장 단속까지 나온 ‘혐오의 시대’",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QcnAwTHhZbm1sY2pUbFBtUGlDQlVCZm5XNFJmVm42TXdXbGpjM24wUmhqczFQXzExN08tYWxJaXJkdTdiNjB1ZmpRMndnU0RDRm4zbk9B?oc=5"
-     },
-     {
-      "press": "헤럴드경제",
-      "title": "‘마약 전과’ 전 유력 정치인 아들, 전 연인 스토킹·폭행 혐의로 체포",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fSG5PSHdvUnFaaDV0c0ZXLUJCNGdsX2tXcE0xRmR0QkRHdHJ4dnlVRFd3SFU1bElGZjZoUk1jUzlUQVhfRzVtN1pfVEVFaGxoNlRvdWVn?oc=5"
-     }
-    ]
-   }
-  },
-  {
-   "title": "한동훈 \"조작 제명 바로잡겠다…법원에 소송·가처분\"",
-   "source": "SBS",
-   "url": "https://n.news.naver.com/article/055/0001406681",
-   "published_at": "2026-11-29T14:25:16+09:00",
-   "section_id": "100",
-   "view_rank": 5,
-   "comment_count": 169,
-   "comment_agree": 254,
-   "comment_disagree": 93,
-   "division_balance": 0.536023,
-   "division_score": 3.136915,
-   "selection": "찬반 쟁점",
    "prep_error": "The read operation timed out"
   },
   {
-   "title": "한동훈 “제명은 당대표가 기획한 ‘조작 처형’…징계 무효 소송·가처분 신청할 것”",
-   "source": "채널A",
-   "url": "https://n.news.naver.com/article/449/0000369037",
-   "published_at": "2026-11-29T14:24:16+09:00",
-   "section_id": "100",
-   "view_rank": 4,
-   "comment_count": 189,
-   "comment_agree": 251,
-   "comment_disagree": 69,
-   "division_balance": 0.43125,
-   "division_score": 2.488934,
-   "selection": "찬반 쟁점",
-   "summary": "한동훈 무소속 의원이 국민의힘으로부터 받은 제명 징계를 두고 \"법원에 제명 결의 무효 확인의 소를 제기하고 동시에 제명 결의의 효력정지 가처분도 신청하겠다”라고 목소리를…",
-   "summary_long": "한동훈 무소속 의원이 국민의힘으로부터 받은 제명 징계를 두고 \"법원에 제명 결의 무효 확인의 소를 제기하고 동시에 제명 결의의 효력정지 가처분도 신청하겠다”라고 목소리를 높였습니다. 한 의원은 29일 오후 국회에서 기자회견을 열고 \"대단히 안타깝게도 지난 10개월의 노력에도 불구하고 이 상황까지 와서는 법적인 방법 외에 다른 방법이 없어 보인다\"라며 이같이 밝혔습니다. 특히 \"저에 대한 제명은 윤리위는 허울 뿐이고 사전 각본에 따라서 짜고 치는 식으로 이미 정해져 있었던 것이 드러났다\"라면서 \"일부 당권파들의 전횡과 극단적인 사당화는 더 심해졌다\"라고 주장했습니다.\n\n또 \"조작징계 과정을 저 한사람에게 그친 것이 아니고 보수 미래 걱정하면서 잘못된 방향의 당 운영을 건설적으로 비판한 구성원에 대한 찍어내기식 징계가 마찬가지 조작과 숙청 과정이었다\"라며 \"본질은 징계나 제명이 아니라 사적인 숙청\"이라고 덧붙였습니다. 한동훈 무소속 의원이 29일 오후 서울 여의도 국회 소통관에서 국민의힘 '조작 징계 의혹' 관련 기자회견을 하고 있다. 앞서 국민의힘 중앙윤리위원회는 올 1월 한 의원에 대해 제명 결의를 했지만 지난 11일 이후 황경성 전 윤리위원과 최규동 교수가 해당 징계가 장동혁 대표의 지시에 따른 조작 징계라고 주장하면서 파문이 커졌습니다.",
+   "title": "'리트 만점' 이진우 고대 입학 수능시험지 이미 폐기된 듯",
+   "source": "MBN",
+   "url": "https://n.news.naver.com/article/057/0001980465",
+   "published_at": "2026-11-30T12:22:09+09:00",
+   "section_id": "102",
+   "view_rank": 1,
+   "selection": "경제·시사",
+   "summary": "법학적성시험 만점자 고 이진우 씨가 고려대에 합격했던 2024학년도 당시 수능 시험지가 이미 폐기됐을 가능성이 큰 것으로 알려졌습니다. 경찰 관계자도 \" 정식 회신은…",
+   "summary_long": "법학적성시험(LEET) 만점자 고 이진우(32) 씨가 고려대에 합격했던 2024학년도 당시 수능 시험지가 이미 폐기됐을 가능성이 큰 것으로 알려졌습니다. 고범석 서울경찰청장은 오늘(30일) 간담회에서 관련 질문에 \"시험지 보관 기한은 1년으로 알고 있다\"고 말했습니다. 경찰 관계자도 \"(교육청으로부터) 정식 회신은 아직 안 왔지만, (해당 시험지는) 보관이 안 돼 있는 것으로 알고 있다\"고 설명했습니다.\n\n경찰은 지난 26일 서울 강북고 영훈고를 압수수색해 이 씨가 서울대 치대에 합격할 때 응시한 2026학년도 수능 시험지는 확보한 상태입니다. 고 청장은 해당 시험지에 필기 흔적이 없는 등 유의미한 부정행위 정황이 있는지 묻는 말에는 \"전체적으로 다른 증거물들과 분석해야 한다\"고 말을 아꼈습니다. 이와 별도로 경찰은 올해 수능 중 스마트 기기를 이용해 부정행위를 저지른 혐의로 입건된 피의자 2명에 대한 수사도 진행 중입니다.",
    "quotes": [
-    "조작징계 과정을 저 한사람에게 그친 것이 아니고 보수 미래 걱정하면서 잘못된 방향의 당 운영을 건설적으로 비판한 구성원에 대한 찍어내기식 징계가 마찬가지 조작과 숙청 과정이었다",
-    "원천무효인 조작징계 숙청에 대해 법원의 신속하고 공정한 판단을 구한다. 전 반드시 돌아온다고 약속했고, 제가 우리가 있어야 할 자리로 돌아가서 함께 싸우겠다",
-    "당원 동지 여러분, 오래 기다리셨다. 반드시 바로잡아 여러분의 기다림에 보답하겠다. 그래서 민주당의 공화국 파괴를 몸 사리지 않고 선두에서 막아내겠다"
+    "임의로 제출받았다가 (유가족이) 돌려달라고 해서 반환했고, 이후 압수수색 영장을 집행해 (확보한 뒤 포렌식) 분석하고 있다",
+    "(교육청으로부터) 정식 회신은 아직 안 왔지만, (해당 시험지는) 보관이 안 돼 있는 것으로 알고 있다",
+    "전체적으로 다른 증거물들과 분석해야 한다"
    ],
-   "press": "채널A",
-   "photo": "06.jpg",
+   "press": "MBN",
+   "photo": "03.png",
    "quoted": {
-    "quote": "당원 동지 여러분, 오래 기다리셨다. 반드시 바로잡아 여러분의 기다림에 보답하겠다. 그래서 민주당의 공화국 파괴를 몸 사리지 않고 선두에서 막아내겠다",
-    "n": 3,
+    "quote": "임의로 제출받았다가 (유가족이) 돌려달라고 해서 반환했고, 이후 압수수색 영장을 집행해 (확보한 뒤 포렌식) 분석하고 있다",
+    "n": 10,
     "verified": 0,
     "items": [
      {
-      "press": "채널A",
-      "title": "한동훈 “제명은 당대표가 기획한 ‘조작 처형’…징계 무효 소송·가처분 신청할 것”",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GemJOMm1tZmlpY3V5a0N5NHZuLUZZdjNOUS1QY09uek5icTFpSVNsbXBtQU84UUhlb3BWUUVDTU5qaXhKdy03Zk5fWkJVLTRVT2RyN21ITUt0emhfblHSAWNBVV95cUxNVnRGUmpWOUl4RDZjQzBKUWNKU1hpOF85bzExb0lFNlA2eE9aSXZrX0VZS0sybXpDU0FfSUtJZ3VEcWRIMlNZSENqaF9vLXAwcGphbUVoSEdSUWhMMUhRZ1JVbE0?oc=5"
+      "press": "연합뉴스",
+      "title": "리트 만점자 고대 입학 수능시험지 폐기돼…경찰, 공범 추적",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1OZ0l0T0V2Q05nd212dXFnYjJEUnoyV0xsU29FMW9xamRuZTZIQm9leVkxdTV5NEw5MFFFSElYdTdiamtEUU1SanNiTU5tRlBiWmtsSkxyRURnTlhNYVNMS9IBYEFVX3lxTE1OZ0l0T0V2Q05nd212dXFnYjJEUnoyV0xsU29FMW9xamRuZTZIQm9leVkxdTV5NEw5MFFFSElYdTdiamtEUU1SanNiTU5tRlBiWmtsSkxyRURnTlhNYVNMSw?oc=5"
      },
      {
-      "press": "한겨레",
-      "title": "한동훈 “징계 무효소송·가처분 신청…국힘에 반드시 복귀”",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pQ0Zta1JqVklZY05HTnNzc013RU9ZSk5RVHJNV0kxWkZiMjMtV0FEaTNUS0pwSjNEeUtNWEhGeEZ3ZTJpbkxORlcwdVZfb0s1QkxRU3p4ZzZ1emU2UTRfZHpJVGptQkFoSmc?oc=5"
+      "press": "KBC광주방송",
+      "title": "'리트 만점자' 고려대 입학 당시 수능시험지 폐기…경찰, 공범 여부 수사",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9jM1QzTm5BeHBvSHh3aldLLVFsN0tqUHB3M0VDb3phTUJyNmtWRGdxOUdVc2Q5SFFsOWFtUHFyRUFaWDFWRE5MOVI2eDM5Ulp2T09sVTQ3RUY1NkpqZk1GZUtn?oc=5"
      },
      {
-      "press": "울산신문",
-      "title": "한동훈 \"제명 결의 무효 확인 소송·가처분 신청\"",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sQUxMTUtfMWJ0TFlwZThWOEJvdmJUUE5zWmhsR3d5dDBnM0pkd252dVlXVWJyZ09FVnVYN05uR1VwUW4xa2tXa2Ruc1Y3OHJHM3JQY0FBbmxJZElaa0RFOVJUTVhrT0F4RFBCaF9R0gFyQVVfeXFMT2EyVTlBbEk4NVYwM29WVXdFYmV1Q25EeHJjMWNDSTRfVEhIQ0VBbGNIWm9qRlpVUlRxYUhReE1VYzVyOUx6RndobVE5M0ZHR3phRFhYQmYzYkV6aEtzRGN3MzlBSWRLaXk3ZERfbU5sSVJB?oc=5"
+      "press": "부산일보",
+      "title": "`리트 만점자` 고대 입학 당시 수능시험지 이미 폐기…포렌식 분석 진행중",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kRk5WYmxVUWQ0cUtDYk56M1RRTzJ4VVdMMGdsUXB3a0M3enc1MWRZLVFBZ3BnMVh4d2tWTzl3dzNDTk1lbnBpX3pQaG5hWWd4WGhrS05yWVpWU0hJSmNsa1h3WWFfSm9nOEU0UEdvcnFzRHV3R2Zlbw?oc=5"
+     },
+     {
+      "press": "한국경제",
+      "title": "'리트 만점자' 고대 입학 수능시험지 폐기…경찰, 공범 추적",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpcWpTS2hSY21WTVBmUExNaGVJLTBvWHp0TnhXdWg0dFhqa1lBTGgyS3FhcHRnQ3BhcUlSazhhU2wtdzJHLW5jMm1uS1VLbE15X0MzNF94NVRodw?oc=5"
+     },
+     {
+      "press": "강원도민일보",
+      "title": "‘리트 만점’ 이진우 고대 입학 당시 수능시험지 폐기",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wQ1dGYWZ1aXJDcWJON2pXckRIemk3Nm1rZVozMGt2SUZMeGFyZUVpR2VjM1kxdF96ZzBkNW9KUjUyeGNVb2NoNWlWLTkwcmdTaDV2emctcXBuSWt4T3lQLUlPSU9hOUxT?oc=5"
+     },
+     {
+      "press": "세계일보",
+      "title": "‘리트 만점’ 故이진우, 고대 합격 때 수능 시험지 없다…경찰 “보관 기한 1년”",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPeFpBMXgxWC16eEJEc0lpN3hMZHl6WFV5bW5yMDRPV3lJWDdwWHhzMTZnZEJmMi1PUy1XSnJjbmhfTjhWX2JWN2VOY1FWcnRtWVlGRFR4WlfSAVRBVV95cUxNYTFaeUZNQWpCS1NEem5sS1Q2TndsejMzUnRBd0QwR2FfTFFOanQ1TThvb1VnT0daZG54YkVuZnVDQnRDX1RvV0xWdjZ4cWxldF9FbmY?oc=5"
      }
     ]
    }
   },
   {
-   "title": "한동훈 “법원에 제명 무효 소송 제기, 효력 정지 가처분 신청”",
-   "source": "조선일보",
-   "url": "https://n.news.naver.com/article/023/0004012340",
-   "published_at": "2026-11-29T14:31:10+09:00",
-   "section_id": "100",
+   "title": "“진짜 미쳤구나”…종부세 고지서 구긴 김우리, 댓글창 ‘시끌’",
+   "source": "이데일리",
+   "url": "https://n.news.naver.com/article/018/0006417535",
+   "published_at": "2026-11-30T12:26:10+09:00",
+   "section_id": "101",
    "view_rank": 1,
-   "comment_count": 1234,
-   "comment_agree": 445,
-   "comment_disagree": 107,
-   "division_balance": 0.387681,
-   "division_score": 2.448345,
+   "selection": "경제·시사",
+   "summary": "“집값 오르는 건 좋고 세금은 싫나” vs “이익도 못 봤는데 과세” 주택 종부세 납부대상 34.5% 늘어, 수도권 집값 상승 영향 분석 스타일리스트 겸 사업가 김우리가…",
+   "summary_long": "“집값 오르는 건 좋고 세금은 싫나” vs “이익도 못 봤는데 과세” 주택 종부세 납부대상 34.5% 늘어, 수도권 집값 상승 영향 분석 스타일리스트 겸 사업가 김우리가 종합부동산세(종부세) 고지서를 받아든 뒤 세금 부담에 강한 불만을 드러내면서 온라인에서 갑론을박이 벌어졌다. 영상에는 김우리가 종부세 납부 금액을 확인한 뒤 고지서를 마구 구기는 모습이 담겼다.\n\n그는 함께 올린 글에서도 “진짜 미쳤구나”라며 “달라고 한 적도 없는 나랏돈을 그리 여기저리 뿌리더만 과세에 과세, 이중 삼중 말 같지도 않은 어거지 세금 불려 만들어 냅다 때려 박는다고?”라고 불만을 토로했다. 서울 지역 주택분 종부세 고지 인원은 지난해 32만 7793명에서 올해 45만 9263명으로 40.1% 증가했다. 주택과 토지를 합친 전체 종부세 고지 인원은 81만 7000명, 고지세액은 6조원으로 집계됐다.",
+   "quotes": [
+    "집값 올려달라고 안 했는데 부동산 정책 망해서 집값 올려놓고 돈 내놓으라는 건데 왜 책임을 져야 하나. 누가 보면 다른 세금은 안 내는 줄 알겠다",
+    "달라고 한 적도 없는 나랏돈을 그리 여기저리 뿌리더만 과세에 과세, 이중 삼중 말 같지도 않은 어거지 세금 불려 만들어 냅다 때려 박는다고",
+    "종합부동산세는 그만큼 부동산이 많거나 비싼 집을 가지고 있는 사람들이 내는 거 아니냐"
+   ],
+   "press": "이데일리",
+   "photo": "04.jpg",
+   "quoted": {
+    "quote": "달라고 한 적도 없는 나랏돈을 그리 여기저리 뿌리더만 과세에 과세, 이중 삼중 말 같지도 않은 어거지 세금 불려 만들어 냅다 때려 박는다고",
+    "n": 10,
+    "verified": 0,
+    "items": [
+     {
+      "press": "이데일리",
+      "title": "“진짜 미쳤구나”…종부세 고지서 구긴 김우리, 댓글창 ‘시끌’",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ2ZhZVloSDBlQVFDeE5pck1SdGwtSlVPR2Y4dXh6eVN5TnJSYTR1bHl2dGxpYi1KT1c4NGhVeDhKci1FdnJWckJDc1hiM3NVa2VoRzVhRmlSV1JWSElkdm41Y2hJNTUtajlCRUhBQnZxRWZmN2kwMFZQY181ZlhoSg?oc=5"
+     },
+     {
+      "press": "매일신문",
+      "title": "`나랏돈 그리 뿌리더니, 전국민 거지되자고?` 김우리 `종부세` 고지서 구기며 작심발언, 왜?",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1EYTFPd0dub1Jzc0xKdzlnQzVRaDQ2RWlFbjNqZTlQTTVfX3I5YnoxTlBVUzUyVm1QMkx3ekpsRHZJbVZNdHhiX09DNHlCdzI3OFc2ajV6OUJ2RzY5Z0JOWlVR?oc=5"
+     },
+     {
+      "press": "조선일보",
+      "title": "'220억 아파트 살던' 김우리, 종부세 폭탄에 분노..\"거지되길 바라냐\"",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUUNNYkJDY3JTWTFkMm5hcnlUZFZIMTZrTE93bWxwWE8tOGV2ZlVBV09GZmMwT1ZsS3pNeDE4S1N4R2xZUWlCcnh1cC1hME1oQnRDUVVyT3MwY3UyVlBCZ3EwdWVoLWUtUTJNU3VZT2E5b1J6cklQMFBaYl8tdFVld1lLUXRnR3UzOTJ5S0Z1Yw?oc=5"
+     },
+     {
+      "press": "마이데일리",
+      "title": "`220억 아파트` 사는 김우리, `종부세 폭탄` 분노에 대중 반응이 싸늘한 이유",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Ec2JYbURtSTBQa094dFNzQzRSWFpuZGF3WVRscjd2VFhydC1PTmZla3k1SUFXekJuc193UmRZZjc1d2JhWEo4aWphbkpEVERCek1CTk41aEZvQ1F0bjlyTw?oc=5"
+     },
+     {
+      "press": "뉴스엔",
+      "title": "김우리, 종부세에 분노했다가 악플 세례→“우리집 220억 아냐” 반박",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xQ1dDNkRSa1A4YzZrbXRIRV9HODlSRzhyQWNGMGU1YTNFQWlRdTdDZmdVNDFTc3dmTVlGMFZRUWhEc20taWt4alB6UFBwdHU4MVByQjNUa2pocm90cXBlQ3h5NEgwREZHRVJucnZoZ21RNXFDOU9jd192SQ?oc=5"
+     },
+     {
+      "press": "bnt뉴스",
+      "title": "김우리, 종부세 고지서에 분노",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2NDNkY3BsU0ZVNE5DMjlycVRyNnhlUkxyVHItd0tzLXljQjd3cE9LZjFUUUV3WERSMjRvUjM1bzlOUnoyVFBPb2JBQUxjVFM1UXFISVZOdnRIZ3ZHTEZsNERQaXo?oc=5"
+     }
+    ]
+   }
+  },
+  {
+   "title": "한동훈에 각 세우는 안철수 “당게 명의 도용자를 고발하라”",
+   "source": "국민일보",
+   "url": "https://n.news.naver.com/article/005/0001888194",
+   "published_at": "2026-11-30T08:38:15+09:00",
+   "section_id": "100",
+   "view_rank": 3,
+   "comment_count": 401,
+   "comment_agree": 229,
+   "comment_disagree": 45,
+   "division_balance": 0.328467,
+   "division_score": 1.844925,
+   "selection": "찬반 쟁점",
+   "summary": "연합뉴스 안철수 국민의힘 의원이 30일 한동훈 무소속 의원을 향해 “당원게시판 명의 도용자를 수사 의뢰하고 고소·고발하라”며 “왜 범인이 아니라 피해자인 당과 먼저…",
+   "summary_long": "12·3 비상계엄 사태 당시 국민의힘 의원들의 계엄 해제 표결을 방해한 혐의를 받는 추경호 대구시장이 18일 서울중앙지법에서 열린 1심 선고에서 무죄를 받은 뒤 국민의힘 안철수 의원에게 축하를 받고 있다. 연합뉴스 안철수 국민의힘 의원이 30일 한동훈 무소속 의원을 향해 “당원게시판 명의 도용자를 수사 의뢰하고 고소·고발하라”며 “왜 범인이 아니라 피해자인 당과 먼저 법으로 싸우려 하나”라고 지적했다. 안 의원은 이날 페이스북에서 “한 의원이 당원게시판 논란에 따른 징계에 가처분 신청 의사를 밝혔다”며 “문제가 된 당원게시판 글에 자신은 일절 관여하지 않았는데도, 국민의힘 윤리위가 제명을 처분했다는 주장”이라고 적었다.\n\n그는 “이 억울함을 푸는 방법은 간단하다”며 “한 의원과 가족의 이름으로 여야 대상 1000개가 넘는 저속한 글을 양산한 그 명의 도용자를 밝혀내면 모든 논란은 종식될 것”이라고 주장했다. 안 의원은 “왜 이 도용자에게는 아무런 법적 조치 없이, 당의 판단이 잘못됐다며 수개월째 대여투쟁의 발목을 잡고, 당원을 심란하게 하나”라고 했다. 안 의원은 “제가 한 의원 입장이라면, 먼저 여야에 당원 게시판 특검을 요구해서라도 자신을 곤란케 하는 명의 도용자를 반드시 밝혀낼 것”이라고 했다.",
+   "quotes": [
+    "하루 십수개, 도합 1000개 이상의 저질 게시물에 국민의힘 당원과 정치인은 상처받았다. 대량의 게시글로 당내 여론을 조작한 정황도 있다",
+    "한 의원과 가족의 이름으로 여야 대상 1000개가 넘는 저속한 글을 양산한 그 명의 도용자를 밝혀내면 모든 논란은 종식될 것",
+    "왜 이 도용자에게는 아무런 법적 조치 없이, 당의 판단이 잘못됐다며 수개월째 대여투쟁의 발목을 잡고, 당원을 심란하게 하나"
+   ],
+   "press": "국민일보",
+   "photo": "05.jpg",
+   "quoted": {
+    "quote": "하루 십수개, 도합 1000개 이상의 저질 게시물에 국민의힘 당원과 정치인은 상처받았다. 대량의 게시글로 당내 여론을 조작한 정황도 있다",
+    "n": 5,
+    "verified": 0,
+    "items": [
+     {
+      "press": "주간경향",
+      "title": "“한동훈, 1000개 이상 저질 게시물을 양산한 명의 도용자에 법적 조치하라”",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kNnMwMWktUVNSUHlKZF9YblhkOVhhNVVBaGU5OGxpdFB0MEsybGtZLTlvLVhCNDA3a0Jyand6MDB4UE1YT2N3YU10M1hkSExnNDNkUkFZbkFkRWJleGc?oc=5"
+     },
+     {
+      "press": "주간조선",
+      "title": "안철수, 한동훈에 직격…“이 억울함을 푸는 방법은 간단하다”",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12S1hfWGo1NTFrVC1MYk1MSWNZM0MyWFFMZ1hLQXlBV1FHM1FrLXVGb0hqLVRMVm1tdHdzNmFHcFduRG9EXzJVblNRUTJzVW5OSVh6STdXVWVJZ29OR1RibVZtM1Y4NTRJU0pj?oc=5"
+     },
+     {
+      "press": "한국경제",
+      "title": "한동훈 가처분에…안철수 \"명의 도용자 밝히면 논란 종식\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lSjZ3RnVUbE5CQ1o5bWJIMUpRaVVfZ21CTGhMYXBLWWlFaHNvbUwzYlFkMFhpTzI3YlhETF95UDBETjBvNWJyeFMtcFFWMnhxdEh0T1RxcjJkQQ?oc=5"
+     },
+     {
+      "press": "경향신문",
+      "title": "안철수, 한동훈에 “왜 당원게시판 피해자인 당과 싸우며 대여투쟁 발목 잡나”",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zWE1Zbk41amtITGhWTEMxSkN5R3RGYUM0d2lrNVRqay1DNlpvTFAwa3VZcENwZ1lITlVaQmZPNURmbnNTaTA5VDJwb2pjMHc1cDhhdzR5aEl1d9IBX0FVX3lxTE9Gd1FuWFJOcnhQdzhLUHludV9wWUNsb21hMm1jeVMwZG5IU21fZXhfcHkyaVdQOWQtb2N4d3NMRUpoZWJTNlNYWFhyb1k3RE9yeXQ3LTB5eFQ4SHl3UzFz?oc=5"
+     },
+     {
+      "press": "이데일리",
+      "title": "안철수 \"한동훈, 당게 명의 도용자 고소해야…왜 당과 싸우나\"",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMGZuY0NjdDFqc2h6LW42c2R4Q1g4MVgtSXRJdXNiZEt1X09kQ2JSd01oTWVHV3g0a1ZfVGFubTZuUUs0azdLZ3Jra0ZMeHJPWjdwM0ZLemZ3bHpSOHJKNV8wcVl5MXJtU2NzeVR6bnBscXhZal93SmhXMnhkTGZNTQ?oc=5"
+     }
+    ]
+   }
+  },
+  {
+   "title": "장동혁 빠지는 긴급 의총…친한계도 \"나서야 하나\" 고심",
+   "source": "시사저널",
+   "url": "https://n.news.naver.com/article/586/0000143338",
+   "published_at": "2026-11-30T18:00:08+09:00",
+   "section_id": "100",
+   "view_rank": 3,
+   "comment_count": 141,
+   "comment_agree": 207,
+   "comment_disagree": 26,
+   "division_balance": 0.223176,
+   "division_score": 1.217497,
+   "selection": "찬반 쟁점",
+   "summary": "한 의원이 제명 10개월 만에 무효 소송과 효력정지 가처분 신청을 예고한 가운데, 친한계는 의총에서 장동혁 대표에게 직접 제명 경위를 묻겠다는 입장이었다. 4선 한기호…",
+   "summary_long": "한 의원이 제명 10개월 만에 무효 소송과 효력정지 가처분 신청을 예고한 가운데, 친한계는 의총에서 장동혁 대표에게 직접 제명 경위를 묻겠다는 입장이었다. 4선 한기호 의원이 의원 단체 대화방에서 의총을 제안하고 5선 윤상현 의원도 소집 요구에 가세하면서 친한계에선 평소 계파색이 옅은 의원들까지 지도부에 설명을 요구할 수 있다는 기대가 있었다. 하지만 장 대표가 불참을 예고하면서 의총을 요구한 친한계 의원들부터 발언을 고심하는 분위기가 읽힌다.\n\n평소 지도부 운영에 불만이 있던 의원들 사이에서도 '한 의원의 제명 문제를 계기로 공개적으로 목소리를 내는 게 맞느냐'는 반응이 나온다. 한 친한계 의원은 30일 오후 통화에서 예상되는 의총 분위기를 묻자 \"김이 빠질 것 같다\"고 했다. 이어 \"지도부를 향한 불만은 쌓여 있지만, 이번 의총에서 그 얘기를 꺼내면 한 의원의 복귀에 힘을 싣는 것으로 읽힐 수 있다는 부담이 의원들 사이에 깔려 있다\"고 전했다.",
+   "quotes": [
+    "지도부를 향한 불만은 쌓여 있지만, 이번 의총에서 그 얘기를 꺼내면 한 의원의 복귀에 힘을 싣는 것으로 읽힐 수 있다는 부담이 의원들 사이에 깔려 있다",
+    "민주당이 조희대 대법원장 탄핵까지 거론하는 상황에서 한 의원의 제명 문제가 먼저 올라왔다",
+    "예산안 국면이 지나면 당 운영에 대한 불만이 자연스럽게 나올 수 있었는데 시기가 아쉽다"
+   ],
+   "press": "시사저널",
+   "photo": "06.jpg",
+   "quoted": {
+    "quote": "예산안 국면이 지나면 당 운영에 대한 불만이 자연스럽게 나올 수 있었는데 시기가 아쉽다",
+    "n": 1,
+    "verified": 0,
+    "items": [
+     {
+      "press": "시사저널",
+      "title": "장동혁 빠지는 긴급 의총…친한계도 “나서야 하나” 고심",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UcXZpR1ZsTDNKMi0xN1hIbE12dFhDWm5PSXVXdFNFYmMwWkR3eXRDbEJ5QmI4X0NiZlktTlhIUjhCaXhzNm04ZWt5Y25vYnA4QmJidzd6LVVnajBZYXdhMmhQZXVEVElPTll0dVRaYzlqSXfSAXNBVV95cUxNVHF2aUdWbEwzSjItMTdYSGxNdnRYQ1puT0l1V3RTRWJjMFpEd3l0Q2xCeUJiOF9DYmZZLU5YSFI4Qml4czZtOGVreWNub2JwOEJiYnc3ei1VZ2owWWF3YTJoUGV1RFRJT05ZdHVUWmM5akl3?oc=5"
+     }
+    ]
+   }
+  },
+  {
+   "title": "최민희 \"민주당서 '정치적 사형선고'‥재심 기각 시 법적 대응\"",
+   "source": "MBC",
+   "url": "https://n.news.naver.com/article/214/0001538880",
+   "published_at": "2026-11-30T10:06:00+09:00",
+   "section_id": "100",
+   "view_rank": 3,
+   "comment_count": 1049,
+   "comment_agree": 309,
+   "comment_disagree": 30,
+   "division_balance": 0.176991,
+   "division_score": 1.031672,
    "selection": "찬반 쟁점",
    "prep_error": "The read operation timed out"
   }
@@ -231,139 +283,139 @@
    "kind": "cover",
    "label": "표지",
    "file": "01.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-11-30/01.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-11-30/01.png",
-   "pngBytes": 2579878,
-   "feed": "오늘의 뉴스 2026-11-30\n\n· 이 대통령 “핵심 지역 부동산 가격, 놀랄 정도로 하락…매물도 늘고 있어”\n· “귀 닫은 李정부, 허수아비로 남을 수 없어” 민간 사개위원 사임\n· “야근 때 밥 줬으니 식사비 과세” 주장한 수험생… 법원 “오답 맞다”\n· “40대 이상은 후드티·아이폰 금지, 성수도 오지마”…도 넘은 ‘영포티’ 조롱\n· 한동훈 \"조작 제명 바로잡겠다…법원에 소송·가처분\"\n· 한동훈 “제명은 당대표가 기획한 ‘조작 처형’…징계 무효 소송·가처분 신청할 것”\n· 한동훈 “법원에 제명 무효 소송 제기, 효력 정지 가처분 신청”"
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-01/01.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-01/01.png",
+   "pngBytes": 3033417,
+   "feed": "오늘의 뉴스 2026-12-01\n\n· 이 대통령, 기자단 산행서 등산화 밑창 '뚝'…골프 실력 묻자 \"난 백돌이\"\n· 한동훈 제명 놓고 국민의힘 최고위 충돌…“윽박지르니 통합 되겠나”\n· '리트 만점' 이진우 고대 입학 수능시험지 이미 폐기된 듯\n· “진짜 미쳤구나”…종부세 고지서 구긴 김우리, 댓글창 ‘시끌’\n· 한동훈에 각 세우는 안철수 “당게 명의 도용자를 고발하라”\n· 장동혁 빠지는 긴급 의총…친한계도 \"나서야 하나\" 고심\n· 최민희 \"민주당서 '정치적 사형선고'‥재심 기각 시 법적 대응\""
   },
   {
    "no": 2,
    "kind": "point",
    "label": "뉴스 01",
    "file": "02.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-11-30/02.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-11-30/02.png",
-   "pngBytes": 2572000,
-   "title": "이 대통령 “핵심 지역 부동산 가격, 놀랄 정도로 하락…매물도 늘고 있어”",
-   "summary": "이재명 대통령은 최근 주택시장 동향과 관련해 \"핵심 지역이라고 불리는 지역들이 정말 놀라울 정도로 많이 떨어지는 게 사실\"이라고 밝혔습니다. 이 대통령은 전월세 문제에…",
-   "summary_long": "이재명 대통령은 최근 주택시장 동향과 관련해 \"핵심 지역이라고 불리는 지역들이 정말 놀라울 정도로 많이 떨어지는 게 사실\"이라고 밝혔습니다. 이 대통령은 오늘(29일) 출입기자단과 청와대 인근 북악산을 등산하면서 질의응답 과정을 가졌습니다. 이 대통령은 \"자료를 한번 봐보면 정말 황당할 정도로 떨어지고 있다\"며 \"쉬쉬하고 있는 거지.\n\n특히 \"매물 팔겠다고 내놓은 게 많고 증가 속도도 엄청 빠르다\"며 \"막 싸게 내놓고 사야 될 것인데 안 사서 매물은 쌓이고 거래는 안 되고 있다\"고 지적했습니다. 이 대통령은 \"대한민국의 부동산이 고평가돼 위험한 폭탄돌리기를 하고 있다는 생각은 변함이 없다. 이 대통령은 전월세 문제에 대해서 \"지금 전세·월세 물량이 늘어나고 있다\"며 \"2022년부터 인허가 착공 물량이 확 줄었는데 지금은 인허기와 착공을 권장하는 정도가 아니고 모든 방법을 총동원해 (촉진을) 하고 있다\"고 밝혔습니다.",
-   "press": "KBS",
-   "source": "KBS",
-   "link": "https://n.news.naver.com/article/056/0012303319",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-01/02.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-01/02.png",
+   "pngBytes": 3011862,
+   "title": "이 대통령, 기자단 산행서 등산화 밑창 '뚝'…골프 실력 묻자 \"난 백돌이\"",
+   "summary": "이재명 대통령이 어제 청와대 출입 기자들과 북악산에 올라 즉석 간담회를 하던 도중 오래된 등산화의 밑창이 떨어진 것을 발견한 모습. 이재명 대통령이 취임 후 처음으로…",
+   "summary_long": "이재명 대통령이 어제(29일) 청와대 출입 기자들과 북악산에 올라 즉석 간담회를 하던 도중 오래된 등산화의 밑창이 떨어진 것을 발견한 모습. 이재명 대통령이 취임 후 처음으로 출입기자단과 산행을 하고 점심식사를 하며 격의 없는 소통에 나섰습니다. 이 대통령은 어제(29일) 오전 청와대 인근 북악산에서 약 130명과 산행했습니다.\n\n이날 이 대통령은 산행 도중 마주친 시민들과 악수를 하고 기념사진을 찍는 등 행보를 이어갔습니다. 이후 넓은 데크로 자리를 옮겨 의자에 앉은 이 대통령은 기자들과 즉석 질의응답을 시작했습니다. 기자들의 질문에 답하던 이 대통령은 왼쪽 등산화 밑창이 떨어진 것을 발견하고 \"신발이 떨어졌네?",
+   "press": "MBN",
+   "source": "MBN",
+   "link": "https://n.news.naver.com/article/057/0001980419",
    "selection": "정치",
-   "feed": "뉴스 01. 이 대통령 “핵심 지역 부동산 가격, 놀랄 정도로 하락…매물도 늘고 있어”\n\n이재명 대통령은 최근 주택시장 동향과 관련해 \"핵심 지역이라고 불리는 지역들이 정말 놀라울 정도로 많이 떨어지는 게 사실\"이라고 밝혔습니다. 이 대통령은 오늘(29일) 출입기자단과 청와대 인근 북악산을 등산하면서 질의응답 과정을 가졌습니다. 이 대통령은 \"자료를 한번 봐보면 정말 황당할 정도로 떨어지고 있다\"며 \"쉬쉬하고 있는 거지.\n\n특히 \"매물 팔겠다고 내놓은 게 많고 증가 속도도 엄청 빠르다\"며 \"막 싸게 내놓고 사야 될 것인데 안 사서 매물은 쌓이고 거래는 안 되고 있다\"고 지적했습니다. 이 대통령은 \"대한민국의 부동산이 고평가돼 위험한 폭탄돌리기를 하고 있다는 생각은 변함이 없다. 이 대통령은 전월세 문제에 대해서 \"지금 전세·월세 물량이 늘어나고 있다\"며 \"2022년부터 인허가 착공 물량이 확 줄었는데 지금은 인허기와 착공을 권장하는 정도가 아니고 모든 방법을 총동원해 (촉진을) 하고 있다\"고 밝혔습니다.\n\n출처: KBS / https://n.news.naver.com/article/056/0012303319"
+   "feed": "뉴스 01. 이 대통령, 기자단 산행서 등산화 밑창 '뚝'…골프 실력 묻자 \"난 백돌이\"\n\n이재명 대통령이 어제(29일) 청와대 출입 기자들과 북악산에 올라 즉석 간담회를 하던 도중 오래된 등산화의 밑창이 떨어진 것을 발견한 모습. 이재명 대통령이 취임 후 처음으로 출입기자단과 산행을 하고 점심식사를 하며 격의 없는 소통에 나섰습니다. 이 대통령은 어제(29일) 오전 청와대 인근 북악산에서 약 130명과 산행했습니다.\n\n이날 이 대통령은 산행 도중 마주친 시민들과 악수를 하고 기념사진을 찍는 등 행보를 이어갔습니다. 이후 넓은 데크로 자리를 옮겨 의자에 앉은 이 대통령은 기자들과 즉석 질의응답을 시작했습니다. 기자들의 질문에 답하던 이 대통령은 왼쪽 등산화 밑창이 떨어진 것을 발견하고 \"신발이 떨어졌네?\n\n출처: MBN / https://n.news.naver.com/article/057/0001980419"
   },
   {
    "no": 3,
    "kind": "point",
    "label": "뉴스 02",
    "file": "03.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-11-30/03.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-11-30/03.png",
-   "pngBytes": 2065429,
-   "title": "“귀 닫은 李정부, 허수아비로 남을 수 없어” 민간 사개위원 사임",
-   "summary": "이재명 대통령이 27일 청와대에서 열린 사회대개혁위원회 출범 1주년 간담회에 입장하고 있다. 최 대표는 27일 자신의 페이스북에 글을 올려 “오늘 청와대에서 열린 이…",
-   "summary_long": "대통령 주재 사개위 1주년 간담회도 불참. 이재명 대통령이 27일 청와대에서 열린 사회대개혁위원회 출범 1주년 간담회에 입장하고 있다. 최 대표는 이재명 정부의 환경 정책 기조를 “귀 닫고 폭주하는 기관차”에 비유하며, 지난 1년간의 위원회 활동을 “시간 낭비”라고 주장했다.\n\n최 대표는 27일 자신의 페이스북에 글을 올려 “오늘 청와대에서 열린 이 대통령과 사회대개혁위원회 1주년 간담회에 참석하지 않았다”며 “사회대개혁위원회 사임도 공식적으로 밝힌다”고 적었다. 비록 이재명이 대한민국의 대통령이지만 이재명은 더 이상 내 마음속에 대통령은 아니다”라며 “사회대개혁위원회와 함께한 1년, 내겐 그저 시간 낭비에 불과했다”고 비판했다. 이날 1주년 간담회에서 이 대통령은 “사회대개혁위원회를 대통령 직속 위원회로 전환하고, 사무국 인력도 통상적인 위원회 수준으로 확충하라”고 지시했다.",
-   "press": "조선일보",
-   "source": "조선일보",
-   "link": "https://n.news.naver.com/article/023/0004012325",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-01/03.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-01/03.png",
+   "pngBytes": 584625,
+   "title": "한동훈 제명 놓고 국민의힘 최고위 충돌…“윽박지르니 통합 되겠나”",
+   "summary": "",
+   "summary_long": "",
+   "press": "전자신문",
+   "source": "전자신문",
+   "link": "https://n.news.naver.com/article/030/0003491429",
    "selection": "정치",
-   "feed": "뉴스 02. “귀 닫은 李정부, 허수아비로 남을 수 없어” 민간 사개위원 사임\n\n대통령 주재 사개위 1주년 간담회도 불참. 이재명 대통령이 27일 청와대에서 열린 사회대개혁위원회 출범 1주년 간담회에 입장하고 있다. 최 대표는 이재명 정부의 환경 정책 기조를 “귀 닫고 폭주하는 기관차”에 비유하며, 지난 1년간의 위원회 활동을 “시간 낭비”라고 주장했다.\n\n최 대표는 27일 자신의 페이스북에 글을 올려 “오늘 청와대에서 열린 이 대통령과 사회대개혁위원회 1주년 간담회에 참석하지 않았다”며 “사회대개혁위원회 사임도 공식적으로 밝힌다”고 적었다. 비록 이재명이 대한민국의 대통령이지만 이재명은 더 이상 내 마음속에 대통령은 아니다”라며 “사회대개혁위원회와 함께한 1년, 내겐 그저 시간 낭비에 불과했다”고 비판했다. 이날 1주년 간담회에서 이 대통령은 “사회대개혁위원회를 대통령 직속 위원회로 전환하고, 사무국 인력도 통상적인 위원회 수준으로 확충하라”고 지시했다.\n\n출처: 조선일보 / https://n.news.naver.com/article/023/0004012325"
+   "feed": "뉴스 02. 한동훈 제명 놓고 국민의힘 최고위 충돌…“윽박지르니 통합 되겠나”\n\n\n\n출처: 전자신문 / https://n.news.naver.com/article/030/0003491429"
   },
   {
    "no": 4,
    "kind": "point",
    "label": "뉴스 03",
    "file": "04.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-11-30/04.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-11-30/04.png",
-   "pngBytes": 2160985,
-   "title": "“야근 때 밥 줬으니 식사비 과세” 주장한 수험생… 법원 “오답 맞다”",
-   "summary": "야근 때 회사에서 별도로 식사를 제공받더라도 매달 받는 식사비는 비과세 대상이라는 법원 판단이 나왔다. A씨는 야근 때라도 회사에서 식사를 제공받았다면 매달 받는…",
-   "summary_long": "야근 때 회사에서 별도로 식사를 제공받더라도 매달 받는 식사비는 비과세 대상이라는 법원 판단이 나왔다. 야근 때 비정기적으로 제공받는 식사와 정기적인 사내급식은 다르다는 취지다. 매달 25만원의 식사비를 받는 직장인이 야근 때 별도로 연간 50만원 상당의 식사를 제공받는 경우 총급여액과 근로소득금액을 계산하는 문제였다.\n\nA씨는 야근 때라도 회사에서 식사를 제공받았다면 매달 받는 식사비는 비과세 대상에서 제외해야 한다고 주장했다. 비과세 대상에서 제외되는 근로자는 사내급식처럼 정기적으로 식사를 제공받는 경우를 의미한다는 것이다. 회사에서 한 번 식사를 제공받았다는 이유로 매달 지급되는 식사비의 비과세 혜택까지 없애는 것은 외식비 부담을 줄이려는 입법 취지에도 맞지 않는다고 설명했다.",
-   "press": "조선비즈",
-   "source": "조선비즈",
-   "link": "https://n.news.naver.com/article/366/0001207960",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-01/04.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-01/04.png",
+   "pngBytes": 1138099,
+   "title": "'리트 만점' 이진우 고대 입학 수능시험지 이미 폐기된 듯",
+   "summary": "법학적성시험 만점자 고 이진우 씨가 고려대에 합격했던 2024학년도 당시 수능 시험지가 이미 폐기됐을 가능성이 큰 것으로 알려졌습니다. 경찰 관계자도 \" 정식 회신은…",
+   "summary_long": "법학적성시험(LEET) 만점자 고 이진우(32) 씨가 고려대에 합격했던 2024학년도 당시 수능 시험지가 이미 폐기됐을 가능성이 큰 것으로 알려졌습니다. 고범석 서울경찰청장은 오늘(30일) 간담회에서 관련 질문에 \"시험지 보관 기한은 1년으로 알고 있다\"고 말했습니다. 경찰 관계자도 \"(교육청으로부터) 정식 회신은 아직 안 왔지만, (해당 시험지는) 보관이 안 돼 있는 것으로 알고 있다\"고 설명했습니다.\n\n경찰은 지난 26일 서울 강북고 영훈고를 압수수색해 이 씨가 서울대 치대에 합격할 때 응시한 2026학년도 수능 시험지는 확보한 상태입니다. 고 청장은 해당 시험지에 필기 흔적이 없는 등 유의미한 부정행위 정황이 있는지 묻는 말에는 \"전체적으로 다른 증거물들과 분석해야 한다\"고 말을 아꼈습니다. 이와 별도로 경찰은 올해 수능 중 스마트 기기를 이용해 부정행위를 저지른 혐의로 입건된 피의자 2명에 대한 수사도 진행 중입니다.",
+   "press": "MBN",
+   "source": "MBN",
+   "link": "https://n.news.naver.com/article/057/0001980465",
    "selection": "경제·시사",
-   "feed": "뉴스 03. “야근 때 밥 줬으니 식사비 과세” 주장한 수험생… 법원 “오답 맞다”\n\n야근 때 회사에서 별도로 식사를 제공받더라도 매달 받는 식사비는 비과세 대상이라는 법원 판단이 나왔다. 야근 때 비정기적으로 제공받는 식사와 정기적인 사내급식은 다르다는 취지다. 매달 25만원의 식사비를 받는 직장인이 야근 때 별도로 연간 50만원 상당의 식사를 제공받는 경우 총급여액과 근로소득금액을 계산하는 문제였다.\n\nA씨는 야근 때라도 회사에서 식사를 제공받았다면 매달 받는 식사비는 비과세 대상에서 제외해야 한다고 주장했다. 비과세 대상에서 제외되는 근로자는 사내급식처럼 정기적으로 식사를 제공받는 경우를 의미한다는 것이다. 회사에서 한 번 식사를 제공받았다는 이유로 매달 지급되는 식사비의 비과세 혜택까지 없애는 것은 외식비 부담을 줄이려는 입법 취지에도 맞지 않는다고 설명했다.\n\n출처: 조선비즈 / https://n.news.naver.com/article/366/0001207960"
+   "feed": "뉴스 03. '리트 만점' 이진우 고대 입학 수능시험지 이미 폐기된 듯\n\n법학적성시험(LEET) 만점자 고 이진우(32) 씨가 고려대에 합격했던 2024학년도 당시 수능 시험지가 이미 폐기됐을 가능성이 큰 것으로 알려졌습니다. 고범석 서울경찰청장은 오늘(30일) 간담회에서 관련 질문에 \"시험지 보관 기한은 1년으로 알고 있다\"고 말했습니다. 경찰 관계자도 \"(교육청으로부터) 정식 회신은 아직 안 왔지만, (해당 시험지는) 보관이 안 돼 있는 것으로 알고 있다\"고 설명했습니다.\n\n경찰은 지난 26일 서울 강북고 영훈고를 압수수색해 이 씨가 서울대 치대에 합격할 때 응시한 2026학년도 수능 시험지는 확보한 상태입니다. 고 청장은 해당 시험지에 필기 흔적이 없는 등 유의미한 부정행위 정황이 있는지 묻는 말에는 \"전체적으로 다른 증거물들과 분석해야 한다\"고 말을 아꼈습니다. 이와 별도로 경찰은 올해 수능 중 스마트 기기를 이용해 부정행위를 저지른 혐의로 입건된 피의자 2명에 대한 수사도 진행 중입니다.\n\n출처: MBN / https://n.news.naver.com/article/057/0001980465"
   },
   {
    "no": 5,
    "kind": "point",
    "label": "뉴스 04",
    "file": "05.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-11-30/05.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-11-30/05.png",
-   "pngBytes": 1534444,
-   "title": "“40대 이상은 후드티·아이폰 금지, 성수도 오지마”…도 넘은 ‘영포티’ 조롱",
-   "summary": "젊은 세대의 취향을 따라 하는 중년을 조롱하는 이른바 ‘영포티’ 논란이 이제는 무엇을 입고 어디에 가는지까지 따지는 세대 간 취향 전쟁으로 번지고 있다. 젊은 층이…",
-   "summary_long": "SNS서 퍼지는 ‘영포티 금지 목록’. ‘영포티’ 조롱에 40대 취향도 도마. “40대 이상은 후드티 금지, 성수동 출입 금지, 유니클로·크록스·아이폰도 금지.”\n\n젊은 세대의 취향을 따라 하는 중년을 조롱하는 이른바 ‘영포티’ 논란이 이제는 무엇을 입고 어디에 가는지까지 따지는 세대 간 취향 전쟁으로 번지고 있다. 젊은 층이 선호하는 브랜드와 장소까지 영포티의 상징으로 묶이면서 개인의 소비 취향이 세대 전체를 평가하는 잣대가 되고 있다는 지적이 나온다. 한국리서치가 2026년 2월 전국 성인 1000명을 대상으로 실시한 세대인식조사에서 응답자의 83%는 우리 사회의 세대 갈등이 심각하다고 답했다.",
-   "press": "매일경제",
-   "source": "매일경제",
-   "link": "https://n.news.naver.com/article/009/0005770362",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-01/05.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-01/05.png",
+   "pngBytes": 1738991,
+   "title": "“진짜 미쳤구나”…종부세 고지서 구긴 김우리, 댓글창 ‘시끌’",
+   "summary": "“집값 오르는 건 좋고 세금은 싫나” vs “이익도 못 봤는데 과세” 주택 종부세 납부대상 34.5% 늘어, 수도권 집값 상승 영향 분석 스타일리스트 겸 사업가 김우리가…",
+   "summary_long": "“집값 오르는 건 좋고 세금은 싫나” vs “이익도 못 봤는데 과세” 주택 종부세 납부대상 34.5% 늘어, 수도권 집값 상승 영향 분석 스타일리스트 겸 사업가 김우리가 종합부동산세(종부세) 고지서를 받아든 뒤 세금 부담에 강한 불만을 드러내면서 온라인에서 갑론을박이 벌어졌다. 영상에는 김우리가 종부세 납부 금액을 확인한 뒤 고지서를 마구 구기는 모습이 담겼다.\n\n그는 함께 올린 글에서도 “진짜 미쳤구나”라며 “달라고 한 적도 없는 나랏돈을 그리 여기저리 뿌리더만 과세에 과세, 이중 삼중 말 같지도 않은 어거지 세금 불려 만들어 냅다 때려 박는다고?”라고 불만을 토로했다. 서울 지역 주택분 종부세 고지 인원은 지난해 32만 7793명에서 올해 45만 9263명으로 40.1% 증가했다. 주택과 토지를 합친 전체 종부세 고지 인원은 81만 7000명, 고지세액은 6조원으로 집계됐다.",
+   "press": "이데일리",
+   "source": "이데일리",
+   "link": "https://n.news.naver.com/article/018/0006417535",
    "selection": "경제·시사",
-   "feed": "뉴스 04. “40대 이상은 후드티·아이폰 금지, 성수도 오지마”…도 넘은 ‘영포티’ 조롱\n\nSNS서 퍼지는 ‘영포티 금지 목록’. ‘영포티’ 조롱에 40대 취향도 도마. “40대 이상은 후드티 금지, 성수동 출입 금지, 유니클로·크록스·아이폰도 금지.”\n\n젊은 세대의 취향을 따라 하는 중년을 조롱하는 이른바 ‘영포티’ 논란이 이제는 무엇을 입고 어디에 가는지까지 따지는 세대 간 취향 전쟁으로 번지고 있다. 젊은 층이 선호하는 브랜드와 장소까지 영포티의 상징으로 묶이면서 개인의 소비 취향이 세대 전체를 평가하는 잣대가 되고 있다는 지적이 나온다. 한국리서치가 2026년 2월 전국 성인 1000명을 대상으로 실시한 세대인식조사에서 응답자의 83%는 우리 사회의 세대 갈등이 심각하다고 답했다.\n\n출처: 매일경제 / https://n.news.naver.com/article/009/0005770362"
+   "feed": "뉴스 04. “진짜 미쳤구나”…종부세 고지서 구긴 김우리, 댓글창 ‘시끌’\n\n“집값 오르는 건 좋고 세금은 싫나” vs “이익도 못 봤는데 과세” 주택 종부세 납부대상 34.5% 늘어, 수도권 집값 상승 영향 분석 스타일리스트 겸 사업가 김우리가 종합부동산세(종부세) 고지서를 받아든 뒤 세금 부담에 강한 불만을 드러내면서 온라인에서 갑론을박이 벌어졌다. 영상에는 김우리가 종부세 납부 금액을 확인한 뒤 고지서를 마구 구기는 모습이 담겼다.\n\n그는 함께 올린 글에서도 “진짜 미쳤구나”라며 “달라고 한 적도 없는 나랏돈을 그리 여기저리 뿌리더만 과세에 과세, 이중 삼중 말 같지도 않은 어거지 세금 불려 만들어 냅다 때려 박는다고?”라고 불만을 토로했다. 서울 지역 주택분 종부세 고지 인원은 지난해 32만 7793명에서 올해 45만 9263명으로 40.1% 증가했다. 주택과 토지를 합친 전체 종부세 고지 인원은 81만 7000명, 고지세액은 6조원으로 집계됐다.\n\n출처: 이데일리 / https://n.news.naver.com/article/018/0006417535"
   },
   {
    "no": 6,
    "kind": "point",
    "label": "뉴스 05",
    "file": "06.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-11-30/06.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-11-30/06.png",
-   "pngBytes": 562113,
-   "title": "한동훈 \"조작 제명 바로잡겠다…법원에 소송·가처분\"",
-   "summary": "",
-   "summary_long": "",
-   "press": "SBS",
-   "source": "SBS",
-   "link": "https://n.news.naver.com/article/055/0001406681",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-01/06.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-01/06.png",
+   "pngBytes": 1610680,
+   "title": "한동훈에 각 세우는 안철수 “당게 명의 도용자를 고발하라”",
+   "summary": "연합뉴스 안철수 국민의힘 의원이 30일 한동훈 무소속 의원을 향해 “당원게시판 명의 도용자를 수사 의뢰하고 고소·고발하라”며 “왜 범인이 아니라 피해자인 당과 먼저…",
+   "summary_long": "12·3 비상계엄 사태 당시 국민의힘 의원들의 계엄 해제 표결을 방해한 혐의를 받는 추경호 대구시장이 18일 서울중앙지법에서 열린 1심 선고에서 무죄를 받은 뒤 국민의힘 안철수 의원에게 축하를 받고 있다. 연합뉴스 안철수 국민의힘 의원이 30일 한동훈 무소속 의원을 향해 “당원게시판 명의 도용자를 수사 의뢰하고 고소·고발하라”며 “왜 범인이 아니라 피해자인 당과 먼저 법으로 싸우려 하나”라고 지적했다. 안 의원은 이날 페이스북에서 “한 의원이 당원게시판 논란에 따른 징계에 가처분 신청 의사를 밝혔다”며 “문제가 된 당원게시판 글에 자신은 일절 관여하지 않았는데도, 국민의힘 윤리위가 제명을 처분했다는 주장”이라고 적었다.\n\n그는 “이 억울함을 푸는 방법은 간단하다”며 “한 의원과 가족의 이름으로 여야 대상 1000개가 넘는 저속한 글을 양산한 그 명의 도용자를 밝혀내면 모든 논란은 종식될 것”이라고 주장했다. 안 의원은 “왜 이 도용자에게는 아무런 법적 조치 없이, 당의 판단이 잘못됐다며 수개월째 대여투쟁의 발목을 잡고, 당원을 심란하게 하나”라고 했다. 안 의원은 “제가 한 의원 입장이라면, 먼저 여야에 당원 게시판 특검을 요구해서라도 자신을 곤란케 하는 명의 도용자를 반드시 밝혀낼 것”이라고 했다.",
+   "press": "국민일보",
+   "source": "국민일보",
+   "link": "https://n.news.naver.com/article/005/0001888194",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 05. 한동훈 \"조작 제명 바로잡겠다…법원에 소송·가처분\"\n\n\n\n출처: SBS / https://n.news.naver.com/article/055/0001406681"
+   "feed": "뉴스 05. 한동훈에 각 세우는 안철수 “당게 명의 도용자를 고발하라”\n\n12·3 비상계엄 사태 당시 국민의힘 의원들의 계엄 해제 표결을 방해한 혐의를 받는 추경호 대구시장이 18일 서울중앙지법에서 열린 1심 선고에서 무죄를 받은 뒤 국민의힘 안철수 의원에게 축하를 받고 있다. 연합뉴스 안철수 국민의힘 의원이 30일 한동훈 무소속 의원을 향해 “당원게시판 명의 도용자를 수사 의뢰하고 고소·고발하라”며 “왜 범인이 아니라 피해자인 당과 먼저 법으로 싸우려 하나”라고 지적했다. 안 의원은 이날 페이스북에서 “한 의원이 당원게시판 논란에 따른 징계에 가처분 신청 의사를 밝혔다”며 “문제가 된 당원게시판 글에 자신은 일절 관여하지 않았는데도, 국민의힘 윤리위가 제명을 처분했다는 주장”이라고 적었다.\n\n그는 “이 억울함을 푸는 방법은 간단하다”며 “한 의원과 가족의 이름으로 여야 대상 1000개가 넘는 저속한 글을 양산한 그 명의 도용자를 밝혀내면 모든 논란은 종식될 것”이라고 주장했다. 안 의원은 “왜 이 도용자에게는 아무런 법적 조치 없이, 당의 판단이 잘못됐다며 수개월째 대여투쟁의 발목을 잡고, 당원을 심란하게 하나”라고 했다. 안 의원은 “제가 한 의원 입장이라면, 먼저 여야에 당원 게시판 특검을 요구해서라도 자신을 곤란케 하는 명의 도용자를 반드시 밝혀낼 것”이라고 했다.\n\n출처: 국민일보 / https://n.news.naver.com/article/005/0001888194"
   },
   {
    "no": 7,
    "kind": "point",
    "label": "뉴스 06",
    "file": "07.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-11-30/07.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-11-30/07.png",
-   "pngBytes": 1848102,
-   "title": "한동훈 “제명은 당대표가 기획한 ‘조작 처형’…징계 무효 소송·가처분 신청할 것”",
-   "summary": "한동훈 무소속 의원이 국민의힘으로부터 받은 제명 징계를 두고 \"법원에 제명 결의 무효 확인의 소를 제기하고 동시에 제명 결의의 효력정지 가처분도 신청하겠다”라고 목소리를…",
-   "summary_long": "한동훈 무소속 의원이 국민의힘으로부터 받은 제명 징계를 두고 \"법원에 제명 결의 무효 확인의 소를 제기하고 동시에 제명 결의의 효력정지 가처분도 신청하겠다”라고 목소리를 높였습니다. 한 의원은 29일 오후 국회에서 기자회견을 열고 \"대단히 안타깝게도 지난 10개월의 노력에도 불구하고 이 상황까지 와서는 법적인 방법 외에 다른 방법이 없어 보인다\"라며 이같이 밝혔습니다. 특히 \"저에 대한 제명은 윤리위는 허울 뿐이고 사전 각본에 따라서 짜고 치는 식으로 이미 정해져 있었던 것이 드러났다\"라면서 \"일부 당권파들의 전횡과 극단적인 사당화는 더 심해졌다\"라고 주장했습니다.\n\n또 \"조작징계 과정을 저 한사람에게 그친 것이 아니고 보수 미래 걱정하면서 잘못된 방향의 당 운영을 건설적으로 비판한 구성원에 대한 찍어내기식 징계가 마찬가지 조작과 숙청 과정이었다\"라며 \"본질은 징계나 제명이 아니라 사적인 숙청\"이라고 덧붙였습니다. 한동훈 무소속 의원이 29일 오후 서울 여의도 국회 소통관에서 국민의힘 '조작 징계 의혹' 관련 기자회견을 하고 있다. 앞서 국민의힘 중앙윤리위원회는 올 1월 한 의원에 대해 제명 결의를 했지만 지난 11일 이후 황경성 전 윤리위원과 최규동 교수가 해당 징계가 장동혁 대표의 지시에 따른 조작 징계라고 주장하면서 파문이 커졌습니다.",
-   "press": "채널A",
-   "source": "채널A",
-   "link": "https://n.news.naver.com/article/449/0000369037",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-01/07.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-01/07.png",
+   "pngBytes": 1617760,
+   "title": "장동혁 빠지는 긴급 의총…친한계도 \"나서야 하나\" 고심",
+   "summary": "한 의원이 제명 10개월 만에 무효 소송과 효력정지 가처분 신청을 예고한 가운데, 친한계는 의총에서 장동혁 대표에게 직접 제명 경위를 묻겠다는 입장이었다. 4선 한기호…",
+   "summary_long": "한 의원이 제명 10개월 만에 무효 소송과 효력정지 가처분 신청을 예고한 가운데, 친한계는 의총에서 장동혁 대표에게 직접 제명 경위를 묻겠다는 입장이었다. 4선 한기호 의원이 의원 단체 대화방에서 의총을 제안하고 5선 윤상현 의원도 소집 요구에 가세하면서 친한계에선 평소 계파색이 옅은 의원들까지 지도부에 설명을 요구할 수 있다는 기대가 있었다. 하지만 장 대표가 불참을 예고하면서 의총을 요구한 친한계 의원들부터 발언을 고심하는 분위기가 읽힌다.\n\n평소 지도부 운영에 불만이 있던 의원들 사이에서도 '한 의원의 제명 문제를 계기로 공개적으로 목소리를 내는 게 맞느냐'는 반응이 나온다. 한 친한계 의원은 30일 오후 통화에서 예상되는 의총 분위기를 묻자 \"김이 빠질 것 같다\"고 했다. 이어 \"지도부를 향한 불만은 쌓여 있지만, 이번 의총에서 그 얘기를 꺼내면 한 의원의 복귀에 힘을 싣는 것으로 읽힐 수 있다는 부담이 의원들 사이에 깔려 있다\"고 전했다.",
+   "press": "시사저널",
+   "source": "시사저널",
+   "link": "https://n.news.naver.com/article/586/0000143338",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 06. 한동훈 “제명은 당대표가 기획한 ‘조작 처형’…징계 무효 소송·가처분 신청할 것”\n\n한동훈 무소속 의원이 국민의힘으로부터 받은 제명 징계를 두고 \"법원에 제명 결의 무효 확인의 소를 제기하고 동시에 제명 결의의 효력정지 가처분도 신청하겠다”라고 목소리를 높였습니다. 한 의원은 29일 오후 국회에서 기자회견을 열고 \"대단히 안타깝게도 지난 10개월의 노력에도 불구하고 이 상황까지 와서는 법적인 방법 외에 다른 방법이 없어 보인다\"라며 이같이 밝혔습니다. 특히 \"저에 대한 제명은 윤리위는 허울 뿐이고 사전 각본에 따라서 짜고 치는 식으로 이미 정해져 있었던 것이 드러났다\"라면서 \"일부 당권파들의 전횡과 극단적인 사당화는 더 심해졌다\"라고 주장했습니다.\n\n또 \"조작징계 과정을 저 한사람에게 그친 것이 아니고 보수 미래 걱정하면서 잘못된 방향의 당 운영을 건설적으로 비판한 구성원에 대한 찍어내기식 징계가 마찬가지 조작과 숙청 과정이었다\"라며 \"본질은 징계나 제명이 아니라 사적인 숙청\"이라고 덧붙였습니다. 한동훈 무소속 의원이 29일 오후 서울 여의도 국회 소통관에서 국민의힘 '조작 징계 의혹' 관련 기자회견을 하고 있다. 앞서 국민의힘 중앙윤리위원회는 올 1월 한 의원에 대해 제명 결의를 했지만 지난 11일 이후 황경성 전 윤리위원과 최규동 교수가 해당 징계가 장동혁 대표의 지시에 따른 조작 징계라고 주장하면서 파문이 커졌습니다.\n\n출처: 채널A / https://n.news.naver.com/article/449/0000369037"
+   "feed": "뉴스 06. 장동혁 빠지는 긴급 의총…친한계도 \"나서야 하나\" 고심\n\n한 의원이 제명 10개월 만에 무효 소송과 효력정지 가처분 신청을 예고한 가운데, 친한계는 의총에서 장동혁 대표에게 직접 제명 경위를 묻겠다는 입장이었다. 4선 한기호 의원이 의원 단체 대화방에서 의총을 제안하고 5선 윤상현 의원도 소집 요구에 가세하면서 친한계에선 평소 계파색이 옅은 의원들까지 지도부에 설명을 요구할 수 있다는 기대가 있었다. 하지만 장 대표가 불참을 예고하면서 의총을 요구한 친한계 의원들부터 발언을 고심하는 분위기가 읽힌다.\n\n평소 지도부 운영에 불만이 있던 의원들 사이에서도 '한 의원의 제명 문제를 계기로 공개적으로 목소리를 내는 게 맞느냐'는 반응이 나온다. 한 친한계 의원은 30일 오후 통화에서 예상되는 의총 분위기를 묻자 \"김이 빠질 것 같다\"고 했다. 이어 \"지도부를 향한 불만은 쌓여 있지만, 이번 의총에서 그 얘기를 꺼내면 한 의원의 복귀에 힘을 싣는 것으로 읽힐 수 있다는 부담이 의원들 사이에 깔려 있다\"고 전했다.\n\n출처: 시사저널 / https://n.news.naver.com/article/586/0000143338"
   },
   {
    "no": 8,
    "kind": "point",
    "label": "뉴스 07",
    "file": "08.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-11-30/08.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-11-30/08.png",
-   "pngBytes": 576752,
-   "title": "한동훈 “법원에 제명 무효 소송 제기, 효력 정지 가처분 신청”",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-01/08.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-01/08.png",
+   "pngBytes": 576178,
+   "title": "최민희 \"민주당서 '정치적 사형선고'‥재심 기각 시 법적 대응\"",
    "summary": "",
    "summary_long": "",
-   "press": "조선일보",
-   "source": "조선일보",
-   "link": "https://n.news.naver.com/article/023/0004012340",
+   "press": "MBC",
+   "source": "MBC",
+   "link": "https://n.news.naver.com/article/214/0001538880",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 07. 한동훈 “법원에 제명 무효 소송 제기, 효력 정지 가처분 신청”\n\n\n\n출처: 조선일보 / https://n.news.naver.com/article/023/0004012340"
+   "feed": "뉴스 07. 최민희 \"민주당서 '정치적 사형선고'‥재심 기각 시 법적 대응\"\n\n\n\n출처: MBC / https://n.news.naver.com/article/214/0001538880"
   },
   {
    "no": 9,
    "kind": "outro",
    "label": "뒷장",
    "file": "09.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-11-30/09.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-11-30/09.png",
-   "pngBytes": 1346815
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-01/09.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-01/09.png",
+   "pngBytes": 1346021
   }
  ],
- "caption": "📰 11월 30일 오늘의 뉴스\n\n1. 이 대통령 “핵심 지역 부동산 가격, 놀랄 정도로 하락…매물도 늘고 있어”\n   이재명 대통령은 최근 주택시장 동향과 관련해 \"핵심 지역이라고 불리는 지역들이 정말 놀라울 정도로 많이 떨어지는 게 사실\"이라고 밝혔습니다. 이 대통령은 전월세 문제에…\n2. “귀 닫은 李정부, 허수아비로 남을 수 없어” 민간 사개위원 사임\n   이재명 대통령이 27일 청와대에서 열린 사회대개혁위원회 출범 1주년 간담회에 입장하고 있다. 최 대표는 27일 자신의 페이스북에 글을 올려 “오늘 청와대에서 열린 이…\n3. “야근 때 밥 줬으니 식사비 과세” 주장한 수험생… 법원 “오답 맞다”\n   야근 때 회사에서 별도로 식사를 제공받더라도 매달 받는 식사비는 비과세 대상이라는 법원 판단이 나왔다. A씨는 야근 때라도 회사에서 식사를 제공받았다면 매달 받는…\n4. “40대 이상은 후드티·아이폰 금지, 성수도 오지마”…도 넘은 ‘영포티’ 조롱\n   젊은 세대의 취향을 따라 하는 중년을 조롱하는 이른바 ‘영포티’ 논란이 이제는 무엇을 입고 어디에 가는지까지 따지는 세대 간 취향 전쟁으로 번지고 있다. 젊은 층이…\n5. 한동훈 \"조작 제명 바로잡겠다…법원에 소송·가처분\"\n6. 한동훈 “제명은 당대표가 기획한 ‘조작 처형’…징계 무효 소송·가처분 신청할 것”\n   한동훈 무소속 의원이 국민의힘으로부터 받은 제명 징계를 두고 \"법원에 제명 결의 무효 확인의 소를 제기하고 동시에 제명 결의의 효력정지 가처분도 신청하겠다”라고 목소리를…\n7. 한동훈 “법원에 제명 무효 소송 제기, 효력 정지 가처분 신청”\n\n🗣 “대한민국의 부동산이 고평가돼 위험한 폭탄돌리기를 하고 있다는 생각은 변함이 없다. 폭탄이 터졌을 때, 끝물이 됐을 때 사람들이 입는 피해를 줄이는 게 제 사명”\n이 발언을 그대로 실은 보도 10건 · 연합뉴스 · 조선일보 · 국제신문 · 진일보 | 전남일보\n· 연합뉴스 — 李대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정\"\n· 조선일보 — 李대통령 \"핵심지 집값 수십억씩 떨어져\"\n· 국제신문 — 이 대통령 \"부동산 핵심지 놀랄 정도로 하락...폭락에 대비\"\n· 진일보 | 전남일보 — 이 대통령 \"핵심지역 부동산 놀랄정도 떨어져…전월세 대책 준비중\"\n· 기호일보 — 이 대통령 “핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정”\n\n자세한 내용은 각 카드에서 확인하세요.\n\n#뉴스 #뉴스요약 #시사 #대학생 #오늘의뉴스 #뉴보대 #한국대학생포럼 #부동산 #대통령실 #법원\n\n출처: KBS, SBS, 매일경제, 조선비즈, 조선일보, 채널A"
+ "caption": "📰 12월 1일 오늘의 뉴스\n\n1. 이 대통령, 기자단 산행서 등산화 밑창 '뚝'…골프 실력 묻자 \"난 백돌이\"\n   이재명 대통령이 어제 청와대 출입 기자들과 북악산에 올라 즉석 간담회를 하던 도중 오래된 등산화의 밑창이 떨어진 것을 발견한 모습. 이재명 대통령이 취임 후 처음으로…\n2. 한동훈 제명 놓고 국민의힘 최고위 충돌…“윽박지르니 통합 되겠나”\n3. '리트 만점' 이진우 고대 입학 수능시험지 이미 폐기된 듯\n   법학적성시험 만점자 고 이진우 씨가 고려대에 합격했던 2024학년도 당시 수능 시험지가 이미 폐기됐을 가능성이 큰 것으로 알려졌습니다. 경찰 관계자도 \" 정식 회신은…\n4. “진짜 미쳤구나”…종부세 고지서 구긴 김우리, 댓글창 ‘시끌’\n   “집값 오르는 건 좋고 세금은 싫나” vs “이익도 못 봤는데 과세” 주택 종부세 납부대상 34.5% 늘어, 수도권 집값 상승 영향 분석 스타일리스트 겸 사업가 김우리가…\n5. 한동훈에 각 세우는 안철수 “당게 명의 도용자를 고발하라”\n   연합뉴스 안철수 국민의힘 의원이 30일 한동훈 무소속 의원을 향해 “당원게시판 명의 도용자를 수사 의뢰하고 고소·고발하라”며 “왜 범인이 아니라 피해자인 당과 먼저…\n6. 장동혁 빠지는 긴급 의총…친한계도 \"나서야 하나\" 고심\n   한 의원이 제명 10개월 만에 무효 소송과 효력정지 가처분 신청을 예고한 가운데, 친한계는 의총에서 장동혁 대표에게 직접 제명 경위를 묻겠다는 입장이었다. 4선 한기호…\n7. 최민희 \"민주당서 '정치적 사형선고'‥재심 기각 시 법적 대응\"\n\n🗣 “임의로 제출받았다가 (유가족이) 돌려달라고 해서 반환했고, 이후 압수수색 영장을 집행해 (확보한 뒤 포렌식) 분석하고 있다”\n이 발언을 그대로 실은 보도 10건 · 연합뉴스 · KBC광주방송 · 부산일보 · 한국경제\n· 연합뉴스 — 리트 만점자 고대 입학 수능시험지 폐기돼…경찰, 공범 추적\n· KBC광주방송 — '리트 만점자' 고려대 입학 당시 수능시험지 폐기…경찰, 공범 여부 수사\n· 부산일보 — `리트 만점자` 고대 입학 당시 수능시험지 이미 폐기…포렌식 분석 진행중\n· 한국경제 — '리트 만점자' 고대 입학 수능시험지 폐기…경찰, 공범 추적\n· 강원도민일보 — ‘리트 만점’ 이진우 고대 입학 당시 수능시험지 폐기\n\n자세한 내용은 각 카드에서 확인하세요.\n\n#뉴스 #뉴스요약 #시사 #대학생 #오늘의뉴스 #뉴보대 #한국대학생포럼 #대통령실\n\n출처: MBC, MBN, 국민일보, 시사저널, 이데일리, 전자신문"
 }
