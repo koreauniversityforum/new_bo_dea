@@ -1,280 +1,284 @@
 {
- "date": "2026-12-01",
- "generated_at": "2026-12-01T20:23:48+09:00",
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T02:57:49+09:00",
  "mode": "daily",
- "window_start": "2026-11-30T00:00:00+09:00",
- "window_end": "2026-11-30T23:59:59+09:00",
+ "window_start": "2026-12-02T00:00:00+09:00",
+ "window_end": "2026-12-02T23:59:59+09:00",
  "outro": true,
  "items": [
   {
-   "title": "이 대통령, 기자단 산행서 등산화 밑창 '뚝'…골프 실력 묻자 \"난 백돌이\"",
-   "source": "MBN",
-   "url": "https://n.news.naver.com/article/057/0001980419",
-   "published_at": "2026-11-30T08:37:10+09:00",
+   "title": "“한동훈이 ‘형수님’만 했다면!” 돌아온 김건희 은밀한 전화",
+   "source": "중앙일보",
+   "url": "https://n.news.naver.com/article/025/0003569426",
+   "published_at": "2026-12-02T05:00:00+09:00",
    "section_id": "100",
-   "view_rank": 2,
+   "view_rank": 1,
    "selection": "정치",
-   "summary": "이재명 대통령이 어제 청와대 출입 기자들과 북악산에 올라 즉석 간담회를 하던 도중 오래된 등산화의 밑창이 떨어진 것을 발견한 모습. 이재명 대통령이 취임 후 처음으로…",
-   "summary_long": "이재명 대통령이 어제(29일) 청와대 출입 기자들과 북악산에 올라 즉석 간담회를 하던 도중 오래된 등산화의 밑창이 떨어진 것을 발견한 모습. 이재명 대통령이 취임 후 처음으로 출입기자단과 산행을 하고 점심식사를 하며 격의 없는 소통에 나섰습니다. 이 대통령은 어제(29일) 오전 청와대 인근 북악산에서 약 130명과 산행했습니다.\n\n이날 이 대통령은 산행 도중 마주친 시민들과 악수를 하고 기념사진을 찍는 등 행보를 이어갔습니다. 이후 넓은 데크로 자리를 옮겨 의자에 앉은 이 대통령은 기자들과 즉석 질의응답을 시작했습니다. 기자들의 질문에 답하던 이 대통령은 왼쪽 등산화 밑창이 떨어진 것을 발견하고 \"신발이 떨어졌네?",
+   "summary": "제21회 돌아온 김건희, 돌아올 한동훈. “한동훈이 ‘형수님’만 했다면!” 돌아온 김건희 은밀한 전화.",
+   "summary_long": "제21회 돌아온 김건희, 돌아올 한동훈. 2024년 5월, 세상은 신록으로 물들며 봄의 절정을 향하고 있었지만 총선 참패의 충격에서 벗어나지 못한 용산은 을씨년스러웠다. “이제부터 ‘정치’를 하겠다”는 공언대로 윤석열 대통령은 이재명 더불어민주당 대표와의 영수회담 등 각종 정국 전환 카드를 모색하고 있었다.(이하 경칭 생략).\n\n5월 21일 윤석열은 채 상병 특검법에 거부권을 행사했고 일주일 뒤인 5월 28일, 국회에서 특검법 재표결이 이뤄졌다. 윤석열 대통령과 김건희 여사가 2024년 5월 16일 훈 마넷 캄보디아 총리 부부와의 공식 오찬을 마친 뒤 퇴장하고 있다. “한동훈이 ‘형수님’만 했다면!” 돌아온 김건희 은밀한 전화.",
    "quotes": [
-    "국제회의 일정도 앞뒤로 빼곡할 텐데 할 수 있을지 모르겠다",
-    "신발이 떨어졌네? 이게 하도 오래돼서",
-    "구력이라는 게 있어서 잘 안 된다"
+    "본회의 산회 직후 대통령한테서 전화가 왔어. 아주 기분 좋은 목소리였어. 재의결 전에는 ‘하려면 하라고 해’라고 큰 소리 치더니, 막상 부결되니까 아주 들뜬 모습이었어. ‘국민의힘, 그래도 믿어도 돼. 사람들이 괜찮아. 이제 믿어도 돼’라고 하더라고",
+    "할 만큼 해 놓고 또 하자는 것은 그야말로 특검의 본질이나 제도 취지와는 맞지 않는, 그것은 어떤 면에서는 정치 공세, 정치 행위 아니냐, 진상을 가리기 위한 것은 아니지 않느냐 하는 생각을 여전히 가지고 있습니다",
+    "총선 끝나고 5월 중순쯤이었던 것 같은데 김건희한테 전화가 왔어. 왜 갑자기 전화를 걸었는지 의아했는데 통화를 하다 보니 알겠더라고"
    ],
-   "press": "MBN",
+   "press": "중앙일보",
    "photo": "01.jpg",
    "quoted": {
-    "quote": "국제회의 일정도 앞뒤로 빼곡할 텐데 할 수 있을지 모르겠다",
-    "n": 4,
-    "verified": 0,
-    "items": [
-     {
-      "press": "연합뉴스",
-      "title": "李대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정\"",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DTVdpa3RUMTdRR0hPbFY4NEtCaEhaUkN4TEdBeW1IVUJjUE9fbFBJZDJCbF9leng5ZnRvSWxNMXQzUC1kVU1NdE93MDF4eUx1Z3gxUU5mQmZ1YTlrSlhndtIBYEFVX3lxTE5DTVdpa3RUMTdRR0hPbFY4NEtCaEhaUkN4TEdBeW1IVUJjUE9fbFBJZDJCbF9leng5ZnRvSWxNMXQzUC1kVU1NdE93MDF4eUx1Z3gxUU5mQmZ1YTlrSlhndg?oc=5"
-     },
-     {
-      "press": "SBS 뉴스",
-      "title": "이 대통령 \"핵심지 부동산 놀랄 정도 떨어져…전월세 장기적 안정\"",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00eGxJOGxScmpNckRZZ0ZHQ1Rqemh6YnRKWFYxNVQxeVpWd2cxcERVYmVjd0t0UVY5OGtMa3dPZnRNOV96SGdxaFVoMGE5bkRQMjJsUGJ4YmRULVc0YjVHWVhuOWpmZkNQb2c?oc=5"
-     },
-     {
-      "press": "헤럴드경제",
-      "title": "‘난 백돌이’ 고백에 등산화 밑창 해프닝까지…李대통령의 북악산 간담회",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkMXlGRm5CVVJXWlhsN2NqTi04Z05nYXpxbzhRU1VHYW5tYlZiT1N5bW02UGpiTmJpV0VUSkNLUUJFcGJhaFZwRE9VWXZqNm05Y0tQWXln?oc=5"
-     },
-     {
-      "press": "https://www.ppss.kr/",
-      "title": "이재명 대통령, 취임 후 첫 기자단 산행…'난 백돌이' 북악산에서 나눈 국정 이야기",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Nb3o3eXBLaWZGN1hyZFo5UkR2ekdmWDlBdEZXdEx4UEJvX2R2THVMcEE1Q0p4SUdadWF3dUpSRVlyZVdlMHdMVC1CVTJMTUxhQXEzY0RVdDBONFY2TGVEcmZtUUc?oc=5"
-     }
-    ]
-   }
-  },
-  {
-   "title": "한동훈 제명 놓고 국민의힘 최고위 충돌…“윽박지르니 통합 되겠나”",
-   "source": "전자신문",
-   "url": "https://n.news.naver.com/article/030/0003491429",
-   "published_at": "2026-11-30T14:53:12+09:00",
-   "section_id": "100",
-   "view_rank": 2,
-   "selection": "정치",
-   "prep_error": "The read operation timed out"
-  },
-  {
-   "title": "'리트 만점' 이진우 고대 입학 수능시험지 이미 폐기된 듯",
-   "source": "MBN",
-   "url": "https://n.news.naver.com/article/057/0001980465",
-   "published_at": "2026-11-30T12:22:09+09:00",
-   "section_id": "102",
-   "view_rank": 1,
-   "selection": "경제·시사",
-   "summary": "법학적성시험 만점자 고 이진우 씨가 고려대에 합격했던 2024학년도 당시 수능 시험지가 이미 폐기됐을 가능성이 큰 것으로 알려졌습니다. 경찰 관계자도 \" 정식 회신은…",
-   "summary_long": "법학적성시험(LEET) 만점자 고 이진우(32) 씨가 고려대에 합격했던 2024학년도 당시 수능 시험지가 이미 폐기됐을 가능성이 큰 것으로 알려졌습니다. 고범석 서울경찰청장은 오늘(30일) 간담회에서 관련 질문에 \"시험지 보관 기한은 1년으로 알고 있다\"고 말했습니다. 경찰 관계자도 \"(교육청으로부터) 정식 회신은 아직 안 왔지만, (해당 시험지는) 보관이 안 돼 있는 것으로 알고 있다\"고 설명했습니다.\n\n경찰은 지난 26일 서울 강북고 영훈고를 압수수색해 이 씨가 서울대 치대에 합격할 때 응시한 2026학년도 수능 시험지는 확보한 상태입니다. 고 청장은 해당 시험지에 필기 흔적이 없는 등 유의미한 부정행위 정황이 있는지 묻는 말에는 \"전체적으로 다른 증거물들과 분석해야 한다\"고 말을 아꼈습니다. 이와 별도로 경찰은 올해 수능 중 스마트 기기를 이용해 부정행위를 저지른 혐의로 입건된 피의자 2명에 대한 수사도 진행 중입니다.",
-   "quotes": [
-    "임의로 제출받았다가 (유가족이) 돌려달라고 해서 반환했고, 이후 압수수색 영장을 집행해 (확보한 뒤 포렌식) 분석하고 있다",
-    "(교육청으로부터) 정식 회신은 아직 안 왔지만, (해당 시험지는) 보관이 안 돼 있는 것으로 알고 있다",
-    "전체적으로 다른 증거물들과 분석해야 한다"
-   ],
-   "press": "MBN",
-   "photo": "03.png",
-   "quoted": {
-    "quote": "임의로 제출받았다가 (유가족이) 돌려달라고 해서 반환했고, 이후 압수수색 영장을 집행해 (확보한 뒤 포렌식) 분석하고 있다",
-    "n": 10,
-    "verified": 0,
-    "items": [
-     {
-      "press": "연합뉴스",
-      "title": "리트 만점자 고대 입학 수능시험지 폐기돼…경찰, 공범 추적",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1OZ0l0T0V2Q05nd212dXFnYjJEUnoyV0xsU29FMW9xamRuZTZIQm9leVkxdTV5NEw5MFFFSElYdTdiamtEUU1SanNiTU5tRlBiWmtsSkxyRURnTlhNYVNMS9IBYEFVX3lxTE1OZ0l0T0V2Q05nd212dXFnYjJEUnoyV0xsU29FMW9xamRuZTZIQm9leVkxdTV5NEw5MFFFSElYdTdiamtEUU1SanNiTU5tRlBiWmtsSkxyRURnTlhNYVNMSw?oc=5"
-     },
-     {
-      "press": "KBC광주방송",
-      "title": "'리트 만점자' 고려대 입학 당시 수능시험지 폐기…경찰, 공범 여부 수사",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9jM1QzTm5BeHBvSHh3aldLLVFsN0tqUHB3M0VDb3phTUJyNmtWRGdxOUdVc2Q5SFFsOWFtUHFyRUFaWDFWRE5MOVI2eDM5Ulp2T09sVTQ3RUY1NkpqZk1GZUtn?oc=5"
-     },
-     {
-      "press": "부산일보",
-      "title": "`리트 만점자` 고대 입학 당시 수능시험지 이미 폐기…포렌식 분석 진행중",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kRk5WYmxVUWQ0cUtDYk56M1RRTzJ4VVdMMGdsUXB3a0M3enc1MWRZLVFBZ3BnMVh4d2tWTzl3dzNDTk1lbnBpX3pQaG5hWWd4WGhrS05yWVpWU0hJSmNsa1h3WWFfSm9nOEU0UEdvcnFzRHV3R2Zlbw?oc=5"
-     },
-     {
-      "press": "한국경제",
-      "title": "'리트 만점자' 고대 입학 수능시험지 폐기…경찰, 공범 추적",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpcWpTS2hSY21WTVBmUExNaGVJLTBvWHp0TnhXdWg0dFhqa1lBTGgyS3FhcHRnQ3BhcUlSazhhU2wtdzJHLW5jMm1uS1VLbE15X0MzNF94NVRodw?oc=5"
-     },
-     {
-      "press": "강원도민일보",
-      "title": "‘리트 만점’ 이진우 고대 입학 당시 수능시험지 폐기",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wQ1dGYWZ1aXJDcWJON2pXckRIemk3Nm1rZVozMGt2SUZMeGFyZUVpR2VjM1kxdF96ZzBkNW9KUjUyeGNVb2NoNWlWLTkwcmdTaDV2emctcXBuSWt4T3lQLUlPSU9hOUxT?oc=5"
-     },
-     {
-      "press": "세계일보",
-      "title": "‘리트 만점’ 故이진우, 고대 합격 때 수능 시험지 없다…경찰 “보관 기한 1년”",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPeFpBMXgxWC16eEJEc0lpN3hMZHl6WFV5bW5yMDRPV3lJWDdwWHhzMTZnZEJmMi1PUy1XSnJjbmhfTjhWX2JWN2VOY1FWcnRtWVlGRFR4WlfSAVRBVV95cUxNYTFaeUZNQWpCS1NEem5sS1Q2TndsejMzUnRBd0QwR2FfTFFOanQ1TThvb1VnT0daZG54YkVuZnVDQnRDX1RvV0xWdjZ4cWxldF9FbmY?oc=5"
-     }
-    ]
-   }
-  },
-  {
-   "title": "“진짜 미쳤구나”…종부세 고지서 구긴 김우리, 댓글창 ‘시끌’",
-   "source": "이데일리",
-   "url": "https://n.news.naver.com/article/018/0006417535",
-   "published_at": "2026-11-30T12:26:10+09:00",
-   "section_id": "101",
-   "view_rank": 1,
-   "selection": "경제·시사",
-   "summary": "“집값 오르는 건 좋고 세금은 싫나” vs “이익도 못 봤는데 과세” 주택 종부세 납부대상 34.5% 늘어, 수도권 집값 상승 영향 분석 스타일리스트 겸 사업가 김우리가…",
-   "summary_long": "“집값 오르는 건 좋고 세금은 싫나” vs “이익도 못 봤는데 과세” 주택 종부세 납부대상 34.5% 늘어, 수도권 집값 상승 영향 분석 스타일리스트 겸 사업가 김우리가 종합부동산세(종부세) 고지서를 받아든 뒤 세금 부담에 강한 불만을 드러내면서 온라인에서 갑론을박이 벌어졌다. 영상에는 김우리가 종부세 납부 금액을 확인한 뒤 고지서를 마구 구기는 모습이 담겼다.\n\n그는 함께 올린 글에서도 “진짜 미쳤구나”라며 “달라고 한 적도 없는 나랏돈을 그리 여기저리 뿌리더만 과세에 과세, 이중 삼중 말 같지도 않은 어거지 세금 불려 만들어 냅다 때려 박는다고?”라고 불만을 토로했다. 서울 지역 주택분 종부세 고지 인원은 지난해 32만 7793명에서 올해 45만 9263명으로 40.1% 증가했다. 주택과 토지를 합친 전체 종부세 고지 인원은 81만 7000명, 고지세액은 6조원으로 집계됐다.",
-   "quotes": [
-    "집값 올려달라고 안 했는데 부동산 정책 망해서 집값 올려놓고 돈 내놓으라는 건데 왜 책임을 져야 하나. 누가 보면 다른 세금은 안 내는 줄 알겠다",
-    "달라고 한 적도 없는 나랏돈을 그리 여기저리 뿌리더만 과세에 과세, 이중 삼중 말 같지도 않은 어거지 세금 불려 만들어 냅다 때려 박는다고",
-    "종합부동산세는 그만큼 부동산이 많거나 비싼 집을 가지고 있는 사람들이 내는 거 아니냐"
-   ],
-   "press": "이데일리",
-   "photo": "04.jpg",
-   "quoted": {
-    "quote": "달라고 한 적도 없는 나랏돈을 그리 여기저리 뿌리더만 과세에 과세, 이중 삼중 말 같지도 않은 어거지 세금 불려 만들어 냅다 때려 박는다고",
-    "n": 10,
-    "verified": 0,
-    "items": [
-     {
-      "press": "이데일리",
-      "title": "“진짜 미쳤구나”…종부세 고지서 구긴 김우리, 댓글창 ‘시끌’",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ2ZhZVloSDBlQVFDeE5pck1SdGwtSlVPR2Y4dXh6eVN5TnJSYTR1bHl2dGxpYi1KT1c4NGhVeDhKci1FdnJWckJDc1hiM3NVa2VoRzVhRmlSV1JWSElkdm41Y2hJNTUtajlCRUhBQnZxRWZmN2kwMFZQY181ZlhoSg?oc=5"
-     },
-     {
-      "press": "매일신문",
-      "title": "`나랏돈 그리 뿌리더니, 전국민 거지되자고?` 김우리 `종부세` 고지서 구기며 작심발언, 왜?",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1EYTFPd0dub1Jzc0xKdzlnQzVRaDQ2RWlFbjNqZTlQTTVfX3I5YnoxTlBVUzUyVm1QMkx3ekpsRHZJbVZNdHhiX09DNHlCdzI3OFc2ajV6OUJ2RzY5Z0JOWlVR?oc=5"
-     },
-     {
-      "press": "조선일보",
-      "title": "'220억 아파트 살던' 김우리, 종부세 폭탄에 분노..\"거지되길 바라냐\"",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUUNNYkJDY3JTWTFkMm5hcnlUZFZIMTZrTE93bWxwWE8tOGV2ZlVBV09GZmMwT1ZsS3pNeDE4S1N4R2xZUWlCcnh1cC1hME1oQnRDUVVyT3MwY3UyVlBCZ3EwdWVoLWUtUTJNU3VZT2E5b1J6cklQMFBaYl8tdFVld1lLUXRnR3UzOTJ5S0Z1Yw?oc=5"
-     },
-     {
-      "press": "마이데일리",
-      "title": "`220억 아파트` 사는 김우리, `종부세 폭탄` 분노에 대중 반응이 싸늘한 이유",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Ec2JYbURtSTBQa094dFNzQzRSWFpuZGF3WVRscjd2VFhydC1PTmZla3k1SUFXekJuc193UmRZZjc1d2JhWEo4aWphbkpEVERCek1CTk41aEZvQ1F0bjlyTw?oc=5"
-     },
-     {
-      "press": "뉴스엔",
-      "title": "김우리, 종부세에 분노했다가 악플 세례→“우리집 220억 아냐” 반박",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xQ1dDNkRSa1A4YzZrbXRIRV9HODlSRzhyQWNGMGU1YTNFQWlRdTdDZmdVNDFTc3dmTVlGMFZRUWhEc20taWt4alB6UFBwdHU4MVByQjNUa2pocm90cXBlQ3h5NEgwREZHRVJucnZoZ21RNXFDOU9jd192SQ?oc=5"
-     },
-     {
-      "press": "bnt뉴스",
-      "title": "김우리, 종부세 고지서에 분노",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2NDNkY3BsU0ZVNE5DMjlycVRyNnhlUkxyVHItd0tzLXljQjd3cE9LZjFUUUV3WERSMjRvUjM1bzlOUnoyVFBPb2JBQUxjVFM1UXFISVZOdnRIZ3ZHTEZsNERQaXo?oc=5"
-     }
-    ]
-   }
-  },
-  {
-   "title": "한동훈에 각 세우는 안철수 “당게 명의 도용자를 고발하라”",
-   "source": "국민일보",
-   "url": "https://n.news.naver.com/article/005/0001888194",
-   "published_at": "2026-11-30T08:38:15+09:00",
-   "section_id": "100",
-   "view_rank": 3,
-   "comment_count": 401,
-   "comment_agree": 229,
-   "comment_disagree": 45,
-   "division_balance": 0.328467,
-   "division_score": 1.844925,
-   "selection": "찬반 쟁점",
-   "summary": "연합뉴스 안철수 국민의힘 의원이 30일 한동훈 무소속 의원을 향해 “당원게시판 명의 도용자를 수사 의뢰하고 고소·고발하라”며 “왜 범인이 아니라 피해자인 당과 먼저…",
-   "summary_long": "12·3 비상계엄 사태 당시 국민의힘 의원들의 계엄 해제 표결을 방해한 혐의를 받는 추경호 대구시장이 18일 서울중앙지법에서 열린 1심 선고에서 무죄를 받은 뒤 국민의힘 안철수 의원에게 축하를 받고 있다. 연합뉴스 안철수 국민의힘 의원이 30일 한동훈 무소속 의원을 향해 “당원게시판 명의 도용자를 수사 의뢰하고 고소·고발하라”며 “왜 범인이 아니라 피해자인 당과 먼저 법으로 싸우려 하나”라고 지적했다. 안 의원은 이날 페이스북에서 “한 의원이 당원게시판 논란에 따른 징계에 가처분 신청 의사를 밝혔다”며 “문제가 된 당원게시판 글에 자신은 일절 관여하지 않았는데도, 국민의힘 윤리위가 제명을 처분했다는 주장”이라고 적었다.\n\n그는 “이 억울함을 푸는 방법은 간단하다”며 “한 의원과 가족의 이름으로 여야 대상 1000개가 넘는 저속한 글을 양산한 그 명의 도용자를 밝혀내면 모든 논란은 종식될 것”이라고 주장했다. 안 의원은 “왜 이 도용자에게는 아무런 법적 조치 없이, 당의 판단이 잘못됐다며 수개월째 대여투쟁의 발목을 잡고, 당원을 심란하게 하나”라고 했다. 안 의원은 “제가 한 의원 입장이라면, 먼저 여야에 당원 게시판 특검을 요구해서라도 자신을 곤란케 하는 명의 도용자를 반드시 밝혀낼 것”이라고 했다.",
-   "quotes": [
-    "하루 십수개, 도합 1000개 이상의 저질 게시물에 국민의힘 당원과 정치인은 상처받았다. 대량의 게시글로 당내 여론을 조작한 정황도 있다",
-    "한 의원과 가족의 이름으로 여야 대상 1000개가 넘는 저속한 글을 양산한 그 명의 도용자를 밝혀내면 모든 논란은 종식될 것",
-    "왜 이 도용자에게는 아무런 법적 조치 없이, 당의 판단이 잘못됐다며 수개월째 대여투쟁의 발목을 잡고, 당원을 심란하게 하나"
-   ],
-   "press": "국민일보",
-   "photo": "05.jpg",
-   "quoted": {
-    "quote": "하루 십수개, 도합 1000개 이상의 저질 게시물에 국민의힘 당원과 정치인은 상처받았다. 대량의 게시글로 당내 여론을 조작한 정황도 있다",
-    "n": 5,
-    "verified": 0,
-    "items": [
-     {
-      "press": "주간경향",
-      "title": "“한동훈, 1000개 이상 저질 게시물을 양산한 명의 도용자에 법적 조치하라”",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kNnMwMWktUVNSUHlKZF9YblhkOVhhNVVBaGU5OGxpdFB0MEsybGtZLTlvLVhCNDA3a0Jyand6MDB4UE1YT2N3YU10M1hkSExnNDNkUkFZbkFkRWJleGc?oc=5"
-     },
-     {
-      "press": "주간조선",
-      "title": "안철수, 한동훈에 직격…“이 억울함을 푸는 방법은 간단하다”",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12S1hfWGo1NTFrVC1MYk1MSWNZM0MyWFFMZ1hLQXlBV1FHM1FrLXVGb0hqLVRMVm1tdHdzNmFHcFduRG9EXzJVblNRUTJzVW5OSVh6STdXVWVJZ29OR1RibVZtM1Y4NTRJU0pj?oc=5"
-     },
-     {
-      "press": "한국경제",
-      "title": "한동훈 가처분에…안철수 \"명의 도용자 밝히면 논란 종식\"",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lSjZ3RnVUbE5CQ1o5bWJIMUpRaVVfZ21CTGhMYXBLWWlFaHNvbUwzYlFkMFhpTzI3YlhETF95UDBETjBvNWJyeFMtcFFWMnhxdEh0T1RxcjJkQQ?oc=5"
-     },
-     {
-      "press": "경향신문",
-      "title": "안철수, 한동훈에 “왜 당원게시판 피해자인 당과 싸우며 대여투쟁 발목 잡나”",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zWE1Zbk41amtITGhWTEMxSkN5R3RGYUM0d2lrNVRqay1DNlpvTFAwa3VZcENwZ1lITlVaQmZPNURmbnNTaTA5VDJwb2pjMHc1cDhhdzR5aEl1d9IBX0FVX3lxTE9Gd1FuWFJOcnhQdzhLUHludV9wWUNsb21hMm1jeVMwZG5IU21fZXhfcHkyaVdQOWQtb2N4d3NMRUpoZWJTNlNYWFhyb1k3RE9yeXQ3LTB5eFQ4SHl3UzFz?oc=5"
-     },
-     {
-      "press": "이데일리",
-      "title": "안철수 \"한동훈, 당게 명의 도용자 고소해야…왜 당과 싸우나\"",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMGZuY0NjdDFqc2h6LW42c2R4Q1g4MVgtSXRJdXNiZEt1X09kQ2JSd01oTWVHV3g0a1ZfVGFubTZuUUs0azdLZ3Jra0ZMeHJPWjdwM0ZLemZ3bHpSOHJKNV8wcVl5MXJtU2NzeVR6bnBscXhZal93SmhXMnhkTGZNTQ?oc=5"
-     }
-    ]
-   }
-  },
-  {
-   "title": "장동혁 빠지는 긴급 의총…친한계도 \"나서야 하나\" 고심",
-   "source": "시사저널",
-   "url": "https://n.news.naver.com/article/586/0000143338",
-   "published_at": "2026-11-30T18:00:08+09:00",
-   "section_id": "100",
-   "view_rank": 3,
-   "comment_count": 141,
-   "comment_agree": 207,
-   "comment_disagree": 26,
-   "division_balance": 0.223176,
-   "division_score": 1.217497,
-   "selection": "찬반 쟁점",
-   "summary": "한 의원이 제명 10개월 만에 무효 소송과 효력정지 가처분 신청을 예고한 가운데, 친한계는 의총에서 장동혁 대표에게 직접 제명 경위를 묻겠다는 입장이었다. 4선 한기호…",
-   "summary_long": "한 의원이 제명 10개월 만에 무효 소송과 효력정지 가처분 신청을 예고한 가운데, 친한계는 의총에서 장동혁 대표에게 직접 제명 경위를 묻겠다는 입장이었다. 4선 한기호 의원이 의원 단체 대화방에서 의총을 제안하고 5선 윤상현 의원도 소집 요구에 가세하면서 친한계에선 평소 계파색이 옅은 의원들까지 지도부에 설명을 요구할 수 있다는 기대가 있었다. 하지만 장 대표가 불참을 예고하면서 의총을 요구한 친한계 의원들부터 발언을 고심하는 분위기가 읽힌다.\n\n평소 지도부 운영에 불만이 있던 의원들 사이에서도 '한 의원의 제명 문제를 계기로 공개적으로 목소리를 내는 게 맞느냐'는 반응이 나온다. 한 친한계 의원은 30일 오후 통화에서 예상되는 의총 분위기를 묻자 \"김이 빠질 것 같다\"고 했다. 이어 \"지도부를 향한 불만은 쌓여 있지만, 이번 의총에서 그 얘기를 꺼내면 한 의원의 복귀에 힘을 싣는 것으로 읽힐 수 있다는 부담이 의원들 사이에 깔려 있다\"고 전했다.",
-   "quotes": [
-    "지도부를 향한 불만은 쌓여 있지만, 이번 의총에서 그 얘기를 꺼내면 한 의원의 복귀에 힘을 싣는 것으로 읽힐 수 있다는 부담이 의원들 사이에 깔려 있다",
-    "민주당이 조희대 대법원장 탄핵까지 거론하는 상황에서 한 의원의 제명 문제가 먼저 올라왔다",
-    "예산안 국면이 지나면 당 운영에 대한 불만이 자연스럽게 나올 수 있었는데 시기가 아쉽다"
-   ],
-   "press": "시사저널",
-   "photo": "06.jpg",
-   "quoted": {
-    "quote": "예산안 국면이 지나면 당 운영에 대한 불만이 자연스럽게 나올 수 있었는데 시기가 아쉽다",
+    "quote": "총선 끝나고 5월 중순쯤이었던 것 같은데 김건희한테 전화가 왔어. 왜 갑자기 전화를 걸었는지 의아했는데 통화를 하다 보니 알겠더라고",
     "n": 1,
     "verified": 0,
     "items": [
      {
-      "press": "시사저널",
-      "title": "장동혁 빠지는 긴급 의총…친한계도 “나서야 하나” 고심",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UcXZpR1ZsTDNKMi0xN1hIbE12dFhDWm5PSXVXdFNFYmMwWkR3eXRDbEJ5QmI4X0NiZlktTlhIUjhCaXhzNm04ZWt5Y25vYnA4QmJidzd6LVVnajBZYXdhMmhQZXVEVElPTll0dVRaYzlqSXfSAXNBVV95cUxNVHF2aUdWbEwzSjItMTdYSGxNdnRYQ1puT0l1V3RTRWJjMFpEd3l0Q2xCeUJiOF9DYmZZLU5YSFI4Qml4czZtOGVreWNub2JwOEJiYnc3ei1VZ2owWWF3YTJoUGV1RFRJT05ZdHVUWmM5akl3?oc=5"
+      "press": "중앙일보",
+      "title": "“한동훈이 ‘형수님’만 했다면!” 돌아온 김건희 은밀한 전화",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OMzMzZlVyTVgwNWtXSjl1cFRhb19NYlplT2R2WnhtemhncldSZXA1ajBVaTVMRkFjYnREZk92dERTQ3hwNnZfOFRiMWphcDV4T0ZVUmdR?oc=5"
      }
     ]
    }
   },
   {
-   "title": "최민희 \"민주당서 '정치적 사형선고'‥재심 기각 시 법적 대응\"",
-   "source": "MBC",
-   "url": "https://n.news.naver.com/article/214/0001538880",
-   "published_at": "2026-11-30T10:06:00+09:00",
+   "title": "강화도 해안서 ‘북한 추정’ 지뢰 수십개 잇따라 발견…“위험지역 출입 자제”",
+   "source": "디지털타임스",
+   "url": "https://n.news.naver.com/article/029/0003062395",
+   "published_at": "2026-12-02T13:40:54+09:00",
    "section_id": "100",
-   "view_rank": 3,
-   "comment_count": 1049,
-   "comment_agree": 309,
-   "comment_disagree": 30,
-   "division_balance": 0.176991,
-   "division_score": 1.031672,
+   "view_rank": 1,
+   "selection": "정치",
+   "summary": "인천 강화도 해안 일대에서 올 하반기에만 22점의 지뢰가 잇따라 발견되고 있는 가운데 해병대 2사단이 북한 유실지뢰 집중 탐색하고 있다. 인천 강화도 해안 일대에서…",
+   "summary_long": "인천 강화도 해안 일대에서 올 하반기에만 22점의 지뢰가 잇따라 발견되고 있는 가운데 해병대 2사단이 북한 유실지뢰 집중 탐색하고 있다. 인천 강화도 해안 일대에서 지뢰가 잇따라 발견되고 있어 지방자치단체가 “위험지역 출입을 자제하라”고 주의를 당부하고 나섰다. 올해 7월 이후 이 지역에선 북한에서 떠내려온 것으로 추정되는 지뢰 수십개가 계속 발견되고 있다.\n\n2일 인천시 강화군 등에 따르면 이날 오전 8시 30분쯤 서도면 말도 해변에서 반보병지뢰 1점이 발견되는 등 지난 7월 이후 이날까지 강화도 해안 일대에서 모두 22점의 지뢰가 발견됐다. 강화군은 이날 안전안내문자로 지뢰 발견 상황을 전하면서 “의심 물체를 발견하면 접촉하지 말고, 군부대와 경찰로 신고해달라”고 당부했다. 한편, 지난 10월에도 강화군 볼음도와 주문도 일대 해안에서 잇따라 대인지뢰가 발견돼 해병대가 폭파 처리한 바 있다.",
+   "quotes": [
+    "지난달 이후로 발견되지 않다가 오늘 또다시 발견돼 해병대의 요청으로 안전문자를 송출했다",
+    "의심 물체를 발견하면 접촉하지 말고, 군부대와 경찰로 신고해달라",
+    "위험지역 출입을 자제하라"
+   ],
+   "press": "디지털타임스",
+   "photo": "02.png",
+   "quoted": {
+    "quote": "의심 물체를 발견하면 접촉하지 말고, 군부대와 경찰로 신고해달라",
+    "n": 6,
+    "verified": 0,
+    "items": [
+     {
+      "press": "www.dt.co.kr",
+      "title": "[속보] 강화도 해안서 ‘북한 추정’ 지뢰 수십개 잇따라 발견…“위험지역 출입 자제”",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ybkx6czB4bUEwVWo2alAybWNpZmZGbTI1NUdoNHhoLWdPZ0xJaGFocERydXlzQnBkSFc4SjJEaEZGbUxSWjA4QWhpR2ZuQQ?oc=5"
+     },
+     {
+      "press": "연합뉴스",
+      "title": "강화도서 올하반기 지뢰 22점 발견…\"의심물체 접촉 말고 신고\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1dzUtMVl3ODlwUnFybE55eXV6OFNUUFRfVmNha0pfUDYtS3JJZWt2WmlMV1dRdHF4OHZheFVNYWxQUktDWGxCbDR0UVBvSGRCdDNzdTFYSVJWZHRmWlRjYdIBYEFVX3lxTFB1dzUtMVl3ODlwUnFybE55eXV6OFNUUFRfVmNha0pfUDYtS3JJZWt2WmlMV1dRdHF4OHZheFVNYWxQUktDWGxCbDR0UVBvSGRCdDNzdTFYSVJWZHRmWlRjYQ?oc=5"
+     },
+     {
+      "press": "KBS 뉴스",
+      "title": "강화도 해안,지난 7월 이후 北 추정 지뢰 22점 발견…“위험 지역 출입 자제”",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OaUdIY2NTNEFqdEtfeHhOY1B1eW5VWjhvZ1l6Sm0yUHRURXNVTWFiWDVFZndMSGhCNXdRekpGbExRaEpIcTZHZDJ6akZJSHZSN1MxUnhnOVdsdkNFUUFFQ1phQ0Fadw?oc=5"
+     },
+     {
+      "press": "한겨레",
+      "title": "강화 말도 해변서 또 대인지뢰 발견…올해 접경지역서 22건째",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE43a2c2ZlpnSDd1U0gwcDR4MVZGTXZ5UXhVZHZPY0J0YmItdGRUMVBJakZMaXE5SUVtcTVIQmhCSjE4TEU0MVhKWVJzaUNORzZRUlVfS3FUSW1PSTBIbkU3ZjhxWQ?oc=5"
+     },
+     {
+      "press": "경기일보",
+      "title": "강화군 해변서 또 ‘대인 지뢰’ 발견...올해만 22번째",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01emlnWkF6U0Q4a21LTWZsVjlua0JYTnFRVHpNNmMyT0lId1JPUFExejNqUnduS0p4eHJMVDcxWS1uZldSTXh2aWpYNnZOdmFUYTZublJOelhlYVU?oc=5"
+     },
+     {
+      "press": "위키트리",
+      "title": "터지면 죽거나 다칩니다…강화도 해안서 '이 물체' 발견하면 즉시 신고해야 합니다",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9meHN6dDNPbUUwYjE2UklCcm9FTGQ0WV9pUXg0T2NOU0JXaGMyNU5aQkRZcE1LSTFMaXF5Qy1DMVNlY0p6ZkgtaVJHWU5pMXNfa2Q3bWRB?oc=5"
+     }
+    ]
+   }
+  },
+  {
+   "title": "대전 '흉기 피습'에 목숨 잃은 30대 여성…사망 전 \"가해자, 처음 본 사람\"",
+   "source": "시사저널",
+   "url": "https://n.news.naver.com/article/586/0000143462",
+   "published_at": "2026-12-02T14:32:11+09:00",
+   "section_id": "102",
+   "view_rank": 1,
+   "selection": "경제·시사",
+   "summary": "경찰, 일면식 없는 피해자 상대 강도살인 사건일 가능성에 무게. 대전 도심 상가·주택 밀집 지역에서 30대 여성이 흉기를 든 괴한에 습격당해 사망한 가운데 경찰은 서로…",
+   "summary_long": "대전 도심 상가·주택 밀집 지역에서 30대 여성이 흉기를 든 괴한에 습격당해 사망한 가운데 경찰은 서로 일면식이 없는 사이에서 벌어진 강도살인 사건일 가능성에 무게를 두고 있다. 피해 여성이 사망 전 피의자인 30대 남성과 안면이 없는 관계라고 진술한 점 등에 근거한 추론이다. 2일 대전서부경찰서에 따르면, 이 사건 피의자인 30대 남성 A씨는 전날 오후 6시10분쯤 대전 서구 도안동의 상가 및 주택 밀집 지역 골목에서 30대 여성 B씨의 목과 왼쪽 팔 등을 흉기로 찌른 혐의를 받는다.\n\n피해자 B씨는 신고를 받고 출동한 소방당국에 의해 대전 지역 모 병원으로 이송됐으나 끝내 사망 판정을 받았다. △체포된 A씨가 \"빚이 많아서 돈이 필요해 금품을 노리고 범행했다\"는 취지로 진술한 점 △병원 이송 과정에서 의식이 있던 피해자 B씨가 A씨에 대해 \"오늘 처음 본 사람이다. 경찰은 피해자 B씨가 A씨와 같은 차량에 탑승했던 점과 관련해선 A씨가 일면식이 없는 B씨를 상대로 범행하는 과정에서 차 안으로 약취·유인했을 가능성이 높다고 보고 있다.",
+   "quotes": [
+    "빚이 많아서 돈이 필요해 금품을 노리고 범행했다",
+    "오늘 처음 본 사람이다. 모르는 사이"
+   ],
+   "press": "시사저널",
+   "photo": "03.png",
+   "quoted": {
+    "quote": "빚이 많아서 돈이 필요해 금품을 노리고 범행했다",
+    "n": 8,
+    "verified": 0,
+    "items": [
+     {
+      "press": "연합뉴스",
+      "title": "대전 주택가 30대 여성 흉기 피습 사망, 경찰은 강도살인에 무게",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Objk2eVdGYTNVajVPa1Roamtha0plbGEtWk1yaVRaZWxMNE5sZ1kydlg5c1NpMzFNQnVldlFvbi1udnNWbVFZVV83ZlUxcXRTcEMyQjN1Qy1xUGRzOXFjTdIBYEFVX3lxTE9Objk2eVdGYTNVajVPa1Roamtha0plbGEtWk1yaVRaZWxMNE5sZ1kydlg5c1NpMzFNQnVldlFvbi1udnNWbVFZVV83ZlUxcXRTcEMyQjN1Qy1xUGRzOXFjTQ?oc=5"
+     },
+     {
+      "press": "부산일보",
+      "title": "대전 도로서 모르는 여성 흉기 살해한 남성, 피해자에 \"돈 빌려서 내놔라\" 협박",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91c2FLaUlleDJEanZWYnRyUjgzZXN2Vm1fUUxpZWpMTFRZUGJNMTVjMFNpaGJpeWo4aGstdEJ5NWhzaVdhU3ZGY0xXN3RuSjFkaHBEMml1UEd0cEhCUVlVMmNIdXpsSkhrOUluSHc3YW1qNjZ5bVVz?oc=5"
+     },
+     {
+      "press": "시사저널",
+      "title": "대전 ‘흉기 피습’에 목숨 잃은 30대 여성…사망 전 “가해자, 처음 본 사람”",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jRUpDU0tZblR6QWVNcGVIYUhDZXV5ZWJ5U1IydS1ZNGw3Nm1HQjFtU0JzM3JLMGxydXI1T1Jqd3VpRU5vNTZjS3BqYkhGdXpXd0dTQ0hKRUJQbEtaY3BZbjQwRWY0bjljdXI0OUpaa9IBc0FVX3lxTE5MTk5wV0tac2dUZHhCbW4xdV9pT0xMZjZqUFRJQjhRNmVWU2gyUDU3ZElNMU81ZkJpdTlrejM5eTZHakx4TUxteU1XSFVGZ21hNnZLU1k2bmFES3NPT2hCMW8zd25ZZF84N2lLWFZhMWRkTzg?oc=5"
+     },
+     {
+      "press": "강원도민일보",
+      "title": "대전서 일면식 없는 여성에 흉기 휘두르고 도주…경찰, 2시간만에 체포",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hSU9ySkpoWUNUUDZxd1oyT1JWWktxM3FKbW94VVplcEpXSWRIelloMkJnX2lKUDRESmM3UEFUOE5UZmM2NjNCNWhZZjR6YmozaFZHN19wSzRBV19FWklMYmROZm41ZVJG?oc=5"
+     },
+     {
+      "press": "매일신문",
+      "title": "`대전 여성 살해` 30대男, 이미 61만원 빼앗고도 금품 요구…구속영장 신청",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xb3ptTTh5X2N3NURwTmtCekRCZVFzRU9FZzE4d3lXYVI1cXpJZ3JDSlh0S2J0a1pibkNVZVlnS3JwM3R3QzVSVnRtRzN1UThCcjVUeFZIaExydTdsQmVGWDV3?oc=5"
+     },
+     {
+      "press": "매일경제",
+      "title": "61만원 빼앗고 “돈 더 빌려 와”…대전 여성 살해 30대 구속영장 신청",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1JUFJmS2Fzd0dmT3FoYUMxZGJraE5fbDNTVXBlNHdjTjhEeGk0a29DaWsyaVBITG9CczBQNWFOdXYzNVllSkE?oc=5"
+     }
+    ]
+   }
+  },
+  {
+   "title": "삼성전자 '2만원'에 샀다가 판 버핏…얼마 벌었나 했더니 [분석+]",
+   "source": "한국경제",
+   "url": "https://n.news.naver.com/article/015/0005360986",
+   "published_at": "2026-12-02T14:59:12+09:00",
+   "section_id": "101",
+   "view_rank": 1,
+   "selection": "경제·시사",
+   "prep_error": "The read operation timed out"
+  },
+  {
+   "title": "이 대통령 \"권력 얻거나 잃었을 때 광인 행태 보이는 사람 있다\"",
+   "source": "JTBC",
+   "url": "https://n.news.naver.com/article/437/0000523506",
+   "published_at": "2026-12-02T10:18:57+09:00",
+   "section_id": "100",
+   "view_rank": 1,
+   "comment_count": 560,
+   "comment_agree": 215,
+   "comment_disagree": 62,
+   "division_balance": 0.447653,
+   "division_score": 2.519224,
+   "selection": "찬반 쟁점",
+   "summary": "이 대통령 \"권력 잃으며 자신도 잃고 사회에 해악끼치는 사람 안타깝다\" 이재명 대통령이 \"권력을 얻거나 잃었을 때 도저히 이해할 수 없는 극단적 광인 행태를 보이는…",
+   "summary_long": "이 대통령 \"권력 잃으며 자신도 잃고 사회에 해악끼치는 사람 안타깝다\" 이재명 대통령이 \"권력을 얻거나 잃었을 때 도저히 이해할 수 없는 극단적 광인 행태를 보이는 사람들이 있다\"고 말했습니다. 이 대통령은 오늘(2일) 엑스(X·옛 트위터)에 '인간의 본성을 시험하려면 권력을 주어보라'는 미국 정치인 로버트 잉거솔의 말을 인용하면서 \"권력을 얻거나 잃으면서 자신까지 잃고, 심지어 사회에 해악을 끼치는 사람들을 보면 참으로 안타깝다\"고 적었습니다.\n\n'극단적 광인 행태'를 보이는 이유에 대해선 \"그로서는 감당하기 어려운 무거운 왕관이었거나 극도로 취약한 자존감을 지켜주던 두꺼운 갑옷을 잃었을 때 상실 불안감 때문일 것\"이라고 봤습니다. 그러면서 \"권력이든 뭐든 외부의 힘에 휘둘리지 않을 충분한 내면의 힘을 길러야 하고, 크든 작든 권력에 가까이 있는 사람은 권력으로부터 타인은 물론 자신을 지키기 위해서라도 조심 또 조심해야 한다\"고 강조했습니다. 유 작가는 어제 유튜브 '새날'에 출연해 \"권력에 중독되면 타인의 말을 경청하지 않고 자신의 직관을 신뢰하게 된다\"면서 \"이 대통령은 점점 더 윤석열과 닮아가고 있고 더불어민주당은 국민의힘과 닮아가고 있다\"고 주장했습니다.",
+   "quotes": [
+    "권력이든 뭐든 외부의 힘에 휘둘리지 않을 충분한 내면의 힘을 길러야 하고, 크든 작든 권력에 가까이 있는 사람은 권력으로부터 타인은 물론 자신을 지키기 위해서라도 조심 또 조심해야 한다",
+    "견제받지 않는 힘이 인간의 오만과 집착을 어떻게 드러내는지, 권력이 사람을 얼마나 추하고 간악하게 만드는지 상징적으로 잘 보여준다",
+    "그로서는 감당하기 어려운 무거운 왕관이었거나 극도로 취약한 자존감을 지켜주던 두꺼운 갑옷을 잃었을 때 상실 불안감 때문일 것"
+   ],
+   "press": "JTBC",
+   "photo": "05.jpg",
+   "quoted": {
+    "quote": "권력이든 뭐든 외부의 힘에 휘둘리지 않을 충분한 내면의 힘을 길러야 하고, 크든 작든 권력에 가까이 있는 사람은 권력으로부터 타인은 물론 자신을 지키기 위해서라도 조심 또 조심해야 한다",
+    "n": 10,
+    "verified": 0,
+    "items": [
+     {
+      "press": "연합뉴스TV",
+      "title": "이 대통령 \"권력 무서운 것…휘둘리지 않을 내면 힘 길러야\"",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55djlLbVAtczQteTA1c3BWV0NIYmtPcjdRZHRvQ3FGa2x2a3d5dUtIWFFsYTBJYXFTS1Y2bTdGQWNNMEhmUFViQi1WelZfRUR2TFBPcjdya29rVHJremlWZnFHb0RJdXc?oc=5"
+     },
+     {
+      "press": "연합뉴스",
+      "title": "李대통령 \"권력얻거나 잃을때 광인행태 보이는 사람들 안타까워\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83WVFRUGtTdkVlT1RsR0FZUmVleEdWWUs4b1B6YUhjNVVlTURZMXROVFhvMTgyWFgzdDdMTld0N1hiaFpYYTQ5bGdTVkJtVVpGNjhZVFJ3UGxYUG1mVXMxcNIBYEFVX3lxTE83WVFRUGtTdkVlT1RsR0FZUmVleEdWWUs4b1B6YUhjNVVlTURZMXROVFhvMTgyWFgzdDdMTld0N1hiaFpYYTQ5bGdTVkJtVVpGNjhZVFJ3UGxYUG1mVXMxcA?oc=5"
+     },
+     {
+      "press": "경향신문",
+      "title": "유시민 겨냥?···이 대통령 “권력 잃고 극단적 광인 행태, 안타까워”",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDME9Ia29VTDVUZWExaDZsbkVRVF8zZGtoSFVBOHFtZXFkdE9ZNy13OXRkZmdTblkxd1J4V2RpcDhXRVRpaENPZHVKajI1ODgwMlF4SDg0TFQxZ9IBX0FVX3lxTE9DMFp1SjY4UmN6TkJrSzBfU0hJVE1jTVlGM2c1ZEpybW45cTUxZkhRZm0yUnBZSUxlNFpOQk5lX1U4T21ndDAwaThxM3QwekZZY2h2TEVKcVZmN3JndVhJ?oc=5"
+     },
+     {
+      "press": "한겨레",
+      "title": "유시민 직격 이튿날…이 대통령 “권력 잃으며 자신까지 잃고 해악, 안타까워”",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrTjZ6OTAzVkt1U2J0cnUwcHRpVUM3VmVwUkt0VWdWb0VFaEw2N0I2ZGVhV29RSmRSRzlGenFMVk95YnRINHZVZUlsU0JrYU1yLTZ3c3RaUDR0T1BBcTFZNlRPS1ptSEg5MVpN?oc=5"
+     },
+     {
+      "press": "MBC 뉴스",
+      "title": "이 대통령 \"권력 얻거나 잃었을 때 광인 행태‥참으로 안타까워\"",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ZTVpRXzdMSDFIUjVjeldDRW1JamFNbmJiVHhoQUVnTVQ2cjhGZFo0TFhDeGpmVUYzNzEzaWE3R1JKS2Z6RExGTGp4b055eXk3OXluczhUY2Q1cVBlNzA4cHRsSU5OeURBcjNLVi1SajFpM2MxWXpoX9IBeEFVX3lxTE5ZTVpRXzdMSDFIUjVjeldDRW1JamFNbmJiVHhoQUVnTVQ2cjhGZFo0TFhDeGpmVUYzNzEzaWE3R1JKS2Z6RExGTGp4b055eXk3OXluczhUY2Q1cVBlNzA4cHRsSU5OeURBcjNLVi1SajFpM2MxWXpoXw?oc=5"
+     },
+     {
+      "press": "주간조선",
+      "title": "유시민 쓴소리 하루 만에 李가 꺼낸 '절대 반지'…\"권력은 무서운 것\"",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wYlJZMnBCTFQ0TmVhUi1xbm5idHg2MUs1Wk1obHVWUW0tZkxQNTVFNG96OC1xcDZuWXV0WEo3Qm8xWWRJREh5dnllQ0hoOTVZSkZIZnFKOEFBdjlxZzFwWEdpTWxNWHhGZzE0?oc=5"
+     }
+    ]
+   }
+  },
+  {
+   "title": "안상훈 “한동훈, 복당하면 즉시 판 바뀔 것…장동혁 비토할 의원 70명 있다”",
+   "source": "매일경제",
+   "url": "https://n.news.naver.com/article/009/0005772102",
+   "published_at": "2026-12-02T11:33:09+09:00",
+   "section_id": "100",
+   "view_rank": 1,
+   "comment_count": 451,
+   "comment_agree": 229,
+   "comment_disagree": 52,
+   "division_balance": 0.370107,
+   "division_score": 2.088108,
    "selection": "찬반 쟁점",
    "prep_error": "The read operation timed out"
+  },
+  {
+   "title": "'판사' 장동혁 vs '검사' 한동훈…'조작 징계' 의혹 결국 법정行",
+   "source": "뉴스1",
+   "url": "https://n.news.naver.com/article/421/0009323377",
+   "published_at": "2026-12-02T17:53:05+09:00",
+   "section_id": "100",
+   "view_rank": 3,
+   "comment_count": 308,
+   "comment_agree": 202,
+   "comment_disagree": 45,
+   "division_balance": 0.364372,
+   "division_score": 2.008942,
+   "selection": "찬반 쟁점",
+   "summary": "한동훈 무소속 의원이 2일 국민의힘 중앙윤리위원회가 자신에게 내린 제명 결정에 효력정지 가처분과 징계 무효를 다투는 본안 소송을 제기하면서 이른바 '조작 징계' 의혹이…",
+   "summary_long": "한동훈 무소속 의원이 2일 국민의힘 중앙윤리위원회가 자신에게 내린 제명 결정에 효력정지 가처분과 징계 무효를 다투는 본안 소송을 제기하면서 이른바 '조작 징계' 의혹이 결국 법원의 판단을 받게 됐다. 법원이 한 의원의 손을 들어줄 경우 친한(친한동훈)계의 '조작 징계' 공세에 힘이 실리며 장동혁 대표의 리더십이 크게 흔들릴 가능성이 크다. 한 의원은 이날 페이스북에서 \"저에 대한 제명은 절차와 내용 모두 잘못돼 무효\"라며 \"오늘 서울남부지방법원에 제명 무효 확인의 소를 제기함과 동시에 제명 효력 정지 가처분을 신청했다\"고 밝혔다.\n\n앞서 한 의원은 지난달 29일 국회 기자회견에서 자신의 제명 징계 결정에 대한 법적 대응을 예고했다. 이에 한 의원이 \"저에 대한 제명은 처음부터 십자가 처형으로 기획된 조작 제명이었다\"며 반발하면서 결국 약 10개월 만에 법적 공방으로 가게 된 것이다. 윤 의원은 이날에도 페이스북에 \"한 의원의 당원게시판 문제도, 윤리위의 징계 조작 의혹도 명명백백하게 밝혀야 한다\"며 \"어느 한쪽의 의혹도 다른 쪽의 의혹을 덮는 이유가 될 수 없다.",
+   "quotes": [
+    "어느 한쪽의 의혹도 다른 쪽의 의혹을 덮는 이유가 될 수 없다. 원칙은 내 편과 상대편을 가리지 않아야 한다",
+    "검사 출신 전직 대표와 판사 출신 현직 대표가 법정에서 볼썽사납게 싸우는 모습은 절대 있게 해선 안 된다",
+    "이 독립 기구를 사법부와 등치시키는 건 중대한 오류다. 절차에 문제가 있다면 사법적으로 해결하면 될 일"
+   ],
+   "press": "뉴스1",
+   "photo": "07.jpg",
+   "quoted": {
+    "quote": "어느 한쪽의 의혹도 다른 쪽의 의혹을 덮는 이유가 될 수 없다. 원칙은 내 편과 상대편을 가리지 않아야 한다",
+    "n": 4,
+    "verified": 0,
+    "items": [
+     {
+      "press": "OhmyNews",
+      "title": "한동훈, 결국 제명효력정지 가처분... \"절차, 내용 모두 잘못\"",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5BelJOZmx0SkNXMGR1NkRhTlkwZXlRRXd0dGZZWDhaWXJrejB6UHBDa3k4Zi0taHFpXzlmblprOGlJV3lwUmpOM0JZUjVmZlRZbm0ta3MyM2JxNVp5RlZDTjB4UXRZa0F6a3pBdGlHRmpQWjBNNzd30gF0QVVfeXFMTUJ1QmhuY1R4cFQ3RWxOUU8tNGNzcW1oamFJU1BtTnE4dnFDVzJSR3lNbGhvZmExZU80Y3BJeGRBYVIxaElhbldJbXFCNUQ4eDlZZnpKNzdvS1F1Y2k0SFRKLVR3V0lQUFZXQjMzNEtkZ2JRbWI?oc=5"
+     },
+     {
+      "press": "뉴스1",
+      "title": "'판사' 장동혁 vs '검사' 한동훈…'조작 징계' 의혹 결국 법정行",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05UWRWVm82c2I0c1VWOWZnem1YdWpLTk9kaXNIN2lHY19DV0I5cE9rVHZWNWJ0eFloejk3ZVpSdXJ1UHlOcmd1a0U1NXFSZFpwbERGQkdNUUswQQ?oc=5"
+     },
+     {
+      "press": "뉴스핌",
+      "title": "윤상현, '의총 불참' 장동혁 비판…\"윤리위 독립성 훼손 의혹 당당히 소명해야\"",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10OFdjV1RxMVpnNElFTXJTWWlYWWNmT0JjN1RSa1FLcXFFcUxtVi1CUWw4UG1QWE9YXzBsdmE1VGczRzd0Tkt3NlZweU5GUjZ5b3NQaDNrZkFzSFd2?oc=5"
+     },
+     {
+      "press": "신아일보",
+      "title": "장동혁 '의총 패싱' 직격한 윤상현…\"책임·수습해야\"",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxNE9KUnNqRTNhR2tHMGRKNWVueWY0SUNmc1lFQVYwX21JZXAtSVAycm9KbGtsRVZaNlVMYTk1LUhtLWEzT1BqRXRIQzhnUmVsSnBOVHJDYW5qaWdBMERIRzNRVVNySkJCai1UZ1BBV2o?oc=5"
+     }
+    ]
+   }
   }
  ],
  "cards": [
@@ -283,139 +287,139 @@
    "kind": "cover",
    "label": "표지",
    "file": "01.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-01/01.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-01/01.png",
-   "pngBytes": 3033417,
-   "feed": "오늘의 뉴스 2026-12-01\n\n· 이 대통령, 기자단 산행서 등산화 밑창 '뚝'…골프 실력 묻자 \"난 백돌이\"\n· 한동훈 제명 놓고 국민의힘 최고위 충돌…“윽박지르니 통합 되겠나”\n· '리트 만점' 이진우 고대 입학 수능시험지 이미 폐기된 듯\n· “진짜 미쳤구나”…종부세 고지서 구긴 김우리, 댓글창 ‘시끌’\n· 한동훈에 각 세우는 안철수 “당게 명의 도용자를 고발하라”\n· 장동혁 빠지는 긴급 의총…친한계도 \"나서야 하나\" 고심\n· 최민희 \"민주당서 '정치적 사형선고'‥재심 기각 시 법적 대응\""
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-03/01.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-03/01.png",
+   "pngBytes": 1375369,
+   "feed": "오늘의 뉴스 2026-12-03\n\n· “한동훈이 ‘형수님’만 했다면!” 돌아온 김건희 은밀한 전화\n· 강화도 해안서 ‘북한 추정’ 지뢰 수십개 잇따라 발견…“위험지역 출입 자제”\n· 대전 '흉기 피습'에 목숨 잃은 30대 여성…사망 전 \"가해자, 처음 본 사람\"\n· 삼성전자 '2만원'에 샀다가 판 버핏…얼마 벌었나 했더니 [분석+]\n· 이 대통령 \"권력 얻거나 잃었을 때 광인 행태 보이는 사람 있다\"\n· 안상훈 “한동훈, 복당하면 즉시 판 바뀔 것…장동혁 비토할 의원 70명 있다”\n· '판사' 장동혁 vs '검사' 한동훈…'조작 징계' 의혹 결국 법정行"
   },
   {
    "no": 2,
    "kind": "point",
    "label": "뉴스 01",
    "file": "02.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-01/02.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-01/02.png",
-   "pngBytes": 3011862,
-   "title": "이 대통령, 기자단 산행서 등산화 밑창 '뚝'…골프 실력 묻자 \"난 백돌이\"",
-   "summary": "이재명 대통령이 어제 청와대 출입 기자들과 북악산에 올라 즉석 간담회를 하던 도중 오래된 등산화의 밑창이 떨어진 것을 발견한 모습. 이재명 대통령이 취임 후 처음으로…",
-   "summary_long": "이재명 대통령이 어제(29일) 청와대 출입 기자들과 북악산에 올라 즉석 간담회를 하던 도중 오래된 등산화의 밑창이 떨어진 것을 발견한 모습. 이재명 대통령이 취임 후 처음으로 출입기자단과 산행을 하고 점심식사를 하며 격의 없는 소통에 나섰습니다. 이 대통령은 어제(29일) 오전 청와대 인근 북악산에서 약 130명과 산행했습니다.\n\n이날 이 대통령은 산행 도중 마주친 시민들과 악수를 하고 기념사진을 찍는 등 행보를 이어갔습니다. 이후 넓은 데크로 자리를 옮겨 의자에 앉은 이 대통령은 기자들과 즉석 질의응답을 시작했습니다. 기자들의 질문에 답하던 이 대통령은 왼쪽 등산화 밑창이 떨어진 것을 발견하고 \"신발이 떨어졌네?",
-   "press": "MBN",
-   "source": "MBN",
-   "link": "https://n.news.naver.com/article/057/0001980419",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-03/02.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-03/02.png",
+   "pngBytes": 1375776,
+   "title": "“한동훈이 ‘형수님’만 했다면!” 돌아온 김건희 은밀한 전화",
+   "summary": "제21회 돌아온 김건희, 돌아올 한동훈. “한동훈이 ‘형수님’만 했다면!” 돌아온 김건희 은밀한 전화.",
+   "summary_long": "제21회 돌아온 김건희, 돌아올 한동훈. 2024년 5월, 세상은 신록으로 물들며 봄의 절정을 향하고 있었지만 총선 참패의 충격에서 벗어나지 못한 용산은 을씨년스러웠다. “이제부터 ‘정치’를 하겠다”는 공언대로 윤석열 대통령은 이재명 더불어민주당 대표와의 영수회담 등 각종 정국 전환 카드를 모색하고 있었다.(이하 경칭 생략).\n\n5월 21일 윤석열은 채 상병 특검법에 거부권을 행사했고 일주일 뒤인 5월 28일, 국회에서 특검법 재표결이 이뤄졌다. 윤석열 대통령과 김건희 여사가 2024년 5월 16일 훈 마넷 캄보디아 총리 부부와의 공식 오찬을 마친 뒤 퇴장하고 있다. “한동훈이 ‘형수님’만 했다면!” 돌아온 김건희 은밀한 전화.",
+   "press": "중앙일보",
+   "source": "중앙일보",
+   "link": "https://n.news.naver.com/article/025/0003569426",
    "selection": "정치",
-   "feed": "뉴스 01. 이 대통령, 기자단 산행서 등산화 밑창 '뚝'…골프 실력 묻자 \"난 백돌이\"\n\n이재명 대통령이 어제(29일) 청와대 출입 기자들과 북악산에 올라 즉석 간담회를 하던 도중 오래된 등산화의 밑창이 떨어진 것을 발견한 모습. 이재명 대통령이 취임 후 처음으로 출입기자단과 산행을 하고 점심식사를 하며 격의 없는 소통에 나섰습니다. 이 대통령은 어제(29일) 오전 청와대 인근 북악산에서 약 130명과 산행했습니다.\n\n이날 이 대통령은 산행 도중 마주친 시민들과 악수를 하고 기념사진을 찍는 등 행보를 이어갔습니다. 이후 넓은 데크로 자리를 옮겨 의자에 앉은 이 대통령은 기자들과 즉석 질의응답을 시작했습니다. 기자들의 질문에 답하던 이 대통령은 왼쪽 등산화 밑창이 떨어진 것을 발견하고 \"신발이 떨어졌네?\n\n출처: MBN / https://n.news.naver.com/article/057/0001980419"
+   "feed": "뉴스 01. “한동훈이 ‘형수님’만 했다면!” 돌아온 김건희 은밀한 전화\n\n제21회 돌아온 김건희, 돌아올 한동훈. 2024년 5월, 세상은 신록으로 물들며 봄의 절정을 향하고 있었지만 총선 참패의 충격에서 벗어나지 못한 용산은 을씨년스러웠다. “이제부터 ‘정치’를 하겠다”는 공언대로 윤석열 대통령은 이재명 더불어민주당 대표와의 영수회담 등 각종 정국 전환 카드를 모색하고 있었다.(이하 경칭 생략).\n\n5월 21일 윤석열은 채 상병 특검법에 거부권을 행사했고 일주일 뒤인 5월 28일, 국회에서 특검법 재표결이 이뤄졌다. 윤석열 대통령과 김건희 여사가 2024년 5월 16일 훈 마넷 캄보디아 총리 부부와의 공식 오찬을 마친 뒤 퇴장하고 있다. “한동훈이 ‘형수님’만 했다면!” 돌아온 김건희 은밀한 전화.\n\n출처: 중앙일보 / https://n.news.naver.com/article/025/0003569426"
   },
   {
    "no": 3,
    "kind": "point",
    "label": "뉴스 02",
    "file": "03.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-01/03.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-01/03.png",
-   "pngBytes": 584625,
-   "title": "한동훈 제명 놓고 국민의힘 최고위 충돌…“윽박지르니 통합 되겠나”",
-   "summary": "",
-   "summary_long": "",
-   "press": "전자신문",
-   "source": "전자신문",
-   "link": "https://n.news.naver.com/article/030/0003491429",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-03/03.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-03/03.png",
+   "pngBytes": 1817164,
+   "title": "강화도 해안서 ‘북한 추정’ 지뢰 수십개 잇따라 발견…“위험지역 출입 자제”",
+   "summary": "인천 강화도 해안 일대에서 올 하반기에만 22점의 지뢰가 잇따라 발견되고 있는 가운데 해병대 2사단이 북한 유실지뢰 집중 탐색하고 있다. 인천 강화도 해안 일대에서…",
+   "summary_long": "인천 강화도 해안 일대에서 올 하반기에만 22점의 지뢰가 잇따라 발견되고 있는 가운데 해병대 2사단이 북한 유실지뢰 집중 탐색하고 있다. 인천 강화도 해안 일대에서 지뢰가 잇따라 발견되고 있어 지방자치단체가 “위험지역 출입을 자제하라”고 주의를 당부하고 나섰다. 올해 7월 이후 이 지역에선 북한에서 떠내려온 것으로 추정되는 지뢰 수십개가 계속 발견되고 있다.\n\n2일 인천시 강화군 등에 따르면 이날 오전 8시 30분쯤 서도면 말도 해변에서 반보병지뢰 1점이 발견되는 등 지난 7월 이후 이날까지 강화도 해안 일대에서 모두 22점의 지뢰가 발견됐다. 강화군은 이날 안전안내문자로 지뢰 발견 상황을 전하면서 “의심 물체를 발견하면 접촉하지 말고, 군부대와 경찰로 신고해달라”고 당부했다. 한편, 지난 10월에도 강화군 볼음도와 주문도 일대 해안에서 잇따라 대인지뢰가 발견돼 해병대가 폭파 처리한 바 있다.",
+   "press": "디지털타임스",
+   "source": "디지털타임스",
+   "link": "https://n.news.naver.com/article/029/0003062395",
    "selection": "정치",
-   "feed": "뉴스 02. 한동훈 제명 놓고 국민의힘 최고위 충돌…“윽박지르니 통합 되겠나”\n\n\n\n출처: 전자신문 / https://n.news.naver.com/article/030/0003491429"
+   "feed": "뉴스 02. 강화도 해안서 ‘북한 추정’ 지뢰 수십개 잇따라 발견…“위험지역 출입 자제”\n\n인천 강화도 해안 일대에서 올 하반기에만 22점의 지뢰가 잇따라 발견되고 있는 가운데 해병대 2사단이 북한 유실지뢰 집중 탐색하고 있다. 인천 강화도 해안 일대에서 지뢰가 잇따라 발견되고 있어 지방자치단체가 “위험지역 출입을 자제하라”고 주의를 당부하고 나섰다. 올해 7월 이후 이 지역에선 북한에서 떠내려온 것으로 추정되는 지뢰 수십개가 계속 발견되고 있다.\n\n2일 인천시 강화군 등에 따르면 이날 오전 8시 30분쯤 서도면 말도 해변에서 반보병지뢰 1점이 발견되는 등 지난 7월 이후 이날까지 강화도 해안 일대에서 모두 22점의 지뢰가 발견됐다. 강화군은 이날 안전안내문자로 지뢰 발견 상황을 전하면서 “의심 물체를 발견하면 접촉하지 말고, 군부대와 경찰로 신고해달라”고 당부했다. 한편, 지난 10월에도 강화군 볼음도와 주문도 일대 해안에서 잇따라 대인지뢰가 발견돼 해병대가 폭파 처리한 바 있다.\n\n출처: 디지털타임스 / https://n.news.naver.com/article/029/0003062395"
   },
   {
    "no": 4,
    "kind": "point",
    "label": "뉴스 03",
    "file": "04.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-01/04.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-01/04.png",
-   "pngBytes": 1138099,
-   "title": "'리트 만점' 이진우 고대 입학 수능시험지 이미 폐기된 듯",
-   "summary": "법학적성시험 만점자 고 이진우 씨가 고려대에 합격했던 2024학년도 당시 수능 시험지가 이미 폐기됐을 가능성이 큰 것으로 알려졌습니다. 경찰 관계자도 \" 정식 회신은…",
-   "summary_long": "법학적성시험(LEET) 만점자 고 이진우(32) 씨가 고려대에 합격했던 2024학년도 당시 수능 시험지가 이미 폐기됐을 가능성이 큰 것으로 알려졌습니다. 고범석 서울경찰청장은 오늘(30일) 간담회에서 관련 질문에 \"시험지 보관 기한은 1년으로 알고 있다\"고 말했습니다. 경찰 관계자도 \"(교육청으로부터) 정식 회신은 아직 안 왔지만, (해당 시험지는) 보관이 안 돼 있는 것으로 알고 있다\"고 설명했습니다.\n\n경찰은 지난 26일 서울 강북고 영훈고를 압수수색해 이 씨가 서울대 치대에 합격할 때 응시한 2026학년도 수능 시험지는 확보한 상태입니다. 고 청장은 해당 시험지에 필기 흔적이 없는 등 유의미한 부정행위 정황이 있는지 묻는 말에는 \"전체적으로 다른 증거물들과 분석해야 한다\"고 말을 아꼈습니다. 이와 별도로 경찰은 올해 수능 중 스마트 기기를 이용해 부정행위를 저지른 혐의로 입건된 피의자 2명에 대한 수사도 진행 중입니다.",
-   "press": "MBN",
-   "source": "MBN",
-   "link": "https://n.news.naver.com/article/057/0001980465",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-03/04.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-03/04.png",
+   "pngBytes": 1630599,
+   "title": "대전 '흉기 피습'에 목숨 잃은 30대 여성…사망 전 \"가해자, 처음 본 사람\"",
+   "summary": "경찰, 일면식 없는 피해자 상대 강도살인 사건일 가능성에 무게. 대전 도심 상가·주택 밀집 지역에서 30대 여성이 흉기를 든 괴한에 습격당해 사망한 가운데 경찰은 서로…",
+   "summary_long": "대전 도심 상가·주택 밀집 지역에서 30대 여성이 흉기를 든 괴한에 습격당해 사망한 가운데 경찰은 서로 일면식이 없는 사이에서 벌어진 강도살인 사건일 가능성에 무게를 두고 있다. 피해 여성이 사망 전 피의자인 30대 남성과 안면이 없는 관계라고 진술한 점 등에 근거한 추론이다. 2일 대전서부경찰서에 따르면, 이 사건 피의자인 30대 남성 A씨는 전날 오후 6시10분쯤 대전 서구 도안동의 상가 및 주택 밀집 지역 골목에서 30대 여성 B씨의 목과 왼쪽 팔 등을 흉기로 찌른 혐의를 받는다.\n\n피해자 B씨는 신고를 받고 출동한 소방당국에 의해 대전 지역 모 병원으로 이송됐으나 끝내 사망 판정을 받았다. △체포된 A씨가 \"빚이 많아서 돈이 필요해 금품을 노리고 범행했다\"는 취지로 진술한 점 △병원 이송 과정에서 의식이 있던 피해자 B씨가 A씨에 대해 \"오늘 처음 본 사람이다. 경찰은 피해자 B씨가 A씨와 같은 차량에 탑승했던 점과 관련해선 A씨가 일면식이 없는 B씨를 상대로 범행하는 과정에서 차 안으로 약취·유인했을 가능성이 높다고 보고 있다.",
+   "press": "시사저널",
+   "source": "시사저널",
+   "link": "https://n.news.naver.com/article/586/0000143462",
    "selection": "경제·시사",
-   "feed": "뉴스 03. '리트 만점' 이진우 고대 입학 수능시험지 이미 폐기된 듯\n\n법학적성시험(LEET) 만점자 고 이진우(32) 씨가 고려대에 합격했던 2024학년도 당시 수능 시험지가 이미 폐기됐을 가능성이 큰 것으로 알려졌습니다. 고범석 서울경찰청장은 오늘(30일) 간담회에서 관련 질문에 \"시험지 보관 기한은 1년으로 알고 있다\"고 말했습니다. 경찰 관계자도 \"(교육청으로부터) 정식 회신은 아직 안 왔지만, (해당 시험지는) 보관이 안 돼 있는 것으로 알고 있다\"고 설명했습니다.\n\n경찰은 지난 26일 서울 강북고 영훈고를 압수수색해 이 씨가 서울대 치대에 합격할 때 응시한 2026학년도 수능 시험지는 확보한 상태입니다. 고 청장은 해당 시험지에 필기 흔적이 없는 등 유의미한 부정행위 정황이 있는지 묻는 말에는 \"전체적으로 다른 증거물들과 분석해야 한다\"고 말을 아꼈습니다. 이와 별도로 경찰은 올해 수능 중 스마트 기기를 이용해 부정행위를 저지른 혐의로 입건된 피의자 2명에 대한 수사도 진행 중입니다.\n\n출처: MBN / https://n.news.naver.com/article/057/0001980465"
+   "feed": "뉴스 03. 대전 '흉기 피습'에 목숨 잃은 30대 여성…사망 전 \"가해자, 처음 본 사람\"\n\n대전 도심 상가·주택 밀집 지역에서 30대 여성이 흉기를 든 괴한에 습격당해 사망한 가운데 경찰은 서로 일면식이 없는 사이에서 벌어진 강도살인 사건일 가능성에 무게를 두고 있다. 피해 여성이 사망 전 피의자인 30대 남성과 안면이 없는 관계라고 진술한 점 등에 근거한 추론이다. 2일 대전서부경찰서에 따르면, 이 사건 피의자인 30대 남성 A씨는 전날 오후 6시10분쯤 대전 서구 도안동의 상가 및 주택 밀집 지역 골목에서 30대 여성 B씨의 목과 왼쪽 팔 등을 흉기로 찌른 혐의를 받는다.\n\n피해자 B씨는 신고를 받고 출동한 소방당국에 의해 대전 지역 모 병원으로 이송됐으나 끝내 사망 판정을 받았다. △체포된 A씨가 \"빚이 많아서 돈이 필요해 금품을 노리고 범행했다\"는 취지로 진술한 점 △병원 이송 과정에서 의식이 있던 피해자 B씨가 A씨에 대해 \"오늘 처음 본 사람이다. 경찰은 피해자 B씨가 A씨와 같은 차량에 탑승했던 점과 관련해선 A씨가 일면식이 없는 B씨를 상대로 범행하는 과정에서 차 안으로 약취·유인했을 가능성이 높다고 보고 있다.\n\n출처: 시사저널 / https://n.news.naver.com/article/586/0000143462"
   },
   {
    "no": 5,
    "kind": "point",
    "label": "뉴스 04",
    "file": "05.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-01/05.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-01/05.png",
-   "pngBytes": 1738991,
-   "title": "“진짜 미쳤구나”…종부세 고지서 구긴 김우리, 댓글창 ‘시끌’",
-   "summary": "“집값 오르는 건 좋고 세금은 싫나” vs “이익도 못 봤는데 과세” 주택 종부세 납부대상 34.5% 늘어, 수도권 집값 상승 영향 분석 스타일리스트 겸 사업가 김우리가…",
-   "summary_long": "“집값 오르는 건 좋고 세금은 싫나” vs “이익도 못 봤는데 과세” 주택 종부세 납부대상 34.5% 늘어, 수도권 집값 상승 영향 분석 스타일리스트 겸 사업가 김우리가 종합부동산세(종부세) 고지서를 받아든 뒤 세금 부담에 강한 불만을 드러내면서 온라인에서 갑론을박이 벌어졌다. 영상에는 김우리가 종부세 납부 금액을 확인한 뒤 고지서를 마구 구기는 모습이 담겼다.\n\n그는 함께 올린 글에서도 “진짜 미쳤구나”라며 “달라고 한 적도 없는 나랏돈을 그리 여기저리 뿌리더만 과세에 과세, 이중 삼중 말 같지도 않은 어거지 세금 불려 만들어 냅다 때려 박는다고?”라고 불만을 토로했다. 서울 지역 주택분 종부세 고지 인원은 지난해 32만 7793명에서 올해 45만 9263명으로 40.1% 증가했다. 주택과 토지를 합친 전체 종부세 고지 인원은 81만 7000명, 고지세액은 6조원으로 집계됐다.",
-   "press": "이데일리",
-   "source": "이데일리",
-   "link": "https://n.news.naver.com/article/018/0006417535",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-03/05.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-03/05.png",
+   "pngBytes": 582020,
+   "title": "삼성전자 '2만원'에 샀다가 판 버핏…얼마 벌었나 했더니 [분석+]",
+   "summary": "",
+   "summary_long": "",
+   "press": "한국경제",
+   "source": "한국경제",
+   "link": "https://n.news.naver.com/article/015/0005360986",
    "selection": "경제·시사",
-   "feed": "뉴스 04. “진짜 미쳤구나”…종부세 고지서 구긴 김우리, 댓글창 ‘시끌’\n\n“집값 오르는 건 좋고 세금은 싫나” vs “이익도 못 봤는데 과세” 주택 종부세 납부대상 34.5% 늘어, 수도권 집값 상승 영향 분석 스타일리스트 겸 사업가 김우리가 종합부동산세(종부세) 고지서를 받아든 뒤 세금 부담에 강한 불만을 드러내면서 온라인에서 갑론을박이 벌어졌다. 영상에는 김우리가 종부세 납부 금액을 확인한 뒤 고지서를 마구 구기는 모습이 담겼다.\n\n그는 함께 올린 글에서도 “진짜 미쳤구나”라며 “달라고 한 적도 없는 나랏돈을 그리 여기저리 뿌리더만 과세에 과세, 이중 삼중 말 같지도 않은 어거지 세금 불려 만들어 냅다 때려 박는다고?”라고 불만을 토로했다. 서울 지역 주택분 종부세 고지 인원은 지난해 32만 7793명에서 올해 45만 9263명으로 40.1% 증가했다. 주택과 토지를 합친 전체 종부세 고지 인원은 81만 7000명, 고지세액은 6조원으로 집계됐다.\n\n출처: 이데일리 / https://n.news.naver.com/article/018/0006417535"
+   "feed": "뉴스 04. 삼성전자 '2만원'에 샀다가 판 버핏…얼마 벌었나 했더니 [분석+]\n\n\n\n출처: 한국경제 / https://n.news.naver.com/article/015/0005360986"
   },
   {
    "no": 6,
    "kind": "point",
    "label": "뉴스 05",
    "file": "06.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-01/06.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-01/06.png",
-   "pngBytes": 1610680,
-   "title": "한동훈에 각 세우는 안철수 “당게 명의 도용자를 고발하라”",
-   "summary": "연합뉴스 안철수 국민의힘 의원이 30일 한동훈 무소속 의원을 향해 “당원게시판 명의 도용자를 수사 의뢰하고 고소·고발하라”며 “왜 범인이 아니라 피해자인 당과 먼저…",
-   "summary_long": "12·3 비상계엄 사태 당시 국민의힘 의원들의 계엄 해제 표결을 방해한 혐의를 받는 추경호 대구시장이 18일 서울중앙지법에서 열린 1심 선고에서 무죄를 받은 뒤 국민의힘 안철수 의원에게 축하를 받고 있다. 연합뉴스 안철수 국민의힘 의원이 30일 한동훈 무소속 의원을 향해 “당원게시판 명의 도용자를 수사 의뢰하고 고소·고발하라”며 “왜 범인이 아니라 피해자인 당과 먼저 법으로 싸우려 하나”라고 지적했다. 안 의원은 이날 페이스북에서 “한 의원이 당원게시판 논란에 따른 징계에 가처분 신청 의사를 밝혔다”며 “문제가 된 당원게시판 글에 자신은 일절 관여하지 않았는데도, 국민의힘 윤리위가 제명을 처분했다는 주장”이라고 적었다.\n\n그는 “이 억울함을 푸는 방법은 간단하다”며 “한 의원과 가족의 이름으로 여야 대상 1000개가 넘는 저속한 글을 양산한 그 명의 도용자를 밝혀내면 모든 논란은 종식될 것”이라고 주장했다. 안 의원은 “왜 이 도용자에게는 아무런 법적 조치 없이, 당의 판단이 잘못됐다며 수개월째 대여투쟁의 발목을 잡고, 당원을 심란하게 하나”라고 했다. 안 의원은 “제가 한 의원 입장이라면, 먼저 여야에 당원 게시판 특검을 요구해서라도 자신을 곤란케 하는 명의 도용자를 반드시 밝혀낼 것”이라고 했다.",
-   "press": "국민일보",
-   "source": "국민일보",
-   "link": "https://n.news.naver.com/article/005/0001888194",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-03/06.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-03/06.png",
+   "pngBytes": 1607840,
+   "title": "이 대통령 \"권력 얻거나 잃었을 때 광인 행태 보이는 사람 있다\"",
+   "summary": "이 대통령 \"권력 잃으며 자신도 잃고 사회에 해악끼치는 사람 안타깝다\" 이재명 대통령이 \"권력을 얻거나 잃었을 때 도저히 이해할 수 없는 극단적 광인 행태를 보이는…",
+   "summary_long": "이 대통령 \"권력 잃으며 자신도 잃고 사회에 해악끼치는 사람 안타깝다\" 이재명 대통령이 \"권력을 얻거나 잃었을 때 도저히 이해할 수 없는 극단적 광인 행태를 보이는 사람들이 있다\"고 말했습니다. 이 대통령은 오늘(2일) 엑스(X·옛 트위터)에 '인간의 본성을 시험하려면 권력을 주어보라'는 미국 정치인 로버트 잉거솔의 말을 인용하면서 \"권력을 얻거나 잃으면서 자신까지 잃고, 심지어 사회에 해악을 끼치는 사람들을 보면 참으로 안타깝다\"고 적었습니다.\n\n'극단적 광인 행태'를 보이는 이유에 대해선 \"그로서는 감당하기 어려운 무거운 왕관이었거나 극도로 취약한 자존감을 지켜주던 두꺼운 갑옷을 잃었을 때 상실 불안감 때문일 것\"이라고 봤습니다. 그러면서 \"권력이든 뭐든 외부의 힘에 휘둘리지 않을 충분한 내면의 힘을 길러야 하고, 크든 작든 권력에 가까이 있는 사람은 권력으로부터 타인은 물론 자신을 지키기 위해서라도 조심 또 조심해야 한다\"고 강조했습니다. 유 작가는 어제 유튜브 '새날'에 출연해 \"권력에 중독되면 타인의 말을 경청하지 않고 자신의 직관을 신뢰하게 된다\"면서 \"이 대통령은 점점 더 윤석열과 닮아가고 있고 더불어민주당은 국민의힘과 닮아가고 있다\"고 주장했습니다.",
+   "press": "JTBC",
+   "source": "JTBC",
+   "link": "https://n.news.naver.com/article/437/0000523506",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 05. 한동훈에 각 세우는 안철수 “당게 명의 도용자를 고발하라”\n\n12·3 비상계엄 사태 당시 국민의힘 의원들의 계엄 해제 표결을 방해한 혐의를 받는 추경호 대구시장이 18일 서울중앙지법에서 열린 1심 선고에서 무죄를 받은 뒤 국민의힘 안철수 의원에게 축하를 받고 있다. 연합뉴스 안철수 국민의힘 의원이 30일 한동훈 무소속 의원을 향해 “당원게시판 명의 도용자를 수사 의뢰하고 고소·고발하라”며 “왜 범인이 아니라 피해자인 당과 먼저 법으로 싸우려 하나”라고 지적했다. 안 의원은 이날 페이스북에서 “한 의원이 당원게시판 논란에 따른 징계에 가처분 신청 의사를 밝혔다”며 “문제가 된 당원게시판 글에 자신은 일절 관여하지 않았는데도, 국민의힘 윤리위가 제명을 처분했다는 주장”이라고 적었다.\n\n그는 “이 억울함을 푸는 방법은 간단하다”며 “한 의원과 가족의 이름으로 여야 대상 1000개가 넘는 저속한 글을 양산한 그 명의 도용자를 밝혀내면 모든 논란은 종식될 것”이라고 주장했다. 안 의원은 “왜 이 도용자에게는 아무런 법적 조치 없이, 당의 판단이 잘못됐다며 수개월째 대여투쟁의 발목을 잡고, 당원을 심란하게 하나”라고 했다. 안 의원은 “제가 한 의원 입장이라면, 먼저 여야에 당원 게시판 특검을 요구해서라도 자신을 곤란케 하는 명의 도용자를 반드시 밝혀낼 것”이라고 했다.\n\n출처: 국민일보 / https://n.news.naver.com/article/005/0001888194"
+   "feed": "뉴스 05. 이 대통령 \"권력 얻거나 잃었을 때 광인 행태 보이는 사람 있다\"\n\n이 대통령 \"권력 잃으며 자신도 잃고 사회에 해악끼치는 사람 안타깝다\" 이재명 대통령이 \"권력을 얻거나 잃었을 때 도저히 이해할 수 없는 극단적 광인 행태를 보이는 사람들이 있다\"고 말했습니다. 이 대통령은 오늘(2일) 엑스(X·옛 트위터)에 '인간의 본성을 시험하려면 권력을 주어보라'는 미국 정치인 로버트 잉거솔의 말을 인용하면서 \"권력을 얻거나 잃으면서 자신까지 잃고, 심지어 사회에 해악을 끼치는 사람들을 보면 참으로 안타깝다\"고 적었습니다.\n\n'극단적 광인 행태'를 보이는 이유에 대해선 \"그로서는 감당하기 어려운 무거운 왕관이었거나 극도로 취약한 자존감을 지켜주던 두꺼운 갑옷을 잃었을 때 상실 불안감 때문일 것\"이라고 봤습니다. 그러면서 \"권력이든 뭐든 외부의 힘에 휘둘리지 않을 충분한 내면의 힘을 길러야 하고, 크든 작든 권력에 가까이 있는 사람은 권력으로부터 타인은 물론 자신을 지키기 위해서라도 조심 또 조심해야 한다\"고 강조했습니다. 유 작가는 어제 유튜브 '새날'에 출연해 \"권력에 중독되면 타인의 말을 경청하지 않고 자신의 직관을 신뢰하게 된다\"면서 \"이 대통령은 점점 더 윤석열과 닮아가고 있고 더불어민주당은 국민의힘과 닮아가고 있다\"고 주장했습니다.\n\n출처: JTBC / https://n.news.naver.com/article/437/0000523506"
   },
   {
    "no": 7,
    "kind": "point",
    "label": "뉴스 06",
    "file": "07.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-01/07.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-01/07.png",
-   "pngBytes": 1617760,
-   "title": "장동혁 빠지는 긴급 의총…친한계도 \"나서야 하나\" 고심",
-   "summary": "한 의원이 제명 10개월 만에 무효 소송과 효력정지 가처분 신청을 예고한 가운데, 친한계는 의총에서 장동혁 대표에게 직접 제명 경위를 묻겠다는 입장이었다. 4선 한기호…",
-   "summary_long": "한 의원이 제명 10개월 만에 무효 소송과 효력정지 가처분 신청을 예고한 가운데, 친한계는 의총에서 장동혁 대표에게 직접 제명 경위를 묻겠다는 입장이었다. 4선 한기호 의원이 의원 단체 대화방에서 의총을 제안하고 5선 윤상현 의원도 소집 요구에 가세하면서 친한계에선 평소 계파색이 옅은 의원들까지 지도부에 설명을 요구할 수 있다는 기대가 있었다. 하지만 장 대표가 불참을 예고하면서 의총을 요구한 친한계 의원들부터 발언을 고심하는 분위기가 읽힌다.\n\n평소 지도부 운영에 불만이 있던 의원들 사이에서도 '한 의원의 제명 문제를 계기로 공개적으로 목소리를 내는 게 맞느냐'는 반응이 나온다. 한 친한계 의원은 30일 오후 통화에서 예상되는 의총 분위기를 묻자 \"김이 빠질 것 같다\"고 했다. 이어 \"지도부를 향한 불만은 쌓여 있지만, 이번 의총에서 그 얘기를 꺼내면 한 의원의 복귀에 힘을 싣는 것으로 읽힐 수 있다는 부담이 의원들 사이에 깔려 있다\"고 전했다.",
-   "press": "시사저널",
-   "source": "시사저널",
-   "link": "https://n.news.naver.com/article/586/0000143338",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-03/07.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-03/07.png",
+   "pngBytes": 601670,
+   "title": "안상훈 “한동훈, 복당하면 즉시 판 바뀔 것…장동혁 비토할 의원 70명 있다”",
+   "summary": "",
+   "summary_long": "",
+   "press": "매일경제",
+   "source": "매일경제",
+   "link": "https://n.news.naver.com/article/009/0005772102",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 06. 장동혁 빠지는 긴급 의총…친한계도 \"나서야 하나\" 고심\n\n한 의원이 제명 10개월 만에 무효 소송과 효력정지 가처분 신청을 예고한 가운데, 친한계는 의총에서 장동혁 대표에게 직접 제명 경위를 묻겠다는 입장이었다. 4선 한기호 의원이 의원 단체 대화방에서 의총을 제안하고 5선 윤상현 의원도 소집 요구에 가세하면서 친한계에선 평소 계파색이 옅은 의원들까지 지도부에 설명을 요구할 수 있다는 기대가 있었다. 하지만 장 대표가 불참을 예고하면서 의총을 요구한 친한계 의원들부터 발언을 고심하는 분위기가 읽힌다.\n\n평소 지도부 운영에 불만이 있던 의원들 사이에서도 '한 의원의 제명 문제를 계기로 공개적으로 목소리를 내는 게 맞느냐'는 반응이 나온다. 한 친한계 의원은 30일 오후 통화에서 예상되는 의총 분위기를 묻자 \"김이 빠질 것 같다\"고 했다. 이어 \"지도부를 향한 불만은 쌓여 있지만, 이번 의총에서 그 얘기를 꺼내면 한 의원의 복귀에 힘을 싣는 것으로 읽힐 수 있다는 부담이 의원들 사이에 깔려 있다\"고 전했다.\n\n출처: 시사저널 / https://n.news.naver.com/article/586/0000143338"
+   "feed": "뉴스 06. 안상훈 “한동훈, 복당하면 즉시 판 바뀔 것…장동혁 비토할 의원 70명 있다”\n\n\n\n출처: 매일경제 / https://n.news.naver.com/article/009/0005772102"
   },
   {
    "no": 8,
    "kind": "point",
    "label": "뉴스 07",
    "file": "08.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-01/08.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-01/08.png",
-   "pngBytes": 576178,
-   "title": "최민희 \"민주당서 '정치적 사형선고'‥재심 기각 시 법적 대응\"",
-   "summary": "",
-   "summary_long": "",
-   "press": "MBC",
-   "source": "MBC",
-   "link": "https://n.news.naver.com/article/214/0001538880",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-03/08.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-03/08.png",
+   "pngBytes": 2256612,
+   "title": "'판사' 장동혁 vs '검사' 한동훈…'조작 징계' 의혹 결국 법정行",
+   "summary": "한동훈 무소속 의원이 2일 국민의힘 중앙윤리위원회가 자신에게 내린 제명 결정에 효력정지 가처분과 징계 무효를 다투는 본안 소송을 제기하면서 이른바 '조작 징계' 의혹이…",
+   "summary_long": "한동훈 무소속 의원이 2일 국민의힘 중앙윤리위원회가 자신에게 내린 제명 결정에 효력정지 가처분과 징계 무효를 다투는 본안 소송을 제기하면서 이른바 '조작 징계' 의혹이 결국 법원의 판단을 받게 됐다. 법원이 한 의원의 손을 들어줄 경우 친한(친한동훈)계의 '조작 징계' 공세에 힘이 실리며 장동혁 대표의 리더십이 크게 흔들릴 가능성이 크다. 한 의원은 이날 페이스북에서 \"저에 대한 제명은 절차와 내용 모두 잘못돼 무효\"라며 \"오늘 서울남부지방법원에 제명 무효 확인의 소를 제기함과 동시에 제명 효력 정지 가처분을 신청했다\"고 밝혔다.\n\n앞서 한 의원은 지난달 29일 국회 기자회견에서 자신의 제명 징계 결정에 대한 법적 대응을 예고했다. 이에 한 의원이 \"저에 대한 제명은 처음부터 십자가 처형으로 기획된 조작 제명이었다\"며 반발하면서 결국 약 10개월 만에 법적 공방으로 가게 된 것이다. 윤 의원은 이날에도 페이스북에 \"한 의원의 당원게시판 문제도, 윤리위의 징계 조작 의혹도 명명백백하게 밝혀야 한다\"며 \"어느 한쪽의 의혹도 다른 쪽의 의혹을 덮는 이유가 될 수 없다.",
+   "press": "뉴스1",
+   "source": "뉴스1",
+   "link": "https://n.news.naver.com/article/421/0009323377",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 07. 최민희 \"민주당서 '정치적 사형선고'‥재심 기각 시 법적 대응\"\n\n\n\n출처: MBC / https://n.news.naver.com/article/214/0001538880"
+   "feed": "뉴스 07. '판사' 장동혁 vs '검사' 한동훈…'조작 징계' 의혹 결국 법정行\n\n한동훈 무소속 의원이 2일 국민의힘 중앙윤리위원회가 자신에게 내린 제명 결정에 효력정지 가처분과 징계 무효를 다투는 본안 소송을 제기하면서 이른바 '조작 징계' 의혹이 결국 법원의 판단을 받게 됐다. 법원이 한 의원의 손을 들어줄 경우 친한(친한동훈)계의 '조작 징계' 공세에 힘이 실리며 장동혁 대표의 리더십이 크게 흔들릴 가능성이 크다. 한 의원은 이날 페이스북에서 \"저에 대한 제명은 절차와 내용 모두 잘못돼 무효\"라며 \"오늘 서울남부지방법원에 제명 무효 확인의 소를 제기함과 동시에 제명 효력 정지 가처분을 신청했다\"고 밝혔다.\n\n앞서 한 의원은 지난달 29일 국회 기자회견에서 자신의 제명 징계 결정에 대한 법적 대응을 예고했다. 이에 한 의원이 \"저에 대한 제명은 처음부터 십자가 처형으로 기획된 조작 제명이었다\"며 반발하면서 결국 약 10개월 만에 법적 공방으로 가게 된 것이다. 윤 의원은 이날에도 페이스북에 \"한 의원의 당원게시판 문제도, 윤리위의 징계 조작 의혹도 명명백백하게 밝혀야 한다\"며 \"어느 한쪽의 의혹도 다른 쪽의 의혹을 덮는 이유가 될 수 없다.\n\n출처: 뉴스1 / https://n.news.naver.com/article/421/0009323377"
   },
   {
    "no": 9,
    "kind": "outro",
    "label": "뒷장",
    "file": "09.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-01/09.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-01/09.png",
-   "pngBytes": 1346021
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-03/09.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-03/09.png",
+   "pngBytes": 1346180
   }
  ],
- "caption": "📰 12월 1일 오늘의 뉴스\n\n1. 이 대통령, 기자단 산행서 등산화 밑창 '뚝'…골프 실력 묻자 \"난 백돌이\"\n   이재명 대통령이 어제 청와대 출입 기자들과 북악산에 올라 즉석 간담회를 하던 도중 오래된 등산화의 밑창이 떨어진 것을 발견한 모습. 이재명 대통령이 취임 후 처음으로…\n2. 한동훈 제명 놓고 국민의힘 최고위 충돌…“윽박지르니 통합 되겠나”\n3. '리트 만점' 이진우 고대 입학 수능시험지 이미 폐기된 듯\n   법학적성시험 만점자 고 이진우 씨가 고려대에 합격했던 2024학년도 당시 수능 시험지가 이미 폐기됐을 가능성이 큰 것으로 알려졌습니다. 경찰 관계자도 \" 정식 회신은…\n4. “진짜 미쳤구나”…종부세 고지서 구긴 김우리, 댓글창 ‘시끌’\n   “집값 오르는 건 좋고 세금은 싫나” vs “이익도 못 봤는데 과세” 주택 종부세 납부대상 34.5% 늘어, 수도권 집값 상승 영향 분석 스타일리스트 겸 사업가 김우리가…\n5. 한동훈에 각 세우는 안철수 “당게 명의 도용자를 고발하라”\n   연합뉴스 안철수 국민의힘 의원이 30일 한동훈 무소속 의원을 향해 “당원게시판 명의 도용자를 수사 의뢰하고 고소·고발하라”며 “왜 범인이 아니라 피해자인 당과 먼저…\n6. 장동혁 빠지는 긴급 의총…친한계도 \"나서야 하나\" 고심\n   한 의원이 제명 10개월 만에 무효 소송과 효력정지 가처분 신청을 예고한 가운데, 친한계는 의총에서 장동혁 대표에게 직접 제명 경위를 묻겠다는 입장이었다. 4선 한기호…\n7. 최민희 \"민주당서 '정치적 사형선고'‥재심 기각 시 법적 대응\"\n\n🗣 “임의로 제출받았다가 (유가족이) 돌려달라고 해서 반환했고, 이후 압수수색 영장을 집행해 (확보한 뒤 포렌식) 분석하고 있다”\n이 발언을 그대로 실은 보도 10건 · 연합뉴스 · KBC광주방송 · 부산일보 · 한국경제\n· 연합뉴스 — 리트 만점자 고대 입학 수능시험지 폐기돼…경찰, 공범 추적\n· KBC광주방송 — '리트 만점자' 고려대 입학 당시 수능시험지 폐기…경찰, 공범 여부 수사\n· 부산일보 — `리트 만점자` 고대 입학 당시 수능시험지 이미 폐기…포렌식 분석 진행중\n· 한국경제 — '리트 만점자' 고대 입학 수능시험지 폐기…경찰, 공범 추적\n· 강원도민일보 — ‘리트 만점’ 이진우 고대 입학 당시 수능시험지 폐기\n\n자세한 내용은 각 카드에서 확인하세요.\n\n#뉴스 #뉴스요약 #시사 #대학생 #오늘의뉴스 #뉴보대 #한국대학생포럼 #대통령실\n\n출처: MBC, MBN, 국민일보, 시사저널, 이데일리, 전자신문"
+ "caption": "📰 12월 3일 오늘의 뉴스\n\n1. “한동훈이 ‘형수님’만 했다면!” 돌아온 김건희 은밀한 전화\n   제21회 돌아온 김건희, 돌아올 한동훈. “한동훈이 ‘형수님’만 했다면!” 돌아온 김건희 은밀한 전화.\n2. 강화도 해안서 ‘북한 추정’ 지뢰 수십개 잇따라 발견…“위험지역 출입 자제”\n   인천 강화도 해안 일대에서 올 하반기에만 22점의 지뢰가 잇따라 발견되고 있는 가운데 해병대 2사단이 북한 유실지뢰 집중 탐색하고 있다. 인천 강화도 해안 일대에서…\n3. 대전 '흉기 피습'에 목숨 잃은 30대 여성…사망 전 \"가해자, 처음 본 사람\"\n   경찰, 일면식 없는 피해자 상대 강도살인 사건일 가능성에 무게. 대전 도심 상가·주택 밀집 지역에서 30대 여성이 흉기를 든 괴한에 습격당해 사망한 가운데 경찰은 서로…\n4. 삼성전자 '2만원'에 샀다가 판 버핏…얼마 벌었나 했더니 [분석+]\n5. 이 대통령 \"권력 얻거나 잃었을 때 광인 행태 보이는 사람 있다\"\n   이 대통령 \"권력 잃으며 자신도 잃고 사회에 해악끼치는 사람 안타깝다\" 이재명 대통령이 \"권력을 얻거나 잃었을 때 도저히 이해할 수 없는 극단적 광인 행태를 보이는…\n6. 안상훈 “한동훈, 복당하면 즉시 판 바뀔 것…장동혁 비토할 의원 70명 있다”\n7. '판사' 장동혁 vs '검사' 한동훈…'조작 징계' 의혹 결국 법정行\n   한동훈 무소속 의원이 2일 국민의힘 중앙윤리위원회가 자신에게 내린 제명 결정에 효력정지 가처분과 징계 무효를 다투는 본안 소송을 제기하면서 이른바 '조작 징계' 의혹이…\n\n🗣 “권력이든 뭐든 외부의 힘에 휘둘리지 않을 충분한 내면의 힘을 길러야 하고, 크든 작든 권력에 가까이 있는 사람은 권력으로부터 타인은 물론 자신을 지키기 위해서라도 조심 또 조심해야 한다”\n이 발언을 그대로 실은 보도 10건 · 연합뉴스TV · 연합뉴스 · 경향신문 · 한겨레\n· 연합뉴스TV — 이 대통령 \"권력 무서운 것…휘둘리지 않을 내면 힘 길러야\"\n· 연합뉴스 — 李대통령 \"권력얻거나 잃을때 광인행태 보이는 사람들 안타까워\"\n· 경향신문 — 유시민 겨냥?···이 대통령 “권력 잃고 극단적 광인 행태, 안타까워”\n· 한겨레 — 유시민 직격 이튿날…이 대통령 “권력 잃으며 자신까지 잃고 해악, 안타까워”\n· MBC 뉴스 — 이 대통령 \"권력 얻거나 잃었을 때 광인 행태‥참으로 안타까워\"\n\n자세한 내용은 각 카드에서 확인하세요.\n\n#뉴스 #뉴스요약 #시사 #대학생 #오늘의뉴스 #뉴보대 #한국대학생포럼 #북한 #대통령실\n\n출처: JTBC, 뉴스1, 디지털타임스, 매일경제, 시사저널, 중앙일보, 한국경제"
 }
