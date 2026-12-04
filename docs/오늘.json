@@ -1,63 +1,13 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T06:55:21+09:00",
+ "generated_at": "2026-12-04T20:22:45+09:00",
  "mode": "daily",
  "window_start": "2026-12-03T00:00:00+09:00",
  "window_end": "2026-12-03T23:59:59+09:00",
  "outro": true,
  "items": [
   {
-   "title": "한준호 측 \"연세대 편입 전 원광보건대 졸업 누락…멘사는 사실\"(종합)",
-   "source": "뉴시스",
-   "url": "https://n.news.naver.com/article/003/0014362713",
-   "published_at": "2026-12-03T19:13:36+09:00",
-   "section_id": "100",
-   "view_rank": 1,
-   "selection": "정치",
-   "summary": "준비단 \"편입 전 졸업증명서 제출, 청문준비 과정서 확인\" 준비단은 \"당초 학부 최종 학력만 제출하는 것으로 인지해 인사청문요청안에는 연세대 졸업증명서만 제출했다\"며…",
-   "summary_long": "준비단 \"편입 전 졸업증명서 제출, 청문준비 과정서 확인\" 한 후보자 인사청문회준비단은 3일 안내문을 내고 \"후보자 인사청문요청안 내 학력 관련 정정 사실을 말씀드린다\"며 이같이 밝혔다. 준비단은 \"당초 학부 최종 학력만 제출하는 것으로 인지해 인사청문요청안에는 연세대 졸업증명서만 제출했다\"며 \"그러나 연세대 편입 전에 졸업한 원광보건대 졸업증명서도 제출해야 하는 사실을 인사청문 준비 과정에서 확인했다\"고 했다.\n\n준비단에 따르면 한 후보자는 1992년 2월 우석고등학교 졸업 후 같은 해 3월 원광보건대 보건위생과에 입학했다. 준비단은 한 후보자의 '멘사 회원' 이력은 사실이라고 확인했다. 이 관계자는 \"멘사 코리아에 직접 확인한 결과, 2009년 테스트를 거쳐 가입한 것으로 파악됐다\"며 \"약 1년 정도 회원 자격을 유지했으며, 회비를 계속 납부해야 하는 만큼 현재는 회원이 아닌 것으로 알고 있다\"고 말했다.",
-   "quotes": [
-    "그러나 연세대 편입 전에 졸업한 원광보건대 졸업증명서도 제출해야 하는 사실을 인사청문 준비 과정에서 확인했다",
-    "약 1년 정도 회원 자격을 유지했으며, 회비를 계속 납부해야 하는 만큼 현재는 회원이 아닌 것으로 알고 있다",
-    "제출 서류가 '졸업증명서'인데, 졸업하고 편입하는 경우가 많지 않아서 그 부분에 있어 미흡한 점이 있었다"
-   ],
-   "press": "뉴시스",
-   "photo": "01.jpg",
-   "quoted": {
-    "quote": "그러나 연세대 편입 전에 졸업한 원광보건대 졸업증명서도 제출해야 하는 사실을 인사청문 준비 과정에서 확인했다",
-    "n": 5,
-    "verified": 0,
-    "items": [
-     {
-      "press": "뉴시스",
-      "title": "한준호 측 \"연세대 편입 전 원광보건대 졸업 사실 누락 사과\"",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JUDdXRXE3eXE4cDdNdjNfMTE4a3dOUE5DdFMxbzBSSWFsbFVRSWZnR1NQTlFMNmZkMlQ1RFFPaS1GWDYyakwwc3NPOVdzZHVXcjBUS0ptMnI3U0VYZHB2StIBeEFVX3lxTE9SbUhhWlZsM0RyVkFTWnlRQVVCdDZ5Zy1NbUpjMzlXWU5OODFLUl9yTzJKT3A5T1ZTM1pvb0Z2T0NVbU56MGFYZHhMc2Y5NVZJMkJ5Nkdnc20zSG1lZ1hXZ1RqYlg1MTVwOE9JQUQ0ZXRKVWdTX0xMbw?oc=5"
-     },
-     {
-      "press": "한국경제",
-      "title": "한준호 \"연세대 편입 전 원광보건대 졸업 누락…국민께 사과\"",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIdXJ0NXpGWm90eThHaldvYTBHaHZjOHl6eC0xNkRWMmlfZllMWEVCellEaEM4ektQS211eDhXS0p1czFJb3BacHBpSmZGU0YxNDZLOEROODdoUQ?oc=5"
-     },
-     {
-      "press": "Chosunbiz",
-      "title": "“최종 학력만 내면 되는 줄” 한준호 행안장관 후보자, 원광보건대 졸업 누락 사과",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZkF0MXozS1hJSnFFM3VBVkswM2EzZTA4eUZQUEVKZFBJZmplMnZabHI1S3JhelR1aDZnN1U1Y2xaRDQ1R2pzTEEwaEo4THlnUHBSMnJIUVNOQzBFdTZVVGNOS1A4c19fR0Z4Z1NxX016azk5X3J3eFplelE2SUkwYXNYb9IBlwFBVV95cUxPQlc5RTk0WmdsTGVKSkdkUVVGQmhKcWdiNWVTOV81ZDNNcVI4eWtqZEYwLTZYRktDTG9UTE8tWWczbzJZdnhfR2NQUDNseHUzVkFic2M3Yy10RTNLaXgtV2VmcXNTN2JXUE5QVGJISm90Yzh6WWNDZHFRS1N1bHNfajVkdURITFlpYTZ2NGRlNlg0Y24xbDVr?oc=5"
-     },
-     {
-      "press": "문화일보",
-      "title": "한준호 측 “IQ 154…회비 미납 멘사 자격 만료”",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yd2VTX0dnZGdCbGkzaHRQS3gyd0p1NlpzTkkycWpCWVluM09DYTBMZUxYXzFxZFhnbFZLRWJfX3ZEZGxnR2VZbUFaQ1F3RTlr?oc=5"
-     },
-     {
-      "press": "뉴시스",
-      "title": "한준호 측 \"연세대 편입 전 원광보건대 졸업 누락…멘사는 사실\"(종합)",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1QcXNiLUNiUGFKVktmZ19iekhxU0dhbWo0dURIMzJCcnZfcWFvRGVoNldNLVlFWEUzd1VJZE1JVFh4SUxBcUZYSVgyYXNaLW9CcE83NU5TYmgtYXczN091Nm9HSXVHbktsSXBQeTdWTXg2T3pnWkV4RNIBeEFVX3lxTE1QcXNiLUNiUGFKVktmZ19iekhxU0dhbWo0dURIMzJCcnZfcWFvRGVoNldNLVlFWEUzd1VJZE1JVFh4SUxBcUZYSVgyYXNaLW9CcE83NU5TYmgtYXczN091Nm9HSXVHbktsSXBQeTdWTXg2T3pnWkV4RA?oc=5"
-     }
-    ]
-   }
-  },
-  {
-   "title": "장동혁 어묵 사 먹으려하자 사장님 “그냥 가세요”…충남 시장서 ‘면박’",
+   "title": "장동혁 어묵 사 먹으려 하자 사장님 “그냥 가세요”…충남 시장서 ‘면박’",
    "source": "한겨레",
    "url": "https://n.news.naver.com/article/028/0002835284",
    "published_at": "2026-12-03T17:46:17+09:00",
@@ -72,10 +22,10 @@
     "이미 계엄은 헌법재판소에서 위헌·위법하다는 것, 대법원에서는 심지어 내란이라는 판결까지 났다"
    ],
    "press": "한겨레",
-   "photo": "02.jpg",
+   "photo": "01.jpg",
    "quoted": {
-    "quote": "이미 계엄은 헌법재판소에서 위헌·위법하다는 것, 대법원에서는 심지어 내란이라는 판결까지 났다",
-    "n": 4,
+    "quote": "오늘은 2026년 12월3일이다. 하지만 이재명 대통령과 더불어민주당의 시곗바늘은 아직도 2024년 12월3일에 머물고 있다. 내란 몰이와 이재명 탈옥에만 온 힘을 쏟고 있다",
+    "n": 3,
     "verified": 0,
     "items": [
      {
@@ -85,178 +35,136 @@
      },
      {
       "press": "한겨레",
-      "title": "장동혁 어묵 사 먹으려하자 사장님 “그냥 가세요”…충남 시장서 ‘면박’",
+      "title": "장동혁 어묵 사 먹으려 하자 사장님 “그냥 가세요”…충남 시장서 ‘면박’",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1IVDFUNFV4QzdXOXFNUG93MjBTUHZvemdDOTRMUUdSbzNfbjV0QktIM3dzLUFPZnI3RWpiWHc5ekwtUGRlLVpzS2VtSjFobkJhQnRFd2lCbmNNcUhtMnNvUEVKTTZDT0tWNUp0Ry1xNmp6aFhq?oc=5"
      },
      {
       "press": "한겨레",
-      "title": "장동혁 “국민 주권의 날?…진짜 내란 벌이는 자 누구냐”",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9aeW9XbXF1emsxYWRLVmZOdWRoZWNsS2ctYjNZTk0zdjU4N3ZJQU1BM1VvSWRjbHZGbnhBaVNFNE1DMDFoQTVMcjZDd3ZDRmh5UFQzY3pFekNYczRsTWVUSThZMVZZam5JT01uQVQ2TkpGQ19k?oc=5"
-     },
-     {
-      "press": "시사저널",
-      "title": "‘12·3’ 2년 국힘 최고위 온도차…장동혁 ‘진짜 내란’ vs 우재준 ‘판결 존중’",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFNmNzMDBIRFpEY0h6aU1rejZ5SjBKQktNUnVmWjItd2NSaUxqN0I5Q1EzZUNWejMyRjZubHNVUXh6MEl2bzJWUTNfRGxxSkl6dGl5eHFPXy1mdTVGcnNDRnRjRXpIT3ZjMERtRWtCb0laTDTSAXNBVV95cUxQRTZjczAwSERaRGNIemlNa3o2eUowSkJLTVJ1ZloyLXdjUmlMajdCOUNRM2VDVnozMkY2bmxzVVF4ejBJdm8yVlEzX0RscUpJenRpeXhxT18tZnU1RnJzQ0Z0Y0V6SE92YzBEbUVrQm9JWkw0?oc=5"
+      "title": "“그냥 가세요”…장동혁, 충남 시장서 ‘된서리’",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1IVDFUNFV4QzdXOXFNUG93MjBTUHZvemdDOTRMUUdSbzNfbjV0QktIM3dzLUFPZnI3RWpiWHc5ekwtUGRlLVpzS2VtSjFobkJhQnRFd2lCbmNNcUhtMnNvUEVKTTZDT0tWNUp0Ry1xNmp6aFhq?oc=5"
      }
     ]
    }
   },
   {
-   "title": "[속보] 계엄 2년 맞아 윤석열 부부 '옥중 기도문'…\"가슴을 찢으며 회개\"",
-   "source": "강원도민일보",
-   "url": "https://n.news.naver.com/article/654/0000214944",
-   "published_at": "2026-12-03T14:57:26+09:00",
-   "section_id": "102",
+   "title": "이 대통령 \"2년 전 오늘, 성공확률 90% 친위쿠데타 좌절\"",
+   "source": "미디어오늘",
+   "url": "https://n.news.naver.com/article/006/0000139080",
+   "published_at": "2026-12-03T09:10:18+09:00",
+   "section_id": "100",
    "view_rank": 1,
-   "selection": "경제·시사",
-   "summary": "▲ 윤석열 전 대통령과 김건희/연합뉴스12·3 비상계엄 사태 2년이 된 3일 윤석열 전 대통령과 김건희 여사가 기도문을 통해 메시지를 내놨다. 윤 전 대통령 측…",
-   "summary_long": "▲ 윤석열 전 대통령(왼쪽)과 김건희/연합뉴스12·3 비상계엄 사태 2년이 된 3일 윤석열 전 대통령과 김건희 여사가 기도문을 통해 메시지를 내놨다. 윤 전 대통령 측 변호인단에 따르면 두 사람은 이날 오후 7시 서울 서초구 그안에진리교회에서 진행되는 구국기도회에 각각 옥중에서 작성한 기도문을 전달했다. 윤 전 대통령은 '지난 2년간 하나님께서 하신 일, 베푸신 은혜에 대한 감사기도문'이라는 제목의 글을 통해 대한민국의 현 상황에 대한 자신의 인식을 드러냈다.\n\n그는 \"저희들이 진리를 소홀히 하고 눈에 보이는 세상과 벗삼기에 몰두하다 보니, 주님을 대적하는 이론과 세력들에 어느덧 포위돼 나라의 근본이 무너지고 존망의 위기에 처하게 됐다\"고 주장했다. 계엄 이후 2년간의 상황에 대해서는 \"지난 2년간 대한민국에서 일어난 거대한 자유와 주권 수호의 각성과 깨우침은 영적 부흥이고, 나라사랑 운동이며, 진리를 향한 열정\"이라고 평가했다. 김 여사는 \"저희가 겪는 고난보다 이 나라와 국민들이 겪는 아픔이 더 크지 않길 간절히 기도한다\"며 \"대한민국에 진실과 정의가 바로 서고, 갈라진 국민들의 마음이 다시 하나 되게 하옵소서\"라고 밝혔다.",
+   "selection": "정치",
+   "summary": "이재명 대통령은 3일 자신의 엑스에 글을 올려 \"2년전 오늘 밤에는 대다수 대한민국 국민이 목숨을 걸고 함께 싸워 성공확률 90%라는 친위쿠데타를 좌절시켰다\"고 밝혔다.…",
+   "summary_long": "이재명 대통령은 3일 자신의 엑스(X, 옛 트위터)에 글을 올려 \"2년전 오늘 밤에는 대다수 대한민국 국민이 목숨을 걸고 함께 싸워 성공확률 90%라는 친위쿠데타를 좌절시켰다\"고 밝혔다. 이어 이 대통령은 \"그날 밤 죽음을 각오하고 국회로 달려오신 국민여러분, 국회보좌관과 직원들, 국회의원들이 없었다면 지금 이 나라가 어떻게 되었을까요?\"라고 되물었다. 이 대통령은 \"체포 암살을 각오한 채 훌쩍이는 아내가 운전하는 차를 타고 여의도를 향할 때, 이 위기를 이겨 낼 힘은 오로지 국민에게 있음을 절감하며 국민들께 호소했고, 자동소총과 장갑차로 무장한 쿠데타군은 마침내 국민의 장벽앞에 굴복했다\"고 회상했다.\n\n이 대통령은 \"위대하신 대한국민 여러분, 감사하고 존경하며 사랑합니다\"라고 밝힌 뒤 \"육탄으로 친위쿠데타를 저지하며 탄핵을 통해 이 나라의 운명을 맡기신 국민의 뜻에 따라, 분골쇄신으로 더 나은 미래와 더 위대한 대한민국을 반드시 만들어가겠다\"고 강조했다. 한편 국회는 오늘 대통령 직속 빛의위원회, '12·3 빛의혁명 기념행사 시민추진위원회'와 '12·3 국민주권의 날' 기념행사를 연다.",
    "quotes": [
-    "저희들이 진리를 소홀히 하고 눈에 보이는 세상과 벗삼기에 몰두하다 보니, 주님을 대적하는 이론과 세력들에 어느덧 포위돼 나라의 근본이 무너지고 존망의 위기에 처하게 됐다",
-    "저희 부부를 위해 흘리신 여러분의 눈물을 하나님께서 기억하시고, 그 눈물 하나하나가 대한민국을 회복시키는 은혜의 씨앗이 되길 소망한다",
-    "지난 2년간 대한민국에서 일어난 거대한 자유와 주권 수호의 각성과 깨우침은 영적 부흥이고, 나라사랑 운동이며, 진리를 향한 열정"
+    "체포 암살을 각오한 채 훌쩍이는 아내가 운전하는 차를 타고 여의도를 향할 때, 이 위기를 이겨 낼 힘은 오로지 국민에게 있음을 절감하며 국민들께 호소했고, 자동소총과 장갑차로 무장한 쿠데타군은 마침내 국민의 장벽앞에 굴복했다",
+    "육탄으로 친위쿠데타를 저지하며 탄핵을 통해 이 나라의 운명을 맡기신 국민의 뜻에 따라, 분골쇄신으로 더 나은 미래와 더 위대한 대한민국을 반드시 만들어가겠다",
+    "그날 밤 죽음을 각오하고 국회로 달려오신 국민여러분, 국회보좌관과 직원들, 국회의원들이 없었다면 지금 이 나라가 어떻게 되었을까요"
    ],
-   "press": "강원도민일보",
-   "photo": "03.jpg",
+   "press": "미디어오늘",
+   "photo": "02.jpg",
    "quoted": {
-    "quote": "저희들이 진리를 소홀히 하고 눈에 보이는 세상과 벗삼기에 몰두하다 보니, 주님을 대적하는 이론과 세력들에 어느덧 포위돼 나라의 근본이 무너지고 존망의 위기에 처하게 됐다",
+    "quote": "체포 암살을 각오한 채 훌쩍이는 아내가 운전하는 차를 타고 여의도를 향할 때, 이 위기를 이겨 낼 힘은 오로지 국민에게 있음을 절감하며 국민들께 호소했고, 자동소총과 장갑차로 무장한 쿠데타군은 마침내 국민의 장벽앞에 굴복했다",
     "n": 10,
     "verified": 0,
     "items": [
-     {
-      "press": "연합뉴스",
-      "title": "계엄 2년에 尹부부 옥중기도문…\"대적 세력 다스려주시옵소서\"",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ObHRNeDhZREdoMURjZDdDMWdZV2lEZzk4QzdSRFQzblJzcDhXTUFEa2xhajlJcG01OWxrY0J6enRzQS1US0JBS2NXUXV5WUx4dkJnSk8xcnF2MU1LN0dldNIBYEFVX3lxTE5ObHRNeDhZREdoMURjZDdDMWdZV2lEZzk4QzdSRFQzblJzcDhXTUFEa2xhajlJcG01OWxrY0J6enRzQS1US0JBS2NXUXV5WUx4dkJnSk8xcnF2MU1LN0dldA?oc=5"
-     },
      {
       "press": "연합뉴스TV",
-      "title": "尹부부, 계엄 2년에 나란히 옥중기도문…\"나라 존망 위기, 대적 세력 다스려달라\"",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aSkdoRUhnMHZYTFlRaHNaSGR4Rk4yT2VpRWJSdGI2QVBRcm53YkZJSkhzU0hXYVRxSjR2OWc4RnRzOE04WnRFbHRrYUxCeFA3TlE0SVZ4WVdaNHlQdGtPcV9kMFpJaTg?oc=5"
+      "title": "이 대통령 \"국민, 목숨 걸고 친위쿠데타 좌절…분골쇄신할 것\"",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93ZC1qN28teWptaFREVzJobnB3UXRWRjhocFZRdHJlX08xX0pFR0pZcnJYZURpazh5eHNlZnVubW8wa0VtUEpCRGwzdVNtekxOY2R3ckRLS1djcE1NYmFDSmt3UDg5Ums?oc=5"
      },
      {
-      "press": "주간조선",
-      "title": "계엄 2년, 尹부부 옥중 기도문…주님을 대적하는 세력 다스려달라\"",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZRjh4eGNKaFhmZXhQZjMzeVVjQ212NmpLNGkzaDE2U2ZCbTYxcnpTSjFrVF84WlVCc1czYmw3S2gxeThEQWpXS0c2THA2REdkZHdHWmExV3RqdWR5bmF6V1ktNVoxeVE0Nm9v?oc=5"
+      "press": "채널A",
+      "title": "이 대통령 “2년 전 친위쿠데타 좌절시킨 위대한 국민…감사하고 존경·사랑”",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VQkQwaFVTRmhfd2NWVXRicjhmWVZIcTBkUGMtYUNPNTZYaXRrSEgwWEsyVHVRQWxzNzZPRzZZV1E3VEFDOFd1Vy1rLTlfSGczUUJzRkoteS1vYnQ1cTdIVkp4SdIBY0FVX3lxTE5VQkQwaFVTRmhfd2NWVXRicjhmWVZIcTBkUGMtYUNPNTZYaXRrSEgwWEsyVHVRQWxzNzZPRzZZV1E3VEFDOFd1Vy1rLTlfSGczUUJzRkoteS1vYnQ1cTdIVkp4SQ?oc=5"
      },
      {
-      "press": "국제신문",
-      "title": "尹, 계엄 2년에 옥중기도문 공개…“대적 세력 다스려달라”",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOemZUUXdjdlNOMFJ2ei1mbHQyZzFPa0pod0pYQ3ZMeTlzZFNNM3Bwc2V0N3lmWFVJdFZRQU5uTVJoU3FzUy1YbFN6am5GQW5DU1g0ai0zZkpQZ0FRWmh1RWVhYUZONDFEd1BxTm5VaVV4RGFva3RNYy1yaEdZQzkxZms0b0xrSHhQQ19acWRn?oc=5"
+      "press": "한겨레",
+      "title": "이 대통령 “국민 목숨 걸고 싸워 성공 확률 90% 친위쿠데타 좌절시켜”",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wWXlzRnNMX3pCNTdVelozMXNrODV1ZTA2c21aa25IOVpsUVRqQ2htZWYzbWlRbEg0TjB5YlZJSllNT1Ewd2RhOVhuZDNGM0Itc0xfV1NlX0dLeTZBU3M3S0RZeXJ0RHdheHVRTzhCR3E2dnJz?oc=5"
      },
      {
-      "press": "시사저널",
-      "title": "윤석열·김건희, 12·3 옥중기도문 공개…“대적 세력 다스려주소서”",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5dzR1TkhQWU1CakV6MlBwOWFCd0U2M08zSy10bVlZRjBmLUVoWWlVOWdrQUdhY01HeGZQRXlQSGlJRnpuWTJ2em1FZ3FVb2RYYzFVLTJmRTFmOFBGQ0NGOWdybnJhNDdtdGFXSzZfTdIBc0FVX3lxTFB4cDgzWWNlSjVsS2t1Q0sydGhUam8tU3dRUGlBcHJheUZiY04wcmFaMVhOYXdPcW5xMFZSbVNOZi1XeE9PM3N3RkVRaWc1dUtRWnYtS1FYdXZtUzJybU9acmRsS1JzaE5nb20xMUdOQXFsTms?oc=5"
+      "press": "강원일보",
+      "title": "[속보] 李대통령 “2년 전 오늘 밤 대다수 국민이 목숨 걸도 싸워 성공 확률 90%라는 친위 쿠데타 좌절시켜…위대한 국민 여러분 감사하고 존경”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sR01iR1FpUENwREdrZnVWTG9qNmpDelgtakZNZnFTRnU3QmItc2NpRHdTUnI4NkJ3cC1ka3FPM0xZZjJuYmtpY1ZDUmF1Wk40a1BSWEFrOS1PeFE?oc=5"
      },
      {
-      "press": "KBC광주방송",
-      "title": "비상계엄 2년…尹 부부 옥중 기도문 공개 \"대적세력들에 나라 근본 무너져, 존망 위기\"",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZWVNiQXR0QnJLSTU3WWdvdldQZVpWV1RNNDBYU1FfX00yMldtQm5HaXFBZzhYa2Vxb2lKVFRqaHFSemdVU0p3Y1F6a3E4bk9vdmhhRjI4R0xyZGI0NGxsSw?oc=5"
+      "press": "매일일보",
+      "title": "李 \"2년 전 오늘, 국민이 목숨 걸고 싸워 친위쿠데타 좌절시켰다\"",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xUGRhejdWSG5mcDE3TDFYZFBZV3oyVzhQYW4tZUtjTmlMMkxtNzdlR3Joa3VZREVtcnJULXFJdDd5OFZHc3hIeHFmTGxmNEJxcVZ5M2FnN2REalpmZ2Ixd1Q3ZGo?oc=5"
+     },
+     {
+      "press": "주간경향",
+      "title": "이 대통령 “성공확률 90% 친위쿠데타, 국민이 목숨 걸고 함께 싸워 좌절시켜”",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50dmJraWNVSHZZNGZ6VGxtUWpNWTNudlpEQ3JQQWl0bnU2cWdHUUhCWk5GbUNabjgwZ1JKZ2IxdWZSUXc4U19KNEIxU294OUJzbFVjbkRPVEh5NWJvQmc?oc=5"
      }
     ]
    }
   },
   {
-   "title": "유준상 이어 송승환도… ‘제자 성폭행 혐의’ 남경주 선처 탄원서 철회하기로",
-   "source": "조선비즈",
-   "url": "https://n.news.naver.com/article/366/0001209101",
-   "published_at": "2026-12-03T10:49:09+09:00",
+   "title": "한 남학생 둘러싸더니 무차별 폭행…인천 영상 일파만파",
+   "source": "SBS",
+   "url": "https://n.news.naver.com/article/055/0001407700",
+   "published_at": "2026-12-03T07:20:09+09:00",
    "section_id": "102",
    "view_rank": 1,
    "selection": "경제·시사",
-   "summary": "배우 유준상에 이어 배우 겸 공연기획자 송승환도 제자 성폭행 혐의로 1심에서 실형을 선고받은 뮤지컬 배우 남경주에 대한 선처 탄원서를 철회하겠다고 밝혔다. 앞서 송승환은…",
-   "summary_long": "배우 유준상에 이어 배우 겸 공연기획자 송승환도 제자 성폭행 혐의로 1심에서 실형을 선고받은 뮤지컬 배우 남경주에 대한 선처 탄원서를 철회하겠다고 밝혔다. 송승환은 지난 2일 자신의 유튜브 채널 ‘송승환의 원더풀 라이프’에서 “이번 일로 고통을 당하신 피해자분께 다시 한번 사과드리며 제출했던 탄원서를 철회하도록 하겠다”고 했다. 앞서 송승환은 지난 1일에도 “남경주 씨의 재판 과정에서 저의 신중하지 못한 판단으로 탄원서를 제출했던 것을 깊이 반성한다”며 사과했다.\n\n유준상은 “사건의 실체를 충분히 알아보지 않은 채 오랜 시간 함께해 온 사람에 대한 개인적인 친분에 치우쳐 경솔하게 탄원서를 제출했다”고 했다. 재판 과정에서 남경주 측 변호인은 가족과 동료 배우, 공연계 관계자 등 32명이 탄원서를 제출했다고 밝혔다. 탄원서를 낸 사람 중 유준상과 송승환이 포함된 사실이 알려지면서 비판이 일었다.",
+   "summary": "인천에서 중학생 무리가 후배 한 명을 집단으로 폭행하는 영상이 확산하며 공분이 일고 있습니다. 한 학생이 피해 학생의 얼굴을 발로 차고 또 다른 학생은 다리를 걸어서…",
+   "summary_long": "인천에서 중학생 무리가 후배 한 명을 집단으로 폭행하는 영상이 확산하며 공분이 일고 있습니다. 남학생들이 공터에서 학생 한 명을 무차별적으로 폭행합니다. 한 학생이 피해 학생의 얼굴을 발로 차고 또 다른 학생은 다리를 걸어서 넘어뜨리는가 하면 쓰러진 뒤에도 여러 학생들이 달려들어서 이 한 학생을 폭행했습니다.\n\n경찰에 따르면 지난달 25일 인천의 한 공터에서 발생한 폭행 사건이고요. 피해 학생과 가해 학생 모두 같은 중학교에 다니는 것으로 파악됐습니다. 경찰은 폭행에 가담한 혐의를 받는 학생 4명을 공동폭행 혐의로 불구속 입건하는 한편 구체적인 범행 동기와 추가 폭행 여부 등을 조사하고 있습니다.",
+   "press": "SBS",
+   "photo": "03.jpg"
+  },
+  {
+   "title": "\"손님 몰리면 힘들어\"…사장님 몰래 가게 문 닫은 10대 알바생들",
+   "source": "MBN",
+   "url": "https://n.news.naver.com/article/057/0001980964",
+   "published_at": "2026-12-03T09:13:10+09:00",
+   "section_id": "102",
+   "view_rank": 1,
+   "selection": "경제·시사",
+   "summary": "자영업을 하는 한 업주가 자리를 비운 사이 10대 아르바이트생 2명이 임의로 가게 문을 닫았다는 사연이 온라인에서 화제입니다. 확인해 보니 토요일에 근무하는 아르바이트생…",
+   "summary_long": "자영업을 하는 한 업주가 자리를 비운 사이 10대 아르바이트생 2명이 임의로 가게 문을 닫았다는 사연이 온라인에서 화제입니다. 확인해 보니 토요일에 근무하는 아르바이트생 2명이 손님이 조금 몰리거나 설거지가 쌓이면 임의로 가게 문을 닫은 것이었습니다. 직원이 업주 몰래 영업을 중단하면 업무방해 혐의 등으로 형사처벌을 받을 수 있습니다.\n\n실제 사례를 살펴보면, 부산 해운대구와 금정구의 음식점에서 근무하며 업주 몰래 536만 원 상당의 배달 주문을 취소한 혐의를 받는 20대 아르바이트생이 기소돼, 2024년 2월 업무방해혐의로 징역형 집행유예를 선고받았습니다. 다만, 아르바이트생의 잘못으로 영업에 차질이 빚어졌더라도 업주가 요구하는 금액을 모두 배상받을 수 있는 건 아닙니다. 업주는 직원의 무단 영업 중단으로 손해가 발생했다는 사실을 입증해야 하며, 단순히 매출이 줄었다는 이유만으로 직원에게 손실 전부에 대한 책임을 물을 수 없습니다.",
    "quotes": [
-    "사건의 실체를 충분히 알아보지 않은 채 오랜 시간 함께해 온 사람에 대한 개인적인 친분에 치우쳐 경솔하게 탄원서를 제출했다",
-    "이 사안을 결코 가볍게 여기지 않고 잘못된 판단을 바로잡기 위해 법적 절차에 따라 최선을 다해 대처하겠다",
-    "이번 일로 고통을 당하신 피해자분께 다시 한번 사과드리며 제출했던 탄원서를 철회하도록 하겠다"
+    "손해도 손해지만 인간적으로 배신감이 크다. 아르바이트생들만 믿고 CCTV 확인 안 했는데 그게 화를 불렀나 보다",
+    "짧으면 30분, 길게는 한 시간 넘게 (영업중지)했더라. 자백받은 횟수로는 6번 정도라는데 더 되지 않나 싶다",
+    "지난 토요일 연락을 한 통 받았다. 그나마 바쁜시간대인 점심시간에 손님도 없는데 문이 닫혀있다는 내용이었다"
    ],
-   "press": "조선비즈",
-   "photo": "04.jpg",
+   "press": "MBN",
+   "photo": "04.png",
    "quoted": {
-    "quote": "사건의 실체를 충분히 알아보지 않은 채 오랜 시간 함께해 온 사람에 대한 개인적인 친분에 치우쳐 경솔하게 탄원서를 제출했다",
-    "n": 10,
+    "quote": "손해도 손해지만 인간적으로 배신감이 크다. 아르바이트생들만 믿고 CCTV 확인 안 했는데 그게 화를 불렀나 보다",
+    "n": 7,
     "verified": 0,
     "items": [
      {
-      "press": "JTBC",
-      "title": "송승환, ‘제자 성폭행’ 남경주 탄원서 철회 “피해자께 사과”",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBld0JvZEVTYk50MFk1ZGxNejRPTUFWbHJ5OV91WDZsU2ktMlRhYmh3cWxtbURhVld0SXhKbHFuU0E2d1lCcnVOdDRYR0pOb2JWX0tVQw?oc=5"
+      "press": "주간조선",
+      "title": "손님 몰리면 가게 문 닫아버린 10대 알바생들…사장님 뒤늦게 알아챈 사연",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lVDZKazBMdTdwd3VUNWlzU1dHVTByZFdhZUNqZTRkVE1ZRm5PR2FoZkdEOERQVGhTdU9jRnlJVWJ1YlhhVDY5QlFILWhLYVFMYk1welFxSnJTaDd1R2tETmR5N3h1cXVoZ1RJ?oc=5"
      },
      {
       "press": "뉴시스",
-      "title": "유준상, 남경주 탄원서 철회…\"친분에 치우쳐 경솔했다\"",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42QTZISmdyd2h5ak9JUVAtMWZHSEhUdFpwQ3Z1bDUtRkx0dGQ5M01CcWNkVjR5WjJyM0VjdkdGcy14blN0a2xsZS1FbFdSRUREbWlDOWladm9XWml2WFNDZNIBeEFVX3lxTE9yaUVvZUp2MW9iNTBWeG1kQmlxU3hKVUQ1d1J1US1xRE1JdkgxQmZiVmdWVzZmY2RDT3FiaDhZOFI1TmdaWExCM2tmT09PMzIzUFFNUGFaZVRUYlNDZXUyWkp1SUphcHJaT2Faa3lKNFFNVXhJbzVpSw?oc=5"
+      "title": "손님 몰리자 가게 문 닫았다…알바생들의 '배짱 휴업'",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1oc0VRZnR0Tm52ejhIUTI5TW01MmxQU0RDandDVWpWbEhvNzhFd2FERVBMTVBxRmtWelJTdndVRDhMQ2NxYUhIVkFhNGluRE5EcndRbHB2alNLY3NZVS1RdWo3WThGaXI5bWZRTV93SnM5YWk5YTl3ONIBeEFVX3lxTE1oc0VRZnR0Tm52ejhIUTI5TW01MmxQU0RDandDVWpWbEhvNzhFd2FERVBMTVBxRmtWelJTdndVRDhMQ2NxYUhIVkFhNGluRE5EcndRbHB2alNLY3NZVS1RdWo3WThGaXI5bWZRTV93SnM5YWk5YTl3OA?oc=5"
      },
      {
-      "press": "경향신문",
-      "title": "유준상, ‘제자 성폭행’ 남경주 탄원서 철회한다…“말로만 사과하지 않겠다”",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CRW5UcHA5QzBhZDY4UXdWcnd5YXNFUHFhakR5MTFiWVVSTE5WX0FKNjJRb0xRLWFLajR1MUlFdFpTWkpDM0IycE9GT2Q0ZzFZbHBhSUcyMTZ5OWNwUVlV0gFfQVVfeXFMTUJFblRwcDlDMGFkNjhRd1Zyd3lhc0VQcWFqRHkxMWJZVVJMTlZfQUo2MlFvTFEtYUtqNHUxSUV0WlNaSkMzQjJwT0ZPZDRnMVlscGFJRzIxNnk5Y3BRWVU?oc=5"
+      "press": "매일신문",
+      "title": "`사장 몰래` 손님 몰리면 가게 문닫은 10대들…CCTV보니 `더 분통`",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9UenJDWFI5UHhNNWxSZzlUbGtrZ01JUk1NSzRESVlrVlZyVlVXTnJteENXZEJNSGZwVTJJeWFHeVctcFctbTBqc0VwdEFhS0tudGdUR1JPZ0RUUWVqbVhlQ0Rn?oc=5"
      },
      {
-      "press": "미주중앙일보",
-      "title": "유준상, 결국 ‘남경주 선처’ 탄원 철회 “친분에 치우쳐 경솔했다”",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIVWcwZWRycUJTYlVsd2EzNWw2SFVzZmpkMFpveDJpQ2FtRnpIMDhxTzAtU0NwZE81YlBnSGY5Uy1HNlRPV2ZEM2V0VHM2SmlnNHBJbmpzQjU5eUFfaEl1bWZB?oc=5"
+      "press": "뉴스1",
+      "title": "손님 몰리면 사장 몰래 가게 문 닫은 알바생들…\"근무 때마다 그래, 배신감\"",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OTVFzc1FFaUdqci1XazZlbThoV1Q3dDBreTZKQUEyRTl6WkNZejdFeGNSWWk5MUdxMHJlVEJPWU5URVFFcUhpNXhUS2VOeU9yXzU1ODdpWjJ4SkpMMTNWODVn?oc=5"
      },
      {
-      "press": "머니투데이",
-      "title": "\"친분에 치우쳐 경솔했다\"…유준상, 남경주 선처 탄원 공식 철회",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRTTlQbFZSRWFGTW16cEpRUF84VXNHa25STWctaUNjXzRZZUNDUExoSklQYWY3QnFjRHFDakxOcXNiZURta0hoNWFMQndYQngyVHNOTUdWLWgtS0pRN0tYTURZSWRDbGZRbS1UR3Z2LV_SAXBBVV95cUxQUU05UGxWUkVhRk1tenBKUVBfOFVzR2tuUk1nLWlDY180WWVDQ1BMaEpJUGFmN0JxY0RxQ2pMTnFzYmVEbWtIaDVhTEJ3WEJ4MlRzTk1HVi1oLUtKUTdLWE1EWUlkQ2xmUW0tVEd2di1f?oc=5"
+      "press": "헤럴드경제",
+      "title": "“손님 몰리고 설거지 쌓여서” 10대 알바생들 마음대로 영업 중지…사장 “인간적으로 배신감”",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CTHpVdlA3cDRVQXdMWFo5NGl4WFdkTlVRN2M2SkxLUFZjdDRTcGNXZW1hOS01b2JMRTV1QlN2bWhtb2JjTzZ3TFVuMjd5eEoyLXV6MTRB?oc=5"
      },
      {
-      "press": "Chosunbiz",
-      "title": "유준상 이어 송승환도… ‘제자 성폭행 혐의’ 남경주 선처 탄원서 철회하기로",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNGs1SVJkRWt6eGFuZmlaN2k3ODZ5d29UcG9RMEVsb0tvQWoyTUQwT0h2LUlYWngzZnVqTkVyRjZJWEQtWGhUSjVjdHBIRUplaDZaWE95eWlOUWF5VnkzVnBlMnM4MG03eUgwT01hUDhobkR0bWEzTEU0SkpfR2xZLUJGci1UNnN5UHZKeDZWcmRpbjZUUEVzZHV2UzUtUdIBngFBVV95cUxPNGs1SVJkRWt6eGFuZmlaN2k3ODZ5d29UcG9RMEVsb0tvQWoyTUQwT0h2LUlYWngzZnVqTkVyRjZJWEQtWGhUSjVjdHBIRUplaDZaWE95eWlOUWF5VnkzVnBlMnM4MG03eUgwT01hUDhobkR0bWEzTEU0SkpfR2xZLUJGci1UNnN5UHZKeDZWcmRpbjZUUEVzZHV2UzUtUQ?oc=5"
-     }
-    ]
-   }
-  },
-  {
-   "title": "고개 숙인 한동훈 “尹, 조기 퇴진 약속 바꿨다” [현장영상]",
-   "source": "채널A",
-   "url": "https://n.news.naver.com/article/449/0000369514",
-   "published_at": "2026-12-03T14:22:43+09:00",
-   "section_id": "100",
-   "view_rank": 3,
-   "comment_count": 282,
-   "comment_agree": 259,
-   "comment_disagree": 79,
-   "division_balance": 0.467456,
-   "division_score": 2.723396,
-   "selection": "찬반 쟁점",
-   "summary": "AI가 생성한 요약으로 정확하지 않을 수 있어요.윤석열 닮아간다 발언에 이 대통령 광인 행태 지적 정치권 비판. AI가 생성한 요약으로 정확하지 않을 수 있어요.SNS…",
-   "summary_long": "고개 숙인 한동훈 “尹, 조기 퇴진 약속 바꿨다” 한동훈 무소속 의원이 오늘(3일) 국회에서 기자간담회를 열고 윤석열 전 대통령을 언급하며 \"조기퇴진 약속을 바꿨다\"고 언급했습니다. 기사의 섹션 정보는 해당 언론사의 분류를 따르고 있습니다.\n\nAI가 생성한 요약으로 정확하지 않을 수 있어요.윤석열 닮아간다 발언에 이 대통령 광인 행태 지적 정치권 비판. AI가 생성한 요약으로 정확하지 않을 수 있어요.외국 기업 美 공장 유치 성과 강조 관세 정책 옹호 및 자동차 업계 투자 언급. AI가 생성한 요약으로 정확하지 않을 수 있어요.SNS 계엄 지지 선동 혐의 조은석 특검팀 징역 10년 구형.",
-   "quotes": [
-    "중국, '북한 핵보유국 지위' 인정할 수 없을 것",
-    "與, 2024년 12월에 머물러",
-    "尹, 조기 퇴진 약속 바꿨다"
-   ],
-   "press": "채널A",
-   "photo": "05.jpg",
-   "quoted": {
-    "quote": "중국, '북한 핵보유국 지위' 인정할 수 없을 것",
-    "n": 4,
-    "verified": 0,
-    "items": [
-     {
-      "press": "채널A",
-      "title": "청와대 “중국, ‘북한 핵보유국 지위’ 인정할 수 없을 것”",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xWDBZZ19yY0FqN3BxZjJLbzZpdHVGMEE1YkhmV0xSV3dMYWxMaDJ6cVJKczhuRzNseG84UDFSM1BhNk5sRXhCUWhsQkZURzBfU2wxRE52ZVFFU0VXTUHSAWNBVV95cUxPT01sZ1Fxd3llWHZFNFd3ajg3RUx4V0JoQU95MFNqUFdyTmI2RGxPUWh5Z2w1LWRuT0E3aUVGemVncGZ5QzBoZHFTb3VXb2l5OWNfQ05kZWRTcDJjMi1BWFRPVE0?oc=5"
-     },
-     {
-      "press": "경향신문",
-      "title": "[속보]청와대 “중국, 북한 핵보유국 지위 인정한 적 없어…‘묵인’ 해석 가능성엔 문제제기”",
-      "link": "https://www.khan.co.kr/article/202612031205001"
-     },
-     {
-      "press": "YTN",
-      "title": "청와대 \"중국 핵 발언 침묵, 북한에 대한 동의로 보진 않아\"",
-      "link": "https://www.ytn.co.kr/_ln/0101_202612031250044924"
-     },
-     {
-      "press": "MSN(재배포)",
-      "title": "靑 \"중국도 '北핵보유' 인정 어려울 것\"…북미 대화엔 신중론(종합)",
-      "link": "https://www.msn.com/ko-kr/news/other/%E9%9D%91-%EC%A4%91%EA%B5%AD%EB%8F%84-%E5%8C%97%ED%95%B5%EB%B3%B4%EC%9C%A0-%EC%9D%B8%EC%A0%95-%EC%96%B4%EB%A0%A4%EC%9A%B8-%EA%B2%83-%EB%B6%81%EB%AF%B8-%EB%8C%80%ED%99%94%EC%97%94-%EC%8B%A0%EC%A4%91%EB%A1%A0-%EC%A2%85%ED%95%A9/ar-AA2iLd8j?ocid=BingNewsVerp"
+      "press": "이데일리",
+      "title": "\"장사 안돼 힘든데\"…사장 몰래 가게 문 닫은 알바생들",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc0wxZWVSRmVzWXFYVVJsOGV3d3dTNXppQzlNNXBpZXhjT0QyaERoWXhMdHVFajdLTTB1UTRsQ0tTQXV6NDFKNVM2SEZlTlFxaGhieGh1Yk53UFQydDE1V3cxejF0Rmh6SlFYeWlpbmdOQXV1bjEzZmxfZG1RQmE3cw?oc=5"
      }
     ]
    }
@@ -268,11 +176,11 @@
    "published_at": "2026-12-03T19:04:15+09:00",
    "section_id": "100",
    "view_rank": 3,
-   "comment_count": 219,
-   "comment_agree": 250,
-   "comment_disagree": 71,
-   "division_balance": 0.442368,
-   "division_score": 2.554475,
+   "comment_count": 251,
+   "comment_agree": 229,
+   "comment_disagree": 66,
+   "division_balance": 0.447458,
+   "division_score": 2.546195,
    "selection": "찬반 쟁점",
    "summary": "한동훈 무소속 의원은 윤석열 전 대통령 부부의 ‘옥중 기도문’을 들은 뒤 “사과했으면 좋겠다”는 반응을 보였다. 한 의원은 “다만 개인적인 인연을 갖고 말씀드리자면…",
    "summary_long": "한동훈 무소속 의원은 윤석열 전 대통령 부부의 ‘옥중 기도문’을 들은 뒤 “사과했으면 좋겠다”는 반응을 보였다. 한 의원은 “다만 개인적인 인연을 갖고 말씀드리자면 (윤 전 대통령이) 사과했으면 좋겠다”며 “그래야 국민께서 오히려 계엄에 이르게 된 과정에 있어서 민주당의 여러 문제점에 대해 쳐다봐 주실 거다. 계엄 자체에 대해서 윤 전 대통령이 이제는 진솔하게 사과해 주셨으면 좋겠다”라고 밝혔다.\n\n이 기도문은 이날 오후 7시 서울 서초구 그안에진리교회에서 열리는 구국기도회에 보낸 것으로, “저희가 진리를 소홀히 하고 눈에 보이는 세상과 벗삼기에 몰두하다 보니, 주님을 대적하는 이론과 세력들에 어느덧 포위돼 나라의 근본이 무너지고 존망의 위기에 처하게 됐다”는 등의 내용이 담겼다. 윤 전 대통령은 “나라와 국민의 안전도, 미래에 대한 희망도 요동치고 사라지고 있다”며 “통회하는 마음으로 저희의 실족을 뉘우치고 가슴을 찢으며 회개한다”라고도 했다. 김건희 여사는 “저희가 겪는 고난보다 이 나라와 국민이 겪는 아픔이 더 크지 않길 간절히 기도한다”며 “대한민국에 진실과 정의가 바로 서고, 갈라진 국민의 마음이 다시 하나 되게 하옵소서”라는 내용을 담았다.",
@@ -282,10 +190,10 @@
     "그렇지만 제가 계엄이나 탄핵이라든가 그 과정, 그리고 법무장관으로 일하는 과정에선 개인적인 연이 아니라 공적인 임무와 제 책무에 집중했다고 분명히 말씀드릴 수 있다"
    ],
    "press": "이데일리",
-   "photo": "06.jpg",
+   "photo": "05.jpg",
    "quoted": {
     "quote": "저희가 진리를 소홀히 하고 눈에 보이는 세상과 벗삼기에 몰두하다 보니, 주님을 대적하는 이론과 세력들에 어느덧 포위돼 나라의 근본이 무너지고 존망의 위기에 처하게 됐다",
-    "n": 5,
+    "n": 6,
     "verified": 0,
     "items": [
      {
@@ -304,74 +212,129 @@
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LRG40QWNiVWdPOXdSbHc2Q2dHSEZUT0t4OFBHeENNVUtBcXF0a2R2MGRRSFlNa0FtSTJ6N3JFWXUyM1lOc2F3alNOTnNHekFQX28taEtMZEI5TnlQYnNGakFqcHQ?oc=5"
      },
      {
+      "press": "머니S",
+      "title": "비상계엄 2주년…\"나라 존망 위기\" 윤석열, 옥중 기도문 공개",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmTUd4Q0FDTWE3UUtRMFJwN3JFcnVRQXNWbVN3RzFqcElKYU9UOGlFTkk3Z2cwS2RDMnhMQ1Q2UzEzOWpDT0tsV3R6MzBXVzVCTEk4ZHVid0xsaTBlZlE?oc=5"
+     },
+     {
       "press": "트루스데일리",
       "title": "윤석열 대통령 부부, 계엄 2주년 맞아 옥중 기도문 공개",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hcURyUWlubFc4RjZoal9vdnhYWXlpS3R6dWN4QzR5LTY1Ul9JbzF5c1pvWklxRjJUUDd0RFlLclZyYXVreERHd2dGYlNjXzl3cVBGT1FPcjBLQTlHVExuVWxYalZKUnR3eEk4R013?oc=5"
      },
      {
       "press": "머니S",
-      "title": "비상계엄 2주년…\"나라 존망 위기\" 윤석열, 옥중 기도문 공개",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmTUd4Q0FDTWE3UUtRMFJwN3JFcnVRQXNWbVN3RzFqcElKYU9UOGlFTkk3Z2cwS2RDMnhMQ1Q2UzEzOWpDT0tsV3R6MzBXVzVCTEk4ZHVid0xsaTBlZlE?oc=5"
+      "title": "윤석열, 12·3 '국민주권의 날' 제정에…\"참 잘 만들었다\"",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yVGR3aHpRMXhKYVpOZ2I5QVg5V2Nsem8tcWlSZ3NjM0lBbG93bElEdHJhRnRRM1ZmYVE4MU1jMG94bTlpOTdSLWg0S1RUbnMtQUtrWkRRRkZUcFRudmc?oc=5"
      }
     ]
    }
   },
   {
-   "title": "한동훈, 계엄 2주기 대국민 메시지…“尹도 진솔하게 사과했으면”",
-   "source": "서울경제",
-   "url": "https://n.news.naver.com/article/011/0004689077",
-   "published_at": "2026-12-03T15:25:13+09:00",
+   "title": "한동훈, 계엄 2년 사과…張 겨냥 \"국민이 그만 됐다고 할 때까지 해야\"",
+   "source": "뉴스1",
+   "url": "https://n.news.naver.com/article/421/0009325524",
+   "published_at": "2026-12-03T15:06:59+09:00",
    "section_id": "100",
-   "view_rank": 3,
-   "comment_count": 205,
-   "comment_agree": 163,
-   "comment_disagree": 38,
-   "division_balance": 0.378109,
-   "division_score": 2.007106,
+   "view_rank": 5,
+   "comment_count": 204,
+   "comment_agree": 134,
+   "comment_disagree": 37,
+   "division_balance": 0.432749,
+   "division_score": 2.227571,
    "selection": "찬반 쟁점",
-   "summary": "韓, 계엄 2주기 기자간담회서 사과. 당 차원의 사과 메시지를 내놓지 않은 장동혁 대표를 비롯한 국민의힘 지도부를 향해서는 국민이 용서할 때까지 잘못을 인정하고 사과해야…",
-   "summary_long": "韓, 계엄 2주기 기자간담회서 사과. 오승현 기자한동훈 무소속 의원이 12·3 비상계엄 2주기를 맞아 당시 집권 여당 대표로서 책임을 통감한다며 대국민 사과에 나섰다. 당 차원의 사과 메시지를 내놓지 않은 장동혁 대표를 비롯한 국민의힘 지도부를 향해서는 국민이 용서할 때까지 잘못을 인정하고 사과해야 한다고 강조했다.\n\n그는 “저도 탄핵이 아닌 질서 있는 조기 퇴진 방안을 관철하기 위해 노력했다”면서도 “다만 대통령이 조기 퇴진을 하겠다던 약속을 바꿔 군통수권을 비롯한 대통령의 권한을 계속 행사하면서 더 큰 불상사를 막기 위해 불가피하다고 판단했다”고 설명했다. 한 의원은 특히 계엄 사과 여부를 둘러싼 국민의힘 내부 논쟁과 관련해 “계엄이 잘못된 것이라는 것에 대해서는 공당으로서 사과해야 마땅하다”며 “사과하지 않는다고 잘못이 아닌 게 되는 게 아니다”라고 지적했다. 그는 “그래야 국민이 계엄에 이르게 된 민주당의 여러 문제점에 대해서도 쳐다봐 줄 것”이라며 “계엄에 대해 윤석열 전 대통령이 이제는 진솔하게 사과해 주셨으면 좋겠다”고 덧붙였다.",
+   "summary": "한 의원은 윤 전 대통령에 대해선 \"계엄·탄핵 과정에서는 개인적인 인연이 아니라 공적 임무와 책임에 집중했다고 분명히 말할 수 있다\"고 했다. 한 의원은 \" 개인적인…",
+   "summary_long": "그는 윤석열 전 대통령 탄핵에 찬성한 데 대해 \"탄핵이 아닌 질서 있는 조기 퇴진 방안을 관철하기 위해서 노력했지만 대통령이 조기 퇴진하겠다던 약속을 바꿨다\"며 \"군 통수권을 비롯한 대통령의 권한 행사를 계속 행사하면서 탄핵의 길로 가겠다고 하고, 국방부 장관이 극단적 선택을 시도하는 등 상황이 격앙되… 이어 \"다시 돌아봐도 그건(조기 퇴진은) 당시 상황에서 불가능했다\"며 \"국민 앞에 한 조기 퇴진 약속을 지키도록 대통령을 설득하지 못했다\"고 전했다. 이어 \"2024년 12·3 계엄 못지않게 지금 이재명 대통령이 하는 조작(기소) 특검이나 대법원장 탄핵은 내란이자 친위 쿠데타\"라며 \"그걸 제대로 비판하고 막아서야 할 역사적 책무가 있고 그걸 해내지 못한다면 역사의 죄인이 되는 것이라고 생각한다.\n\n한 의원은 윤 전 대통령에 대해선 \"계엄·탄핵 과정에서는 개인적인 인연이 아니라 공적 임무와 책임에 집중했다고 분명히 말할 수 있다\"고 했다. 한 의원은 \"(윤 전 대통령과) 개인적인 인연을 가지고 말씀드리자면 사과는 했으면 좋겠다\"며 \"그래야 국민들께서 오히려 계엄에 이르게 된 과정에 있어서 민주당의 여러 가지 문제에 대해서도 쳐다봐 줄 것이다. 계엄 자체에 대해서 윤 전 대통령이 진솔하게 사과해 주면 좋겠다는 개인적인 말씀을 드린다\"고 밝혔다.",
    "quotes": [
-    "다만 대통령이 조기 퇴진을 하겠다던 약속을 바꿔 군통수권을 비롯한 대통령의 권한을 계속 행사하면서 더 큰 불상사를 막기 위해 불가피하다고 판단했다",
-    "계엄과 탄핵의 과정에서 생긴 상처를 몇몇 정치인이 조작과 선동으로 악용했고 결국 저는 제명당하기까지 했습니다만 극복하겠다",
-    "저를 대표로 만들어주신 국민과 당원들은 정부를 성공으로 이끌어주길 바라셨다. 그러지 못했다. 제 부족함"
+    "당시 민주당 사람들의 (국무위원) 줄탄핵이나 입법 폭주가 대단히 잘못된 위헌적인 행동이라는 것은 맞지만 계엄 자체가 잘못됐다는 점에 대해서는 공당이 사과해야 마땅하다. 사과하지 않는다고 잘못이 아닌 게 되는 게 아니다",
+    "군 통수권을 비롯한 대통령의 권한 행사를 계속 행사하면서 탄핵의 길로 가겠다고 하고, 국방부 장관이 극단적 선택을 시도하는 등 상황이 격앙되면서 나라와 보수를 위해 더 큰 불상사를 막기 위해서 불가피하다고 판단했다",
+    "그래야 국민들께서 오히려 계엄에 이르게 된 과정에 있어서 민주당의 여러 가지 문제에 대해서도 쳐다봐 줄 것이다. 계엄 자체에 대해서 윤 전 대통령이 진솔하게 사과해 주면 좋겠다는 개인적인 말씀을 드린다"
    ],
-   "press": "서울경제",
-   "photo": "07.jpg",
+   "press": "뉴스1",
+   "photo": "06.jpg",
    "quoted": {
-    "quote": "저를 대표로 만들어주신 국민과 당원들은 정부를 성공으로 이끌어주길 바라셨다. 그러지 못했다. 제 부족함",
-    "n": 10,
+    "quote": "당시 민주당 사람들의 (국무위원) 줄탄핵이나 입법 폭주가 대단히 잘못된 위헌적인 행동이라는 것은 맞지만 계엄 자체가 잘못됐다는 점에 대해서는 공당이 사과해야 마땅하다. 사과하지 않는다고 잘못이 아닌 게 되는 게 아니다",
+    "n": 4,
     "verified": 0,
     "items": [
      {
-      "press": "서울경제",
-      "title": "한동훈, 계엄 2주기 대국민 메시지…“尹도 진솔하게 사과했으면”",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0QmxWMFg3Yk9LdHlZbVA4ajk5UlgzRlhFclF6d3pDN1pMa1lDSXpTSzdUTXl5LVNQY09tZTZiYmlHcy1GR1JUTjU1dlRvZnZuU1HSAVNBVV95cUxQM1JxX0ZHWUZqbGJGeGJtaW8wdmpOcEJSeTEyNHNZR0lNcXVZNF91bGI0TGVpdUtaUGU3UDUzT3JHbWpjcFFZNXE2aHFfaG5ORmtSTQ?oc=5"
+      "press": "TV조선뉴스",
+      "title": "한동훈 \"계엄은 큰 잘못, 국민께 사과…尹 진솔하게 사과했으면\"",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11NEpvREYyUHliMG1uYWYwMzRQa0JPdU1vWUtYNHo0YzdaRzN4YlJNaDJZNGUzbENiUFpWRTZSa19QM084TnpuendqdTRwSzRxaDdZcWlTeHJReHNsaFQycm82LVJHX0xhdTlrbzdzRGl0MTU4TzE3bHhORHd2emc?oc=5"
      },
      {
-      "press": "프레시안",
-      "title": "한동훈 \"비상계엄은 큰 잘못, 국민이 '그만'할 때까지 사과드려야\"",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LR3NBMDYyYkVEdE9ZOFo0TnVZa1FPak1VSDNVZTc5cDJsX0xUZUltYXlqZ3FTM0kzLVcxcWRqSE1FVHVOelpJMHVkQWlWMkQyR1V6MkNLcGQ0OEtIbU1aVkhJM3BvYXRpREFR?oc=5"
+      "press": "비즈니스포스트",
+      "title": "[3일 오!정말] 이재명 \"2년 전 오늘 국민이 성공 확률 90%인 친위쿠데타 좌절시켰다\"",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Gamc0R3VFN3FnajYzWlBCWWJUUEZEYXNZQkhZTVBDLVltVkNrYWZrb1FJTXBPazd0czJVaUtndEc4dmlpVm03SFdXeWtZanQwU3d5VkZJc0hrSEhLcFdQSF96a3hzNGJNazlEaTJmeGFMaDA?oc=5"
      },
      {
-      "press": "조선일보",
-      "title": "한동훈 \"계엄은 큰 잘못... 尹 사과했으면 좋겠다\"",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVzctUGktVFRNMlRwMWVhMTRKWk40SHFLMzdZRXlwbTA1d1o3QTl4TTdyWGxzNUdfVGt1em5nVTdhRjA2bXlzT1lWaC1ST3FwUlNJbF9oSmRVdXVMeHJNMkc0ZU1SdWFPTkNDTEF1V0swU2dQVUprZWgyMllNemMzdjhDYzhOUQ?oc=5"
+      "press": "뉴스1",
+      "title": "한동훈, 계엄 2년 사과…張 겨냥 \"국민이 그만 됐다고 할 때까지 해야\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNckNLVFVnVDJQUXdjd2xBdzZhblY2UndOOXNIeEd6NFMtUXdwZHpaSDVsMkRWcEZTTlcxNHVfVktFSGpvT0RMYmJzNzFzZUFpTmlRVlBEbE44QQ?oc=5"
+     },
+     {
+      "press": "뉴스1",
+      "title": "계엄 2년에도 尹 반성 없고, 장동혁 사과 안해…오세훈·한동훈 \"다시 사과\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92M01fYWdxUTJFYUtPMnFVS1lXLXd5WVhjVXI4RzludGNDY2g2dnd6bFpaQmpweW90OEZJelJmblQ4cE43ODlRLTRNLXl6RTZ4TUlxU2tOcS1Hdw?oc=5"
+     }
+    ]
+   }
+  },
+  {
+   "title": "김민석 \"이리로 오세요\"…정청래는 뒷줄로, 화해는 '아직'",
+   "source": "노컷뉴스",
+   "url": "https://n.news.naver.com/article/079/0004216684",
+   "published_at": "2026-12-03T15:27:10+09:00",
+   "section_id": "100",
+   "view_rank": 5,
+   "comment_count": 141,
+   "comment_agree": 87,
+   "comment_disagree": 20,
+   "division_balance": 0.373832,
+   "division_score": 1.750329,
+   "selection": "찬반 쟁점",
+   "summary": "더불어민주당 김민석 대표와 정청래 의원 등이 3일 서울 영등포구 한 극장에서 12·3 비상계엄을 기록한 다큐멘터리 영화 '서울의 밤'을 관람하고 있다. 송 의원은 이날…",
+   "summary_long": "더불어민주당 김민석 대표와 정청래 의원 등이 3일 서울 영등포구 한 극장에서 12·3 비상계엄을 기록한 다큐멘터리 영화 '서울의 밤'을 관람하고 있다. 김 대표와 갈등을 빚어온 정청래 전 대표도 참석했는데, 옆자리를 권하는 김 대표의 제안을 피하는 등 여전한 당내 갈등을 보여주기도 했다. 김 대표는 3일 서울 영등포구 CGV에서 한병도 원내대표와 최고위원 등 지도부, 의원들과 함께 영화 '서울의 밤'을 관람했다.\n\n이날 김 대표는 영화관에 입장한 정 전 대표에게 \"이리로 오세요\"라며 옆자리를 권했지만, 정 전 대표는 김 대표의 뒷줄에 자리를 잡았다. 정 전 대표는 영화 관람 후 자신의 페이스북에 \"영화를 보는 내내 국민들이 자랑스러웠다\"면서도 \"2년 전 그때는 우리가 모두 하나였는데, 그때는 우리가 모두 동지이고 전우였는데, 작금의 현실이 가슴 아프다\"고 적었다. 송 의원은 이날 CBS 박성태의 뉴스쇼에 출연해 \"정청래 의원이나 지지한 분들은 장동혁(국민의힘 대표)이 탄핵의 강을 건너야 되는 것처럼 '최민희의 강'을 건너야 한다\"며 \"승복하고 자숙하는 모습을 보여야 한다\"고 말했다.",
+   "quotes": [
+    "정청래 의원이나 지지한 분들은 장동혁(국민의힘 대표)이 탄핵의 강을 건너야 되는 것처럼 '최민희의 강'을 건너야 한다",
+    "2년 전 그때는 우리가 모두 하나였는데, 그때는 우리가 모두 동지이고 전우였는데, 작금의 현실이 가슴 아프다",
+    "다시 헤쳐 나가야 할 많은 일들을 함께 헤쳐 나가자는 그런 의지를 갖고 우리가 이 영화를 봤으면 좋겠다"
+   ],
+   "press": "노컷뉴스",
+   "photo": "07.jpg",
+   "quoted": {
+    "quote": "정청래 의원이나 지지한 분들은 장동혁(국민의힘 대표)이 탄핵의 강을 건너야 되는 것처럼 '최민희의 강'을 건너야 한다",
+    "n": 6,
+    "verified": 0,
+    "items": [
+     {
+      "press": "중앙일보",
+      "title": "송영길 “정청래, ‘최민희의 강’ 건너야…승복하고 자숙해야”",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zZHpBXzJjdlJ5OERSSURxUkNSSDJKMVo4S2VzMEd0TzROcGktdmJTcHJQX1pkT2dVY0lwUkZ6MFZpUUxIMTJKME96MDBZUXc0RmRzMkR3?oc=5"
+     },
+     {
+      "press": "뉴데일리",
+      "title": "송영길 \"정청래, '최민희의 강' 건너야\" … 친청계, 김민석 책임론 미묘한 '온도차'",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9XdUtQbGlMWVYxWm1jUDRNQm9aNGFvaHI0NExCaDloLUR3aXYtSFZLYTdNR0lVMzBseDNEWjlNRGM4Vm5scEJ1b29xRnpKeFdSd05WSlNFVHoxV2Vzd0VPNDluc004azZmajNBQnBEZDdTRllpTDE3VUtPZ9IBgAFBVV95cUxQcnJBaGE2NW44QUJvX3IyZUZiSUNBdlh5M0ZqY0YxdzF0SlRfenV6YTVKTjlzaEJKczhqeUhENGFRU19VY25GUkRvdUpFR25sNmlNVDFYbUFGemdYb2pKLXB4TW1ERlhWVzRGeVBxQ2xOZ3lOb3dlejJuNTRSZDBtVA?oc=5"
      },
      {
       "press": "한국경제",
-      "title": "한동훈, 계엄 2주기 맞아 고개 숙였다…尹에 \"사과하셨으면\"",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ybWFZT1dQelJoeDZ4Y0FVc1hUanFQdkFqZzU0VjVBb3hmVVd3cnhEVU1ZcVJLcFNtbE1YSEVESWxBV1JTTlpraXdtRHp4bXZTTTFseXQxNHE5UQ?oc=5"
+      "title": "'최민희의 강'에 폭발한 정청래…\"거 참 말 많다\" 비아냥",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zMi1PTTIycnRpUjM2MEJ2WXVERndBRnQzbm9vcEd1WXVTWW9RU3ZfeVI0d3EzUmwwSVJxRk5DM2dIOU82TW5QUFF0Slpwa1I3LXJzSVJSS3c0Zw?oc=5"
+     },
+     {
+      "press": "문화일보",
+      "title": "“유시민, 뭔가에 긁힌 것 같다…거의 70 되니까 눈빛 무서워져” 송영길의 말",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5oQjBiYkhYZ0RQUHdBTUk5N1k4MkI2T3lsNDloS3JrS3R3NmFlMVFWNE03bkJTU0g5UUFwdmJLemlkZDRjNlVGd1M4T0ZtYV94?oc=5"
+     },
+     {
+      "press": "노컷뉴스",
+      "title": "김민석 \"이리로 오세요\"…정청래는 뒷줄로, 화해는 '아직'",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hM1I3cHFMOW1Td3p5bHhXbEFfb0REd2NTRm1XYmI4WEotQzFFeGhhQ3B5S2cwY0Npdjc5elNIaDA2R0lMV05yeHdlckRJSUhqRUE?oc=5"
      },
      {
       "press": "뉴시스",
-      "title": "한동훈 \"계엄 막지 못해 죄송… 尹이 진솔하게 사과해줬으면\" [뉴시스Pic]",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8yWXhieUdSRkgyeDRXeGVrNEVPVGNfMlNPYldURUJTZkRUY3lnZ1lJRXVoVDZXSjhsMzNOcHFLemwxMXpJVUZuZ0FMZE9ucFAyUDg3amJpekJNSzA2X2ROcUxWWlBpSnJ0QWczZkJyUW9YN3F5TWJXadIBeEFVX3lxTE8yWXhieUdSRkgyeDRXeGVrNEVPVGNfMlNPYldURUJTZkRUY3lnZ1lJRXVoVDZXSjhsMzNOcHFLemwxMXpJVUZuZ0FMZE9ucFAyUDg3amJpekJNSzA2X2ROcUxWWlBpSnJ0QWczZkJyUW9YN3F5TWJXaQ?oc=5"
-     },
-     {
-      "press": "세계일보",
-      "title": "[포토] 계엄 2년 사과한 한동훈… 與 향해선 \"민주공화국 파괴 행위\"",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43c1dGdzBZWTluQ3BfeGh0aHB2eTRvYk5ObmdWcnhIUTFxU1diWENfLWJOVjJKTmlWMVJUbUEzWXR3Slh1MklteGk2ZjZPREZpaVV0QTNDdXbSAVRBVV95cUxOYkV6a0pWRDZ4bzZHZ05yenhjT1RfY3NXZ29pUTZxTG8zV0x4bUNXSVhDTUpzcmN3d2JPTUVmcXVsaFdxYm9XN0pwbFJDdTFNRVVCSjY?oc=5"
+      "title": "정청래, '최민희의 강 건너라'는 송영길에 \"입도 싸고 다언이 병\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56NGlSNDJfZW1fUHZscTdTZko5SjloSUtCZTN1SzJBYmRiWVlGdUcyNExYeDNhYzhGcmFkQTA0RnFiLVJLeE90bGRVYTBYM3lmUlRfdndjaHd1bDEyUmdsU9IBeEFVX3lxTE1NRzhLM1JrWXlDV1dBMkNNTmRoTXA0a05USkpRRjZpaVJLSnNRXzRsMEhLQVp5MWhYLXRLcHJ3cVVJenl2OGxJQ0prU1ByLWhiQ2JiTm40S3hRTk1PYUtaeGtIU2NWem5FWTJaRXAwR0dkbkNzMVFWSQ?oc=5"
      }
     ]
    }
@@ -385,8 +348,8 @@
    "file": "01.jpg",
    "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-04/01.jpg",
    "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-04/01.png",
-   "pngBytes": 1488093,
-   "feed": "오늘의 뉴스 2026-12-04\n\n· 한준호 측 \"연세대 편입 전 원광보건대 졸업 누락…멘사는 사실\"(종합)\n· 장동혁 어묵 사 먹으려하자 사장님 “그냥 가세요”…충남 시장서 ‘면박’\n· [속보] 계엄 2년 맞아 윤석열 부부 '옥중 기도문'…\"가슴을 찢으며 회개\"\n· 유준상 이어 송승환도… ‘제자 성폭행 혐의’ 남경주 선처 탄원서 철회하기로\n· 고개 숙인 한동훈 “尹, 조기 퇴진 약속 바꿨다” [현장영상]\n· \"개인적인 연 있지만\"...한동훈, 尹부부 '옥중기도문' 듣더니\n· 한동훈, 계엄 2주기 대국민 메시지…“尹도 진솔하게 사과했으면”"
+   "pngBytes": 1828687,
+   "feed": "오늘의 뉴스 2026-12-04\n\n· 장동혁 어묵 사 먹으려 하자 사장님 “그냥 가세요”…충남 시장서 ‘면박’\n· 이 대통령 \"2년 전 오늘, 성공확률 90% 친위쿠데타 좌절\"\n· 한 남학생 둘러싸더니 무차별 폭행…인천 영상 일파만파\n· \"손님 몰리면 힘들어\"…사장님 몰래 가게 문 닫은 10대 알바생들\n· \"개인적인 연 있지만\"...한동훈, 尹부부 '옥중기도문' 듣더니\n· 한동훈, 계엄 2년 사과…張 겨냥 \"국민이 그만 됐다고 할 때까지 해야\"\n· 김민석 \"이리로 오세요\"…정청래는 뒷줄로, 화해는 '아직'"
   },
   {
    "no": 2,
@@ -395,15 +358,15 @@
    "file": "02.jpg",
    "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-04/02.jpg",
    "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-04/02.png",
-   "pngBytes": 1512829,
-   "title": "한준호 측 \"연세대 편입 전 원광보건대 졸업 누락…멘사는 사실\"(종합)",
-   "summary": "준비단 \"편입 전 졸업증명서 제출, 청문준비 과정서 확인\" 준비단은 \"당초 학부 최종 학력만 제출하는 것으로 인지해 인사청문요청안에는 연세대 졸업증명서만 제출했다\"며…",
-   "summary_long": "준비단 \"편입 전 졸업증명서 제출, 청문준비 과정서 확인\" 한 후보자 인사청문회준비단은 3일 안내문을 내고 \"후보자 인사청문요청안 내 학력 관련 정정 사실을 말씀드린다\"며 이같이 밝혔다. 준비단은 \"당초 학부 최종 학력만 제출하는 것으로 인지해 인사청문요청안에는 연세대 졸업증명서만 제출했다\"며 \"그러나 연세대 편입 전에 졸업한 원광보건대 졸업증명서도 제출해야 하는 사실을 인사청문 준비 과정에서 확인했다\"고 했다.\n\n준비단에 따르면 한 후보자는 1992년 2월 우석고등학교 졸업 후 같은 해 3월 원광보건대 보건위생과에 입학했다. 준비단은 한 후보자의 '멘사 회원' 이력은 사실이라고 확인했다. 이 관계자는 \"멘사 코리아에 직접 확인한 결과, 2009년 테스트를 거쳐 가입한 것으로 파악됐다\"며 \"약 1년 정도 회원 자격을 유지했으며, 회비를 계속 납부해야 하는 만큼 현재는 회원이 아닌 것으로 알고 있다\"고 말했다.",
-   "press": "뉴시스",
-   "source": "뉴시스",
-   "link": "https://n.news.naver.com/article/003/0014362713",
+   "pngBytes": 1831154,
+   "title": "장동혁 어묵 사 먹으려 하자 사장님 “그냥 가세요”…충남 시장서 ‘면박’",
+   "summary": "장동혁 국민의힘 대표와 장 대표에게 손사래를 치며 “그냥 가세요”라고 말하는 충남 천안 시장의 한 상인 모습. 장동혁 국민의힘 대표가 12·3 내란 2주년인 3일 충남…",
+   "summary_long": "장동혁 국민의힘 대표(왼쪽)와 장 대표에게 손사래를 치며 “그냥 가세요”라고 말하는 충남 천안 시장의 한 상인 모습. 장동혁 국민의힘 대표가 12·3 내란 2주년인 3일 충남 천안의 한 시장을 찾은 가운데, 한 상인이 장 대표에게 어묵을 팔지 않겠다며 손사래를 치는 모습이 포착돼 화제를 모으고 있다. 장 대표 지역구는 충남 보령·서천이다.\n\n이날 장 대표의 천안중앙시장 방문 현장을 담은 유튜브 영상을 보면, 장 대표는 같은 당 김민수 최고위원 등 지도부와 함께 시장을 둘러봤다. 한 상인은 “얼른 이재명을 끌어내리고 대통령이 돼야 한다”고 장 대표를 응원하기도 했다. 그러자 장 대표는 눈웃음을 지으며 돌아섰고, 김 최고위원도 “많이 파세요”라고 말하며 자리를 떠났다.",
+   "press": "한겨레",
+   "source": "한겨레",
+   "link": "https://n.news.naver.com/article/028/0002835284",
    "selection": "정치",
-   "feed": "뉴스 01. 한준호 측 \"연세대 편입 전 원광보건대 졸업 누락…멘사는 사실\"(종합)\n\n준비단 \"편입 전 졸업증명서 제출, 청문준비 과정서 확인\" 한 후보자 인사청문회준비단은 3일 안내문을 내고 \"후보자 인사청문요청안 내 학력 관련 정정 사실을 말씀드린다\"며 이같이 밝혔다. 준비단은 \"당초 학부 최종 학력만 제출하는 것으로 인지해 인사청문요청안에는 연세대 졸업증명서만 제출했다\"며 \"그러나 연세대 편입 전에 졸업한 원광보건대 졸업증명서도 제출해야 하는 사실을 인사청문 준비 과정에서 확인했다\"고 했다.\n\n준비단에 따르면 한 후보자는 1992년 2월 우석고등학교 졸업 후 같은 해 3월 원광보건대 보건위생과에 입학했다. 준비단은 한 후보자의 '멘사 회원' 이력은 사실이라고 확인했다. 이 관계자는 \"멘사 코리아에 직접 확인한 결과, 2009년 테스트를 거쳐 가입한 것으로 파악됐다\"며 \"약 1년 정도 회원 자격을 유지했으며, 회비를 계속 납부해야 하는 만큼 현재는 회원이 아닌 것으로 알고 있다\"고 말했다.\n\n출처: 뉴시스 / https://n.news.naver.com/article/003/0014362713"
+   "feed": "뉴스 01. 장동혁 어묵 사 먹으려 하자 사장님 “그냥 가세요”…충남 시장서 ‘면박’\n\n장동혁 국민의힘 대표(왼쪽)와 장 대표에게 손사래를 치며 “그냥 가세요”라고 말하는 충남 천안 시장의 한 상인 모습. 장동혁 국민의힘 대표가 12·3 내란 2주년인 3일 충남 천안의 한 시장을 찾은 가운데, 한 상인이 장 대표에게 어묵을 팔지 않겠다며 손사래를 치는 모습이 포착돼 화제를 모으고 있다. 장 대표 지역구는 충남 보령·서천이다.\n\n이날 장 대표의 천안중앙시장 방문 현장을 담은 유튜브 영상을 보면, 장 대표는 같은 당 김민수 최고위원 등 지도부와 함께 시장을 둘러봤다. 한 상인은 “얼른 이재명을 끌어내리고 대통령이 돼야 한다”고 장 대표를 응원하기도 했다. 그러자 장 대표는 눈웃음을 지으며 돌아섰고, 김 최고위원도 “많이 파세요”라고 말하며 자리를 떠났다.\n\n출처: 한겨레 / https://n.news.naver.com/article/028/0002835284"
   },
   {
    "no": 3,
@@ -412,15 +375,15 @@
    "file": "03.jpg",
    "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-04/03.jpg",
    "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-04/03.png",
-   "pngBytes": 1830941,
-   "title": "장동혁 어묵 사 먹으려하자 사장님 “그냥 가세요”…충남 시장서 ‘면박’",
-   "summary": "장동혁 국민의힘 대표와 장 대표에게 손사래를 치며 “그냥 가세요”라고 말하는 충남 천안 시장의 한 상인 모습. 장동혁 국민의힘 대표가 12·3 내란 2주년인 3일 충남…",
-   "summary_long": "장동혁 국민의힘 대표(왼쪽)와 장 대표에게 손사래를 치며 “그냥 가세요”라고 말하는 충남 천안 시장의 한 상인 모습. 장동혁 국민의힘 대표가 12·3 내란 2주년인 3일 충남 천안의 한 시장을 찾은 가운데, 한 상인이 장 대표에게 어묵을 팔지 않겠다며 손사래를 치는 모습이 포착돼 화제를 모으고 있다. 장 대표 지역구는 충남 보령·서천이다.\n\n이날 장 대표의 천안중앙시장 방문 현장을 담은 유튜브 영상을 보면, 장 대표는 같은 당 김민수 최고위원 등 지도부와 함께 시장을 둘러봤다. 한 상인은 “얼른 이재명을 끌어내리고 대통령이 돼야 한다”고 장 대표를 응원하기도 했다. 그러자 장 대표는 눈웃음을 지으며 돌아섰고, 김 최고위원도 “많이 파세요”라고 말하며 자리를 떠났다.",
-   "press": "한겨레",
-   "source": "한겨레",
-   "link": "https://n.news.naver.com/article/028/0002835284",
+   "pngBytes": 1505514,
+   "title": "이 대통령 \"2년 전 오늘, 성공확률 90% 친위쿠데타 좌절\"",
+   "summary": "이재명 대통령은 3일 자신의 엑스에 글을 올려 \"2년전 오늘 밤에는 대다수 대한민국 국민이 목숨을 걸고 함께 싸워 성공확률 90%라는 친위쿠데타를 좌절시켰다\"고 밝혔다.…",
+   "summary_long": "이재명 대통령은 3일 자신의 엑스(X, 옛 트위터)에 글을 올려 \"2년전 오늘 밤에는 대다수 대한민국 국민이 목숨을 걸고 함께 싸워 성공확률 90%라는 친위쿠데타를 좌절시켰다\"고 밝혔다. 이어 이 대통령은 \"그날 밤 죽음을 각오하고 국회로 달려오신 국민여러분, 국회보좌관과 직원들, 국회의원들이 없었다면 지금 이 나라가 어떻게 되었을까요?\"라고 되물었다. 이 대통령은 \"체포 암살을 각오한 채 훌쩍이는 아내가 운전하는 차를 타고 여의도를 향할 때, 이 위기를 이겨 낼 힘은 오로지 국민에게 있음을 절감하며 국민들께 호소했고, 자동소총과 장갑차로 무장한 쿠데타군은 마침내 국민의 장벽앞에 굴복했다\"고 회상했다.\n\n이 대통령은 \"위대하신 대한국민 여러분, 감사하고 존경하며 사랑합니다\"라고 밝힌 뒤 \"육탄으로 친위쿠데타를 저지하며 탄핵을 통해 이 나라의 운명을 맡기신 국민의 뜻에 따라, 분골쇄신으로 더 나은 미래와 더 위대한 대한민국을 반드시 만들어가겠다\"고 강조했다. 한편 국회는 오늘 대통령 직속 빛의위원회, '12·3 빛의혁명 기념행사 시민추진위원회'와 '12·3 국민주권의 날' 기념행사를 연다.",
+   "press": "미디어오늘",
+   "source": "미디어오늘",
+   "link": "https://n.news.naver.com/article/006/0000139080",
    "selection": "정치",
-   "feed": "뉴스 02. 장동혁 어묵 사 먹으려하자 사장님 “그냥 가세요”…충남 시장서 ‘면박’\n\n장동혁 국민의힘 대표(왼쪽)와 장 대표에게 손사래를 치며 “그냥 가세요”라고 말하는 충남 천안 시장의 한 상인 모습. 장동혁 국민의힘 대표가 12·3 내란 2주년인 3일 충남 천안의 한 시장을 찾은 가운데, 한 상인이 장 대표에게 어묵을 팔지 않겠다며 손사래를 치는 모습이 포착돼 화제를 모으고 있다. 장 대표 지역구는 충남 보령·서천이다.\n\n이날 장 대표의 천안중앙시장 방문 현장을 담은 유튜브 영상을 보면, 장 대표는 같은 당 김민수 최고위원 등 지도부와 함께 시장을 둘러봤다. 한 상인은 “얼른 이재명을 끌어내리고 대통령이 돼야 한다”고 장 대표를 응원하기도 했다. 그러자 장 대표는 눈웃음을 지으며 돌아섰고, 김 최고위원도 “많이 파세요”라고 말하며 자리를 떠났다.\n\n출처: 한겨레 / https://n.news.naver.com/article/028/0002835284"
+   "feed": "뉴스 02. 이 대통령 \"2년 전 오늘, 성공확률 90% 친위쿠데타 좌절\"\n\n이재명 대통령은 3일 자신의 엑스(X, 옛 트위터)에 글을 올려 \"2년전 오늘 밤에는 대다수 대한민국 국민이 목숨을 걸고 함께 싸워 성공확률 90%라는 친위쿠데타를 좌절시켰다\"고 밝혔다. 이어 이 대통령은 \"그날 밤 죽음을 각오하고 국회로 달려오신 국민여러분, 국회보좌관과 직원들, 국회의원들이 없었다면 지금 이 나라가 어떻게 되었을까요?\"라고 되물었다. 이 대통령은 \"체포 암살을 각오한 채 훌쩍이는 아내가 운전하는 차를 타고 여의도를 향할 때, 이 위기를 이겨 낼 힘은 오로지 국민에게 있음을 절감하며 국민들께 호소했고, 자동소총과 장갑차로 무장한 쿠데타군은 마침내 국민의 장벽앞에 굴복했다\"고 회상했다.\n\n이 대통령은 \"위대하신 대한국민 여러분, 감사하고 존경하며 사랑합니다\"라고 밝힌 뒤 \"육탄으로 친위쿠데타를 저지하며 탄핵을 통해 이 나라의 운명을 맡기신 국민의 뜻에 따라, 분골쇄신으로 더 나은 미래와 더 위대한 대한민국을 반드시 만들어가겠다\"고 강조했다. 한편 국회는 오늘 대통령 직속 빛의위원회, '12·3 빛의혁명 기념행사 시민추진위원회'와 '12·3 국민주권의 날' 기념행사를 연다.\n\n출처: 미디어오늘 / https://n.news.naver.com/article/006/0000139080"
   },
   {
    "no": 4,
@@ -429,15 +392,15 @@
    "file": "04.jpg",
    "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-04/04.jpg",
    "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-04/04.png",
-   "pngBytes": 1678073,
-   "title": "[속보] 계엄 2년 맞아 윤석열 부부 '옥중 기도문'…\"가슴을 찢으며 회개\"",
-   "summary": "▲ 윤석열 전 대통령과 김건희/연합뉴스12·3 비상계엄 사태 2년이 된 3일 윤석열 전 대통령과 김건희 여사가 기도문을 통해 메시지를 내놨다. 윤 전 대통령 측…",
-   "summary_long": "▲ 윤석열 전 대통령(왼쪽)과 김건희/연합뉴스12·3 비상계엄 사태 2년이 된 3일 윤석열 전 대통령과 김건희 여사가 기도문을 통해 메시지를 내놨다. 윤 전 대통령 측 변호인단에 따르면 두 사람은 이날 오후 7시 서울 서초구 그안에진리교회에서 진행되는 구국기도회에 각각 옥중에서 작성한 기도문을 전달했다. 윤 전 대통령은 '지난 2년간 하나님께서 하신 일, 베푸신 은혜에 대한 감사기도문'이라는 제목의 글을 통해 대한민국의 현 상황에 대한 자신의 인식을 드러냈다.\n\n그는 \"저희들이 진리를 소홀히 하고 눈에 보이는 세상과 벗삼기에 몰두하다 보니, 주님을 대적하는 이론과 세력들에 어느덧 포위돼 나라의 근본이 무너지고 존망의 위기에 처하게 됐다\"고 주장했다. 계엄 이후 2년간의 상황에 대해서는 \"지난 2년간 대한민국에서 일어난 거대한 자유와 주권 수호의 각성과 깨우침은 영적 부흥이고, 나라사랑 운동이며, 진리를 향한 열정\"이라고 평가했다. 김 여사는 \"저희가 겪는 고난보다 이 나라와 국민들이 겪는 아픔이 더 크지 않길 간절히 기도한다\"며 \"대한민국에 진실과 정의가 바로 서고, 갈라진 국민들의 마음이 다시 하나 되게 하옵소서\"라고 밝혔다.",
-   "press": "강원도민일보",
-   "source": "강원도민일보",
-   "link": "https://n.news.naver.com/article/654/0000214944",
+   "pngBytes": 1510877,
+   "title": "한 남학생 둘러싸더니 무차별 폭행…인천 영상 일파만파",
+   "summary": "인천에서 중학생 무리가 후배 한 명을 집단으로 폭행하는 영상이 확산하며 공분이 일고 있습니다. 한 학생이 피해 학생의 얼굴을 발로 차고 또 다른 학생은 다리를 걸어서…",
+   "summary_long": "인천에서 중학생 무리가 후배 한 명을 집단으로 폭행하는 영상이 확산하며 공분이 일고 있습니다. 남학생들이 공터에서 학생 한 명을 무차별적으로 폭행합니다. 한 학생이 피해 학생의 얼굴을 발로 차고 또 다른 학생은 다리를 걸어서 넘어뜨리는가 하면 쓰러진 뒤에도 여러 학생들이 달려들어서 이 한 학생을 폭행했습니다.\n\n경찰에 따르면 지난달 25일 인천의 한 공터에서 발생한 폭행 사건이고요. 피해 학생과 가해 학생 모두 같은 중학교에 다니는 것으로 파악됐습니다. 경찰은 폭행에 가담한 혐의를 받는 학생 4명을 공동폭행 혐의로 불구속 입건하는 한편 구체적인 범행 동기와 추가 폭행 여부 등을 조사하고 있습니다.",
+   "press": "SBS",
+   "source": "SBS",
+   "link": "https://n.news.naver.com/article/055/0001407700",
    "selection": "경제·시사",
-   "feed": "뉴스 03. [속보] 계엄 2년 맞아 윤석열 부부 '옥중 기도문'…\"가슴을 찢으며 회개\"\n\n▲ 윤석열 전 대통령(왼쪽)과 김건희/연합뉴스12·3 비상계엄 사태 2년이 된 3일 윤석열 전 대통령과 김건희 여사가 기도문을 통해 메시지를 내놨다. 윤 전 대통령 측 변호인단에 따르면 두 사람은 이날 오후 7시 서울 서초구 그안에진리교회에서 진행되는 구국기도회에 각각 옥중에서 작성한 기도문을 전달했다. 윤 전 대통령은 '지난 2년간 하나님께서 하신 일, 베푸신 은혜에 대한 감사기도문'이라는 제목의 글을 통해 대한민국의 현 상황에 대한 자신의 인식을 드러냈다.\n\n그는 \"저희들이 진리를 소홀히 하고 눈에 보이는 세상과 벗삼기에 몰두하다 보니, 주님을 대적하는 이론과 세력들에 어느덧 포위돼 나라의 근본이 무너지고 존망의 위기에 처하게 됐다\"고 주장했다. 계엄 이후 2년간의 상황에 대해서는 \"지난 2년간 대한민국에서 일어난 거대한 자유와 주권 수호의 각성과 깨우침은 영적 부흥이고, 나라사랑 운동이며, 진리를 향한 열정\"이라고 평가했다. 김 여사는 \"저희가 겪는 고난보다 이 나라와 국민들이 겪는 아픔이 더 크지 않길 간절히 기도한다\"며 \"대한민국에 진실과 정의가 바로 서고, 갈라진 국민들의 마음이 다시 하나 되게 하옵소서\"라고 밝혔다.\n\n출처: 강원도민일보 / https://n.news.naver.com/article/654/0000214944"
+   "feed": "뉴스 03. 한 남학생 둘러싸더니 무차별 폭행…인천 영상 일파만파\n\n인천에서 중학생 무리가 후배 한 명을 집단으로 폭행하는 영상이 확산하며 공분이 일고 있습니다. 남학생들이 공터에서 학생 한 명을 무차별적으로 폭행합니다. 한 학생이 피해 학생의 얼굴을 발로 차고 또 다른 학생은 다리를 걸어서 넘어뜨리는가 하면 쓰러진 뒤에도 여러 학생들이 달려들어서 이 한 학생을 폭행했습니다.\n\n경찰에 따르면 지난달 25일 인천의 한 공터에서 발생한 폭행 사건이고요. 피해 학생과 가해 학생 모두 같은 중학교에 다니는 것으로 파악됐습니다. 경찰은 폭행에 가담한 혐의를 받는 학생 4명을 공동폭행 혐의로 불구속 입건하는 한편 구체적인 범행 동기와 추가 폭행 여부 등을 조사하고 있습니다.\n\n출처: SBS / https://n.news.naver.com/article/055/0001407700"
   },
   {
    "no": 5,
@@ -446,15 +409,15 @@
    "file": "05.jpg",
    "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-04/05.jpg",
    "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-04/05.png",
-   "pngBytes": 1497241,
-   "title": "유준상 이어 송승환도… ‘제자 성폭행 혐의’ 남경주 선처 탄원서 철회하기로",
-   "summary": "배우 유준상에 이어 배우 겸 공연기획자 송승환도 제자 성폭행 혐의로 1심에서 실형을 선고받은 뮤지컬 배우 남경주에 대한 선처 탄원서를 철회하겠다고 밝혔다. 앞서 송승환은…",
-   "summary_long": "배우 유준상에 이어 배우 겸 공연기획자 송승환도 제자 성폭행 혐의로 1심에서 실형을 선고받은 뮤지컬 배우 남경주에 대한 선처 탄원서를 철회하겠다고 밝혔다. 송승환은 지난 2일 자신의 유튜브 채널 ‘송승환의 원더풀 라이프’에서 “이번 일로 고통을 당하신 피해자분께 다시 한번 사과드리며 제출했던 탄원서를 철회하도록 하겠다”고 했다. 앞서 송승환은 지난 1일에도 “남경주 씨의 재판 과정에서 저의 신중하지 못한 판단으로 탄원서를 제출했던 것을 깊이 반성한다”며 사과했다.\n\n유준상은 “사건의 실체를 충분히 알아보지 않은 채 오랜 시간 함께해 온 사람에 대한 개인적인 친분에 치우쳐 경솔하게 탄원서를 제출했다”고 했다. 재판 과정에서 남경주 측 변호인은 가족과 동료 배우, 공연계 관계자 등 32명이 탄원서를 제출했다고 밝혔다. 탄원서를 낸 사람 중 유준상과 송승환이 포함된 사실이 알려지면서 비판이 일었다.",
-   "press": "조선비즈",
-   "source": "조선비즈",
-   "link": "https://n.news.naver.com/article/366/0001209101",
+   "pngBytes": 1826902,
+   "title": "\"손님 몰리면 힘들어\"…사장님 몰래 가게 문 닫은 10대 알바생들",
+   "summary": "자영업을 하는 한 업주가 자리를 비운 사이 10대 아르바이트생 2명이 임의로 가게 문을 닫았다는 사연이 온라인에서 화제입니다. 확인해 보니 토요일에 근무하는 아르바이트생…",
+   "summary_long": "자영업을 하는 한 업주가 자리를 비운 사이 10대 아르바이트생 2명이 임의로 가게 문을 닫았다는 사연이 온라인에서 화제입니다. 확인해 보니 토요일에 근무하는 아르바이트생 2명이 손님이 조금 몰리거나 설거지가 쌓이면 임의로 가게 문을 닫은 것이었습니다. 직원이 업주 몰래 영업을 중단하면 업무방해 혐의 등으로 형사처벌을 받을 수 있습니다.\n\n실제 사례를 살펴보면, 부산 해운대구와 금정구의 음식점에서 근무하며 업주 몰래 536만 원 상당의 배달 주문을 취소한 혐의를 받는 20대 아르바이트생이 기소돼, 2024년 2월 업무방해혐의로 징역형 집행유예를 선고받았습니다. 다만, 아르바이트생의 잘못으로 영업에 차질이 빚어졌더라도 업주가 요구하는 금액을 모두 배상받을 수 있는 건 아닙니다. 업주는 직원의 무단 영업 중단으로 손해가 발생했다는 사실을 입증해야 하며, 단순히 매출이 줄었다는 이유만으로 직원에게 손실 전부에 대한 책임을 물을 수 없습니다.",
+   "press": "MBN",
+   "source": "MBN",
+   "link": "https://n.news.naver.com/article/057/0001980964",
    "selection": "경제·시사",
-   "feed": "뉴스 04. 유준상 이어 송승환도… ‘제자 성폭행 혐의’ 남경주 선처 탄원서 철회하기로\n\n배우 유준상에 이어 배우 겸 공연기획자 송승환도 제자 성폭행 혐의로 1심에서 실형을 선고받은 뮤지컬 배우 남경주에 대한 선처 탄원서를 철회하겠다고 밝혔다. 송승환은 지난 2일 자신의 유튜브 채널 ‘송승환의 원더풀 라이프’에서 “이번 일로 고통을 당하신 피해자분께 다시 한번 사과드리며 제출했던 탄원서를 철회하도록 하겠다”고 했다. 앞서 송승환은 지난 1일에도 “남경주 씨의 재판 과정에서 저의 신중하지 못한 판단으로 탄원서를 제출했던 것을 깊이 반성한다”며 사과했다.\n\n유준상은 “사건의 실체를 충분히 알아보지 않은 채 오랜 시간 함께해 온 사람에 대한 개인적인 친분에 치우쳐 경솔하게 탄원서를 제출했다”고 했다. 재판 과정에서 남경주 측 변호인은 가족과 동료 배우, 공연계 관계자 등 32명이 탄원서를 제출했다고 밝혔다. 탄원서를 낸 사람 중 유준상과 송승환이 포함된 사실이 알려지면서 비판이 일었다.\n\n출처: 조선비즈 / https://n.news.naver.com/article/366/0001209101"
+   "feed": "뉴스 04. \"손님 몰리면 힘들어\"…사장님 몰래 가게 문 닫은 10대 알바생들\n\n자영업을 하는 한 업주가 자리를 비운 사이 10대 아르바이트생 2명이 임의로 가게 문을 닫았다는 사연이 온라인에서 화제입니다. 확인해 보니 토요일에 근무하는 아르바이트생 2명이 손님이 조금 몰리거나 설거지가 쌓이면 임의로 가게 문을 닫은 것이었습니다. 직원이 업주 몰래 영업을 중단하면 업무방해 혐의 등으로 형사처벌을 받을 수 있습니다.\n\n실제 사례를 살펴보면, 부산 해운대구와 금정구의 음식점에서 근무하며 업주 몰래 536만 원 상당의 배달 주문을 취소한 혐의를 받는 20대 아르바이트생이 기소돼, 2024년 2월 업무방해혐의로 징역형 집행유예를 선고받았습니다. 다만, 아르바이트생의 잘못으로 영업에 차질이 빚어졌더라도 업주가 요구하는 금액을 모두 배상받을 수 있는 건 아닙니다. 업주는 직원의 무단 영업 중단으로 손해가 발생했다는 사실을 입증해야 하며, 단순히 매출이 줄었다는 이유만으로 직원에게 손실 전부에 대한 책임을 물을 수 없습니다.\n\n출처: MBN / https://n.news.naver.com/article/057/0001980964"
   },
   {
    "no": 6,
@@ -463,15 +426,15 @@
    "file": "06.jpg",
    "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-04/06.jpg",
    "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-04/06.png",
-   "pngBytes": 1396097,
-   "title": "고개 숙인 한동훈 “尹, 조기 퇴진 약속 바꿨다” [현장영상]",
-   "summary": "AI가 생성한 요약으로 정확하지 않을 수 있어요.윤석열 닮아간다 발언에 이 대통령 광인 행태 지적 정치권 비판. AI가 생성한 요약으로 정확하지 않을 수 있어요.SNS…",
-   "summary_long": "고개 숙인 한동훈 “尹, 조기 퇴진 약속 바꿨다” 한동훈 무소속 의원이 오늘(3일) 국회에서 기자간담회를 열고 윤석열 전 대통령을 언급하며 \"조기퇴진 약속을 바꿨다\"고 언급했습니다. 기사의 섹션 정보는 해당 언론사의 분류를 따르고 있습니다.\n\nAI가 생성한 요약으로 정확하지 않을 수 있어요.윤석열 닮아간다 발언에 이 대통령 광인 행태 지적 정치권 비판. AI가 생성한 요약으로 정확하지 않을 수 있어요.외국 기업 美 공장 유치 성과 강조 관세 정책 옹호 및 자동차 업계 투자 언급. AI가 생성한 요약으로 정확하지 않을 수 있어요.SNS 계엄 지지 선동 혐의 조은석 특검팀 징역 10년 구형.",
-   "press": "채널A",
-   "source": "채널A",
-   "link": "https://n.news.naver.com/article/449/0000369514",
+   "pngBytes": 1461230,
+   "title": "\"개인적인 연 있지만\"...한동훈, 尹부부 '옥중기도문' 듣더니",
+   "summary": "한동훈 무소속 의원은 윤석열 전 대통령 부부의 ‘옥중 기도문’을 들은 뒤 “사과했으면 좋겠다”는 반응을 보였다. 한 의원은 “다만 개인적인 인연을 갖고 말씀드리자면…",
+   "summary_long": "한동훈 무소속 의원은 윤석열 전 대통령 부부의 ‘옥중 기도문’을 들은 뒤 “사과했으면 좋겠다”는 반응을 보였다. 한 의원은 “다만 개인적인 인연을 갖고 말씀드리자면 (윤 전 대통령이) 사과했으면 좋겠다”며 “그래야 국민께서 오히려 계엄에 이르게 된 과정에 있어서 민주당의 여러 문제점에 대해 쳐다봐 주실 거다. 계엄 자체에 대해서 윤 전 대통령이 이제는 진솔하게 사과해 주셨으면 좋겠다”라고 밝혔다.\n\n이 기도문은 이날 오후 7시 서울 서초구 그안에진리교회에서 열리는 구국기도회에 보낸 것으로, “저희가 진리를 소홀히 하고 눈에 보이는 세상과 벗삼기에 몰두하다 보니, 주님을 대적하는 이론과 세력들에 어느덧 포위돼 나라의 근본이 무너지고 존망의 위기에 처하게 됐다”는 등의 내용이 담겼다. 윤 전 대통령은 “나라와 국민의 안전도, 미래에 대한 희망도 요동치고 사라지고 있다”며 “통회하는 마음으로 저희의 실족을 뉘우치고 가슴을 찢으며 회개한다”라고도 했다. 김건희 여사는 “저희가 겪는 고난보다 이 나라와 국민이 겪는 아픔이 더 크지 않길 간절히 기도한다”며 “대한민국에 진실과 정의가 바로 서고, 갈라진 국민의 마음이 다시 하나 되게 하옵소서”라는 내용을 담았다.",
+   "press": "이데일리",
+   "source": "이데일리",
+   "link": "https://n.news.naver.com/article/018/0006419937",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 05. 고개 숙인 한동훈 “尹, 조기 퇴진 약속 바꿨다” [현장영상]\n\n고개 숙인 한동훈 “尹, 조기 퇴진 약속 바꿨다” 한동훈 무소속 의원이 오늘(3일) 국회에서 기자간담회를 열고 윤석열 전 대통령을 언급하며 \"조기퇴진 약속을 바꿨다\"고 언급했습니다. 기사의 섹션 정보는 해당 언론사의 분류를 따르고 있습니다.\n\nAI가 생성한 요약으로 정확하지 않을 수 있어요.윤석열 닮아간다 발언에 이 대통령 광인 행태 지적 정치권 비판. AI가 생성한 요약으로 정확하지 않을 수 있어요.외국 기업 美 공장 유치 성과 강조 관세 정책 옹호 및 자동차 업계 투자 언급. AI가 생성한 요약으로 정확하지 않을 수 있어요.SNS 계엄 지지 선동 혐의 조은석 특검팀 징역 10년 구형.\n\n출처: 채널A / https://n.news.naver.com/article/449/0000369514"
+   "feed": "뉴스 05. \"개인적인 연 있지만\"...한동훈, 尹부부 '옥중기도문' 듣더니\n\n한동훈 무소속 의원은 윤석열 전 대통령 부부의 ‘옥중 기도문’을 들은 뒤 “사과했으면 좋겠다”는 반응을 보였다. 한 의원은 “다만 개인적인 인연을 갖고 말씀드리자면 (윤 전 대통령이) 사과했으면 좋겠다”며 “그래야 국민께서 오히려 계엄에 이르게 된 과정에 있어서 민주당의 여러 문제점에 대해 쳐다봐 주실 거다. 계엄 자체에 대해서 윤 전 대통령이 이제는 진솔하게 사과해 주셨으면 좋겠다”라고 밝혔다.\n\n이 기도문은 이날 오후 7시 서울 서초구 그안에진리교회에서 열리는 구국기도회에 보낸 것으로, “저희가 진리를 소홀히 하고 눈에 보이는 세상과 벗삼기에 몰두하다 보니, 주님을 대적하는 이론과 세력들에 어느덧 포위돼 나라의 근본이 무너지고 존망의 위기에 처하게 됐다”는 등의 내용이 담겼다. 윤 전 대통령은 “나라와 국민의 안전도, 미래에 대한 희망도 요동치고 사라지고 있다”며 “통회하는 마음으로 저희의 실족을 뉘우치고 가슴을 찢으며 회개한다”라고도 했다. 김건희 여사는 “저희가 겪는 고난보다 이 나라와 국민이 겪는 아픔이 더 크지 않길 간절히 기도한다”며 “대한민국에 진실과 정의가 바로 서고, 갈라진 국민의 마음이 다시 하나 되게 하옵소서”라는 내용을 담았다.\n\n출처: 이데일리 / https://n.news.naver.com/article/018/0006419937"
   },
   {
    "no": 7,
@@ -480,15 +443,15 @@
    "file": "07.jpg",
    "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-04/07.jpg",
    "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-04/07.png",
-   "pngBytes": 1461129,
-   "title": "\"개인적인 연 있지만\"...한동훈, 尹부부 '옥중기도문' 듣더니",
-   "summary": "한동훈 무소속 의원은 윤석열 전 대통령 부부의 ‘옥중 기도문’을 들은 뒤 “사과했으면 좋겠다”는 반응을 보였다. 한 의원은 “다만 개인적인 인연을 갖고 말씀드리자면…",
-   "summary_long": "한동훈 무소속 의원은 윤석열 전 대통령 부부의 ‘옥중 기도문’을 들은 뒤 “사과했으면 좋겠다”는 반응을 보였다. 한 의원은 “다만 개인적인 인연을 갖고 말씀드리자면 (윤 전 대통령이) 사과했으면 좋겠다”며 “그래야 국민께서 오히려 계엄에 이르게 된 과정에 있어서 민주당의 여러 문제점에 대해 쳐다봐 주실 거다. 계엄 자체에 대해서 윤 전 대통령이 이제는 진솔하게 사과해 주셨으면 좋겠다”라고 밝혔다.\n\n이 기도문은 이날 오후 7시 서울 서초구 그안에진리교회에서 열리는 구국기도회에 보낸 것으로, “저희가 진리를 소홀히 하고 눈에 보이는 세상과 벗삼기에 몰두하다 보니, 주님을 대적하는 이론과 세력들에 어느덧 포위돼 나라의 근본이 무너지고 존망의 위기에 처하게 됐다”는 등의 내용이 담겼다. 윤 전 대통령은 “나라와 국민의 안전도, 미래에 대한 희망도 요동치고 사라지고 있다”며 “통회하는 마음으로 저희의 실족을 뉘우치고 가슴을 찢으며 회개한다”라고도 했다. 김건희 여사는 “저희가 겪는 고난보다 이 나라와 국민이 겪는 아픔이 더 크지 않길 간절히 기도한다”며 “대한민국에 진실과 정의가 바로 서고, 갈라진 국민의 마음이 다시 하나 되게 하옵소서”라는 내용을 담았다.",
-   "press": "이데일리",
-   "source": "이데일리",
-   "link": "https://n.news.naver.com/article/018/0006419937",
+   "pngBytes": 1387102,
+   "title": "한동훈, 계엄 2년 사과…張 겨냥 \"국민이 그만 됐다고 할 때까지 해야\"",
+   "summary": "한 의원은 윤 전 대통령에 대해선 \"계엄·탄핵 과정에서는 개인적인 인연이 아니라 공적 임무와 책임에 집중했다고 분명히 말할 수 있다\"고 했다. 한 의원은 \" 개인적인…",
+   "summary_long": "그는 윤석열 전 대통령 탄핵에 찬성한 데 대해 \"탄핵이 아닌 질서 있는 조기 퇴진 방안을 관철하기 위해서 노력했지만 대통령이 조기 퇴진하겠다던 약속을 바꿨다\"며 \"군 통수권을 비롯한 대통령의 권한 행사를 계속 행사하면서 탄핵의 길로 가겠다고 하고, 국방부 장관이 극단적 선택을 시도하는 등 상황이 격앙되… 이어 \"다시 돌아봐도 그건(조기 퇴진은) 당시 상황에서 불가능했다\"며 \"국민 앞에 한 조기 퇴진 약속을 지키도록 대통령을 설득하지 못했다\"고 전했다. 이어 \"2024년 12·3 계엄 못지않게 지금 이재명 대통령이 하는 조작(기소) 특검이나 대법원장 탄핵은 내란이자 친위 쿠데타\"라며 \"그걸 제대로 비판하고 막아서야 할 역사적 책무가 있고 그걸 해내지 못한다면 역사의 죄인이 되는 것이라고 생각한다.\n\n한 의원은 윤 전 대통령에 대해선 \"계엄·탄핵 과정에서는 개인적인 인연이 아니라 공적 임무와 책임에 집중했다고 분명히 말할 수 있다\"고 했다. 한 의원은 \"(윤 전 대통령과) 개인적인 인연을 가지고 말씀드리자면 사과는 했으면 좋겠다\"며 \"그래야 국민들께서 오히려 계엄에 이르게 된 과정에 있어서 민주당의 여러 가지 문제에 대해서도 쳐다봐 줄 것이다. 계엄 자체에 대해서 윤 전 대통령이 진솔하게 사과해 주면 좋겠다는 개인적인 말씀을 드린다\"고 밝혔다.",
+   "press": "뉴스1",
+   "source": "뉴스1",
+   "link": "https://n.news.naver.com/article/421/0009325524",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 06. \"개인적인 연 있지만\"...한동훈, 尹부부 '옥중기도문' 듣더니\n\n한동훈 무소속 의원은 윤석열 전 대통령 부부의 ‘옥중 기도문’을 들은 뒤 “사과했으면 좋겠다”는 반응을 보였다. 한 의원은 “다만 개인적인 인연을 갖고 말씀드리자면 (윤 전 대통령이) 사과했으면 좋겠다”며 “그래야 국민께서 오히려 계엄에 이르게 된 과정에 있어서 민주당의 여러 문제점에 대해 쳐다봐 주실 거다. 계엄 자체에 대해서 윤 전 대통령이 이제는 진솔하게 사과해 주셨으면 좋겠다”라고 밝혔다.\n\n이 기도문은 이날 오후 7시 서울 서초구 그안에진리교회에서 열리는 구국기도회에 보낸 것으로, “저희가 진리를 소홀히 하고 눈에 보이는 세상과 벗삼기에 몰두하다 보니, 주님을 대적하는 이론과 세력들에 어느덧 포위돼 나라의 근본이 무너지고 존망의 위기에 처하게 됐다”는 등의 내용이 담겼다. 윤 전 대통령은 “나라와 국민의 안전도, 미래에 대한 희망도 요동치고 사라지고 있다”며 “통회하는 마음으로 저희의 실족을 뉘우치고 가슴을 찢으며 회개한다”라고도 했다. 김건희 여사는 “저희가 겪는 고난보다 이 나라와 국민이 겪는 아픔이 더 크지 않길 간절히 기도한다”며 “대한민국에 진실과 정의가 바로 서고, 갈라진 국민의 마음이 다시 하나 되게 하옵소서”라는 내용을 담았다.\n\n출처: 이데일리 / https://n.news.naver.com/article/018/0006419937"
+   "feed": "뉴스 06. 한동훈, 계엄 2년 사과…張 겨냥 \"국민이 그만 됐다고 할 때까지 해야\"\n\n그는 윤석열 전 대통령 탄핵에 찬성한 데 대해 \"탄핵이 아닌 질서 있는 조기 퇴진 방안을 관철하기 위해서 노력했지만 대통령이 조기 퇴진하겠다던 약속을 바꿨다\"며 \"군 통수권을 비롯한 대통령의 권한 행사를 계속 행사하면서 탄핵의 길로 가겠다고 하고, 국방부 장관이 극단적 선택을 시도하는 등 상황이 격앙되… 이어 \"다시 돌아봐도 그건(조기 퇴진은) 당시 상황에서 불가능했다\"며 \"국민 앞에 한 조기 퇴진 약속을 지키도록 대통령을 설득하지 못했다\"고 전했다. 이어 \"2024년 12·3 계엄 못지않게 지금 이재명 대통령이 하는 조작(기소) 특검이나 대법원장 탄핵은 내란이자 친위 쿠데타\"라며 \"그걸 제대로 비판하고 막아서야 할 역사적 책무가 있고 그걸 해내지 못한다면 역사의 죄인이 되는 것이라고 생각한다.\n\n한 의원은 윤 전 대통령에 대해선 \"계엄·탄핵 과정에서는 개인적인 인연이 아니라 공적 임무와 책임에 집중했다고 분명히 말할 수 있다\"고 했다. 한 의원은 \"(윤 전 대통령과) 개인적인 인연을 가지고 말씀드리자면 사과는 했으면 좋겠다\"며 \"그래야 국민들께서 오히려 계엄에 이르게 된 과정에 있어서 민주당의 여러 가지 문제에 대해서도 쳐다봐 줄 것이다. 계엄 자체에 대해서 윤 전 대통령이 진솔하게 사과해 주면 좋겠다는 개인적인 말씀을 드린다\"고 밝혔다.\n\n출처: 뉴스1 / https://n.news.naver.com/article/421/0009325524"
   },
   {
    "no": 8,
@@ -497,15 +460,15 @@
    "file": "08.jpg",
    "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-04/08.jpg",
    "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-04/08.png",
-   "pngBytes": 1536883,
-   "title": "한동훈, 계엄 2주기 대국민 메시지…“尹도 진솔하게 사과했으면”",
-   "summary": "韓, 계엄 2주기 기자간담회서 사과. 당 차원의 사과 메시지를 내놓지 않은 장동혁 대표를 비롯한 국민의힘 지도부를 향해서는 국민이 용서할 때까지 잘못을 인정하고 사과해야…",
-   "summary_long": "韓, 계엄 2주기 기자간담회서 사과. 오승현 기자한동훈 무소속 의원이 12·3 비상계엄 2주기를 맞아 당시 집권 여당 대표로서 책임을 통감한다며 대국민 사과에 나섰다. 당 차원의 사과 메시지를 내놓지 않은 장동혁 대표를 비롯한 국민의힘 지도부를 향해서는 국민이 용서할 때까지 잘못을 인정하고 사과해야 한다고 강조했다.\n\n그는 “저도 탄핵이 아닌 질서 있는 조기 퇴진 방안을 관철하기 위해 노력했다”면서도 “다만 대통령이 조기 퇴진을 하겠다던 약속을 바꿔 군통수권을 비롯한 대통령의 권한을 계속 행사하면서 더 큰 불상사를 막기 위해 불가피하다고 판단했다”고 설명했다. 한 의원은 특히 계엄 사과 여부를 둘러싼 국민의힘 내부 논쟁과 관련해 “계엄이 잘못된 것이라는 것에 대해서는 공당으로서 사과해야 마땅하다”며 “사과하지 않는다고 잘못이 아닌 게 되는 게 아니다”라고 지적했다. 그는 “그래야 국민이 계엄에 이르게 된 민주당의 여러 문제점에 대해서도 쳐다봐 줄 것”이라며 “계엄에 대해 윤석열 전 대통령이 이제는 진솔하게 사과해 주셨으면 좋겠다”고 덧붙였다.",
-   "press": "서울경제",
-   "source": "서울경제",
-   "link": "https://n.news.naver.com/article/011/0004689077",
+   "pngBytes": 1841777,
+   "title": "김민석 \"이리로 오세요\"…정청래는 뒷줄로, 화해는 '아직'",
+   "summary": "더불어민주당 김민석 대표와 정청래 의원 등이 3일 서울 영등포구 한 극장에서 12·3 비상계엄을 기록한 다큐멘터리 영화 '서울의 밤'을 관람하고 있다. 송 의원은 이날…",
+   "summary_long": "더불어민주당 김민석 대표와 정청래 의원 등이 3일 서울 영등포구 한 극장에서 12·3 비상계엄을 기록한 다큐멘터리 영화 '서울의 밤'을 관람하고 있다. 김 대표와 갈등을 빚어온 정청래 전 대표도 참석했는데, 옆자리를 권하는 김 대표의 제안을 피하는 등 여전한 당내 갈등을 보여주기도 했다. 김 대표는 3일 서울 영등포구 CGV에서 한병도 원내대표와 최고위원 등 지도부, 의원들과 함께 영화 '서울의 밤'을 관람했다.\n\n이날 김 대표는 영화관에 입장한 정 전 대표에게 \"이리로 오세요\"라며 옆자리를 권했지만, 정 전 대표는 김 대표의 뒷줄에 자리를 잡았다. 정 전 대표는 영화 관람 후 자신의 페이스북에 \"영화를 보는 내내 국민들이 자랑스러웠다\"면서도 \"2년 전 그때는 우리가 모두 하나였는데, 그때는 우리가 모두 동지이고 전우였는데, 작금의 현실이 가슴 아프다\"고 적었다. 송 의원은 이날 CBS 박성태의 뉴스쇼에 출연해 \"정청래 의원이나 지지한 분들은 장동혁(국민의힘 대표)이 탄핵의 강을 건너야 되는 것처럼 '최민희의 강'을 건너야 한다\"며 \"승복하고 자숙하는 모습을 보여야 한다\"고 말했다.",
+   "press": "노컷뉴스",
+   "source": "노컷뉴스",
+   "link": "https://n.news.naver.com/article/079/0004216684",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 07. 한동훈, 계엄 2주기 대국민 메시지…“尹도 진솔하게 사과했으면”\n\n韓, 계엄 2주기 기자간담회서 사과. 오승현 기자한동훈 무소속 의원이 12·3 비상계엄 2주기를 맞아 당시 집권 여당 대표로서 책임을 통감한다며 대국민 사과에 나섰다. 당 차원의 사과 메시지를 내놓지 않은 장동혁 대표를 비롯한 국민의힘 지도부를 향해서는 국민이 용서할 때까지 잘못을 인정하고 사과해야 한다고 강조했다.\n\n그는 “저도 탄핵이 아닌 질서 있는 조기 퇴진 방안을 관철하기 위해 노력했다”면서도 “다만 대통령이 조기 퇴진을 하겠다던 약속을 바꿔 군통수권을 비롯한 대통령의 권한을 계속 행사하면서 더 큰 불상사를 막기 위해 불가피하다고 판단했다”고 설명했다. 한 의원은 특히 계엄 사과 여부를 둘러싼 국민의힘 내부 논쟁과 관련해 “계엄이 잘못된 것이라는 것에 대해서는 공당으로서 사과해야 마땅하다”며 “사과하지 않는다고 잘못이 아닌 게 되는 게 아니다”라고 지적했다. 그는 “그래야 국민이 계엄에 이르게 된 민주당의 여러 문제점에 대해서도 쳐다봐 줄 것”이라며 “계엄에 대해 윤석열 전 대통령이 이제는 진솔하게 사과해 주셨으면 좋겠다”고 덧붙였다.\n\n출처: 서울경제 / https://n.news.naver.com/article/011/0004689077"
+   "feed": "뉴스 07. 김민석 \"이리로 오세요\"…정청래는 뒷줄로, 화해는 '아직'\n\n더불어민주당 김민석 대표와 정청래 의원 등이 3일 서울 영등포구 한 극장에서 12·3 비상계엄을 기록한 다큐멘터리 영화 '서울의 밤'을 관람하고 있다. 김 대표와 갈등을 빚어온 정청래 전 대표도 참석했는데, 옆자리를 권하는 김 대표의 제안을 피하는 등 여전한 당내 갈등을 보여주기도 했다. 김 대표는 3일 서울 영등포구 CGV에서 한병도 원내대표와 최고위원 등 지도부, 의원들과 함께 영화 '서울의 밤'을 관람했다.\n\n이날 김 대표는 영화관에 입장한 정 전 대표에게 \"이리로 오세요\"라며 옆자리를 권했지만, 정 전 대표는 김 대표의 뒷줄에 자리를 잡았다. 정 전 대표는 영화 관람 후 자신의 페이스북에 \"영화를 보는 내내 국민들이 자랑스러웠다\"면서도 \"2년 전 그때는 우리가 모두 하나였는데, 그때는 우리가 모두 동지이고 전우였는데, 작금의 현실이 가슴 아프다\"고 적었다. 송 의원은 이날 CBS 박성태의 뉴스쇼에 출연해 \"정청래 의원이나 지지한 분들은 장동혁(국민의힘 대표)이 탄핵의 강을 건너야 되는 것처럼 '최민희의 강'을 건너야 한다\"며 \"승복하고 자숙하는 모습을 보여야 한다\"고 말했다.\n\n출처: 노컷뉴스 / https://n.news.naver.com/article/079/0004216684"
   },
   {
    "no": 9,
@@ -514,8 +477,8 @@
    "file": "09.jpg",
    "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-04/09.jpg",
    "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-04/09.png",
-   "pngBytes": 1345891
+   "pngBytes": 1346346
   }
  ],
- "caption": "📰 12월 4일 오늘의 뉴스\n\n1. 한준호 측 \"연세대 편입 전 원광보건대 졸업 누락…멘사는 사실\"(종합)\n   준비단 \"편입 전 졸업증명서 제출, 청문준비 과정서 확인\" 준비단은 \"당초 학부 최종 학력만 제출하는 것으로 인지해 인사청문요청안에는 연세대 졸업증명서만 제출했다\"며…\n2. 장동혁 어묵 사 먹으려하자 사장님 “그냥 가세요”…충남 시장서 ‘면박’\n   장동혁 국민의힘 대표와 장 대표에게 손사래를 치며 “그냥 가세요”라고 말하는 충남 천안 시장의 한 상인 모습. 장동혁 국민의힘 대표가 12·3 내란 2주년인 3일 충남…\n3. [속보] 계엄 2년 맞아 윤석열 부부 '옥중 기도문'…\"가슴을 찢으며 회개\"\n   ▲ 윤석열 전 대통령과 김건희/연합뉴스12·3 비상계엄 사태 2년이 된 3일 윤석열 전 대통령과 김건희 여사가 기도문을 통해 메시지를 내놨다. 윤 전 대통령 측…\n4. 유준상 이어 송승환도… ‘제자 성폭행 혐의’ 남경주 선처 탄원서 철회하기로\n   배우 유준상에 이어 배우 겸 공연기획자 송승환도 제자 성폭행 혐의로 1심에서 실형을 선고받은 뮤지컬 배우 남경주에 대한 선처 탄원서를 철회하겠다고 밝혔다. 앞서 송승환은…\n5. 고개 숙인 한동훈 “尹, 조기 퇴진 약속 바꿨다” [현장영상]\n   AI가 생성한 요약으로 정확하지 않을 수 있어요.윤석열 닮아간다 발언에 이 대통령 광인 행태 지적 정치권 비판. AI가 생성한 요약으로 정확하지 않을 수 있어요.SNS…\n6. \"개인적인 연 있지만\"...한동훈, 尹부부 '옥중기도문' 듣더니\n   한동훈 무소속 의원은 윤석열 전 대통령 부부의 ‘옥중 기도문’을 들은 뒤 “사과했으면 좋겠다”는 반응을 보였다. 한 의원은 “다만 개인적인 인연을 갖고 말씀드리자면…\n7. 한동훈, 계엄 2주기 대국민 메시지…“尹도 진솔하게 사과했으면”\n   韓, 계엄 2주기 기자간담회서 사과. 당 차원의 사과 메시지를 내놓지 않은 장동혁 대표를 비롯한 국민의힘 지도부를 향해서는 국민이 용서할 때까지 잘못을 인정하고 사과해야…\n\n🗣 “저희들이 진리를 소홀히 하고 눈에 보이는 세상과 벗삼기에 몰두하다 보니, 주님을 대적하는 이론과 세력들에 어느덧 포위돼 나라의 근본이 무너지고 존망의 위기에 처하게 됐다”\n이 발언을 그대로 실은 보도 10건 · 연합뉴스 · 연합뉴스TV · 주간조선 · 국제신문\n· 연합뉴스 — 계엄 2년에 尹부부 옥중기도문…\"대적 세력 다스려주시옵소서\"\n· 연합뉴스TV — 尹부부, 계엄 2년에 나란히 옥중기도문…\"나라 존망 위기, 대적 세력 다스려달라\"\n· 주간조선 — 계엄 2년, 尹부부 옥중 기도문…주님을 대적하는 세력 다스려달라\"\n· 국제신문 — 尹, 계엄 2년에 옥중기도문 공개…“대적 세력 다스려달라”\n· 시사저널 — 윤석열·김건희, 12·3 옥중기도문 공개…“대적 세력 다스려주소서”\n\n자세한 내용은 각 카드에서 확인하세요.\n\n#뉴스 #뉴스요약 #시사 #대학생 #오늘의뉴스 #뉴보대 #한국대학생포럼\n\n출처: 강원도민일보, 뉴시스, 서울경제, 이데일리, 조선비즈, 채널A, 한겨레"
+ "caption": "📰 12월 4일 오늘의 뉴스\n\n1. 장동혁 어묵 사 먹으려 하자 사장님 “그냥 가세요”…충남 시장서 ‘면박’\n   장동혁 국민의힘 대표와 장 대표에게 손사래를 치며 “그냥 가세요”라고 말하는 충남 천안 시장의 한 상인 모습. 장동혁 국민의힘 대표가 12·3 내란 2주년인 3일 충남…\n2. 이 대통령 \"2년 전 오늘, 성공확률 90% 친위쿠데타 좌절\"\n   이재명 대통령은 3일 자신의 엑스에 글을 올려 \"2년전 오늘 밤에는 대다수 대한민국 국민이 목숨을 걸고 함께 싸워 성공확률 90%라는 친위쿠데타를 좌절시켰다\"고 밝혔다.…\n3. 한 남학생 둘러싸더니 무차별 폭행…인천 영상 일파만파\n   인천에서 중학생 무리가 후배 한 명을 집단으로 폭행하는 영상이 확산하며 공분이 일고 있습니다. 한 학생이 피해 학생의 얼굴을 발로 차고 또 다른 학생은 다리를 걸어서…\n4. \"손님 몰리면 힘들어\"…사장님 몰래 가게 문 닫은 10대 알바생들\n   자영업을 하는 한 업주가 자리를 비운 사이 10대 아르바이트생 2명이 임의로 가게 문을 닫았다는 사연이 온라인에서 화제입니다. 확인해 보니 토요일에 근무하는 아르바이트생…\n5. \"개인적인 연 있지만\"...한동훈, 尹부부 '옥중기도문' 듣더니\n   한동훈 무소속 의원은 윤석열 전 대통령 부부의 ‘옥중 기도문’을 들은 뒤 “사과했으면 좋겠다”는 반응을 보였다. 한 의원은 “다만 개인적인 인연을 갖고 말씀드리자면…\n6. 한동훈, 계엄 2년 사과…張 겨냥 \"국민이 그만 됐다고 할 때까지 해야\"\n   한 의원은 윤 전 대통령에 대해선 \"계엄·탄핵 과정에서는 개인적인 인연이 아니라 공적 임무와 책임에 집중했다고 분명히 말할 수 있다\"고 했다. 한 의원은 \" 개인적인…\n7. 김민석 \"이리로 오세요\"…정청래는 뒷줄로, 화해는 '아직'\n   더불어민주당 김민석 대표와 정청래 의원 등이 3일 서울 영등포구 한 극장에서 12·3 비상계엄을 기록한 다큐멘터리 영화 '서울의 밤'을 관람하고 있다. 송 의원은 이날…\n\n🗣 “체포 암살을 각오한 채 훌쩍이는 아내가 운전하는 차를 타고 여의도를 향할 때, 이 위기를 이겨 낼 힘은 오로지 국민에게 있음을 절감하며 국민들께 호소했고, 자동소총과 장갑차로 무장한 쿠데타군은 마침내 국민의 장벽앞에 굴복했다”\n이 발언을 그대로 실은 보도 10건 · 연합뉴스TV · 채널A · 한겨레 · 강원일보\n· 연합뉴스TV — 이 대통령 \"국민, 목숨 걸고 친위쿠데타 좌절…분골쇄신할 것\"\n· 채널A — 이 대통령 “2년 전 친위쿠데타 좌절시킨 위대한 국민…감사하고 존경·사랑”\n· 한겨레 — 이 대통령 “국민 목숨 걸고 싸워 성공 확률 90% 친위쿠데타 좌절시켜”\n· 강원일보 — [속보] 李대통령 “2년 전 오늘 밤 대다수 국민이 목숨 걸도 싸워 성공 확률 90%라는 친위 쿠데타 좌절시켜…위대한 국민 여러분 감사하고 존경”\n· 매일일보 — 李 \"2년 전 오늘, 국민이 목숨 걸고 싸워 친위쿠데타 좌절시켰다\"\n\n자세한 내용은 각 카드에서 확인하세요.\n\n#뉴스 #뉴스요약 #시사 #대학생 #오늘의뉴스 #뉴보대 #한국대학생포럼 #대통령실\n\n출처: MBN, SBS, 노컷뉴스, 뉴스1, 미디어오늘, 이데일리, 한겨레"
 }
