@@ -1,329 +1,292 @@
 {
- "date": "2026-12-06",
- "generated_at": "2026-12-06T12:38:31+09:00",
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T12:55:13+09:00",
  "mode": "daily",
- "window_start": "2026-12-05T00:00:00+09:00",
- "window_end": "2026-12-05T23:59:59+09:00",
+ "window_start": "2026-12-06T00:00:00+09:00",
+ "window_end": "2026-12-06T23:59:59+09:00",
  "outro": true,
  "items": [
   {
-   "title": "'법 앞에 평등' 넥타이 매고...조희대 \"사법부 전례 없는 도전\" [앵커리포트]",
-   "source": "YTN",
-   "url": "https://n.news.naver.com/article/052/0002442493",
-   "published_at": "2026-12-05T12:05:22+09:00",
+   "title": "“고졸 출신 IQ 163 멘사 천재가 노숙하고 알바하면서 대학 들어가고, 아나운서 되고 마침내 국회의원까지 된 흙수저 천재 신화?⋯국힘, 李대통령에 한준호 지명 철회 촉구",
+   "source": "강원일보",
+   "url": "https://n.news.naver.com/article/087/0001235777",
+   "published_at": "2026-12-06T16:17:08+09:00",
    "section_id": "100",
    "view_rank": 1,
    "selection": "정치",
-   "summary": "\"사법부가 전례 없는 도전에 직면했다\"며 말문을 열었습니다. [조 희 대 / 대법원장 : 오늘날 사법부는 전례 없는 변화와 도전에 직면해 있습니다.",
-   "summary_long": "전국 법원장 회의에 참석한 조희대 대법원장. \"사법부가 전례 없는 도전에 직면했다\"며 말문을 열었습니다. \"법 앞에 평등\"이라고 쓴 넥타이가 눈길을 끌었습니다.\n\n[조 희 대 / 대법원장 : 오늘날 사법부는 전례 없는 변화와 도전에 직면해 있습니다. [조 희 대 / 대법원장 : 우리 법원은 어떠한 시련 속에서도 흔들림 없이 본연의 사명을 다해야 합니다.]. 디자이너 이상봉 씨가 제작한 것으로, 대법원이 지향하는 가치인 '자유, 평등, 정의'도 적혀 있는데요, 이른바 '사법개혁 3법' 입법 논란이 이어지거나, 처음 탄핵안 논의가 시작됐을 때처럼 '사법 독립'을 강조하는 순간마다 공개석상에서 착용했던 넥타이입니다.",
+   "summary": "국민의힘은 6일 ‘허위 학력·이력’ 논란에 휩싸인 한준호 행정안전부 장관 후보자에 대한 이재명 대통령의 즉각적인 지명 철회를 요구하며 파상 공세를 이어갔다. 아울러 한…",
+   "summary_long": "◇한준호 행정안전부 장관 후보자가 3일 인사청문회 준비 사무실이 마련된 서울 종로구 광화문 플래티넘 빌딩으로 출근하며 발언하고 있다. 국민의힘은 6일 ‘허위 학력·이력’ 논란에 휩싸인 한준호 행정안전부 장관 후보자에 대한 이재명 대통령의 즉각적인 지명 철회를 요구하며 파상 공세를 이어갔다. 이어 “모든 서사를 정리하면 ’고졸 출신 IQ 163 멘사 천재가 군대 다녀와서 노숙하고 알바하고 신문 배달하고 여행사 가이드도 하고, 그러면서 수능 쳐서 대학 들어가고 인공위성 알고리즘 프로그래머도 하고 파일럿도 준비하고 ‘공포의 애널리스트’를 거쳐 방송 아나운서가 되고 마침내 국회의원까지 됐다‘는…\n\n아울러 한 후보자의 ’싱가포르인 비하 논란‘ 발언에 대해서도 “대한민국의 행안부 장관이 된다면, 외교적 문제가 될 것”이라며 “인종차별주의자 한 후보자의 임명 강행은 이재명 정부 국정 과제에 정면 배치된다”고 꼬집었다. 윤상현 의원도 페이스북 글에서 “대한민국 행안부 장관 후보자의 인종 비하 발언이 홍콩 유력 언론에 이어 싱가포르 현지 언론에까지 보도되고 있다. 주진우 의원은 국회에서 기자회견을 열고 “학부에서 수학을 전공한 한 후보자의 석사 논문에 나눗셈 등 기초적 계산이 틀린 부분이 다수 발견됐다”고 밝혔다.",
    "quotes": [
-    "사법부가 전례 없는 도전에 직면했다",
-    "모든 국민이 법 앞에 평등하다"
+    "더불어민주당은 ‘허위 학력을 위조하거나 날조한 게 아니다’, ‘학벌주의에 입각한 공격’이라는 식으로 무리한 옹호를 하는데 이 같은 해명은 사안의 본질을 왜곡하고 국민을 호도하는 행위",
+    "대한민국 행안부 장관 후보자의 인종 비하 발언이 홍콩 유력 언론에 이어 싱가포르 현지 언론에까지 보도되고 있다. 역대 이런 나라 망신이 또 있었나",
+    "논문에서 ’Chinese‘를 ’hinese‘로, 한국 방송 콘텐츠의 유통 대상인 ’중국 내‘를 ’in Korea‘로 적는 등 영어 오류도 발견됐다"
    ],
-   "press": "YTN",
+   "press": "강원일보",
    "photo": "01.jpg",
    "quoted": {
-    "quote": "모든 국민이 법 앞에 평등하다",
-    "n": 2,
-    "verified": 0,
-    "items": [
-     {
-      "press": "YTN",
-      "title": "‘법 앞에 평등' 넥타이 매고...조희대 “사법부 전례 없는 도전” [앵커리포트]",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MLUtHNlVNWV9SVVVtQUZ2QkV1OXgzZWtIUlhVR1pTZ0tRYzFEUDBVVmpESGxUeDNLX3h1VGNjdEczQ0hKb1JTWVpOcTBuNk9kWVc0SlB2Rk1jZF84TEdIWGVDc1pwSFY1QW13a0taNG4ybGFxU1E?oc=5"
-     },
-     {
-      "press": "YTN",
-      "title": "조희대, 작심 발언...\"전례없는 도전에 사명 다해야\"",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9EajZHZXJteGQtXzhVRmIyY2RINDBJRnZ5MVZmU0ZiZ2xFaHh3bXBGYmZROFJOeDRqbVBfUnNtNHFBRXNNRWFFWVE3enZQTDlJdERDdVFUQzFGV3E2TkFUeUl3emxUYUtHdVRqQW5HekFTRWhQQ1E?oc=5"
-     }
-    ]
-   }
-  },
-  {
-   "title": "학력·IQ·멘사·노숙·법카... 한준호 의혹에 與도 “황당”",
-   "source": "조선일보",
-   "url": "https://n.news.naver.com/article/023/0004013606",
-   "published_at": "2026-12-05T00:38:43+09:00",
-   "section_id": "100",
-   "view_rank": 2,
-   "selection": "정치",
-   "summary": "행안부장관 후보자 커지는 논란. 한준호 행정안전부 장관 후보자가 4일 오후 점심식사를 위해 서울 종로구 인사청문회 준비사무실에서 나서고 있다./뉴시스.",
-   "summary_long": "행안부장관 후보자 커지는 논란. 한준호 행정안전부 장관 후보자가 4일 오후 점심식사를 위해 서울 종로구 인사청문회 준비사무실에서 나서고 있다./뉴시스. 한준호 행정안전부 장관 후보자의 학력과 경력 등을 둘러싼 논란이 확산하고 있다.\n\n인사청문요청안에 원광보건대 졸업 사실을 누락한 데 이어 과거 인터뷰와 방송 등에서 소개한 학력과 IQ(지능지수), 멘사(IQ 상위 2% 모임) 회원 자격, 군 복무 이후 행적 등이 실제 기록과 다르다는 지적이 잇따르고 있기 때문이다. 하지만 한 후보자는 2009년 이전 인터뷰에서도 IQ 163과 멘사 회원임을 내세운 적이 있다. 하지만 한 후보자 측은 “후보자가 법인카드를 제공받거나 사용한 사실이 없고, 관계자들의 카드 사용도 인지하지 못했다”고 했다.",
-   "quotes": [
-    "인사청문자료에 ‘1996년 3월 연세대 입학’이라고 기재된 부분은 편입학으로 96학번이 부여됐기 때문에 착오가 있었다",
-    "2002년 3월 입회 시험에 응시해 IQ 154로 합격했고, 정식 회원 가입은 2009년 6월 이뤄졌다",
-    "본인이 ‘수능을 응시한 적이 있다’고 언급한 적이 없다. 해당 내용은 언론사 측에서 기재한 내용"
-   ],
-   "press": "조선일보",
-   "photo": "02.jpg",
-   "quoted": {
-    "quote": "2002년 3월 입회 시험에 응시해 IQ 154로 합격했고, 정식 회원 가입은 2009년 6월 이뤄졌다",
-    "n": 5,
-    "verified": 0,
-    "items": [
-     {
-      "press": "조선일보",
-      "title": "학력·IQ·멘사·노숙·법카... 한준호 의혹에 與도 \"황당\"",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZ2Z1V2R5MkQxOXkwanZrQW14WjA2NW5VR2FGblRMOF9NbGVFa2g0cmlDeW5JRllQMjY0MGVlbnlweWVMN0Y3TEN4b1BrbjBWdlZNbUJlSWxsQUFSc1FXWEtjX1FTSzM3ZHJPUjFMUkd4UWEtRXdINTZBVGpnWFVMRlEyWmY0dw?oc=5"
-     },
-     {
-      "press": "미디어인뉴스",
-      "title": "한준호 학력 누락 고발…원광보건대 졸업·연세대 편입부터 '멘사 이력'까지 논란 확산",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CelJ4UFJtdThfcjdRZ25yN2g4ZkhlcGNxZERCMzdIMmtoZklleXpVSk83cmFDLV94SVRaa0xmZjNJSm5ZX1NubDVycm9PSG9ndjJYQ3ZkenhjcElRWUxtQ2RGOHdFZHAtRFdIR0dB?oc=5"
-     },
-     {
-      "press": "뉴스1",
-      "title": "與, 한준호 학력 논란에 \"큰 문제 아냐\" \"주진우, 또 부풀리기\"(종합)",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96eVBCNUlfQ1hFRDFoN2JvSTJubEZUVzN3cEtkY0NwY2FDX2MxWTJPc3VucHp0YUN3TUdZWUpaVnFoZ3ByOVlrakNnbktpaDFiTkI4Rm1pN3h5dw?oc=5"
-     },
-     {
-      "press": "쿠키뉴스",
-      "title": "학력 누락 사과한 한준호…멘사 경력·인종 비하 발언도 도마에",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9laXhYejFSTUhOZ2o0d042OWgtWll3cVo4QlpYeENaQUt6dzhjWmQ4cnB6dVhaLURhRVZ1SUhLYl9IRHdocUlSNGljQTh4TC1OTDhHSC1mTkFIelZ2SG4zak52QQ?oc=5"
-     },
-     {
-      "press": "(언론사 미상)",
-      "title": "쿠키뉴스 - 쿠키뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIZG5PRTNYbzhZcS13V1Z4em1mbGZHV2MtTEhDd0xvYVlCcVRSWktnTXVCSC1xVTB3OEhsWGJSZGdsREZPeHhPRmZuMzNHU0pnNnRuNWV4dDRqNXVZbHI1OHFrNng?oc=5"
-     }
-    ]
-   }
-  },
-  {
-   "title": "‘12월에 20도’ 역대 최강 엘니뇨, 내년 봄까지 간다",
-   "source": "국민일보",
-   "url": "https://n.news.naver.com/article/005/0001889405",
-   "published_at": "2026-12-05T05:04:13+09:00",
-   "section_id": "102",
-   "view_rank": 1,
-   "selection": "경제·시사",
-   "summary": "계절 시계를 거꾸로 돌린 주범으로 지목되는 ‘역대 최강’ 엘니뇨가 올겨울 절정을 지나 내년 봄까지도 쉽사리 물러나지 않을 전망이다. 엘니뇨·라니냐 감시구역의 해수면…",
-   "summary_long": "연합뉴스 12월에 접어들었는데도 제주도의 한낮 기온이 20도를 넘나드는 등 예년답지 않은 이례적인 포근한 겨울이 전국적으로 이어지고 있다. 계절 시계를 거꾸로 돌린 주범으로 지목되는 ‘역대 최강’ 엘니뇨가 올겨울 절정을 지나 내년 봄까지도 쉽사리 물러나지 않을 전망이다. 세계기상기구(WMO)가 지난 3일 공개한 ‘엘니뇨·라니냐 전망’에 따르면 현재 매우 강하게 발달한 엘니뇨가 내년 2월까지 이어질 확률은 사실상 100%에 달한다.\n\n반대로 엘니뇨와 정반대 현상인 라니냐가 내년 5월까지 나타날 가능성은 “무시해도 될 수준”이라는 게 WMO의 진단이다. 엘니뇨는 적도 부근 무역풍이 약해지면서 따뜻한 바닷물이 동쪽으로 밀려가 열대 동태평양 해수면 온도가 평년보다 높아지는 자연현상이다. 엘니뇨·라니냐 감시구역(Nino 3.4)의 해수면 온도가 3개월 이동 평균 기준으로 5개월 이상 평년보다 0.5도 이상 높으면 그 첫 달부터 엘니뇨가 시작된 것으로 판단한다.",
-   "press": "국민일보",
-   "photo": "03.jpg"
-  },
-  {
-   "title": "“3분 전까지 술 먹다가”…연말 음주 단속에서 600여 명 적발",
-   "source": "KBS",
-   "url": "https://n.news.naver.com/article/056/0012307480",
-   "published_at": "2026-12-05T12:00:44+09:00",
-   "section_id": "102",
-   "view_rank": 1,
-   "selection": "경제·시사",
-   "summary": "연말 연시를 앞두고 경찰이 특별 음주 단속에 나섰습니다. 어젯밤에도 불시 단속을 벌였는데, 전국에서 600여 명의 음주운전자가 적발됐습니다.",
-   "summary_long": "연말 연시를 앞두고 경찰이 특별 음주 단속에 나섰습니다. 어젯밤에도 불시 단속을 벌였는데, 전국에서 600여 명의 음주운전자가 적발됐습니다. 혈중알코올농도는 면허 정지 수준이었습니다.\n\n역시 면허 정지 수치가 나왔습니다. [경찰-음주운전자/음성변조 : \"(마지막으로 술 드신 게 몇 시실까요?) 3분 전? 면허 취소 수준이 382건 면허 정지는 250건, 측정 거부 사례도 14건 있었습니다.",
-   "quotes": [
-    "술을 한 잔이라도 마셨다면 절대로 운전대를 잡지 마시고 반드시 대리운전이나 대중교통을 이용해주시길",
-    "(마지막으로 술 드신 게 몇 시실까요?) 3분 전? (3분 전에요?) 걸리기 바로 직전에",
-    "(0.028. 훈방 조치요. 방금 드셨다 그랬나요?) 2시간 전. (뭐 드셨어요?) 맥주"
-   ],
-   "press": "KBS",
-   "photo": "04.jpg",
-   "quoted": {
-    "quote": "술을 한 잔이라도 마셨다면 절대로 운전대를 잡지 마시고 반드시 대리운전이나 대중교통을 이용해주시길",
+    "quote": "더불어민주당은 ‘허위 학력을 위조하거나 날조한 게 아니다’, ‘학벌주의에 입각한 공격’이라는 식으로 무리한 옹호를 하는데 이 같은 해명은 사안의 본질을 왜곡하고 국민을 호도하는 행위",
     "n": 4,
     "verified": 0,
     "items": [
      {
-      "press": "연합뉴스TV",
-      "title": "불금 음주운전에 \"버릇 같아, 죄송\"…2시간 만에 9명 적발",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCVmhyZTFDV1lSZlpYeUFzVTIwTGt6ZV94MTM4bDNTYlhZZGIxTWFEQlNQenAyQUVvVmpfbzhwd19DQmhSY3BGVGpuOHdYdmNwT0VHeEo2Y1M5b0xnODhYOFlYMkxhZDA?oc=5"
+      "press": "연합뉴스",
+      "title": "국힘 \"한준호, 허언증·인종비하…李대통령 지명 철회해야\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03RjY5bHdTWmdGMEpHQmZ5cDNKRHRvNVNaVEdQOFNNeDQyX3hKOG5fdGFicUJsY1dRa2cwNjk4SDJpQXdLSHN3YUlRdlZwSFhsRE5hMnI4QkVrM0XSAWBBVV95cUxNVHBCNnpWTEpGZmhSVl9yZFVlTVlrMXBhWVU2N2ZNSFdsXzVubjFTTmhlSFBYYnBhR0lCTWZYcFhwUGRuN0VRejZ6RnhEX3BHYUNnRml3MGR1VlNFdnlKNjA?oc=5"
      },
      {
-      "press": "KBS 뉴스",
-      "title": "“3분 전까지 술 먹다가”…연말 음주 단속에서 600여 명 적발",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81VGxlODdwek9TQ0w0Q2FlQTVsMWxRWFNFMWZYQ1YwT1RLU2VBVk9UQ1JMcXN3enhZaU04MFFQc2I2cWhOX3oxbm5LN0xTc3VXUEd5ZmdZTV9PVlE?oc=5"
+      "press": "MBC 뉴스",
+      "title": "주진우 \"한준호 석사논문 덧셈·뺄셈도 틀려\"‥국힘, 연일 총공세",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvQ3UyWm9wSUxVWEpfSDY2WkY5ckhTOUV5emY0bFVXbnJrUzVsNkRtM0dLU1gxVEVXNjFxU3FNQmRJbk1wZXJYdFFYWVRiQ25WcTl1Ul9HQzBxVUlmUDNZWS1KVlBnS01acnBzZ2FOc1NzcFp2djZUddIBeEFVX3lxTE9pWklPWDJzWUZna1R3U19VcXlXWFJkSVNQZ3BtYWVjNF9yWEswM3AzREhtcG1hTW96WVY4Qzdtd1FqTEhxdXV2VGt3djZqdm8xZExsN2dfYkxubk1FenJET3B6VlR4WnVaMnBHTVhIYVBtaTRwSkJacw?oc=5"
      },
      {
-      "press": "채널A",
-      "title": "10분마다 음주운전 적발…걸리자 “2차 가는 길”",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HYXltWXRFYXZGRTZZbUUtaUhFSWJiUzhPYXViSWd1RzBVVEZYSk0xMmR4OGVfazVqQzkweElBM0RIbmtCbEduRnZjX1VoemFCaDRxOXk1dGlJWjlnWU1IbU5sY9IBY0FVX3lxTE9HYXltWXRFYXZGRTZZbUUtaUhFSWJiUzhPYXViSWd1RzBVVEZYSk0xMmR4OGVfazVqQzkweElBM0RIbmtCbEduRnZjX1VoemFCaDRxOXk1dGlJWjlnWU1IbU5sYw?oc=5"
+      "press": "매일신문",
+      "title": "`흙수저 천재 신화, 거짓말로 점철` 국힘, 한준호 `허위 학력·이력` 의혹 맹폭",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBkdzdsTG8zRXFRZ0NFYzBDRlc4b2V0R2NLMHRxSWtNZXVOOE54QVl5aGhlbG9neFFJMnpGWGFYd2luZU1hQ3QydTlTNnZTNzh6QnRjSUxPcXcwT3ZtdHAxMmxn?oc=5"
      },
      {
-      "press": "KBS 뉴스",
-      "title": "서울 강남 연말 음주단속에서 9명 적발…밤사이 사건사고",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LcGE4T012aGtGaGx1V24xdWFzdWoxUWc5ZTZiTHJvREpZM1hyLWdDRUtFNi15Y1FIdGZFSUpWc28tdlRJaUhvcGdWVklDdWwwWkdCRk8zOXFmT2M?oc=5"
+      "press": "강원도민일보",
+      "title": "국힘 “한준호, 거짓말과 뻥튀기로 점철…지명 철회해야”",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TNlgxRHBBLUhOeWxib2xnYkRBMEx0aE8yVVhna0JsUFJwNkFVZWFGTHVzS21pT3JBUXY2TUdBbXlVRE1XS1ZoSmhLeXFDNk9wTVp0bWlwVlRjbWNneTRJal91WkZ3Zw?oc=5"
      }
     ]
    }
   },
   {
-   "title": "한동훈 “‘조작제명’으로 모욕 겪었지만 복귀할 것... 보수, 합쳐야 이긴다”",
+   "title": "文정부 때 좌천, 尹정부서 회생, 李정부가 발탁한 임웅순<하>",
    "source": "조선일보",
-   "url": "https://n.news.naver.com/article/023/0004013654",
-   "published_at": "2026-12-05T15:53:11+09:00",
+   "url": "https://n.news.naver.com/article/023/0004013664",
+   "published_at": "2026-12-06T05:31:08+09:00",
    "section_id": "100",
    "view_rank": 2,
-   "comment_count": 1838,
-   "comment_agree": 353,
-   "comment_disagree": 99,
-   "division_balance": 0.438053,
-   "division_score": 2.679085,
-   "selection": "찬반 쟁점",
-   "summary": "한동훈 무소속 의원은 5일 자신에 대한 국민의힘의 징계를 ‘조작 제명’으로 규정하며 국민의힘 복귀 의지를 재차 밝혔다. 이 자리에서 한 의원은 “말도 안 되는 ‘조작…",
-   "summary_long": "한동훈 무소속 의원은 5일 자신에 대한 국민의힘의 징계를 ‘조작 제명’으로 규정하며 국민의힘 복귀 의지를 재차 밝혔다. 한 의원은 이날 경북 영주시 영주시민회관에서 한국여성유권자연맹 영주시지부 주최로 열린 초청 강연에 참석했다. 이 자리에서 한 의원은 “말도 안 되는 ‘조작 제명’으로 수모와 모욕을 겪었지만 10개월 동안 정치적 해법을 모색했다”며 “조작 징계의 내막이 새롭게 드러난 만큼 법적으로 복귀하려는 이유는 저를 위한 것이 아니라 우리가 이기기 위해서”라고 했다.\n\n한동훈 무소속 의원이 3일 오후 서울 여의도 국회 의원회관에서 열린 '비상계엄 2주년 및 정치 현안 관련 기자간담회'에서 생각에 잠겨 있다./뉴스1. 국민의힘에선 지난 1월 한 의원 제명 과정에서 장동혁 대표가 외부 인사를 통해 윤리위 결정에 관여했다는 의혹이 최근 제기됐다. 이에 한 의원은 제명 무효 확인 소송과 함께 징계 효력 정지 가처분 신청을 법원에 낸 상태다.",
+   "selection": "정치",
+   "summary": "임웅순 외교부 장관 후보자는 문재인 정부에서 잇달아 좌천성 인사를 겪은 후, 윤석열 정부에서 기사회생, 대사가 되고 이재명 정부에서 대통령의 핵심 외교 참모로…",
+   "summary_long": "임웅순 외교부 장관 후보자는 문재인 정부에서 잇달아 좌천성 인사를 겪은 후, 윤석열 정부에서 기사회생, 대사가 되고 이재명 정부에서 대통령의 핵심 외교 참모로 발탁됐습니다. 그의 외교부 후배는 “임 후보자에게 문재인 정부는 악몽에 가까운 시간이었다”고 했습니다. 이 대통령의 출국에 맞춰 임 후보자는 이재명 정부의 초대 국가안보실 2차장으로 발탁됐습니다.\n\n윤석열 정부에서 고위직을 지낸 일부 외교관들은 장기간 보직을 받지 못한 채 대우빌딩에 있는 외교부 별관에서 대기하고 있습니다. 문재인 정부 시절 생각지도 못한 징계로 고초를 겪었던 임 후보자는 최근 외교부가 오랜 기간 축적해 온 외교관 양성 시스템과 조직의 기능이 훼손되는 것 아니냐고 우려해 왔다고 합니다. ‘외교부에 적이 없는 남자’ 임웅순 후보자가 자신이 겪었던 시련을 후배 외교관들이 되풀이하지 않도록 할 수 있을지, 대통령의 뜻을 충실히 이행해 온 참모를 넘어서 대한민국 외교 전략을 만들어 관철시키는 외교부 장관이 될 지 주목됩니다.",
    "quotes": [
-    "조작 징계의 내막이 새롭게 드러난 만큼 법적으로 복귀하려는 이유는 저를 위한 것이 아니라 우리가 이기기 위해서",
-    "말도 안 되는 ‘조작 제명’으로 수모와 모욕을 겪었지만 10개월 동안 정치적 해법을 모색했다",
-    "저 사람들은 자기들끼리 싸우다가도 공동의 적이 생기면 언제 그랬느냐는 듯 뭉친다"
+    "조현 장관이 외교부의 정상적인 인사를 노력하지 않은 것은 아니나 역부족이었다. 청와대의 ‘그립’이 워낙 강해서 거의 관철되지 않았다",
+    "임 후보자에게 문재인 정부는 악몽에 가까운 시간이었다"
    ],
    "press": "조선일보",
-   "photo": "05.jpg",
+   "photo": "02.jpg",
    "quoted": {
-    "quote": "조작 징계의 내막이 새롭게 드러난 만큼 법적으로 복귀하려는 이유는 저를 위한 것이 아니라 우리가 이기기 위해서",
-    "n": 6,
+    "quote": "조현 장관이 외교부의 정상적인 인사를 노력하지 않은 것은 아니나 역부족이었다. 청와대의 ‘그립’이 워낙 강해서 거의 관철되지 않았다",
+    "n": 1,
     "verified": 0,
     "items": [
      {
       "press": "조선일보",
-      "title": "한동훈 “‘조작제명’으로 모욕 겪었지만 복귀할 것... 보수, 합쳐야 이긴다”",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSHJtSzFoUWd6SkROekZwakJiMTFybkhxVmlRNGxFNUNFb2NiYTAxTEZUMko4SExNcnlIUjdWU2hmd0w1YkZFQTJvTjUtSGprUGtZWUxtRGpsb2hSR1hmcnRudVNBLXhVSnhtTmhIRmZpQThXMnN5N3c4U1Z5Ymt5TDVfSG5LUQ?oc=5"
-     },
-     {
-      "press": "한국경제",
-      "title": "한동훈 \"합쳐야 이긴다…'조작 징계' 바로잡고 국힘 복귀할 것\"",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56aUJFdEJ2cVFrcmNPTW9qUUlTUTZSVWRIa0tsSkt4X1N6LXROUS11TFRVdWhJWWlRX2ptUmc1VXVHM252V1FBemRCLVhybDF5UmtNaGtXamVyZw?oc=5"
-     },
-     {
-      "press": "한국일보",
-      "title": "한동훈 \"'조작 징계' 바로잡고 복귀…우리가 이기기 위해서\"",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZN0hyM2dtdWtIcWdrdzhPeFpCY2NLS3dySHVIdF9fQy04OHFjckE0czZvNjZSMjB3cm9PQ2JlWEtPelhvdHBPNkRScG1KbWY3NFp4U1dUcmhuQzRRR2tfcHg4UGszbUdkVW5pUnp30gFzQVVfeXFMUFdmb1c2NDN1YXptMWJJS0J5NFpvakxtZExnZVdfMFR6Z3FiXzBBNEV4TEtlQ2RiQTEwdi04RDMycWVPdFdGQUFxczdWbHdrQ0JDVFVMOElrTFVwOWJtUTNJVnFvZm5RQUhLN2xiOUFlQ05iYw?oc=5"
-     },
-     {
-      "press": "대전일보",
-      "title": "한동훈 의원 \"합쳐야 이긴다\"…'조작 제명' 주장하며 野 복귀 승부수 |",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ObHRxd3FVMG9uQWdsMHdPY2tTMnhhTkRwWlR6NTBXR1ZaZUh3UjNVek14WHY1NWh3Qnlobm5YWTVHTzZwQ3JnSGZ6TjRSSUZsUXJKblpydE00TUYzaHd5RE5mMGF4Y08yenNsRmE0dHFyNzA?oc=5"
-     },
-     {
-      "press": "경북도민일보",
-      "title": "한동훈 \"'조작 징계' 바로잡고 당 복귀할 것…보수 합쳐야 이긴다\"",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lSVE4d2k2cldDNXBsUzhBbXczdE80NEpDRFN5MU1tOWZLdnF1Z2JtU2M0R3RrNl9pRkxHc2Y2VnA3aU5ndkV5MXJ2ZHlnenJFZkZnNFhFUTNLanN1VHdLVDE0RDVadFhaV2c?oc=5"
-     },
-     {
-      "press": "뉴스1",
-      "title": "한동훈 \"'조작 징계' 바로잡고 복귀…보수 합쳐야 이긴다\"",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80UkdXSV82RWozY0ZCVnNyVlItU0tKQ0xCaVFhdE5mVUNfenpqMWRjZmdlaVFGUHJGQS1jdW5FZ3ZuMEppZWQ0bU9za2wwMEtKLU15ZENaOFhwZ3h5MXQ4?oc=5"
+      "title": "文정부 때 좌천, 尹정부서 회생, 李정부가 발탁한 임웅순",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMEFfMWF0V3pkWmVJWXVvNDlLdkZNVU9ZdzgxYkZ5WVI5Yzc1c2p6cG5rZmJOOHlCbk5fSlFaTGZ0eURvNmNJalpJOEZLV0J4RU9mbDhTRjB5ZHhuY1FPSzJjX1M2S21DaEtPQktmVlQzMFcxU1BsWmJzSkVSNjNFbmlVUnNSRGRRQTZ1S1hGZnBKdw?oc=5"
      }
     ]
    }
   },
   {
-   "title": "한동훈 \"'조작 징계' 바로잡고 복귀…우리가 이기기 위해서\"",
-   "source": "한국일보",
-   "url": "https://n.news.naver.com/article/469/0000969689",
-   "published_at": "2026-12-05T15:41:12+09:00",
+   "title": "김동현이 100억 주고 산 압구정 집, 3주 만에 12억 '뚝'…무슨 일[누구집]",
+   "source": "이데일리",
+   "url": "https://n.news.naver.com/article/018/0006420739",
+   "published_at": "2026-12-06T08:02:10+09:00",
+   "section_id": "101",
+   "view_rank": 1,
+   "selection": "경제·시사",
+   "summary": "매매대금 절반 집주인에게 빌려 마련 종합격투기 선수 출신 방송인 김동현이 서울 강남구 압구정동의 한 아파트를 100억원에 매입한 소식이 전해지며 많은 관심을 받았습니다.…",
+   "summary_long": "매매대금 절반 집주인에게 빌려 마련 종합격투기 선수 출신 방송인 김동현이 서울 강남구 압구정동의 한 아파트를 100억원에 매입한 소식이 전해지며 많은 관심을 받았습니다. 김동현은 매매대금의 절반가량을 기존 집주인에게 빌려 마련한 것으로 알려졌는데요. 최근 강남권을 중심으로 집값 하락세가 이어지며 해당 아파트 역시 수억원씩 낮은 가격에 거래되고 있습니다.\n\n6일 부동산업계에 따르면 김동현이 매입한 아파트는 서울 강남구 압구정동에 있는 ‘신현대12차’입니다. 김동현은 지난 9월 23일 해당 아파트 전용면적 182㎡를 100억원에 매입하는 계약을 체결했습니다. 통상 채권최고액이 대출 원금의 120% 수준에서 설정된다는 점을 고려하면 김동현은 매매대금의 절반인 50억원가량을 기존 집주인에게 빌린 것으로 추정됩니다.",
+   "press": "이데일리",
+   "photo": "03.jpg"
+  },
+  {
+   "title": "\"1년 귤 농사 10분 만에 쑥대밭\"...제주·호남에 우박 '날벼락'",
+   "source": "YTN",
+   "url": "https://n.news.naver.com/article/052/0002442802",
+   "published_at": "2026-12-06T17:55:53+09:00",
+   "section_id": "102",
+   "view_rank": 1,
+   "selection": "경제·시사",
+   "summary": "전국에 이례적인 겨울 호우와 강풍이 이어진 가운데 제주도에는 대낮에 난데없는 우박에 떨어져 피해가 잇따르고 있습니다. 밤사이에는 전남광주 일대에도 장대비 같은 우박이…",
+   "summary_long": "전국에 이례적인 겨울 호우와 강풍이 이어진 가운데 제주도에는 대낮에 난데없는 우박에 떨어져 피해가 잇따르고 있습니다. 밤사이에는 전남광주 일대에도 장대비 같은 우박이 쏟아졌습니다. 수확을 앞두고 나무에 주렁주렁 매달려 있어야 할 샛노란 귤들이 온통 바닥에 떨어져 있습니다.\n\n골프공 만한 우박이 갑자기 내리면서 벌어진 입니다. 전남광주통합특별시 함평군 일대에서는 밤 9시쯤 강한 빗줄기와 함께 우박이 쏟아지면서 주민들을 긴장시켰습니다. 우박은 함평군 일대뿐만 아니라 광산구와 북구, 전라북도 임실군 일대에서도 목격됐습니다.",
+   "quotes": [
+    "이야, 이거 자연재해다. 자연재해"
+   ],
+   "press": "YTN",
+   "photo": "04.jpg",
+   "quoted": {
+    "quote": "이야, 이거 자연재해다. 자연재해",
+    "n": 3,
+    "verified": 0,
+    "items": [
+     {
+      "press": "YTN",
+      "title": "사방이 엉망진창...우박의 습격 [자막뉴스]",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yNDVzY0hjUU9DUXA4d1ctbGhZOFpob09TQzhlQ3Zqa2UtRHdjRU1qNU9hMHl1clN2eEJ1alJ4aHBtZFdneEo1d2FMVnNLaDI4NV9JMjg0T00xVlNQT0x2TVJiY2Z5N3RYUV9iLTkxVmNOWlRCV3c?oc=5"
+     },
+     {
+      "press": "YTN",
+      "title": "\"대체 이게 무슨 일\"...천둥·번개에 우박이 '우수수'",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qY1RRYUxmUkxNMjQ2c0FIOWg5aTRzQTRtV0ItSGQ4U1M1R2VmbE5zdUc1T0ZIYVdrYW1EN1FlMVdwemZKTnBNOWhmOVBoZWQ3blRFUnV0cnM3WER0aFE?oc=5"
+     },
+     {
+      "press": "MSN(재배포)",
+      "title": "대체 이게 무슨 일... 천둥·번개에 우박이 우수수 / YTN",
+      "link": "https://www.msn.com/ko-kr/news/other/%EB%8C%80%EC%B2%B4-%EC%9D%B4%EA%B2%8C-%EB%AC%B4%EC%8A%A8-%EC%9D%BC-%EC%B2%9C%EB%91%A5-%EB%B2%88%EA%B0%9C%EC%97%90-%EC%9A%B0%EB%B0%95%EC%9D%B4-%EC%9A%B0%EC%88%98%EC%88%98-ytn/vi-AA2iX5JK"
+     }
+    ]
+   }
+  },
+  {
+   "title": "한동훈 “계엄날 李와 숲에 숨던 한준호 人事도 대한민국 공격…與 거대의석 반드시 거울치료”",
+   "source": "디지털타임스",
+   "url": "https://n.news.naver.com/article/029/0003062879",
+   "published_at": "2026-12-06T00:00:49+09:00",
    "section_id": "100",
    "view_rank": 1,
-   "comment_count": 439,
-   "comment_agree": 198,
-   "comment_disagree": 52,
-   "division_balance": 0.416,
-   "division_score": 2.298588,
+   "comment_count": 426,
+   "comment_agree": 263,
+   "comment_disagree": 55,
+   "division_balance": 0.345912,
+   "division_score": 1.994248,
    "selection": "찬반 쟁점",
-   "summary": "한동훈 무소속 의원이 5일 자신에 대한 국민의힘의 제명 처분을 '조작 징계'로 규정하고, 법적 절차를 통해 당 복귀 의지를 밝혔다. 한 의원은 이날 경북 영주시민회관에서…",
-   "summary_long": "한동훈 무소속 의원이 3일 오후 서울 여의도 국회 의원회관에서 비상계엄 2년, 정치 현안 관련 기자간담회를 하기 위해 이동하고 있다. 한동훈 무소속 의원이 5일 자신에 대한 국민의힘의 제명 처분을 '조작 징계'로 규정하고, 법적 절차를 통해 당 복귀 의지를 밝혔다. 아울러 “합쳐야 이긴다”며 보수 진영의 단합을 거듭 강조했다.\n\n한 의원은 이날 경북 영주시민회관에서 한국여성유권자연맹 영주시지부가 주최한 초청 강연에서 \"말도 안 되는 '조작 제명'으로 수모와 모욕을 겪었지만, 10개월 동안 정치적 해법을 모색했다\"며 \"조작 징계의 내막이 새롭게 드러난 만큼 법적으로 복귀하려는 이유는 저를 위한 것이 아니라 우리가 이기기 위해서\"… 당시 결정에 참여한 전직 윤리위원이 최근 장동혁 국민의힘 대표의 징계 개입 의혹을 제기하자, 한 의원은 2일 서울남부지법에 제명 무효 확인 소송을 내고 효력정지 가처분을 신청했다. 한 의원은 \"전작권 전환은 결국 한미연합사를 해체하고 주한미군 문제와 연계될 것\"이라고 주장했다.",
+   "summary": "그러면서 “그게 바로 지금 이 대통령이 너무너무 아껴서 행안부 장관을 시키겠다는 한준호 후보자”라고 꼬집었다. 그는 “ 한준호 개인의 문제가 아니라 민주당 정권이 ‘이런…",
+   "summary_long": "“민주공화정 복구에 수단방법 불문” 총선 목표한동훈 무소속 의원(전 국민의힘 당대표)이 ‘학력·IQ 진위 논란’ 한준호 행정안전부 장관 후보자(더불어민주당 의원)를 연일 비판하면서 “이렇게 인사청문회 자리에 머리 디밀고 나온다는 건, 이 정권 자체가 대한민국이 ‘번영과 안전’을 위해 지켜온 ‘거짓과 진… 그러면서 “그게 바로 지금 이 대통령이 너무너무 아껴서 행안부 장관을 시키겠다는 한준호 후보자(당시 민주당 최고위원)”라고 꼬집었다. 그는 “(이번 인사는) 한준호 개인의 문제가 아니라 민주당 정권이 ‘이런 사람들이 나설 수 있는 시스템’을 만든 것이고 대한민국을 공격한 것”이라고 했다.\n\n그는 “이런 대한민국의 7가지 기준을 무너뜨리는 시스템 공격을 반드시 막아내는 게 당장 시급하다”며 “제가 어디에 있든 목숨 걸고 바로잡을 것이다. 저(민주당) 사람들이 알량한 의원 머릿수로 마구 마구 통과시키면 반드시 우리가 똑같이 머릿수로 정상화시키겠다”면서 “여러분 ‘거울 치료’라고 들어보셨나. 또한 “지금 자기 혼자 살려고 대한민국을 공격해 망하고 있고, 우리 군이 분노하고 법을 아는 사람들이 분노하고 상식적인 사람들이 범죄피해자들이 분노하고 거짓말하지 않고 살아온 사람들이 한준호 같은 사람에게 분노하고 있고, 미국과 등지는 과정에서 안보가 불안해지는 것을 너무 너무 걱정하고, 호남 집중지원…",
    "quotes": [
-    "조작 징계의 내막이 새롭게 드러난 만큼 법적으로 복귀하려는 이유는 저를 위한 것이 아니라 우리가 이기기 위해서",
-    "말도 안 되는 '조작 제명'으로 수모와 모욕을 겪었지만, 10개월 동안 정치적 해법을 모색했다",
-    "보수 정당이 번영을 누리더라도 극소수만 잘 사는 나라를 만들어서는 선택받을 수 없다"
+    "인민공화국도, 사회주의 공화국도 아니고 단순한 민주주의도 아니고 ‘민주공화정’을 지켜야 한다. 민주주의로 투표로 권력을 받더라도 공동의 선(善)을 지향해야 하고 삼권분립을 지켜야 하고 권력을 남용하면 안 되는 거다. 우리는 그런 사람들이다. 지금 대법원장 탄핵은 내란이자 친위쿠데타",
+    "김민석 대표나 당에서 이걸 목숨 걸고 막는 사람 한명이라도 있나. 이들은 민주공화국의 적이다. 이럴 때 막으라고 그 자리(선출직)에서 대접받고 월급받는 거다. 자기에게 손해가 되더라도 나서라는 게 그 직의 본질인데, 아무도 나서지 않는다",
+    "제가 말도 안 되는 조작 제명으로 수모와 모욕을 겪었음에도, 10달 동안 정치적 해법을 모색하다가 조작 징계의 내막이 이렇게(황경성·최규동 전 윤리위원의 장동혁 대표 폭로 등으로) 드러나니 법적으로 복귀하려고 한다"
    ],
-   "press": "한국일보",
-   "photo": "06.jpg",
+   "press": "디지털타임스",
+   "photo": "05.png",
    "quoted": {
-    "quote": "조작 징계의 내막이 새롭게 드러난 만큼 법적으로 복귀하려는 이유는 저를 위한 것이 아니라 우리가 이기기 위해서",
-    "n": 6,
+    "quote": "제가 말도 안 되는 조작 제명으로 수모와 모욕을 겪었음에도, 10달 동안 정치적 해법을 모색하다가 조작 징계의 내막이 이렇게(황경성·최규동 전 윤리위원의 장동혁 대표 폭로 등으로) 드러나니 법적으로 복귀하려고 한다",
+    "n": 5,
     "verified": 0,
     "items": [
      {
-      "press": "조선일보",
-      "title": "한동훈 “‘조작제명’으로 모욕 겪었지만 복귀할 것... 보수, 합쳐야 이긴다”",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSHJtSzFoUWd6SkROekZwakJiMTFybkhxVmlRNGxFNUNFb2NiYTAxTEZUMko4SExNcnlIUjdWU2hmd0w1YkZFQTJvTjUtSGprUGtZWUxtRGpsb2hSR1hmcnRudVNBLXhVSnhtTmhIRmZpQThXMnN5N3c4U1Z5Ymt5TDVfSG5LUQ?oc=5"
+      "press": "www.dt.co.kr",
+      "title": "한동훈 “계엄날 李와 숲에 숨던 한준호 人事도 대한민국 공격…與 거대의석 반드시 거울치료”",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE53OGdWdVJpUFE3aVVXaVl0YXR6Ny1LVGtRaHNkNUpHRm16MU1xOHFOeWhzcEEzLVNDVV9oZE9xaTRscWZlY0dNdGJLLXhjUQ?oc=5"
      },
      {
-      "press": "한국경제",
-      "title": "한동훈 \"합쳐야 이긴다…'조작 징계' 바로잡고 국힘 복귀할 것\"",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56aUJFdEJ2cVFrcmNPTW9qUUlTUTZSVWRIa0tsSkt4X1N6LXROUS11TFRVdWhJWWlRX2ptUmc1VXVHM252V1FBemRCLVhybDF5UmtNaGtXamVyZw?oc=5"
+      "press": "부산일보",
+      "title": "TK 찾은 한동훈 \"대충하면 與 못이긴다…국힘 복귀해 선봉설 것\"",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kcWNWSGlUMG9DcmVSOFB5SDBTYm4yLTlHM05sRGtvRG1sb0Z4S29Tc3IyR25fdzVPbWFWOWQzT1RsQlRucDdBQzNaeGc2VENZa0dTdzdFZl9LS0RGS0dwMlR0d2UtaGNFVWVOWDJtMTJDQzdhR3ZkbQ?oc=5"
      },
-     {
-      "press": "한국일보",
-      "title": "한동훈 \"'조작 징계' 바로잡고 복귀…우리가 이기기 위해서\"",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZN0hyM2dtdWtIcWdrdzhPeFpCY2NLS3dySHVIdF9fQy04OHFjckE0czZvNjZSMjB3cm9PQ2JlWEtPelhvdHBPNkRScG1KbWY3NFp4U1dUcmhuQzRRR2tfcHg4UGszbUdkVW5pUnp30gFzQVVfeXFMUFdmb1c2NDN1YXptMWJJS0J5NFpvakxtZExnZVdfMFR6Z3FiXzBBNEV4TEtlQ2RiQTEwdi04RDMycWVPdFdGQUFxczdWbHdrQ0JDVFVMOElrTFVwOWJtUTNJVnFvZm5RQUhLN2xiOUFlQ05iYw?oc=5"
-     },
-     {
-      "press": "대전일보",
-      "title": "한동훈 의원 \"합쳐야 이긴다\"…'조작 제명' 주장하며 野 복귀 승부수 |",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ObHRxd3FVMG9uQWdsMHdPY2tTMnhhTkRwWlR6NTBXR1ZaZUh3UjNVek14WHY1NWh3Qnlobm5YWTVHTzZwQ3JnSGZ6TjRSSUZsUXJKblpydE00TUYzaHd5RE5mMGF4Y08yenNsRmE0dHFyNzA?oc=5"
-     },
-     {
-      "press": "경북도민일보",
-      "title": "한동훈 \"'조작 징계' 바로잡고 당 복귀할 것…보수 합쳐야 이긴다\"",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lSVE4d2k2cldDNXBsUzhBbXczdE80NEpDRFN5MU1tOWZLdnF1Z2JtU2M0R3RrNl9pRkxHc2Y2VnA3aU5ndkV5MXJ2ZHlnenJFZkZnNFhFUTNLanN1VHdLVDE0RDVadFhaV2c?oc=5"
-     },
-     {
-      "press": "뉴스1",
-      "title": "한동훈 \"'조작 징계' 바로잡고 복귀…보수 합쳐야 이긴다\"",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80UkdXSV82RWozY0ZCVnNyVlItU0tKQ0xCaVFhdE5mVUNfenpqMWRjZmdlaVFGUHJGQS1jdW5FZ3ZuMEppZWQ0bU9za2wwMEtKLU15ZENaOFhwZ3h5MXQ4?oc=5"
-     }
-    ]
-   }
-  },
-  {
-   "title": "한동훈 “국힘 복귀해 앞장서 싸울 것”…張과 같은 날 영주 방문",
-   "source": "서울경제",
-   "url": "https://n.news.naver.com/article/011/0004689753",
-   "published_at": "2026-12-05T19:47:08+09:00",
-   "section_id": "100",
-   "view_rank": 4,
-   "comment_count": 172,
-   "comment_agree": 179,
-   "comment_disagree": 47,
-   "division_balance": 0.415929,
-   "division_score": 2.256395,
-   "selection": "찬반 쟁점",
-   "summary": "한동훈 무소속 의원이 3일 서울 여의도 국회 의원회관에서 비상계엄 2주기 및 정치 현안 관련 기자간담회를 하고 있다. 오승현 기자한동훈 무소속 의원이 “합쳐야 이긴다”며…",
-   "summary_long": "한동훈 “대충하면 못 이겨” 한동훈 무소속 의원이 3일 서울 여의도 국회 의원회관에서 비상계엄 2주기 및 정치 현안 관련 기자간담회를 하고 있다. 오승현 기자한동훈 무소속 의원이 “합쳐야 이긴다”며 국민의힘으로 복당하겠다는 의사를 재확인했다.\n\n한 의원은 5일 경북 영주시민회관에서 열린 한국여성유권자연맹 영주시지부 초청 강연에서 “더불어민주당 정권을 너무 가볍게 보지 말라. 지금 자기들끼리 싸우는 것 같아도 저 사람들 DNA에는 공동의 적이 생기면 언제 그랬냐는 듯 뭉치는 게 있다”면서 “우리도 대충 비비면 되겠나. 한 의원은 “제가 말도 안 되는 조작제명으로 수모와 모욕을 겪음에도 불구하고 열 달 동안 정치적 해법을 모색하다가, 조작징계의 내막이 새롭게 드러나니 법적으로 복귀하려는 건 다른 이유에서가 아니다”며 “우리가 그래야만 이기기 때문”이라고 덧붙였다.",
-   "quotes": [
-    "제가 말도 안 되는 조작제명으로 수모와 모욕을 겪음에도 불구하고 열 달 동안 정치적 해법을 모색하다가, 조작징계의 내막이 새롭게 드러나니 법적으로 복귀하려는 건 다른 이유에서가 아니다",
-    "더불어민주당 정권을 너무 가볍게 보지 말라. 지금 자기들끼리 싸우는 것 같아도 저 사람들 DNA에는 공동의 적이 생기면 언제 그랬냐는 듯 뭉치는 게 있다",
-    "만약 따로 하면 저는 (국회의원) 배지를 달 수 있겠죠. 그렇지만 그게 대한민국이 공격받고 있을 때 할 선택지는 아니다"
-   ],
-   "press": "서울경제",
-   "photo": "07.jpg",
-   "quoted": {
-    "quote": "제가 말도 안 되는 조작제명으로 수모와 모욕을 겪음에도 불구하고 열 달 동안 정치적 해법을 모색하다가, 조작징계의 내막이 새롭게 드러나니 법적으로 복귀하려는 건 다른 이유에서가 아니다",
-    "n": 6,
-    "verified": 0,
-    "items": [
      {
       "press": "연합뉴스",
       "title": "한동훈, 張과 같은날 TK 찾아 \"대충하면 與 못이긴다…합쳐야\"",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBycWFpbFVfblA0ZENVU1hSSGZXNDRrUVhsZXZXLXUyV0x5NXljeUxaYXBoS2h5bmxUSjNmMm5FZFNMeTJUVVE3cTAtSk5uTWlNWnhTTlpzYllWWTVhUVZ4Q9IBYEFVX3lxTFBycWFpbFVfblA0ZENVU1hSSGZXNDRrUVhsZXZXLXUyV0x5NXljeUxaYXBoS2h5bmxUSjNmMm5FZFNMeTJUVVE3cTAtSk5uTWlNWnhTTlpzYllWWTVhUVZ4Qw?oc=5"
      },
      {
-      "press": "강원일보",
-      "title": "한동훈, 영주서 국민의힘 복당 의지 재확인…“합쳐야 이긴다”",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54ZUo1NzRvcXNvWVRQcldrVDZoMkhYcGxXdlpJcWk2eGd3RzBNTnhHVDEtbjFsQUh4M0o3LS1KRl9kcVlmNmtzaEFwTzdGQ1BKdkRlOURkTHM1a3c?oc=5"
-     },
-     {
-      "press": "경향신문",
-      "title": "장동혁 행사 간 날, 10㎞ 옆엔 한동훈…“힘 합쳐야 민주당 이긴다”",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqQ1FKVlRidEstQjRwTHA1NXlHMUloWG9DWGQ0MThEV19PX00yVkJSb2YyNUZWUENoay1qU2tHaGY5azRxRGNvUTNlUE1fVzNEOUV5Y2k0VHppY3RTZnpj0gFfQVVfeXFMUGpDUUpWVGJ0Sy1CNHBMcDU1eUcxSWhYb0NYZDQxOERXX09fTTJWQlJvZjI1RlZQQ2hrLWpTa0doZjlrNHFEY29RM2VQTV9XM0Q5RXljaTRUemljdFNmemM?oc=5"
-     },
-     {
-      "press": "부산일보",
-      "title": "TK 찾은 한동훈 \"대충하면 與 못이긴다…국힘 복귀해 선봉설 것\"",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9NSWxoVE93U0JCelo0RGxNblkyOF92RXpicHlCZzNGR0NZR2Q5NEVtc2dMR2s3eFd0d0NJbmxvTjJhN3JWbG14R3gxVUI2SWJVVHFidlA2U1hjNGlRVFJkbTRmWWlkNDFFZVR4UmRIYlJmTkF6?oc=5"
-     },
-     {
-      "press": "경기일보",
-      "title": "한동훈, 장동혁과 같은 날 영주 방문해 “합쳐야 이긴다”....국민의힘 복당 의지 피력",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yM2hEWlVJdUFXMUdwd1Q4ek5hcGxuLU9QSGJqSFJjaWVnU1lUNkxoa3ZscHJPZHRod09QSmFXU3Y1SXBhbHBrZFhrNTJnNDhkY0dpVUVJOFZKYjQ?oc=5"
-     },
-     {
       "press": "서울경제",
       "title": "한동훈 “국힘 복귀해 앞장서 싸울 것”…張과 같은 날 영주 방문",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5uQzNMQUF1S1E4YkFhN1dTdkZCanRzdUluN0pWNzdRMW1aUlZwSl9jRTZSOVh3aURxS1FZcEJ2T0JpRUJQelhjeF9vYS1hWkVSTHfSAVNBVV95cUxPWE5nMUc2NTlNSWplN3VwLUwxS1NJT1FyRjFfUF85RnkzSkZfbldQUWQ2S2pQTFNYNWRvTlRCdTBweVZPNmllSkoxVWU2bDhZTTZxRQ?oc=5"
+     },
+     {
+      "press": "국제신문",
+      "title": "張·韓 ‘당게 셧다운’ 설전…“韓비서실 지시” “디도스 공격 탓”(종합)",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOR2pDakd0TnF1Qms0dUVwaWxTNHRMSEhONTRLVzUtMXZQa0FJeW9OYVNvQUN4S2Z1V3lqMnI2Rnd2LXhyc0U5WklmakVueVEyMmZ4aHM3MFZpdFEtbFJjUUJpbTdXcDFpOWszS0VQVk5hQTJKUXBjNzE4Qm44NGxZbUpUdzRVNEZ6eWY2ZjlB?oc=5"
+     }
+    ]
+   }
+  },
+  {
+   "title": "정청래 \"민주당, 무책임·무능\"‥靑 만찬 앞두고 김민석 체제 직격",
+   "source": "MBC",
+   "url": "https://n.news.naver.com/article/214/0001540267",
+   "published_at": "2026-12-06T11:39:05+09:00",
+   "section_id": "100",
+   "view_rank": 1,
+   "comment_count": 1605,
+   "comment_agree": 325,
+   "comment_disagree": 50,
+   "division_balance": 0.266667,
+   "division_score": 1.581224,
+   "selection": "찬반 쟁점",
+   "summary": "더불어민주당 정청래 전 대표가 이재명 대통령과의 청와대 만찬을 하루 앞두고 \"민주당이 무결정·무결단·무단결의 무능한 정당이 됐다\"며 김민석 당대표 체제를 정면으로…",
+   "summary_long": "더불어민주당 정청래 전 대표가 이재명 대통령과의 청와대 만찬을 하루 앞두고 \"민주당이 무결정·무결단·무단결의 무능한 정당이 됐다\"며 김민석 당대표 체제를 정면으로 비판했습니다. 정 전 대표는 오늘 오전 국회에서 기자회견을 열고 \"최근의 민주당은 무책임하고 무능하고 무기력에 빠져 있다\"며 \"국민과 멀어지고 당원의 뜻을 외면하고 있는 민주당을 개혁해야 한다\"고 밝혔습니다. 이어 친정청래계인 최민희 최고위원에 대한 당원권 정지 2년 중징계를 두고, \"죄를 뒤집어씌우는 데 반대한다\"며 \"음모하고 모략해 정치생명을 끊는 정치공작에 반대한다\"고 비판했습니다.\n\n정 전 대표는 \"당대표 1인 중심 정당이 아니라 당원 주권 정당으로 거듭나야 한다\"며 당의 주요 결정을 전 당원투표로 하자는 내용 등이 담긴 10대 개혁과제도 제시했습니다. 회견을 마친 뒤 정 전 대표는 취재진과 만나 \"전당대회 이후 말의 감옥에 갇혀 사는 심정이었다고 할 정도로 말을 아꼈다\"며 \"앞으로는 할 말 하고 갈 곳 가고 당원과 국민들을 만나겠다\"고 밝혔습니다. 그러면서 \"오죽하면 여당 당원들이 당대표 사퇴하라고 국회 앞에서 집회를 벌였겠느냐\"며 \"책임질 일을 저지른 사람이 책임지고 사고 친 사람이 사과해야 한다\"고 직격했습니다.",
+   "quotes": [
+    "전당대회 이후 말의 감옥에 갇혀 사는 심정이었다고 할 정도로 말을 아꼈다",
+    "오죽하면 여당 당원들이 당대표 사퇴하라고 국회 앞에서 집회를 벌였겠느냐",
+    "국민과 멀어지고 당원의 뜻을 외면하고 있는 민주당을 개혁해야 한다"
+   ],
+   "press": "MBC",
+   "photo": "06.jpg",
+   "quoted": {
+    "quote": "국민과 멀어지고 당원의 뜻을 외면하고 있는 민주당을 개혁해야 한다",
+    "n": 10,
+    "verified": 0,
+    "items": [
+     {
+      "press": "MBC 뉴스",
+      "title": "정청래 \"민주당, 무책임·무능\"‥靑 만찬 앞두고 김민석 체제 직격",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YYm52RlgtUEl1ckxMVk5WRmdLbi00eVR0Y3ZieHhybkRKNGFXTTdOQzY2NTNxbTE0cGRSN25jZWc5allVU1ExcGtBN2E0Rm02ZlNJNzY0a1pSTkxMWnJpNkJlME5ETVVmbDZzcW5VUWp0SzA3UE5vLQ?oc=5"
+     },
+     {
+      "press": "뉴스핌",
+      "title": "정청래, 김민석 지도부 직격…\"민주당, 국민과 멀어지고 당원 뜻 외면\"",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xeE5Pc1NFZVVZaHRiWWkxWDU4RE01OFUtVXJ6amZGNFo2MUttbE9VS2RvNndfeDNUeGY1bWdFVW5lYVZsb1gxR1lRNEJLT0hvN0lGN1BUUFVMeVh1?oc=5"
+     },
+     {
+      "press": "YTN",
+      "title": "민주당 정청래 전 대표 \"무기력하고 민주주의 사라진 민주당 개혁해야\" [현장영상+]",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CUG1XVmhxMGVLT0NKNk9selRYdzJWN0VPS19HMXA2aTNZMlhHQ1l4czc5UVMyb0dKcGdzbEpoX3hWZjMtZXZocWZsOU1qUlphRV95bTA0SWdJd2hPdUU0Z3NkVEtZeHdZejh3b1JwdXNjMWgxTnc?oc=5"
+     },
+     {
+      "press": "굿모닝충청",
+      "title": "정청래 \"당대표 1인 중심 정당이 아닌 당원주권정당으로\"",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9kbkV2S1JBcXpCZWp5SW5RUkozN0FYendvXzg1V2p1NTlZZWRUTDFjNDRSVG93UjEtWE9Edy14UkNBLUdNVDNkblI5cGJ1blpaUzVNcGtPQlA3WHZFTUJ5RWhpeFN6SlNyYlVzcjNoZHB0UQ?oc=5"
+     },
+     {
+      "press": "시사저널",
+      "title": "[전문] “하는 것도, 되는 것도 없다”…정청래, 당 쇄신 10대 과제 제시",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KTFpUR0VxN010UjRfZ1Q3OE12WmJBS2dfRzFYWXY1N2pkOW0zWnpVMlhLNzU3TC02SHdPY1hXNVZ1UmNfeklRblBZUU1ESkxTLTFEbUlKbjVoWlJCWENUa0RONUR3VGdYRThTMXBDbkFWWDTSAXNBVV95cUxPSkxaVEdFcTdNdFI0X2dUNzhNdlpiQUtnX0cxWFl2NTdqZDltM1p6VTJYSzc1N0wtNkh3T2NYVzVWdVJjX3pJUW5QWVFNREpMUy0xRG1JSm41aFpSQlhDVGtETjVEd1RnWEU4UzFwQ25BVlg0?oc=5"
+     },
+     {
+      "press": "뉴시스",
+      "title": "정청래 \"반·분·신 먹구름 해소해야…당대표 1인 아닌 당원중심 정당 돼야\" [뉴시스Pic]",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIMzktd0ZkZGU3TkM4dDVpdzJZM3Q0WjA2VVd6bzVUanB4TFFhSXJqLUt0alQ2QmlRam93TlNVMk9JalpjLWZrMElEcmlweENwTEhEalNSTnBiSHZOZENDOdIBeEFVX3lxTE1sLWxMS0xZUGM0LUxpLU9fcDJSdmJJckZzWWk0WWJyY3ZCR2xTSjl4bVEwdHhjdTRqNjBWaGlCajJWa2hzaEF2QV9aaHYtX2txY3RROTRZMTh4c1pVRTVlNmEwZ2VsUk9HU0FnSWhaRE5Ld3ItM2VqeA?oc=5"
+     }
+    ]
+   }
+  },
+  {
+   "title": "만찬 전날 \"할 말 하겠다\"…반기 든 정청래, '마이웨이' 예고",
+   "source": "JTBC",
+   "url": "https://n.news.naver.com/article/437/0000524191",
+   "published_at": "2026-12-06T18:44:06+09:00",
+   "section_id": "100",
+   "view_rank": 4,
+   "comment_count": 494,
+   "comment_agree": 340,
+   "comment_disagree": 42,
+   "division_balance": 0.219895,
+   "division_score": 1.307945,
+   "selection": "찬반 쟁점",
+   "summary": "더불어민주당 정청래 의원이 김민석 대표 체제에 공개적으로 반기를 들었습니다. \"민주당은 당 대표 1인 정당이 아니\"라면서 앞으론 \"할 말 하겠다\"며 독자 노선을…",
+   "summary_long": "더불어민주당 정청래 의원이 김민석 대표 체제에 공개적으로 반기를 들었습니다. \"민주당은 당 대표 1인 정당이 아니\"라면서 앞으론 \"할 말 하겠다\"며 독자 노선을 예고했습니다. 김 대표는 \"당의 단결이 대원칙\"이라고만 말했는데, 당분간 여당 안에서의 분란은 더 커질 걸로 보입니다.\n\n민주당 김민석 대표 체제를 비판하며 '깃발'을 예고했던 정청래 의원. [정청래/더불어민주당 의원 : 최근의 민주당은 무책임하고, 무능하고, 무기력에 빠져있습니다. 이재명 대통령도 내일(7일) 김 대표와 정 의원 등 민주당 4선 의원들과 만찬을 갖고 중재에 나선다는 계획이지만, 갈등은 쉽게 봉합되지 않을 것으로 보입니다.",
+   "quotes": [
+    "음모하고 모략해 정치생명을 끊는 정치공작에 단호히 반대한다",
+    "3자 비밀연합의 먹구름을 말끔하게 해소해야 한다",
+    "며 독자 노선을 예고했습니다. 김 대표는"
+   ],
+   "press": "JTBC",
+   "photo": "07.jpg",
+   "quoted": {
+    "quote": "음모하고 모략해 정치생명을 끊는 정치공작에 단호히 반대한다",
+    "n": 3,
+    "verified": 0,
+    "items": [
+     {
+      "press": "JTBC",
+      "title": "만찬 전날 \"할 말 하겠다\"…반기 든 정청래, ‘마이웨이’ 예고",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DYkhsN0dvSWt6ZXZsZU16MEFWc2xNZThtdlRFUHFxSTlVbmZGTG02WlQ5Y2R3TGliMFFqLVRkZzcxVnN0RktabnR6R3FXeEtFWHJ1Ug?oc=5"
+     },
+     {
+      "press": "대경일보",
+      "title": "정청래, 김민석 지도부에 공개 반기…민주당 내분 악화일로",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rWVY1bTNJMXB6UlJma1BWRXlZZXR0UEsxenZfSGU4dmpWak52eXR1TzRaR1dYQVRpYXd3bUdPUDRjOFMwSFZLNmZJSXF0M242bTU5M2N3MFlGclczc25SWndzM3pXQUxm?oc=5"
+     },
+     {
+      "press": "JTBC",
+      "title": "김민석에 반기 든 정청래…이 대통령, 오늘 갈등 중재 나선다",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVbnhjWEpxcFo2MnBLZ195djd5NmdhSFlMR0h2Z0UwU0lnMy1iUTJPLUx0U1BFamtzdGlOWnFKRHd3MVh0c0VlY1hxbFlrVlBtYWJHUw?oc=5"
      }
     ]
    }
@@ -335,139 +298,139 @@
    "kind": "cover",
    "label": "표지",
    "file": "01.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-06/01.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-06/01.png",
-   "pngBytes": 1303845,
-   "feed": "오늘의 뉴스 2026-12-06\n\n· '법 앞에 평등' 넥타이 매고...조희대 \"사법부 전례 없는 도전\" [앵커리포트]\n· 학력·IQ·멘사·노숙·법카... 한준호 의혹에 與도 “황당”\n· ‘12월에 20도’ 역대 최강 엘니뇨, 내년 봄까지 간다\n· “3분 전까지 술 먹다가”…연말 음주 단속에서 600여 명 적발\n· 한동훈 “‘조작제명’으로 모욕 겪었지만 복귀할 것... 보수, 합쳐야 이긴다”\n· 한동훈 \"'조작 징계' 바로잡고 복귀…우리가 이기기 위해서\"\n· 한동훈 “국힘 복귀해 앞장서 싸울 것”…張과 같은 날 영주 방문"
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-07/01.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-07/01.png",
+   "pngBytes": 1488763,
+   "feed": "오늘의 뉴스 2026-12-07\n\n· “고졸 출신 IQ 163 멘사 천재가 노숙하고 알바하면서 대학 들어가고, 아나운서 되고 마침내 국회의원까지 된 흙수저 천재 신화?⋯국힘, 李대통령에 한준호 지명 철회 촉구\n· 文정부 때 좌천, 尹정부서 회생, 李정부가 발탁한 임웅순<하>\n· 김동현이 100억 주고 산 압구정 집, 3주 만에 12억 '뚝'…무슨 일[누구집]\n· \"1년 귤 농사 10분 만에 쑥대밭\"...제주·호남에 우박 '날벼락'\n· 한동훈 “계엄날 李와 숲에 숨던 한준호 人事도 대한민국 공격…與 거대의석 반드시 거울치료”\n· 정청래 \"민주당, 무책임·무능\"‥靑 만찬 앞두고 김민석 체제 직격\n· 만찬 전날 \"할 말 하겠다\"…반기 든 정청래, '마이웨이' 예고"
   },
   {
    "no": 2,
    "kind": "point",
    "label": "뉴스 01",
    "file": "02.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-06/02.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-06/02.png",
-   "pngBytes": 1343347,
-   "title": "'법 앞에 평등' 넥타이 매고...조희대 \"사법부 전례 없는 도전\" [앵커리포트]",
-   "summary": "\"사법부가 전례 없는 도전에 직면했다\"며 말문을 열었습니다. [조 희 대 / 대법원장 : 오늘날 사법부는 전례 없는 변화와 도전에 직면해 있습니다.",
-   "summary_long": "전국 법원장 회의에 참석한 조희대 대법원장. \"사법부가 전례 없는 도전에 직면했다\"며 말문을 열었습니다. \"법 앞에 평등\"이라고 쓴 넥타이가 눈길을 끌었습니다.\n\n[조 희 대 / 대법원장 : 오늘날 사법부는 전례 없는 변화와 도전에 직면해 있습니다. [조 희 대 / 대법원장 : 우리 법원은 어떠한 시련 속에서도 흔들림 없이 본연의 사명을 다해야 합니다.]. 디자이너 이상봉 씨가 제작한 것으로, 대법원이 지향하는 가치인 '자유, 평등, 정의'도 적혀 있는데요, 이른바 '사법개혁 3법' 입법 논란이 이어지거나, 처음 탄핵안 논의가 시작됐을 때처럼 '사법 독립'을 강조하는 순간마다 공개석상에서 착용했던 넥타이입니다.",
-   "press": "YTN",
-   "source": "YTN",
-   "link": "https://n.news.naver.com/article/052/0002442493",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-07/02.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-07/02.png",
+   "pngBytes": 1539397,
+   "title": "“고졸 출신 IQ 163 멘사 천재가 노숙하고 알바하면서 대학 들어가고, 아나운서 되고 마침내 국회의원까지 된 흙수저 천재 신화?⋯국힘, 李대통령에 한준호 지명 철회 촉구",
+   "summary": "국민의힘은 6일 ‘허위 학력·이력’ 논란에 휩싸인 한준호 행정안전부 장관 후보자에 대한 이재명 대통령의 즉각적인 지명 철회를 요구하며 파상 공세를 이어갔다. 아울러 한…",
+   "summary_long": "◇한준호 행정안전부 장관 후보자가 3일 인사청문회 준비 사무실이 마련된 서울 종로구 광화문 플래티넘 빌딩으로 출근하며 발언하고 있다. 국민의힘은 6일 ‘허위 학력·이력’ 논란에 휩싸인 한준호 행정안전부 장관 후보자에 대한 이재명 대통령의 즉각적인 지명 철회를 요구하며 파상 공세를 이어갔다. 이어 “모든 서사를 정리하면 ’고졸 출신 IQ 163 멘사 천재가 군대 다녀와서 노숙하고 알바하고 신문 배달하고 여행사 가이드도 하고, 그러면서 수능 쳐서 대학 들어가고 인공위성 알고리즘 프로그래머도 하고 파일럿도 준비하고 ‘공포의 애널리스트’를 거쳐 방송 아나운서가 되고 마침내 국회의원까지 됐다‘는…\n\n아울러 한 후보자의 ’싱가포르인 비하 논란‘ 발언에 대해서도 “대한민국의 행안부 장관이 된다면, 외교적 문제가 될 것”이라며 “인종차별주의자 한 후보자의 임명 강행은 이재명 정부 국정 과제에 정면 배치된다”고 꼬집었다. 윤상현 의원도 페이스북 글에서 “대한민국 행안부 장관 후보자의 인종 비하 발언이 홍콩 유력 언론에 이어 싱가포르 현지 언론에까지 보도되고 있다. 주진우 의원은 국회에서 기자회견을 열고 “학부에서 수학을 전공한 한 후보자의 석사 논문에 나눗셈 등 기초적 계산이 틀린 부분이 다수 발견됐다”고 밝혔다.",
+   "press": "강원일보",
+   "source": "강원일보",
+   "link": "https://n.news.naver.com/article/087/0001235777",
    "selection": "정치",
-   "feed": "뉴스 01. '법 앞에 평등' 넥타이 매고...조희대 \"사법부 전례 없는 도전\" [앵커리포트]\n\n전국 법원장 회의에 참석한 조희대 대법원장. \"사법부가 전례 없는 도전에 직면했다\"며 말문을 열었습니다. \"법 앞에 평등\"이라고 쓴 넥타이가 눈길을 끌었습니다.\n\n[조 희 대 / 대법원장 : 오늘날 사법부는 전례 없는 변화와 도전에 직면해 있습니다. [조 희 대 / 대법원장 : 우리 법원은 어떠한 시련 속에서도 흔들림 없이 본연의 사명을 다해야 합니다.]. 디자이너 이상봉 씨가 제작한 것으로, 대법원이 지향하는 가치인 '자유, 평등, 정의'도 적혀 있는데요, 이른바 '사법개혁 3법' 입법 논란이 이어지거나, 처음 탄핵안 논의가 시작됐을 때처럼 '사법 독립'을 강조하는 순간마다 공개석상에서 착용했던 넥타이입니다.\n\n출처: YTN / https://n.news.naver.com/article/052/0002442493"
+   "feed": "뉴스 01. “고졸 출신 IQ 163 멘사 천재가 노숙하고 알바하면서 대학 들어가고, 아나운서 되고 마침내 국회의원까지 된 흙수저 천재 신화?⋯국힘, 李대통령에 한준호 지명 철회 촉구\n\n◇한준호 행정안전부 장관 후보자가 3일 인사청문회 준비 사무실이 마련된 서울 종로구 광화문 플래티넘 빌딩으로 출근하며 발언하고 있다. 국민의힘은 6일 ‘허위 학력·이력’ 논란에 휩싸인 한준호 행정안전부 장관 후보자에 대한 이재명 대통령의 즉각적인 지명 철회를 요구하며 파상 공세를 이어갔다. 이어 “모든 서사를 정리하면 ’고졸 출신 IQ 163 멘사 천재가 군대 다녀와서 노숙하고 알바하고 신문 배달하고 여행사 가이드도 하고, 그러면서 수능 쳐서 대학 들어가고 인공위성 알고리즘 프로그래머도 하고 파일럿도 준비하고 ‘공포의 애널리스트’를 거쳐 방송 아나운서가 되고 마침내 국회의원까지 됐다‘는…\n\n아울러 한 후보자의 ’싱가포르인 비하 논란‘ 발언에 대해서도 “대한민국의 행안부 장관이 된다면, 외교적 문제가 될 것”이라며 “인종차별주의자 한 후보자의 임명 강행은 이재명 정부 국정 과제에 정면 배치된다”고 꼬집었다. 윤상현 의원도 페이스북 글에서 “대한민국 행안부 장관 후보자의 인종 비하 발언이 홍콩 유력 언론에 이어 싱가포르 현지 언론에까지 보도되고 있다. 주진우 의원은 국회에서 기자회견을 열고 “학부에서 수학을 전공한 한 후보자의 석사 논문에 나눗셈 등 기초적 계산이 틀린 부분이 다수 발견됐다”고 밝혔다.\n\n출처: 강원일보 / https://n.news.naver.com/article/087/0001235777"
   },
   {
    "no": 3,
    "kind": "point",
    "label": "뉴스 02",
    "file": "03.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-06/03.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-06/03.png",
-   "pngBytes": 1630712,
-   "title": "학력·IQ·멘사·노숙·법카... 한준호 의혹에 與도 “황당”",
-   "summary": "행안부장관 후보자 커지는 논란. 한준호 행정안전부 장관 후보자가 4일 오후 점심식사를 위해 서울 종로구 인사청문회 준비사무실에서 나서고 있다./뉴시스.",
-   "summary_long": "행안부장관 후보자 커지는 논란. 한준호 행정안전부 장관 후보자가 4일 오후 점심식사를 위해 서울 종로구 인사청문회 준비사무실에서 나서고 있다./뉴시스. 한준호 행정안전부 장관 후보자의 학력과 경력 등을 둘러싼 논란이 확산하고 있다.\n\n인사청문요청안에 원광보건대 졸업 사실을 누락한 데 이어 과거 인터뷰와 방송 등에서 소개한 학력과 IQ(지능지수), 멘사(IQ 상위 2% 모임) 회원 자격, 군 복무 이후 행적 등이 실제 기록과 다르다는 지적이 잇따르고 있기 때문이다. 하지만 한 후보자는 2009년 이전 인터뷰에서도 IQ 163과 멘사 회원임을 내세운 적이 있다. 하지만 한 후보자 측은 “후보자가 법인카드를 제공받거나 사용한 사실이 없고, 관계자들의 카드 사용도 인지하지 못했다”고 했다.",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-07/03.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-07/03.png",
+   "pngBytes": 1551905,
+   "title": "文정부 때 좌천, 尹정부서 회생, 李정부가 발탁한 임웅순<하>",
+   "summary": "임웅순 외교부 장관 후보자는 문재인 정부에서 잇달아 좌천성 인사를 겪은 후, 윤석열 정부에서 기사회생, 대사가 되고 이재명 정부에서 대통령의 핵심 외교 참모로…",
+   "summary_long": "임웅순 외교부 장관 후보자는 문재인 정부에서 잇달아 좌천성 인사를 겪은 후, 윤석열 정부에서 기사회생, 대사가 되고 이재명 정부에서 대통령의 핵심 외교 참모로 발탁됐습니다. 그의 외교부 후배는 “임 후보자에게 문재인 정부는 악몽에 가까운 시간이었다”고 했습니다. 이 대통령의 출국에 맞춰 임 후보자는 이재명 정부의 초대 국가안보실 2차장으로 발탁됐습니다.\n\n윤석열 정부에서 고위직을 지낸 일부 외교관들은 장기간 보직을 받지 못한 채 대우빌딩에 있는 외교부 별관에서 대기하고 있습니다. 문재인 정부 시절 생각지도 못한 징계로 고초를 겪었던 임 후보자는 최근 외교부가 오랜 기간 축적해 온 외교관 양성 시스템과 조직의 기능이 훼손되는 것 아니냐고 우려해 왔다고 합니다. ‘외교부에 적이 없는 남자’ 임웅순 후보자가 자신이 겪었던 시련을 후배 외교관들이 되풀이하지 않도록 할 수 있을지, 대통령의 뜻을 충실히 이행해 온 참모를 넘어서 대한민국 외교 전략을 만들어 관철시키는 외교부 장관이 될 지 주목됩니다.",
    "press": "조선일보",
    "source": "조선일보",
-   "link": "https://n.news.naver.com/article/023/0004013606",
+   "link": "https://n.news.naver.com/article/023/0004013664",
    "selection": "정치",
-   "feed": "뉴스 02. 학력·IQ·멘사·노숙·법카... 한준호 의혹에 與도 “황당”\n\n행안부장관 후보자 커지는 논란. 한준호 행정안전부 장관 후보자가 4일 오후 점심식사를 위해 서울 종로구 인사청문회 준비사무실에서 나서고 있다./뉴시스. 한준호 행정안전부 장관 후보자의 학력과 경력 등을 둘러싼 논란이 확산하고 있다.\n\n인사청문요청안에 원광보건대 졸업 사실을 누락한 데 이어 과거 인터뷰와 방송 등에서 소개한 학력과 IQ(지능지수), 멘사(IQ 상위 2% 모임) 회원 자격, 군 복무 이후 행적 등이 실제 기록과 다르다는 지적이 잇따르고 있기 때문이다. 하지만 한 후보자는 2009년 이전 인터뷰에서도 IQ 163과 멘사 회원임을 내세운 적이 있다. 하지만 한 후보자 측은 “후보자가 법인카드를 제공받거나 사용한 사실이 없고, 관계자들의 카드 사용도 인지하지 못했다”고 했다.\n\n출처: 조선일보 / https://n.news.naver.com/article/023/0004013606"
+   "feed": "뉴스 02. 文정부 때 좌천, 尹정부서 회생, 李정부가 발탁한 임웅순<하>\n\n임웅순 외교부 장관 후보자는 문재인 정부에서 잇달아 좌천성 인사를 겪은 후, 윤석열 정부에서 기사회생, 대사가 되고 이재명 정부에서 대통령의 핵심 외교 참모로 발탁됐습니다. 그의 외교부 후배는 “임 후보자에게 문재인 정부는 악몽에 가까운 시간이었다”고 했습니다. 이 대통령의 출국에 맞춰 임 후보자는 이재명 정부의 초대 국가안보실 2차장으로 발탁됐습니다.\n\n윤석열 정부에서 고위직을 지낸 일부 외교관들은 장기간 보직을 받지 못한 채 대우빌딩에 있는 외교부 별관에서 대기하고 있습니다. 문재인 정부 시절 생각지도 못한 징계로 고초를 겪었던 임 후보자는 최근 외교부가 오랜 기간 축적해 온 외교관 양성 시스템과 조직의 기능이 훼손되는 것 아니냐고 우려해 왔다고 합니다. ‘외교부에 적이 없는 남자’ 임웅순 후보자가 자신이 겪었던 시련을 후배 외교관들이 되풀이하지 않도록 할 수 있을지, 대통령의 뜻을 충실히 이행해 온 참모를 넘어서 대한민국 외교 전략을 만들어 관철시키는 외교부 장관이 될 지 주목됩니다.\n\n출처: 조선일보 / https://n.news.naver.com/article/023/0004013664"
   },
   {
    "no": 4,
    "kind": "point",
    "label": "뉴스 03",
    "file": "04.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-06/04.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-06/04.png",
-   "pngBytes": 2101317,
-   "title": "‘12월에 20도’ 역대 최강 엘니뇨, 내년 봄까지 간다",
-   "summary": "계절 시계를 거꾸로 돌린 주범으로 지목되는 ‘역대 최강’ 엘니뇨가 올겨울 절정을 지나 내년 봄까지도 쉽사리 물러나지 않을 전망이다. 엘니뇨·라니냐 감시구역의 해수면…",
-   "summary_long": "연합뉴스 12월에 접어들었는데도 제주도의 한낮 기온이 20도를 넘나드는 등 예년답지 않은 이례적인 포근한 겨울이 전국적으로 이어지고 있다. 계절 시계를 거꾸로 돌린 주범으로 지목되는 ‘역대 최강’ 엘니뇨가 올겨울 절정을 지나 내년 봄까지도 쉽사리 물러나지 않을 전망이다. 세계기상기구(WMO)가 지난 3일 공개한 ‘엘니뇨·라니냐 전망’에 따르면 현재 매우 강하게 발달한 엘니뇨가 내년 2월까지 이어질 확률은 사실상 100%에 달한다.\n\n반대로 엘니뇨와 정반대 현상인 라니냐가 내년 5월까지 나타날 가능성은 “무시해도 될 수준”이라는 게 WMO의 진단이다. 엘니뇨는 적도 부근 무역풍이 약해지면서 따뜻한 바닷물이 동쪽으로 밀려가 열대 동태평양 해수면 온도가 평년보다 높아지는 자연현상이다. 엘니뇨·라니냐 감시구역(Nino 3.4)의 해수면 온도가 3개월 이동 평균 기준으로 5개월 이상 평년보다 0.5도 이상 높으면 그 첫 달부터 엘니뇨가 시작된 것으로 판단한다.",
-   "press": "국민일보",
-   "source": "국민일보",
-   "link": "https://n.news.naver.com/article/005/0001889405",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-07/04.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-07/04.png",
+   "pngBytes": 1872120,
+   "title": "김동현이 100억 주고 산 압구정 집, 3주 만에 12억 '뚝'…무슨 일[누구집]",
+   "summary": "매매대금 절반 집주인에게 빌려 마련 종합격투기 선수 출신 방송인 김동현이 서울 강남구 압구정동의 한 아파트를 100억원에 매입한 소식이 전해지며 많은 관심을 받았습니다.…",
+   "summary_long": "매매대금 절반 집주인에게 빌려 마련 종합격투기 선수 출신 방송인 김동현이 서울 강남구 압구정동의 한 아파트를 100억원에 매입한 소식이 전해지며 많은 관심을 받았습니다. 김동현은 매매대금의 절반가량을 기존 집주인에게 빌려 마련한 것으로 알려졌는데요. 최근 강남권을 중심으로 집값 하락세가 이어지며 해당 아파트 역시 수억원씩 낮은 가격에 거래되고 있습니다.\n\n6일 부동산업계에 따르면 김동현이 매입한 아파트는 서울 강남구 압구정동에 있는 ‘신현대12차’입니다. 김동현은 지난 9월 23일 해당 아파트 전용면적 182㎡를 100억원에 매입하는 계약을 체결했습니다. 통상 채권최고액이 대출 원금의 120% 수준에서 설정된다는 점을 고려하면 김동현은 매매대금의 절반인 50억원가량을 기존 집주인에게 빌린 것으로 추정됩니다.",
+   "press": "이데일리",
+   "source": "이데일리",
+   "link": "https://n.news.naver.com/article/018/0006420739",
    "selection": "경제·시사",
-   "feed": "뉴스 03. ‘12월에 20도’ 역대 최강 엘니뇨, 내년 봄까지 간다\n\n연합뉴스 12월에 접어들었는데도 제주도의 한낮 기온이 20도를 넘나드는 등 예년답지 않은 이례적인 포근한 겨울이 전국적으로 이어지고 있다. 계절 시계를 거꾸로 돌린 주범으로 지목되는 ‘역대 최강’ 엘니뇨가 올겨울 절정을 지나 내년 봄까지도 쉽사리 물러나지 않을 전망이다. 세계기상기구(WMO)가 지난 3일 공개한 ‘엘니뇨·라니냐 전망’에 따르면 현재 매우 강하게 발달한 엘니뇨가 내년 2월까지 이어질 확률은 사실상 100%에 달한다.\n\n반대로 엘니뇨와 정반대 현상인 라니냐가 내년 5월까지 나타날 가능성은 “무시해도 될 수준”이라는 게 WMO의 진단이다. 엘니뇨는 적도 부근 무역풍이 약해지면서 따뜻한 바닷물이 동쪽으로 밀려가 열대 동태평양 해수면 온도가 평년보다 높아지는 자연현상이다. 엘니뇨·라니냐 감시구역(Nino 3.4)의 해수면 온도가 3개월 이동 평균 기준으로 5개월 이상 평년보다 0.5도 이상 높으면 그 첫 달부터 엘니뇨가 시작된 것으로 판단한다.\n\n출처: 국민일보 / https://n.news.naver.com/article/005/0001889405"
+   "feed": "뉴스 03. 김동현이 100억 주고 산 압구정 집, 3주 만에 12억 '뚝'…무슨 일[누구집]\n\n매매대금 절반 집주인에게 빌려 마련 종합격투기 선수 출신 방송인 김동현이 서울 강남구 압구정동의 한 아파트를 100억원에 매입한 소식이 전해지며 많은 관심을 받았습니다. 김동현은 매매대금의 절반가량을 기존 집주인에게 빌려 마련한 것으로 알려졌는데요. 최근 강남권을 중심으로 집값 하락세가 이어지며 해당 아파트 역시 수억원씩 낮은 가격에 거래되고 있습니다.\n\n6일 부동산업계에 따르면 김동현이 매입한 아파트는 서울 강남구 압구정동에 있는 ‘신현대12차’입니다. 김동현은 지난 9월 23일 해당 아파트 전용면적 182㎡를 100억원에 매입하는 계약을 체결했습니다. 통상 채권최고액이 대출 원금의 120% 수준에서 설정된다는 점을 고려하면 김동현은 매매대금의 절반인 50억원가량을 기존 집주인에게 빌린 것으로 추정됩니다.\n\n출처: 이데일리 / https://n.news.naver.com/article/018/0006420739"
   },
   {
    "no": 5,
    "kind": "point",
    "label": "뉴스 04",
    "file": "05.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-06/05.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-06/05.png",
-   "pngBytes": 1618499,
-   "title": "“3분 전까지 술 먹다가”…연말 음주 단속에서 600여 명 적발",
-   "summary": "연말 연시를 앞두고 경찰이 특별 음주 단속에 나섰습니다. 어젯밤에도 불시 단속을 벌였는데, 전국에서 600여 명의 음주운전자가 적발됐습니다.",
-   "summary_long": "연말 연시를 앞두고 경찰이 특별 음주 단속에 나섰습니다. 어젯밤에도 불시 단속을 벌였는데, 전국에서 600여 명의 음주운전자가 적발됐습니다. 혈중알코올농도는 면허 정지 수준이었습니다.\n\n역시 면허 정지 수치가 나왔습니다. [경찰-음주운전자/음성변조 : \"(마지막으로 술 드신 게 몇 시실까요?) 3분 전? 면허 취소 수준이 382건 면허 정지는 250건, 측정 거부 사례도 14건 있었습니다.",
-   "press": "KBS",
-   "source": "KBS",
-   "link": "https://n.news.naver.com/article/056/0012307480",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-07/05.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-07/05.png",
+   "pngBytes": 2626222,
+   "title": "\"1년 귤 농사 10분 만에 쑥대밭\"...제주·호남에 우박 '날벼락'",
+   "summary": "전국에 이례적인 겨울 호우와 강풍이 이어진 가운데 제주도에는 대낮에 난데없는 우박에 떨어져 피해가 잇따르고 있습니다. 밤사이에는 전남광주 일대에도 장대비 같은 우박이…",
+   "summary_long": "전국에 이례적인 겨울 호우와 강풍이 이어진 가운데 제주도에는 대낮에 난데없는 우박에 떨어져 피해가 잇따르고 있습니다. 밤사이에는 전남광주 일대에도 장대비 같은 우박이 쏟아졌습니다. 수확을 앞두고 나무에 주렁주렁 매달려 있어야 할 샛노란 귤들이 온통 바닥에 떨어져 있습니다.\n\n골프공 만한 우박이 갑자기 내리면서 벌어진 입니다. 전남광주통합특별시 함평군 일대에서는 밤 9시쯤 강한 빗줄기와 함께 우박이 쏟아지면서 주민들을 긴장시켰습니다. 우박은 함평군 일대뿐만 아니라 광산구와 북구, 전라북도 임실군 일대에서도 목격됐습니다.",
+   "press": "YTN",
+   "source": "YTN",
+   "link": "https://n.news.naver.com/article/052/0002442802",
    "selection": "경제·시사",
-   "feed": "뉴스 04. “3분 전까지 술 먹다가”…연말 음주 단속에서 600여 명 적발\n\n연말 연시를 앞두고 경찰이 특별 음주 단속에 나섰습니다. 어젯밤에도 불시 단속을 벌였는데, 전국에서 600여 명의 음주운전자가 적발됐습니다. 혈중알코올농도는 면허 정지 수준이었습니다.\n\n역시 면허 정지 수치가 나왔습니다. [경찰-음주운전자/음성변조 : \"(마지막으로 술 드신 게 몇 시실까요?) 3분 전? 면허 취소 수준이 382건 면허 정지는 250건, 측정 거부 사례도 14건 있었습니다.\n\n출처: KBS / https://n.news.naver.com/article/056/0012307480"
+   "feed": "뉴스 04. \"1년 귤 농사 10분 만에 쑥대밭\"...제주·호남에 우박 '날벼락'\n\n전국에 이례적인 겨울 호우와 강풍이 이어진 가운데 제주도에는 대낮에 난데없는 우박에 떨어져 피해가 잇따르고 있습니다. 밤사이에는 전남광주 일대에도 장대비 같은 우박이 쏟아졌습니다. 수확을 앞두고 나무에 주렁주렁 매달려 있어야 할 샛노란 귤들이 온통 바닥에 떨어져 있습니다.\n\n골프공 만한 우박이 갑자기 내리면서 벌어진 입니다. 전남광주통합특별시 함평군 일대에서는 밤 9시쯤 강한 빗줄기와 함께 우박이 쏟아지면서 주민들을 긴장시켰습니다. 우박은 함평군 일대뿐만 아니라 광산구와 북구, 전라북도 임실군 일대에서도 목격됐습니다.\n\n출처: YTN / https://n.news.naver.com/article/052/0002442802"
   },
   {
    "no": 6,
    "kind": "point",
    "label": "뉴스 05",
    "file": "06.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-06/06.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-06/06.png",
-   "pngBytes": 1387287,
-   "title": "한동훈 “‘조작제명’으로 모욕 겪었지만 복귀할 것... 보수, 합쳐야 이긴다”",
-   "summary": "한동훈 무소속 의원은 5일 자신에 대한 국민의힘의 징계를 ‘조작 제명’으로 규정하며 국민의힘 복귀 의지를 재차 밝혔다. 이 자리에서 한 의원은 “말도 안 되는 ‘조작…",
-   "summary_long": "한동훈 무소속 의원은 5일 자신에 대한 국민의힘의 징계를 ‘조작 제명’으로 규정하며 국민의힘 복귀 의지를 재차 밝혔다. 한 의원은 이날 경북 영주시 영주시민회관에서 한국여성유권자연맹 영주시지부 주최로 열린 초청 강연에 참석했다. 이 자리에서 한 의원은 “말도 안 되는 ‘조작 제명’으로 수모와 모욕을 겪었지만 10개월 동안 정치적 해법을 모색했다”며 “조작 징계의 내막이 새롭게 드러난 만큼 법적으로 복귀하려는 이유는 저를 위한 것이 아니라 우리가 이기기 위해서”라고 했다.\n\n한동훈 무소속 의원이 3일 오후 서울 여의도 국회 의원회관에서 열린 '비상계엄 2주년 및 정치 현안 관련 기자간담회'에서 생각에 잠겨 있다./뉴스1. 국민의힘에선 지난 1월 한 의원 제명 과정에서 장동혁 대표가 외부 인사를 통해 윤리위 결정에 관여했다는 의혹이 최근 제기됐다. 이에 한 의원은 제명 무효 확인 소송과 함께 징계 효력 정지 가처분 신청을 법원에 낸 상태다.",
-   "press": "조선일보",
-   "source": "조선일보",
-   "link": "https://n.news.naver.com/article/023/0004013654",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-07/06.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-07/06.png",
+   "pngBytes": 1060373,
+   "title": "한동훈 “계엄날 李와 숲에 숨던 한준호 人事도 대한민국 공격…與 거대의석 반드시 거울치료”",
+   "summary": "그러면서 “그게 바로 지금 이 대통령이 너무너무 아껴서 행안부 장관을 시키겠다는 한준호 후보자”라고 꼬집었다. 그는 “ 한준호 개인의 문제가 아니라 민주당 정권이 ‘이런…",
+   "summary_long": "“민주공화정 복구에 수단방법 불문” 총선 목표한동훈 무소속 의원(전 국민의힘 당대표)이 ‘학력·IQ 진위 논란’ 한준호 행정안전부 장관 후보자(더불어민주당 의원)를 연일 비판하면서 “이렇게 인사청문회 자리에 머리 디밀고 나온다는 건, 이 정권 자체가 대한민국이 ‘번영과 안전’을 위해 지켜온 ‘거짓과 진… 그러면서 “그게 바로 지금 이 대통령이 너무너무 아껴서 행안부 장관을 시키겠다는 한준호 후보자(당시 민주당 최고위원)”라고 꼬집었다. 그는 “(이번 인사는) 한준호 개인의 문제가 아니라 민주당 정권이 ‘이런 사람들이 나설 수 있는 시스템’을 만든 것이고 대한민국을 공격한 것”이라고 했다.\n\n그는 “이런 대한민국의 7가지 기준을 무너뜨리는 시스템 공격을 반드시 막아내는 게 당장 시급하다”며 “제가 어디에 있든 목숨 걸고 바로잡을 것이다. 저(민주당) 사람들이 알량한 의원 머릿수로 마구 마구 통과시키면 반드시 우리가 똑같이 머릿수로 정상화시키겠다”면서 “여러분 ‘거울 치료’라고 들어보셨나. 또한 “지금 자기 혼자 살려고 대한민국을 공격해 망하고 있고, 우리 군이 분노하고 법을 아는 사람들이 분노하고 상식적인 사람들이 범죄피해자들이 분노하고 거짓말하지 않고 살아온 사람들이 한준호 같은 사람에게 분노하고 있고, 미국과 등지는 과정에서 안보가 불안해지는 것을 너무 너무 걱정하고, 호남 집중지원…",
+   "press": "디지털타임스",
+   "source": "디지털타임스",
+   "link": "https://n.news.naver.com/article/029/0003062879",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 05. 한동훈 “‘조작제명’으로 모욕 겪었지만 복귀할 것... 보수, 합쳐야 이긴다”\n\n한동훈 무소속 의원은 5일 자신에 대한 국민의힘의 징계를 ‘조작 제명’으로 규정하며 국민의힘 복귀 의지를 재차 밝혔다. 한 의원은 이날 경북 영주시 영주시민회관에서 한국여성유권자연맹 영주시지부 주최로 열린 초청 강연에 참석했다. 이 자리에서 한 의원은 “말도 안 되는 ‘조작 제명’으로 수모와 모욕을 겪었지만 10개월 동안 정치적 해법을 모색했다”며 “조작 징계의 내막이 새롭게 드러난 만큼 법적으로 복귀하려는 이유는 저를 위한 것이 아니라 우리가 이기기 위해서”라고 했다.\n\n한동훈 무소속 의원이 3일 오후 서울 여의도 국회 의원회관에서 열린 '비상계엄 2주년 및 정치 현안 관련 기자간담회'에서 생각에 잠겨 있다./뉴스1. 국민의힘에선 지난 1월 한 의원 제명 과정에서 장동혁 대표가 외부 인사를 통해 윤리위 결정에 관여했다는 의혹이 최근 제기됐다. 이에 한 의원은 제명 무효 확인 소송과 함께 징계 효력 정지 가처분 신청을 법원에 낸 상태다.\n\n출처: 조선일보 / https://n.news.naver.com/article/023/0004013654"
+   "feed": "뉴스 05. 한동훈 “계엄날 李와 숲에 숨던 한준호 人事도 대한민국 공격…與 거대의석 반드시 거울치료”\n\n“민주공화정 복구에 수단방법 불문” 총선 목표한동훈 무소속 의원(전 국민의힘 당대표)이 ‘학력·IQ 진위 논란’ 한준호 행정안전부 장관 후보자(더불어민주당 의원)를 연일 비판하면서 “이렇게 인사청문회 자리에 머리 디밀고 나온다는 건, 이 정권 자체가 대한민국이 ‘번영과 안전’을 위해 지켜온 ‘거짓과 진… 그러면서 “그게 바로 지금 이 대통령이 너무너무 아껴서 행안부 장관을 시키겠다는 한준호 후보자(당시 민주당 최고위원)”라고 꼬집었다. 그는 “(이번 인사는) 한준호 개인의 문제가 아니라 민주당 정권이 ‘이런 사람들이 나설 수 있는 시스템’을 만든 것이고 대한민국을 공격한 것”이라고 했다.\n\n그는 “이런 대한민국의 7가지 기준을 무너뜨리는 시스템 공격을 반드시 막아내는 게 당장 시급하다”며 “제가 어디에 있든 목숨 걸고 바로잡을 것이다. 저(민주당) 사람들이 알량한 의원 머릿수로 마구 마구 통과시키면 반드시 우리가 똑같이 머릿수로 정상화시키겠다”면서 “여러분 ‘거울 치료’라고 들어보셨나. 또한 “지금 자기 혼자 살려고 대한민국을 공격해 망하고 있고, 우리 군이 분노하고 법을 아는 사람들이 분노하고 상식적인 사람들이 범죄피해자들이 분노하고 거짓말하지 않고 살아온 사람들이 한준호 같은 사람에게 분노하고 있고, 미국과 등지는 과정에서 안보가 불안해지는 것을 너무 너무 걱정하고, 호남 집중지원…\n\n출처: 디지털타임스 / https://n.news.naver.com/article/029/0003062879"
   },
   {
    "no": 7,
    "kind": "point",
    "label": "뉴스 06",
    "file": "07.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-06/07.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-06/07.png",
-   "pngBytes": 1329871,
-   "title": "한동훈 \"'조작 징계' 바로잡고 복귀…우리가 이기기 위해서\"",
-   "summary": "한동훈 무소속 의원이 5일 자신에 대한 국민의힘의 제명 처분을 '조작 징계'로 규정하고, 법적 절차를 통해 당 복귀 의지를 밝혔다. 한 의원은 이날 경북 영주시민회관에서…",
-   "summary_long": "한동훈 무소속 의원이 3일 오후 서울 여의도 국회 의원회관에서 비상계엄 2년, 정치 현안 관련 기자간담회를 하기 위해 이동하고 있다. 한동훈 무소속 의원이 5일 자신에 대한 국민의힘의 제명 처분을 '조작 징계'로 규정하고, 법적 절차를 통해 당 복귀 의지를 밝혔다. 아울러 “합쳐야 이긴다”며 보수 진영의 단합을 거듭 강조했다.\n\n한 의원은 이날 경북 영주시민회관에서 한국여성유권자연맹 영주시지부가 주최한 초청 강연에서 \"말도 안 되는 '조작 제명'으로 수모와 모욕을 겪었지만, 10개월 동안 정치적 해법을 모색했다\"며 \"조작 징계의 내막이 새롭게 드러난 만큼 법적으로 복귀하려는 이유는 저를 위한 것이 아니라 우리가 이기기 위해서\"… 당시 결정에 참여한 전직 윤리위원이 최근 장동혁 국민의힘 대표의 징계 개입 의혹을 제기하자, 한 의원은 2일 서울남부지법에 제명 무효 확인 소송을 내고 효력정지 가처분을 신청했다. 한 의원은 \"전작권 전환은 결국 한미연합사를 해체하고 주한미군 문제와 연계될 것\"이라고 주장했다.",
-   "press": "한국일보",
-   "source": "한국일보",
-   "link": "https://n.news.naver.com/article/469/0000969689",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-07/07.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-07/07.png",
+   "pngBytes": 1896622,
+   "title": "정청래 \"민주당, 무책임·무능\"‥靑 만찬 앞두고 김민석 체제 직격",
+   "summary": "더불어민주당 정청래 전 대표가 이재명 대통령과의 청와대 만찬을 하루 앞두고 \"민주당이 무결정·무결단·무단결의 무능한 정당이 됐다\"며 김민석 당대표 체제를 정면으로…",
+   "summary_long": "더불어민주당 정청래 전 대표가 이재명 대통령과의 청와대 만찬을 하루 앞두고 \"민주당이 무결정·무결단·무단결의 무능한 정당이 됐다\"며 김민석 당대표 체제를 정면으로 비판했습니다. 정 전 대표는 오늘 오전 국회에서 기자회견을 열고 \"최근의 민주당은 무책임하고 무능하고 무기력에 빠져 있다\"며 \"국민과 멀어지고 당원의 뜻을 외면하고 있는 민주당을 개혁해야 한다\"고 밝혔습니다. 이어 친정청래계인 최민희 최고위원에 대한 당원권 정지 2년 중징계를 두고, \"죄를 뒤집어씌우는 데 반대한다\"며 \"음모하고 모략해 정치생명을 끊는 정치공작에 반대한다\"고 비판했습니다.\n\n정 전 대표는 \"당대표 1인 중심 정당이 아니라 당원 주권 정당으로 거듭나야 한다\"며 당의 주요 결정을 전 당원투표로 하자는 내용 등이 담긴 10대 개혁과제도 제시했습니다. 회견을 마친 뒤 정 전 대표는 취재진과 만나 \"전당대회 이후 말의 감옥에 갇혀 사는 심정이었다고 할 정도로 말을 아꼈다\"며 \"앞으로는 할 말 하고 갈 곳 가고 당원과 국민들을 만나겠다\"고 밝혔습니다. 그러면서 \"오죽하면 여당 당원들이 당대표 사퇴하라고 국회 앞에서 집회를 벌였겠느냐\"며 \"책임질 일을 저지른 사람이 책임지고 사고 친 사람이 사과해야 한다\"고 직격했습니다.",
+   "press": "MBC",
+   "source": "MBC",
+   "link": "https://n.news.naver.com/article/214/0001540267",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 06. 한동훈 \"'조작 징계' 바로잡고 복귀…우리가 이기기 위해서\"\n\n한동훈 무소속 의원이 3일 오후 서울 여의도 국회 의원회관에서 비상계엄 2년, 정치 현안 관련 기자간담회를 하기 위해 이동하고 있다. 한동훈 무소속 의원이 5일 자신에 대한 국민의힘의 제명 처분을 '조작 징계'로 규정하고, 법적 절차를 통해 당 복귀 의지를 밝혔다. 아울러 “합쳐야 이긴다”며 보수 진영의 단합을 거듭 강조했다.\n\n한 의원은 이날 경북 영주시민회관에서 한국여성유권자연맹 영주시지부가 주최한 초청 강연에서 \"말도 안 되는 '조작 제명'으로 수모와 모욕을 겪었지만, 10개월 동안 정치적 해법을 모색했다\"며 \"조작 징계의 내막이 새롭게 드러난 만큼 법적으로 복귀하려는 이유는 저를 위한 것이 아니라 우리가 이기기 위해서\"… 당시 결정에 참여한 전직 윤리위원이 최근 장동혁 국민의힘 대표의 징계 개입 의혹을 제기하자, 한 의원은 2일 서울남부지법에 제명 무효 확인 소송을 내고 효력정지 가처분을 신청했다. 한 의원은 \"전작권 전환은 결국 한미연합사를 해체하고 주한미군 문제와 연계될 것\"이라고 주장했다.\n\n출처: 한국일보 / https://n.news.naver.com/article/469/0000969689"
+   "feed": "뉴스 06. 정청래 \"민주당, 무책임·무능\"‥靑 만찬 앞두고 김민석 체제 직격\n\n더불어민주당 정청래 전 대표가 이재명 대통령과의 청와대 만찬을 하루 앞두고 \"민주당이 무결정·무결단·무단결의 무능한 정당이 됐다\"며 김민석 당대표 체제를 정면으로 비판했습니다. 정 전 대표는 오늘 오전 국회에서 기자회견을 열고 \"최근의 민주당은 무책임하고 무능하고 무기력에 빠져 있다\"며 \"국민과 멀어지고 당원의 뜻을 외면하고 있는 민주당을 개혁해야 한다\"고 밝혔습니다. 이어 친정청래계인 최민희 최고위원에 대한 당원권 정지 2년 중징계를 두고, \"죄를 뒤집어씌우는 데 반대한다\"며 \"음모하고 모략해 정치생명을 끊는 정치공작에 반대한다\"고 비판했습니다.\n\n정 전 대표는 \"당대표 1인 중심 정당이 아니라 당원 주권 정당으로 거듭나야 한다\"며 당의 주요 결정을 전 당원투표로 하자는 내용 등이 담긴 10대 개혁과제도 제시했습니다. 회견을 마친 뒤 정 전 대표는 취재진과 만나 \"전당대회 이후 말의 감옥에 갇혀 사는 심정이었다고 할 정도로 말을 아꼈다\"며 \"앞으로는 할 말 하고 갈 곳 가고 당원과 국민들을 만나겠다\"고 밝혔습니다. 그러면서 \"오죽하면 여당 당원들이 당대표 사퇴하라고 국회 앞에서 집회를 벌였겠느냐\"며 \"책임질 일을 저지른 사람이 책임지고 사고 친 사람이 사과해야 한다\"고 직격했습니다.\n\n출처: MBC / https://n.news.naver.com/article/214/0001540267"
   },
   {
    "no": 8,
    "kind": "point",
    "label": "뉴스 07",
    "file": "08.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-06/08.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-06/08.png",
-   "pngBytes": 1369552,
-   "title": "한동훈 “국힘 복귀해 앞장서 싸울 것”…張과 같은 날 영주 방문",
-   "summary": "한동훈 무소속 의원이 3일 서울 여의도 국회 의원회관에서 비상계엄 2주기 및 정치 현안 관련 기자간담회를 하고 있다. 오승현 기자한동훈 무소속 의원이 “합쳐야 이긴다”며…",
-   "summary_long": "한동훈 “대충하면 못 이겨” 한동훈 무소속 의원이 3일 서울 여의도 국회 의원회관에서 비상계엄 2주기 및 정치 현안 관련 기자간담회를 하고 있다. 오승현 기자한동훈 무소속 의원이 “합쳐야 이긴다”며 국민의힘으로 복당하겠다는 의사를 재확인했다.\n\n한 의원은 5일 경북 영주시민회관에서 열린 한국여성유권자연맹 영주시지부 초청 강연에서 “더불어민주당 정권을 너무 가볍게 보지 말라. 지금 자기들끼리 싸우는 것 같아도 저 사람들 DNA에는 공동의 적이 생기면 언제 그랬냐는 듯 뭉치는 게 있다”면서 “우리도 대충 비비면 되겠나. 한 의원은 “제가 말도 안 되는 조작제명으로 수모와 모욕을 겪음에도 불구하고 열 달 동안 정치적 해법을 모색하다가, 조작징계의 내막이 새롭게 드러나니 법적으로 복귀하려는 건 다른 이유에서가 아니다”며 “우리가 그래야만 이기기 때문”이라고 덧붙였다.",
-   "press": "서울경제",
-   "source": "서울경제",
-   "link": "https://n.news.naver.com/article/011/0004689753",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-07/08.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-07/08.png",
+   "pngBytes": 1720251,
+   "title": "만찬 전날 \"할 말 하겠다\"…반기 든 정청래, '마이웨이' 예고",
+   "summary": "더불어민주당 정청래 의원이 김민석 대표 체제에 공개적으로 반기를 들었습니다. \"민주당은 당 대표 1인 정당이 아니\"라면서 앞으론 \"할 말 하겠다\"며 독자 노선을…",
+   "summary_long": "더불어민주당 정청래 의원이 김민석 대표 체제에 공개적으로 반기를 들었습니다. \"민주당은 당 대표 1인 정당이 아니\"라면서 앞으론 \"할 말 하겠다\"며 독자 노선을 예고했습니다. 김 대표는 \"당의 단결이 대원칙\"이라고만 말했는데, 당분간 여당 안에서의 분란은 더 커질 걸로 보입니다.\n\n민주당 김민석 대표 체제를 비판하며 '깃발'을 예고했던 정청래 의원. [정청래/더불어민주당 의원 : 최근의 민주당은 무책임하고, 무능하고, 무기력에 빠져있습니다. 이재명 대통령도 내일(7일) 김 대표와 정 의원 등 민주당 4선 의원들과 만찬을 갖고 중재에 나선다는 계획이지만, 갈등은 쉽게 봉합되지 않을 것으로 보입니다.",
+   "press": "JTBC",
+   "source": "JTBC",
+   "link": "https://n.news.naver.com/article/437/0000524191",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 07. 한동훈 “국힘 복귀해 앞장서 싸울 것”…張과 같은 날 영주 방문\n\n한동훈 “대충하면 못 이겨” 한동훈 무소속 의원이 3일 서울 여의도 국회 의원회관에서 비상계엄 2주기 및 정치 현안 관련 기자간담회를 하고 있다. 오승현 기자한동훈 무소속 의원이 “합쳐야 이긴다”며 국민의힘으로 복당하겠다는 의사를 재확인했다.\n\n한 의원은 5일 경북 영주시민회관에서 열린 한국여성유권자연맹 영주시지부 초청 강연에서 “더불어민주당 정권을 너무 가볍게 보지 말라. 지금 자기들끼리 싸우는 것 같아도 저 사람들 DNA에는 공동의 적이 생기면 언제 그랬냐는 듯 뭉치는 게 있다”면서 “우리도 대충 비비면 되겠나. 한 의원은 “제가 말도 안 되는 조작제명으로 수모와 모욕을 겪음에도 불구하고 열 달 동안 정치적 해법을 모색하다가, 조작징계의 내막이 새롭게 드러나니 법적으로 복귀하려는 건 다른 이유에서가 아니다”며 “우리가 그래야만 이기기 때문”이라고 덧붙였다.\n\n출처: 서울경제 / https://n.news.naver.com/article/011/0004689753"
+   "feed": "뉴스 07. 만찬 전날 \"할 말 하겠다\"…반기 든 정청래, '마이웨이' 예고\n\n더불어민주당 정청래 의원이 김민석 대표 체제에 공개적으로 반기를 들었습니다. \"민주당은 당 대표 1인 정당이 아니\"라면서 앞으론 \"할 말 하겠다\"며 독자 노선을 예고했습니다. 김 대표는 \"당의 단결이 대원칙\"이라고만 말했는데, 당분간 여당 안에서의 분란은 더 커질 걸로 보입니다.\n\n민주당 김민석 대표 체제를 비판하며 '깃발'을 예고했던 정청래 의원. [정청래/더불어민주당 의원 : 최근의 민주당은 무책임하고, 무능하고, 무기력에 빠져있습니다. 이재명 대통령도 내일(7일) 김 대표와 정 의원 등 민주당 4선 의원들과 만찬을 갖고 중재에 나선다는 계획이지만, 갈등은 쉽게 봉합되지 않을 것으로 보입니다.\n\n출처: JTBC / https://n.news.naver.com/article/437/0000524191"
   },
   {
    "no": 9,
    "kind": "outro",
    "label": "뒷장",
    "file": "09.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-06/09.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-06/09.png",
-   "pngBytes": 1346374
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-07/09.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-07/09.png",
+   "pngBytes": 1345805
   }
  ],
- "caption": "📰 12월 6일 오늘의 뉴스\n\n1. '법 앞에 평등' 넥타이 매고...조희대 \"사법부 전례 없는 도전\" [앵커리포트]\n   \"사법부가 전례 없는 도전에 직면했다\"며 말문을 열었습니다. [조 희 대 / 대법원장 : 오늘날 사법부는 전례 없는 변화와 도전에 직면해 있습니다.\n2. 학력·IQ·멘사·노숙·법카... 한준호 의혹에 與도 “황당”\n   행안부장관 후보자 커지는 논란. 한준호 행정안전부 장관 후보자가 4일 오후 점심식사를 위해 서울 종로구 인사청문회 준비사무실에서 나서고 있다./뉴시스.\n3. ‘12월에 20도’ 역대 최강 엘니뇨, 내년 봄까지 간다\n   계절 시계를 거꾸로 돌린 주범으로 지목되는 ‘역대 최강’ 엘니뇨가 올겨울 절정을 지나 내년 봄까지도 쉽사리 물러나지 않을 전망이다. 엘니뇨·라니냐 감시구역의 해수면…\n4. “3분 전까지 술 먹다가”…연말 음주 단속에서 600여 명 적발\n   연말 연시를 앞두고 경찰이 특별 음주 단속에 나섰습니다. 어젯밤에도 불시 단속을 벌였는데, 전국에서 600여 명의 음주운전자가 적발됐습니다.\n5. 한동훈 “‘조작제명’으로 모욕 겪었지만 복귀할 것... 보수, 합쳐야 이긴다”\n   한동훈 무소속 의원은 5일 자신에 대한 국민의힘의 징계를 ‘조작 제명’으로 규정하며 국민의힘 복귀 의지를 재차 밝혔다. 이 자리에서 한 의원은 “말도 안 되는 ‘조작…\n6. 한동훈 \"'조작 징계' 바로잡고 복귀…우리가 이기기 위해서\"\n   한동훈 무소속 의원이 5일 자신에 대한 국민의힘의 제명 처분을 '조작 징계'로 규정하고, 법적 절차를 통해 당 복귀 의지를 밝혔다. 한 의원은 이날 경북 영주시민회관에서…\n7. 한동훈 “국힘 복귀해 앞장서 싸울 것”…張과 같은 날 영주 방문\n   한동훈 무소속 의원이 3일 서울 여의도 국회 의원회관에서 비상계엄 2주기 및 정치 현안 관련 기자간담회를 하고 있다. 오승현 기자한동훈 무소속 의원이 “합쳐야 이긴다”며…\n\n🗣 “조작 징계의 내막이 새롭게 드러난 만큼 법적으로 복귀하려는 이유는 저를 위한 것이 아니라 우리가 이기기 위해서”\n이 발언을 그대로 실은 보도 6건 · 조선일보 · 한국경제 · 한국일보 · 대전일보\n· 조선일보 — 한동훈 “‘조작제명’으로 모욕 겪었지만 복귀할 것... 보수, 합쳐야 이긴다”\n· 한국경제 — 한동훈 \"합쳐야 이긴다…'조작 징계' 바로잡고 국힘 복귀할 것\"\n· 한국일보 — 한동훈 \"'조작 징계' 바로잡고 복귀…우리가 이기기 위해서\"\n· 대전일보 — 한동훈 의원 \"합쳐야 이긴다\"…'조작 제명' 주장하며 野 복귀 승부수 |\n· 경북도민일보 — 한동훈 \"'조작 징계' 바로잡고 당 복귀할 것…보수 합쳐야 이긴다\"\n\n자세한 내용은 각 카드에서 확인하세요.\n\n#뉴스 #뉴스요약 #시사 #대학생 #오늘의뉴스 #뉴보대 #한국대학생포럼\n\n출처: KBS, YTN, 국민일보, 서울경제, 조선일보, 한국일보"
+ "caption": "📰 12월 7일 오늘의 뉴스\n\n1. “고졸 출신 IQ 163 멘사 천재가 노숙하고 알바하면서 대학 들어가고, 아나운서 되고 마침내 국회의원까지 된 흙수저 천재 신화?⋯국힘, 李대통령에 한준호 지명 철회 촉구\n   국민의힘은 6일 ‘허위 학력·이력’ 논란에 휩싸인 한준호 행정안전부 장관 후보자에 대한 이재명 대통령의 즉각적인 지명 철회를 요구하며 파상 공세를 이어갔다. 아울러 한…\n2. 文정부 때 좌천, 尹정부서 회생, 李정부가 발탁한 임웅순<하>\n   임웅순 외교부 장관 후보자는 문재인 정부에서 잇달아 좌천성 인사를 겪은 후, 윤석열 정부에서 기사회생, 대사가 되고 이재명 정부에서 대통령의 핵심 외교 참모로…\n3. 김동현이 100억 주고 산 압구정 집, 3주 만에 12억 '뚝'…무슨 일[누구집]\n   매매대금 절반 집주인에게 빌려 마련 종합격투기 선수 출신 방송인 김동현이 서울 강남구 압구정동의 한 아파트를 100억원에 매입한 소식이 전해지며 많은 관심을 받았습니다.…\n4. \"1년 귤 농사 10분 만에 쑥대밭\"...제주·호남에 우박 '날벼락'\n   전국에 이례적인 겨울 호우와 강풍이 이어진 가운데 제주도에는 대낮에 난데없는 우박에 떨어져 피해가 잇따르고 있습니다. 밤사이에는 전남광주 일대에도 장대비 같은 우박이…\n5. 한동훈 “계엄날 李와 숲에 숨던 한준호 人事도 대한민국 공격…與 거대의석 반드시 거울치료”\n   그러면서 “그게 바로 지금 이 대통령이 너무너무 아껴서 행안부 장관을 시키겠다는 한준호 후보자”라고 꼬집었다. 그는 “ 한준호 개인의 문제가 아니라 민주당 정권이 ‘이런…\n6. 정청래 \"민주당, 무책임·무능\"‥靑 만찬 앞두고 김민석 체제 직격\n   더불어민주당 정청래 전 대표가 이재명 대통령과의 청와대 만찬을 하루 앞두고 \"민주당이 무결정·무결단·무단결의 무능한 정당이 됐다\"며 김민석 당대표 체제를 정면으로…\n7. 만찬 전날 \"할 말 하겠다\"…반기 든 정청래, '마이웨이' 예고\n   더불어민주당 정청래 의원이 김민석 대표 체제에 공개적으로 반기를 들었습니다. \"민주당은 당 대표 1인 정당이 아니\"라면서 앞으론 \"할 말 하겠다\"며 독자 노선을…\n\n🗣 “국민과 멀어지고 당원의 뜻을 외면하고 있는 민주당을 개혁해야 한다”\n이 발언을 그대로 실은 보도 10건 · MBC 뉴스 · 뉴스핌 · YTN · 굿모닝충청\n· MBC 뉴스 — 정청래 \"민주당, 무책임·무능\"‥靑 만찬 앞두고 김민석 체제 직격\n· 뉴스핌 — 정청래, 김민석 지도부 직격…\"민주당, 국민과 멀어지고 당원 뜻 외면\"\n· YTN — 민주당 정청래 전 대표 \"무기력하고 민주주의 사라진 민주당 개혁해야\" [현장영상+]\n· 굿모닝충청 — 정청래 \"당대표 1인 중심 정당이 아닌 당원주권정당으로\"\n· 시사저널 — [전문] “하는 것도, 되는 것도 없다”…정청래, 당 쇄신 10대 과제 제시\n\n자세한 내용은 각 카드에서 확인하세요.\n\n#뉴스 #뉴스요약 #시사 #대학생 #오늘의뉴스 #뉴보대 #한국대학생포럼 #대통령실 #국회\n\n출처: JTBC, MBC, YTN, 강원일보, 디지털타임스, 이데일리, 조선일보"
 }
