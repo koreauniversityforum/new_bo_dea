@@ -1,240 +1,303 @@
 {
- "date": "2026-12-08",
- "generated_at": "2026-12-08T16:58:33+09:00",
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T16:23:47+09:00",
  "mode": "daily",
- "window_start": "2026-12-07T00:00:00+09:00",
- "window_end": "2026-12-07T23:59:59+09:00",
+ "window_start": "2026-12-08T00:00:00+09:00",
+ "window_end": "2026-12-08T23:59:59+09:00",
  "outro": true,
  "items": [
   {
-   "title": "강유정 \"세심히 살피지 못했다\"‥스쿨존 위반 8차례 '사과'",
-   "source": "MBC",
-   "url": "https://n.news.naver.com/article/214/0001540415",
-   "published_at": "2026-12-07T11:43:51+09:00",
+   "title": "한준호, 투포환 전북 1위·수학 입상... 이젠 모든 걸 믿을 수 없게 됐다",
+   "source": "조선일보",
+   "url": "https://n.news.naver.com/article/023/0004014059",
+   "published_at": "2026-12-08T09:40:09+09:00",
    "section_id": "100",
    "view_rank": 1,
    "selection": "정치",
-   "summary": "강유정 문화체육관광부 장관 후보자가 어린이 보호구역에서 속도와 신호 위반으로 8차례 적발된 이력이 있는 것으로 나타났습니다. 강 후보자는 민주당 원내대변인이던 지난…",
-   "summary_long": "강유정 문화체육관광부 장관 후보자가 어린이 보호구역에서 속도와 신호 위반으로 8차례 적발된 이력이 있는 것으로 나타났습니다. 국민의힘 김석기 의원실이 경찰청에서 받은 자료에 따르면, 강 후보자는 지난 2022년부터 2025년까지 총 24차례 과태료를 납부했는데, 이 중 서울 서초구 서래초등학교와 경기 용인시 고기초등학교 스쿨존에서 속도위반과 신호 위반으로 8건이 적발됐습니다. 강 후보자는 민주당 원내대변인이던 지난 2024년 11월, 박장범 당시 KBS 사장 후보자가 스쿨존에서 4차례 과태료를 납부한 사실을 두고 \"스쿨존에서 난폭운전을 일삼았다\"며 \"송곳 검증으로 반드시 사장 선임을 막아내겠다\"고 밝힌 바 있습니다.\n\n강 후보자는 이 같은 논평을 내기 한 달 전인 2024년 10월에도 경기 용인시 고기초등학교 스쿨존에서 신호 위반으로 적발된 적이 있었습니다. 이에 대해 강 후보자 측은 \"후보자 명의의 차량에는 본인이 직접 운전한 경우 외에도 국회 업무 차량 등이 포함되어 있다\"고 밝혔습니다. 그러면서 \"모든 과태료가 후보자 본인의 자가 운전으로 발생한 것은 아니지만, 차량 명의자로 더 세심히 살피지 못한 점을 정중히 사과드린다\"고 밝혔습니다.",
+   "summary": "행정안전부 장관 후보자로 지명된 더불어민주당 한준호 의원의 학력·경력 관련 거짓말 논란이 연일 제기되는 가운데, ‘투포환 전북체전 1위’도 기록이 전무하다는 주장이…",
+   "summary_long": "행정안전부 장관 후보자로 지명된 더불어민주당 한준호 의원의 학력·경력 관련 거짓말 논란이 연일 제기되는 가운데, ‘투포환 전북체전 1위’도 기록이 전무하다는 주장이 나왔다. 국회 행정안전위원회 소속 국민의힘 진종오 의원은 8일 페이스북에서 “교육부 등에 확인한 결과, 한준호 후보자의 중·고교 시절 ‘투포환 전북체전 1위’ 수상 이력은 어디에도 확인되지 않았다”고 밝혔다. 대한체육회·전북체육회·대한육상연맹·전북육상연맹 등 그 어디에도 출전, 선수 이력 역시 찾을 수 없었다”며 “이번에도 기록에는 없고 후보자의 기억에만 있는 거냐”고 했다.\n\n한 후보자는 앞서 유튜브 인터뷰 등에서 “중학교 때 투포환으로 전북체전에서 1등을 했고, 전국체전에도 나갔다”는 취지로 밝힌 바 있다. 이에 대해 국민의힘 박정훈 의원도 “전북체전에 초·중등부가 신설된 건 2006년”이라며 “한 후보자가 중학교를 다닌 건 1986년부터 88년까지이기 때문에 당시엔 중등부가 없었다”고 지적했다. 또 한 후보자가 과거 인터뷰에서 ‘태권도 3단’이라고 밝힌 데 대해 진 의원은 “국기원 확인에 본인 동의가 필요하다”며 “늦기 전에 본인이 동의하고 단증이나 취득 기록을 공개하라”고 했다.",
    "quotes": [
-    "모든 과태료가 후보자 본인의 자가 운전으로 발생한 것은 아니지만, 차량 명의자로 더 세심히 살피지 못한 점을 정중히 사과드린다",
-    "후보자 명의의 차량에는 본인이 직접 운전한 경우 외에도 국회 업무 차량 등이 포함되어 있다",
-    "송곳 검증으로 반드시 사장 선임을 막아내겠다"
+    "전국체전 출전도 확인해봤다. 대한체육회·전북체육회·대한육상연맹·전북육상연맹 등 그 어디에도 출전, 선수 이력 역시 찾을 수 없었다",
+    "교육부 등에 확인한 결과, 한준호 후보자의 중·고교 시절 ‘투포환 전북체전 1위’ 수상 이력은 어디에도 확인되지 않았다",
+    "한 후보자가 중학교를 다닌 건 1986년부터 88년까지이기 때문에 당시엔 중등부가 없었다"
    ],
-   "press": "MBC",
+   "press": "조선일보",
    "photo": "01.jpg",
    "quoted": {
-    "quote": "모든 과태료가 후보자 본인의 자가 운전으로 발생한 것은 아니지만, 차량 명의자로 더 세심히 살피지 못한 점을 정중히 사과드린다",
-    "n": 4,
+    "quote": "전국체전 출전도 확인해봤다. 대한체육회·전북체육회·대한육상연맹·전북육상연맹 등 그 어디에도 출전, 선수 이력 역시 찾을 수 없었다",
+    "n": 6,
     "verified": 0,
     "items": [
      {
-      "press": "MBC 뉴스",
-      "title": "강유정 \"세심히 살피지 못했다\"‥스쿨존 위반 8차례 '사과'",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1MdXM2Wl9QTk9CZXdMMGJGSTVmS0VfZm1JQ0dRWmVsQVJsWG1Zalg4OWEyT2xQS0VVbHpBN0U0SGpkUUhyZXZSZjhuUnl0d1RRUnNUakVfeFBqamhFZmFWc29ITUNuaGwyMDBjZldRZnoxaWxUUHpYR9IBeEFVX3lxTE9wRFZqQlhvNExuV25DMUVZLU5qa2kzZmhMdzAtZzB5dlFaWmUyV1hIaHJhclBPVmE4amhiTjdqdk9nVTRTTTF4OUlRa1JLS0hqZVE4TmJQcjJGY2J0cWpRM0tVVk04aWZrd0Vnb0dhNmxpMnlvWkxtNw?oc=5"
+      "press": "조선일보",
+      "title": "한준호, 투포환 전북 1위·수학 입상... 이젠 모든 걸 믿을 수 없게 됐다",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOa1hablNGZEZ3ZVdfUUNodFdueURyNEd1RTVrZHRraHJrUWhaX01tYlhRTU4wc0U2OTQ5NHhRM2E4ZTVoaU01Q2hrTFdGN2tRb1E0OXNTcmhENnZsZ2ZXbXVKSVY4MWx0VnJnYjF4czRsaXlPcXRiU0tldWgzYl9FSmVsMkJ6UQ?oc=5"
      },
      {
-      "press": "경기일보",
-      "title": "스쿨존 4차례 위반 KBS사장 선임 막겠다던 강유정, 본인 차량은 8차례 ‘사과’",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94RENGQ1pVaWtNanhmaU1peXo5U1hqOEl2Um9iNXVoQkpFZ0JQbjdlWkJNdWN5NGllYm83UzhnM1huenZBOWhFeENpbWNkUzZ6bTcybjBKWkRZbW8?oc=5"
+      "press": "뉴스핌",
+      "title": "진종오 \"한준호 '전북체전 투포환 1위' 수상 이력 어디에도 확인되지 않아\"",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mODVPa09GWUpDQ1JpaVpaUWR0dTlLU2l4ZndQTXhWZVk5UUk2SVBCYzhaMERPMktaNldiQVVwNzJsZnlYZm1EWFRLNDl6SkZzMGppTlRBRGdZZnJa?oc=5"
      },
      {
-      "press": "문화일보",
-      "title": "“스쿨존 난폭운전” 질타했던 강유정, 본인은 8차례 위반",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9vNWRqUVplQ29JdlVZRUJjZjI3bmZpMFFuWFBqVkhHSUJKV1JWazFSZDlITUpZS3NrV1dXaWhZVTloczkzc3JRVEI5cnR6MTBV?oc=5"
+      "press": "대전일보",
+      "title": "한준호 \"투포환 전북체전 1위\"… 진종오 \"수상 이력 없어\"",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HWTl3bjFBa2VVZHB1czJFa29lazFNNDdIZHNvblRubS1ORlRENllvczBDVnNNNVktdjZZX2lsM01xamczZ1VEakllMDRibkFOQjVaZ082RTZZSDB1ZUNTUWNIQk40U09OaGkxTlRyWQ?oc=5"
      },
      {
-      "press": "스페셜타임스",
-      "title": "강유정 문체장관 후보자 명의 차량, 스쿨존서 8차례 적발",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCckhJcENpVUxvVVVRMGFsR0cwM0JXRTEwNlJkRThaSmM3VmtacUNxZmJiZ3RSVV80Q3hxd1hoUk5URTBZeGllQ005U1MyUTcxQWVMRllYUW50ODFxTWVNV292aUFCSHVjcjlmZWFRUG9CZHc?oc=5"
+      "press": "매일경제",
+      "title": "한준호 측 “투포환·수학경시대회 참가했다…자세한 건 청문회서”",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBLT3JZVF9PcEk4OXZyYWtGdkREZFNFY2hjOXhZMjQ3aHI4MjdnM3pkbEluZ19sbXBZOFdfZDNMMHJrZ2hmX3c?oc=5"
+     },
+     {
+      "press": "네이트",
+      "title": "한준호 측 \"투포환·경시대회 참가했다\"…수상 이력 등엔 \"청문회서\"",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wdGUxODNGWE8wckxjSGQzMmt0OVNSVk43cy1CR2pqWjcwRDd2ZHBINWxsTDFoSjhUN2FoYXRNalAtU1hKUEktSkdDR1Y4MXZHQjFz?oc=5"
+     },
+     {
+      "press": "Chosunbiz",
+      "title": "野진종오 “한준호 ‘투포환 전북체전 1위’ 수상 이력 확인 안돼”",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOEhTUFZxUWFVR1JGQXlEeV9VTmdpejBzNHdUd0U3a1k5Zld5bU1LdnNFVDZnUTBocE1GT2JJV0FUT2c5NngwN2ZkRkhrQ0dNN181ZHJlVEhXeEpHaTBiNlY2MGdnS0pNUEwwc2V2NXB3eW5vZjV6YlRPNmlSeTJzSHRULVNreVdUN2VBdm96X0NZSWtFdXdhQXFOLVRNcEpndU440gGjAUFVX3lxTFA4SFNQVnFRYVVHUkZBeUR5X1VOZ2l6MHM0d1R3RTdrWTlmV3ltTUt2c0VUNmdRMGhwTUZPYklXQVRPZzk2eDA3ZmRGSGtDR003XzVkcmVUSFd4SkdpMGI2VjYwZ2dLSk1QTDBzZXY1cHd5bm9mNXpiVE82aVJ5MnNIdFQtU2t5V1Q3ZUF2b3pfQ1lJa0V1d2FBcU4tVE1wSmd1Tjg?oc=5"
      }
     ]
    }
   },
   {
-   "title": "[단독] \"조종사 합격\", \"떨어져 좌절\"…한준호, 조종훈련생 시험 서사도 세 가지 버전",
-   "source": "JTBC",
-   "url": "https://n.news.naver.com/article/437/0000524285",
-   "published_at": "2026-12-07T11:33:16+09:00",
+   "title": "\"하도 찍자 해서 찍었는데\"…정청래, 김민석과 '활짝' 웃는 사진 유출 '유감'",
+   "source": "부산일보",
+   "url": "https://n.news.naver.com/article/082/0001410806",
+   "published_at": "2026-12-08T08:07:13+09:00",
    "section_id": "100",
    "view_rank": 1,
    "selection": "정치",
-   "prep_error": "The read operation timed out"
+   "summary": "더불어민주당 김민석 대표와 정청래 전 대표가 7일 청와대에서 이재명 대통령 초청으로 열린 민주당 4선 국회의원 만찬 회동에서 밝게 웃고 있다. 이재명 대통령이…",
+   "summary_long": "더불어민주당 김민석 대표와 정청래 전 대표가 7일 청와대에서 이재명 대통령 초청으로 열린 민주당 4선 국회의원 만찬 회동에서 밝게 웃고 있다. 이재명 대통령이 더불어민주당 전·현직 대표 간의 갈등을 봉합하기 위해 청와대 만찬 회동을 주재한 지 불과 3시간여 만에, 정청래 전 대표가 김민석 대표와 나란히 찍은 사진 공개 경위에 대해 공개적으로 유감을 표명했다. 정 전 대표는 8일 새벽 자신의 페이스북에 김 대표와 손을 맞잡고 웃는 사진을 첨부하며 '이것은 비공식 사진'이라는 제목의 글을 올렸다.\n\n정 전 대표는 \"청와대에 방문하면 공식적인 사진 촬영을 한다\"며 \"이 사진은 대통령님을 잠시 기다리는 동안 하도 찍자고 해서 뿌리칠 수 없어서 비공식적으로 찍었는데, 유출될 줄은 미처 몰랐다. 앞서 이 대통령은 지난 7일 오후 6시 30분부터 4시간 30분 동안 김 대표와 정 전 대표를 비롯한 민주당 4선 의원 13명을 청와대로 초청해 만찬을 가졌다. 이 대통령은 만찬 종료 후에도 김 대표와 정 전 대표만 따로 불러 약 80분간 별도 회동을 이어가며 당내 갈등 해소에 앞장서 달라고 거듭 주문한 것으로 전해졌다.",
+   "quotes": [
+    "이 사진은 대통령님을 잠시 기다리는 동안 하도 찍자고 해서 뿌리칠 수 없어서 비공식적으로 찍었는데, 유출될 줄은 미처 몰랐다. 유감이다",
+    "'반명·분열주의·신천지 3자 연합' 발언이 정 전 대표를 지목한 것이 아니었음을 재차 확인하고 그로 인한 오해나 혼선에 대해 사과했다",
+    "작은 차이를 넘어 역사적 소명의식을 갖고 4기 민주정부 성공을 위해 협력해달라"
+   ],
+   "press": "부산일보",
+   "photo": "02.jpg",
+   "quoted": {
+    "quote": "작은 차이를 넘어 역사적 소명의식을 갖고 4기 민주정부 성공을 위해 협력해달라",
+    "n": 3,
+    "verified": 0,
+    "items": [
+     {
+      "press": "부산일보",
+      "title": "`하도 찍자 해서 찍었는데`…정청래, 김민석과 `활짝` 웃는 사진 유출 `유감`",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5teXZRWWtEVy1ZVGFSLXBYYml1T2VCWDNVa1NuZ1FxbjZwRFVTT0NnTHUxY0xBQTlLVlUzRldYVTlCUGtib1FlaUxsUGcxcmdoUUtPNWswbko3OXhIazE2ampndW5VVUdKdkdQcGVqLXNkR0t1Xy1LZA?oc=5"
+     },
+     {
+      "press": "뉴데일리",
+      "title": "\"하도 찍자 해서 찍었는데 … 김민석과 웃는 사진 유출 유감\" 정청래의 '뒤끝'",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxON1BpNmhQWTRWbFN6OUp0WTh2dFlWMnN1c2J1aUY5LVNmQVhORDAtNXdNOV9mMHZ1a2l4N2lPb1NKX0I0ZUpJSE1sZEE3WU5CY0xMd0lYVDlGbzNYTndTRnpocDA3c0hKbTd1aGFGZ0lGdjNXSnVoLXJoVGlKVG9ySdIBgAFBVV95cUxON1BpNmhQWTRWbFN6OUp0WTh2dFlWMnN1c2J1aUY5LVNmQVhORDAtNXdNOV9mMHZ1a2l4N2lPb1NKX0I0ZUpJSE1sZEE3WU5CY0xMd0lYVDlGbzNYTndTRnpocDA3c0hKbTd1aGFGZ0lGdjNXSnVoLXJoVGlKVG9ySQ?oc=5"
+     },
+     {
+      "press": "경기일보",
+      "title": "“하도 찍자 해서 찍었는데”…정청래, 김민석과의 사진 유출에 “유감”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rWVMwSlNOLXFSZkVBLWdGb3AzLXdkSktRd1QyNXFEOTlSbnhzUmd3M29MRXMzYVMwU05SS2dXUld3NU5uYkZYaUdvZGxjSnRHenJBZGVWVFRPeFE?oc=5"
+     }
+    ]
+   }
   },
   {
-   "title": "\"남편 생일인데 돈이 없어요\"…댓글창 '깜짝 선물'",
-   "source": "SBS",
-   "url": "https://n.news.naver.com/article/055/0001408551",
-   "published_at": "2026-12-07T07:31:57+09:00",
+   "title": "[단독] \"눈 뜨니 어금니 6개 갈렸다\"…'공장형 치과' 과잉진료 논란",
+   "source": "노컷뉴스",
+   "url": "https://n.news.naver.com/article/079/0004217830",
+   "published_at": "2026-12-08T05:01:13+09:00",
    "section_id": "102",
    "view_rank": 1,
    "selection": "경제·시사",
-   "prep_error": "The read operation timed out"
+   "summary": "건강검진 연계 치과 과잉진료 부추기는 수익 구조. 해당 치과 관계자는 CBS노컷뉴스와의 통화에서 \"건강검진과 연계된 치과 진료는 환자 본인의 선택에 따라 이뤄진다\"며…",
+   "summary_long": "이 시려 다른 치과 갔더니 '진료 과했다' 설명 들어. 건강검진 연계 치과 과잉진료 부추기는 수익 구조. 서울 중구의 한 건강검진기관 연계 치과에서 수면내시경을 마친 환자들을 대상으로 정신이 몽롱한 틈을 타 과잉진료를 벌인다는 의혹이 제기됐다.\n\n건강검진기관을 통해 저렴한 비용으로 환자를 다수 확보하는 구조다 보니, 고액의 치과 치료를 유도해 수익을 올리도록 부추긴다는 지적이 나온다. A씨는 다른 치과를 방문했고, '기존 치과의 진료의 범위와 방식이 과도했다'는 취지의 설명을 들은 뒤 다시 레진 치료를 받았다. 해당 치과 관계자는 CBS노컷뉴스와의 통화에서 \"건강검진과 연계된 치과 진료는 환자 본인의 선택에 따라 이뤄진다\"며 \"당일 치료를 원하는 환자에게는 치아 사진 등 자료를 활용해 여러 차례 치료 내용을 충분히 설명하며 동의를 받는다\"고 해명했다.",
+   "quotes": [
+    "하루 검진 환자가 1천 명인 의료기관에서 이 가운데 1%인 10명만 각각 200만 원 상당의 치과 치료를 받아도 하루 2천만 원의 매출이 발생한다. (치과 입장에서는) 환자들이 과잉진료 권유에 걸리면 좋고 아니면 그만인 셈",
+    "당일 치료를 원하는 환자에게는 치아 사진 등 자료를 활용해 여러 차례 치료 내용을 충분히 설명하며 동의를 받는다",
+    "수면내시경 이후 몸 상태가 좋지 않은 환자에게는 당일 구강검진을 받지 않도록 안내하고 관련 동의서도 받고 있다"
+   ],
+   "press": "노컷뉴스",
+   "photo": "03.jpg",
+   "quoted": {
+    "quote": "수면내시경 이후 몸 상태가 좋지 않은 환자에게는 당일 구강검진을 받지 않도록 안내하고 관련 동의서도 받고 있다",
+    "n": 7,
+    "verified": 0,
+    "items": [
+     {
+      "press": "노컷뉴스",
+      "title": "[단독] \"눈 뜨니 어금니 6개 갈렸다\"…'공장형 치과' 과잉진료 논란",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wbnZJSmNBenNrX0JPdVU4VW9UVTAxVjZUeC1ZeHpJRmxEUlN2NXVubElaM3Z5dlF3aXF5dkd3SWdGVE5vYjU1S0JWU1dVQkc1aEE?oc=5"
+     },
+     {
+      "press": "wikitree.co.kr",
+      "title": "80대 운전자가 수면내시경 검사 후 운전하다가... 오늘 벌어진 일",
+      "link": "https://www.wikitree.co.kr/articles/1127040"
+     },
+     {
+      "press": "wikitree.co.kr",
+      "title": "수면 위내시경 받던 40대 사망...병원은 고인에 '검진 이벤트' 문자 자동 발송",
+      "link": "https://www.wikitree.co.kr/articles/1144980"
+     },
+     {
+      "press": "오마이뉴스",
+      "title": "수면마취 깬 후 운전해도 될까? 반포대교 사고가 던진 질문",
+      "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003212284"
+     },
+     {
+      "press": "SBS",
+      "title": "지병 없었는데 왜…수면 위내시경 받다 '뇌사 사망'",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008642833"
+     },
+     {
+      "press": "파이낸셜뉴스",
+      "title": "미연 \"헛소리할까 봐 걱정\"…수면 검사 전 주의할 점 [헬스톡]",
+      "link": "https://www.fnnews.com/news/202609032205508911"
+     }
+    ]
+   }
   },
   {
-   "title": "\"2박 먼저 받아요\" 콧대 높았는데…텅텅 비더니 '폐업 위기' [프라이스&]",
+   "title": "\"내가 벌게, 오빠는 셔터맨 해\"…두 달 만에 7760만원 날렸다 [판결문 속의 세상]",
    "source": "한국경제",
-   "url": "https://n.news.naver.com/article/015/0005362578",
-   "published_at": "2026-12-07T06:01:21+09:00",
-   "section_id": "101",
+   "url": "https://n.news.naver.com/article/015/0005363081",
+   "published_at": "2026-12-08T06:01:12+09:00",
+   "section_id": "102",
    "view_rank": 1,
    "selection": "경제·시사",
-   "prep_error": "The read operation timed out"
+   "summary": "판결문에는 한 사건이 어떻게 시작됐고 법원이 무엇을 근거로 판단했는지, 그 안에 사람들의 어떤 사연이 담겨 있는지 드러납니다. A씨가 공탁금 500만원을 냈지만, B씨는…",
+   "summary_long": "이웃 사이의 작은 오해부터 사회를 뒤흔든 사건까지, 세상에는 법정에서 시시비비를가리는 일이 많습니다. 판결문에는 한 사건이 어떻게 시작됐고 법원이 무엇을 근거로 판단했는지, 그 안에 사람들의 어떤 사연이 담겨 있는지 드러납니다. A씨는 B씨와 석 달 동안 만남을 이어가거나 앞으로 결혼할 의사가 없었다.\n\nA씨는 법정에서 범행을 인정했다. A씨가 공탁금 500만원을 냈지만, B씨는 받을 뜻이 없으며 여전히 처벌을 원한다는 의사를 밝혔다. 재판부는 A씨가 범행을 인정하고 반성하는 태도를 보인 점, 그동안 형사처벌을 받은 전력이 없는 점도 함께 고려했다.",
+   "press": "한국경제",
+   "photo": "04.png"
   },
   {
-   "title": "청와대 관저 입주 이 대통령 첫 출근…“직주일치, 일할 시간 확보 기뻐”",
-   "source": "KBS",
-   "url": "https://n.news.naver.com/article/056/0012307812",
-   "published_at": "2026-12-07T01:02:00+09:00",
+   "title": "[속보] 민주당, ‘조희대 대법원장 탄핵안’ 9일 오전 발의하기로",
+   "source": "경향신문",
+   "url": "https://n.news.naver.com/article/032/0003487700",
+   "published_at": "2026-12-08T15:45:00+09:00",
    "section_id": "100",
-   "view_rank": 4,
-   "comment_count": 165,
-   "comment_agree": 173,
-   "comment_disagree": 29,
-   "division_balance": 0.287129,
-   "division_score": 1.525574,
+   "view_rank": 5,
+   "comment_count": 245,
+   "comment_agree": 166,
+   "comment_disagree": 37,
+   "division_balance": 0.364532,
+   "division_score": 1.938625,
    "selection": "찬반 쟁점",
-   "summary": "청와대 관저 입주 절차를 마무리한 이재명 대통령은 오늘 관저에서 첫 출근에 나섰습니다. 이 대통령은 취재진을 향해 \"안녕하세요\"라고 인사했고, 김 여사도 \"좋은…",
-   "summary_long": "청와대 관저 입주 절차를 마무리한 이재명 대통령은 오늘(7일) 관저에서 첫 출근에 나섰습니다. 이 대통령은 김혜경 여사의 배웅을 받으며 우산을 쓰고 인수문 밖으로 나와 취재진들에게 인사했습니다. 이 대통령은 취재진을 향해 \"안녕하세요\"라고 인사했고, 김 여사도 \"좋은 아침\"이라고 말했습니다.\n\n이어 도착한 차량을 타고 이 대통령이 이동하자 김 여사는 손은 흔들며 배웅한 뒤 취재진을 향해 \"고생하셨다, 나중에 기회 되면 차라도 한잔하러 오세요\"라고 인사했습니다. 앞서 이 대통령과 김혜경 여사는 전날 서울 한남동 관저를 떠나 청와대 관저로 입주했습니다. 이 대통령은 SNS를 통해 청와대 입주 소식을 전하며 \"출퇴근이 따로 없는 '직주일치'가 됐다, 그만큼 일할 수 있는 시간을 조금이라도 더 확보하게 돼 기쁘다\"고 말했습니다.",
+   "summary": "전은수 원내대변인은 이날 국회에서 열린 의원총회 직후 기자들과 만나 “오늘 의원총회에서 공개된 대로 조희대 대법원장 탄핵소추 관련 소추안 내용이 자세히 설명됐다”며…",
+   "summary_long": "더불어민주당은 8일 조희대 대법원장에 대한 탄핵소추안을 오는 9일 오전 발의하겠다고 밝혔다. 전은수 원내대변인은 이날 국회에서 열린 의원총회 직후 기자들과 만나 “오늘 의원총회에서 공개된 대로 조희대 대법원장 탄핵소추 관련 소추안 내용이 자세히 설명됐다”며 “내일 오전 탄핵소추안을 발의하고, 이후 계획에 대해선 내일 오후 1시 의원총회를 열어 최종 처리 방식을 결정할 방침”이라고 말했다. 원내지도부는 이날 의원총회에서 탄핵소추안 발의 이후 국회 본회의 의결로 법제사법위원회 조사에 회부할 것을 제안했으나, 의원들 간 반대 의견이 여럿 나오면서 재차 논의하기로 한 것으로 알려졌다.\n\n전 원내대변인은 “의원총회는 비공개 진행됐고 여러 의견을 받은 바 있다”며 “일단 의원들의 조희대 대법원장 탄핵 소추 의지가 확고하다”고 말했다. 민주당은 오는 9일 탄핵소추안 발의 이후 조국혁신당 등 범여권 4당에 소추안을 전달하겠다고 밝혔다.",
    "quotes": [
-    "온전한 모습을 갖추게 된 청와대에서 초심을 되새기면서, 국민의 삶이 나아질 수 있도록 온 힘을 다해 일하겠다",
-    "출퇴근이 따로 없는 '직주일치'가 됐다, 그만큼 일할 수 있는 시간을 조금이라도 더 확보하게 돼 기쁘다",
-    "제 출퇴근 행렬에 막혀 대기 중인 차량들을 불편했는데 이제 그럴 일이 없어 마음이 가볍다"
+    "내일 오전 탄핵소추안을 발의하고, 이후 계획에 대해선 내일 오후 1시 의원총회를 열어 최종 처리 방식을 결정할 방침",
+    "오늘 의원총회에서 공개된 대로 조희대 대법원장 탄핵소추 관련 소추안 내용이 자세히 설명됐다",
+    "일단 의원들의 조희대 대법원장 탄핵 소추 의지가 확고하다"
    ],
-   "press": "KBS",
-   "photo": "05.png",
+   "press": "경향신문",
+   "photo": "05.jpg",
    "quoted": {
-    "quote": "온전한 모습을 갖추게 된 청와대에서 초심을 되새기면서, 국민의 삶이 나아질 수 있도록 온 힘을 다해 일하겠다",
+    "quote": "내일 오전 탄핵소추안을 발의하고, 이후 계획에 대해선 내일 오후 1시 의원총회를 열어 최종 처리 방식을 결정할 방침",
+    "n": 5,
+    "verified": 0,
+    "items": [
+     {
+      "press": "주간경향",
+      "title": "민주 조희대 탄핵안 내일 발의",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tVmJOV2U2bVVSMllfMjlSZ0JjVFprdUZjbXR5ZTZKNm5ocWd4TTB2c0c5blFWbHhEdnFiZVlNUUo2M3BxWWhZV2tpbzJodWxDX3FaTzUxbTR4Tm9hWmc?oc=5"
+     },
+     {
+      "press": "경향신문",
+      "title": "[속보] 민주당, ‘조희대 대법원장 탄핵안’ 9일 오전 발의하기로",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05SlZwRjJpTmJxSkhuSHpfZzlmM2xSXzhFRE5ONHpWakV3NzhGTngwdFZGNUlmY0RvS1lvLXN2c3g2SG53b2UxSmtxZlp2V2hkTnhhSnFDOVZxUQ?oc=5"
+     },
+     {
+      "press": "뉴데일리",
+      "title": "민주, 9일 '조희대 탄핵안' 발의 … 국힘, 국회 일정 보이콧 검토",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqbkcxNGpjRlFnN3MzWlpfc3N4NjFSRWZBSngwT29CQWVlV0Rnc2swX19TSWt0SWNQY3dBVjJnWnpzLUMxMnNWRm44ZXVrUjRGenRYSGRKamdpdWJMd3ItLXJILUxFaHhUWE1hZzR3WkZNdGZlTWg0YVlVUdIBgAFBVV95cUxPcG9wcXRMS3ZBVG1rMVRWQmJod1pJbUtDYWFUeTRHM1pOOGNZSmNBdXIxc0FOWUtkSWwtaFlzMlVtTG1zdXc3Mm1KNWhyc1MzOGVXSkk2Z2s4d0c5N2lKeGVWQ29TdjY5LTVVT29zckpUZjhCUkl3N0N0U2ZBblV1Ng?oc=5"
+     },
+     {
+      "press": "아이뉴스24",
+      "title": "與, '조희대 탄핵안' 9일 발의…보고 등 처리 시점도 당일 결정[종합]",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1wci1vV1VxUjdiem5vb1RZMDI3bmhNWExwMHN5aUxBTzZvUFk3cTltQnU0Y1V0Zk5ha3V1d2d2NXRlaVQ2a1U1b2I1UQ?oc=5"
+     },
+     {
+      "press": "미디어오늘",
+      "title": "민주, 조희대 탄핵안 보고…“탄핵 말고는 시정 불가…대안이 없다”",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9vTV9mckVhQXcyUWRjUWJnOERiRWttNEVpRjl1dmVvVk0yNXNrbU9SMTZVc2hIdTE0M1d1MldpdF9zazNXeWhuSzMwY1NwNlYxVVFrSEpKdnBfZUJxWk1pNXpjTXM5UTBJazZWRGhWZU5xbFdy?oc=5"
+     }
+    ]
+   }
+  },
+  {
+   "title": "현직 판사, ‘조희대 탄핵’ 추진에 “1971년 유신 연상…독재의 명분, ‘개혁’이었다”",
+   "source": "디지털타임스",
+   "url": "https://n.news.naver.com/article/029/0003063384",
+   "published_at": "2026-12-08T13:51:31+09:00",
+   "section_id": "100",
+   "view_rank": 1,
+   "comment_count": 545,
+   "comment_agree": 192,
+   "comment_disagree": 36,
+   "division_balance": 0.315789,
+   "division_score": 1.715912,
+   "selection": "찬반 쟁점",
+   "summary": "이 현직 판사는 당시 상황에 대해 “사법부가 삼권분립 헌법이 부여한 독립성을 박탈당학고, 철저히 정치권력에 예속됐다”며 상기시킨 뒤, “독재의 명분도 개혁이었다”고…",
+   "summary_long": "여권의 ‘조희대 대법원장 탄핵’ 추진과 궤를 같이하며 법조계 반발이 팽창하는 가운데, 이러한 상황을 ‘박정희 정권 유신 출범’ 직전에 빗대서 비판한 현직 부장판사가 등장했다. 이 현직 판사는 당시 상황에 대해 “사법부가 삼권분립 헌법이 부여한 독립성을 박탈당학고, 철저히 정치권력에 예속됐다”며 상기시킨 뒤, “독재의 명분도 개혁이었다”고 지적했다. 8일 법조계에 따르면 한윤옥 창원지법 밀양지원장은 이날 법원 내부망(코트넷)에 올린 ‘1971년 위기의 민주주의, 사법부독립을 외치다’라는 제목의 글에서 “유신 전야 1971년, 이 땅에 울렸던 사법부 독립의 외침이 아직도 역사에 선명히 남아 있건만, 2026년 흔들리는 삼권분립 및 재판 독립의 모습은…\n\n한 지원장이 특히 주목한 부분은 정권의 정책 기조에 반하는 판결을 계기로 사법권 침해가 본격화한 1971년 제1차 사법파동이다. 한 지원장은 지난해 5월 이재명 대통령의 공직선거법 위반 사건에 대한 대법원의 유죄 취지 파기환송 판결 이후 여권이 사법개혁에 속도를 내고 있는 상황과 함께 최근 한덕수 전 국무총리의 내란 사건 파기환송 판결을 계기로 대법원장 탄핵 추진을 공식화한 상황을 제1차 사법파동 당시 상황과 대비시켜 보인 것으… 한 지원장은 이러한 당시 상황을 주목하며, “사법부는 삼권분립 헌법이 부여한 독립성을 박탈당하고 철저히 정치권력에 예속됐다”며 “아이러니하게도 독재의 명분은 제도나 체제를 새롭게 한다는 뜻의 ‘유신’, 즉 개혁이었다”고 지적했다.",
+   "quotes": [
+    "유신 전야 1971년, 이 땅에 울렸던 사법부 독립의 외침이 아직도 역사에 선명히 남아 있건만, 2026년 흔들리는 삼권분립 및 재판 독립의 모습은 풍전등화마냥 위태로워 보인다",
+    "1971년 군사정권의 사법부 장악 시도에 맞서 그들이 지켜내고자 나섰던 삼권분립은 오늘날 대한민국의 헌법에도 변함없이 새겨져 있다",
+    "당시 사법부 독립을 외치던 야당은 오늘날 단독으로 법률 개폐를 결정할 수 있는 거대 집권여당이 됐다"
+   ],
+   "press": "디지털타임스",
+   "photo": "06.png",
+   "quoted": {
+    "quote": "유신 전야 1971년, 이 땅에 울렸던 사법부 독립의 외침이 아직도 역사에 선명히 남아 있건만, 2026년 흔들리는 삼권분립 및 재판 독립의 모습은 풍전등화마냥 위태로워 보인다",
     "n": 10,
     "verified": 0,
     "items": [
      {
       "press": "연합뉴스",
-      "title": "'靑 관저 입주' 李대통령 \"직주일치로 일할 시간 확보\"(종합)",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xNllweGJPaF9uWi1UcFpocGEzYmtkcEZGTGkzXzBob0t2c2hSY3FOM3VyckE1a0VVM2pNUWRjbUI2VGlBNG9zVnk4SmhHVjhRMjFxLTF2ZW1ibVHSAWBBVV95cUxQelpSLWlpTjhvbzlGMUZ6Z0tmXzZ4TXFwUkVRZDRUS3VJUDhTNkRzbGV3MS1DSVNLUHdVMEZDck5ROHNISFlIQi10dWtHejRpdVl1bGZVUjJBNjVmTndleG0?oc=5"
+      "title": "현직 부장판사, 曺탄핵 정국에 \"1971년 유신 전야 연상\" 비판",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rWS0xTElVekdYLXdmR2VjTUt3WXJ2UnpsNU1MRmZWVjEydXJaOHZDQmRGdTlIX0ZrWlZZZThKOEtveV9NRUxjNTdBX3VFNlBiRG1sN2xUNncyTFnSAWBBVV95cUxOa0xnWmlpMXZHR3dYeVRzUEtSckRLLUhhOWRHaFhVcTBQVWM5aS1lcG8wMEhGMnpBU09lY3hPV0FBbTZzd1NpMjNNWnFKb3RiSXNmVlJQLUlJbkVUeVpZc2w?oc=5"
      },
      {
-      "press": "부산일보",
-      "title": "`청와대 관저 입주` 이 대통령 `직주일치로 일할 시간 확보`",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95UzVXZlUyS3VOUGRrZUdWeWdjOFJSYmZqTzFESjVDZHhMUzV5LUdwbEVES3hjQ3M3cVJkeGdfWGdwN3dKWF9FbUk4UWtpMm5SWGl0LV9XUlZvQ0hYMzIwQ3puMm9HWEt6R2N2RkltUDlNVjZvLS1jRQ?oc=5"
+      "press": "주간조선",
+      "title": "\"유신 전야 같다\"…현직 부장판사, 조희대 탄핵 추진에 \"독재의 명분도 개혁\"",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUUEVEbDJxaW55cXBmYXNKenZ2TnpLNlZRaTQyc2dqTFp3N2tmRDBpZ05JVkRsanY5MWxtN2hnVUU5Z25oUVBHWF9NY1MtUDBQR2pVSXRrRDd2VTdJYVBIQjl3ZTdLN2NINUdn?oc=5"
      },
      {
-      "press": "시사뉴스",
-      "title": "이재명 대통령, 관저 입주에 “온전한 모습 청와대서 국민 삶 나아지도록 온 힘 다해 일하겠다”",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rODZNdS1rcU00VnFBM1p2YkhfMEx4cmpTMWZZX2xmUEtBdUVGejB3MkF6TmRpOWZpbGJvaTc4WVhkLUF1MERLLXN5NWFWWDBXVFZHLWs1V3RUR003WDhGcXNvTQ?oc=5"
+      "press": "채널A",
+      "title": "현직 부장판사 “1971년 유신 전야 연상”…조희대 탄핵 비판",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJTFdqQS1NdG5wRFBxUDhfZHFHa1VBNFc3a1FLVjZWcHlzdU5oV0VXRjI4ZHowWjJPcUtDTkRGcEwxTHZWV2h4b25UdVMxVkViYXJ1Q1QtQ0twWkZUUGfSAWNBVV95cUxNZ2ZTQmJvTm1acHdGRGg0OTBNREt5dUp5Qm15MWpiTkFpaEtfS0dncm9TT2t1c3ZyX2cyMmhTd2xfWmdSZ1FOM24wbDVHaXVGQVNUXzk1T0NsRVhXYTZVSWJDTEk?oc=5"
      },
      {
-      "press": "한겨레",
-      "title": "이 대통령 “직주일치, 일할 시간 더 확보돼 기뻐”…청와대 관저 입주",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRQlJaVDFMSTl1cDEzSllGWU0zcjVtWjRnX1lxTnh5SVVwUnk0cHBFYkNoaHpUeHlVMjBaUVhIVWxadndZOGNOeVRfaUFZeWJNcHNxb0dzblpZdVAxeFVjQUlvcmF2NmhqZ2VZ?oc=5"
+      "press": "뉴데일리",
+      "title": "현직 부장판사, '曺 탄핵' 추진에 \"사법부 독립 외침 기억해야 … 1971년 유신 전야 연상돼\"",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54VkVvaTZRS0VRSWMtVWZQY2M4cm0ydmJCUVJCTm85YjBfazc0cDlVbUlpSHJXYjRBc1ZtRmNaV3I1eERyeHFyRDVQVkNIaFJwaGxMUzRhSHNKaGNvMWhTdXIwdzB1eGQycEhyZ2VpTmVmeGxWcjdPZ0x6Z9IBgAFBVV95cUxOc0pMVHdBQ3hyVWN2Zk5HZFk0OWU5czVyMEZqNjhtY3pXT0NEME5RU2FMSnk4TUJKZWtKd1BBRTB0dnNRekNaZ1BsNUhOeEoyemx2YldOXzVfU19pMUp0cTktYzNWeTZLc2FOUmdwdHRjUmNkQ0llM1RHZUhGYmg2Rw?oc=5"
      },
      {
-      "press": "조선일보",
-      "title": "李대통령 부부, 취임 1년 6개월 만에 靑 관저 입주",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTk5uWnA5dWRmSkY5Mm9maVZhS3BjMHR3NGx0cXZIY3J5R1NHakI2NUw3Nm9BUDFfQjBkcll2elg4YVBfUnFMU19TeHhmTlNMbVBDR0JYUGl5UWdMcURscnQ2OEF5dnNVWUpPTTJGWHd4dFYzSVp3RERJRERMUF96X2ZqNlF1ZzlPd1V6azk5V2o?oc=5"
+      "press": "에너지경제신문",
+      "title": "현직 부장판사 曺 탄핵 추진에 “유신 전야 연상”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GZmwtazM2bElWNm51TDdKNWpzdF9UQ044Q1VyclgyQVBXaEMxbzNPNU92d2Q0R3VuY3dDbG4yQ2Y0Z3QxTkxwb1JLZnN5SkM5N18xMGZ1NFlzbzA?oc=5"
      },
      {
-      "press": "머니투데이",
-      "title": "李대통령 \"일할 시간 더 확보, 기쁘다\"...한남동→靑 관저 입주 소감",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QSTFRUkc2eWpuWDJNZWRGUG5wdkN2UVp0TzNuTnhYYTFKUVc5MlJvRFQyTXphSUllOFpxUHRUdW9XTjNIQUZXbk9jcFYzLWlabVlFTjdVQlB0TnhacHRCVnVFWGhRdzFTU0djUNIBckFVX3lxTE92eWZ1TnpSLVhYS3Q4dS1nT0hhQkNrRGR4VlpMRXI0MGlBeDIwZkJvTE4yakV5YzM2ZDJORTJjOG4zNlBOZnNxSUNHeDM2S2J3Uzh2OXpzV2xEeUctNTkyR2dOTndibTRqSW1sQWdMWlpQdw?oc=5"
+      "press": "경기일보",
+      "title": "현직 부장판사 “독재 명분은 개혁이었다”…曺탄핵 추진에 '1971년 유신 전야' 소환",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04cWZPV09KMVZfc05ESTRKQ3pzdmRWdmxjaEFWWFllOVdhb3VGcHZoTEdCRkZWQkdSYXdETlFLQk5mWDFGdmhLVUo3a3BOTjA0MkpNNTdxaENWV00?oc=5"
      }
     ]
    }
   },
   {
-   "title": "'한동훈 복당'  갈라진 국힘…\"총선 승리 위해 필요\" vs \"분란의 씨앗\"",
-   "source": "이데일리",
-   "url": "https://n.news.naver.com/article/018/0006421193",
-   "published_at": "2026-12-07T10:33:09+09:00",
+   "title": "41년 전엔 국회서 부결…내일 오전 조희대 대법원장 탄핵안 발의",
+   "source": "JTBC",
+   "url": "https://n.news.naver.com/article/437/0000524514",
+   "published_at": "2026-12-08T15:41:04+09:00",
    "section_id": "100",
-   "view_rank": 1,
-   "comment_count": 329,
-   "comment_agree": 186,
-   "comment_disagree": 20,
-   "division_balance": 0.194175,
-   "division_score": 1.035479,
+   "view_rank": 4,
+   "comment_count": 389,
+   "comment_agree": 297,
+   "comment_disagree": 34,
+   "division_balance": 0.205438,
+   "division_score": 1.192596,
    "selection": "찬반 쟁점",
-   "summary": "박충권 \"韓, 보수궤멸의 중심…복당해도 단합 어려워\" 한동훈 무소속 의원의 국민의힘 복당을 놓고 당내 의견이 여전히 엇갈리고 있다. 윤상현 국민의힘 의원은 7일 SBS…",
-   "summary_long": "박충권 \"韓, 보수궤멸의 중심…복당해도 단합 어려워\" 한동훈 무소속 의원의 국민의힘 복당을 놓고 당내 의견이 여전히 엇갈리고 있다. 차기 총선에서 보수 진영이 승리하려면 한 의원과 힘을 합쳐야 한다는 주장과 한 의원의 복당이 오히려 당내 분열을 초래할 것이라는 반발이 맞서면서 내홍이 좀처럼 가라앉지 않는 모습이다. 윤상현 국민의힘 의원은 7일 SBS 라디오 ‘김태현의 정치쇼’에서 한 의원의 복당과 관련해 “한동훈 전 대표와 장동혁 대표, 이준석, 오세훈 이분들이 큰 틀에서 다 같이 가야 한다”며 “그렇게 가야 다음 총선에서 승리할 것 아닌가”라고 밝혔다.\n\n윤 의원은 “자유민주공화정 파괴에 맞서 싸우고 총선 승리를 위해 당연한 대의 아니겠느냐”며 한 의원에 대해 “종국적으로 복당할 수밖에 없다”고 강조했다. 한 의원을 향해서는 “복당의 문을 요란스럽게 두드리는 것보다는 당원이나 의원들이 열어주는 것이 가장 좋다”고 조언했다. 이어 “국민의힘을 지지하는 국민들은 한 인물을 보고 찍어주는 것이 아니라 국민의힘이라는 정당이 지향하는 가치를 지지하는 것”이라며 “굳이 한동훈 의원이 있어야만 이긴다는 것은 과대한 이야기”라고 평가했다.",
-   "quotes": [
-    "외부에 있는 한 인사로 대표되는 특정 계파와의 내부 갈등이 이어지고 있는 상황에서 내부 싸움 때문에 앞으로 나아가지 못하는 것을 표현한 것",
-    "국민의힘을 지지하는 국민들은 한 인물을 보고 찍어주는 것이 아니라 국민의힘이라는 정당이 지향하는 가치를 지지하는 것",
-    "왜 잘못을 저지른 사람이 개선장군처럼 들어와서 내가 보수를 살리겠다, 나만이 살릴 수 있다고 말하느냐"
-   ],
-   "press": "이데일리",
-   "photo": "06.jpg",
-   "quoted": {
-    "quote": "외부에 있는 한 인사로 대표되는 특정 계파와의 내부 갈등이 이어지고 있는 상황에서 내부 싸움 때문에 앞으로 나아가지 못하는 것을 표현한 것",
-    "n": 3,
-    "verified": 0,
-    "items": [
-     {
-      "press": "이데일리",
-      "title": "'한동훈 복당' 갈라진 국힘…\"총선 승리 위해 필요\" vs \"분란의 씨앗\"",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORjRxQ0s4OUxCaWdYNFFNUTdfeXlGZjV4QzR1RHhsMXFMNm9JS2J6eU1zajN3ZjA4TUJibXVCQ0QxdHdBdWEwb0NiZFEya2tiX2s2dVpoMDdQMTN4YzcwLUFPX1RJOEdpR25RVEZkV2RZUkh3d3AxcFJ0Rk9JUXB0Ug?oc=5"
-     },
-     {
-      "press": "아시아투데이",
-      "title": "국힘, ‘한동훈 복당’ 논쟁 장기화…당권파 반대 속 찬성론도",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45YlVlX3lGUDZDWHJnZFZYeU50MzRwWnVOTk1Cb28tS3lweWU0T25nd2laZVdmRmFQemhWUXNrWUxnTzJoMF93d1czclJYTEw4WE9odnJiaXd6Vy1PbXJUS2Z6eFZ2UFd4b2FwdW1n?oc=5"
-     },
-     {
-      "press": "YTN",
-      "title": "박충권 \"합치면 이긴다? 한동훈, 분란의 씨앗... 있을 때 잘하지 그랬나\"",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB4cFN0V211cnZrM21PRXpkblhCVW5tTU1KSWpaXzZ5X0pBVHVFQkxQNGZleUtQQUE5cnJ4QVpIRHI0VF9PRmI1WXdHOUluclNuQVplcWpvYVdTejdmWkE?oc=5"
-     }
-    ]
-   }
-  },
-  {
-   "title": "이기인 “장동혁, 조희대 탄핵 저지 위한 ‘빅텐트’ 만들어 달라”",
-   "source": "디지털타임스",
-   "url": "https://n.news.naver.com/article/029/0003063115",
-   "published_at": "2026-12-07T10:39:23+09:00",
-   "section_id": "100",
-   "view_rank": 5,
-   "comment_count": 267,
-   "comment_agree": 74,
-   "comment_disagree": 7,
-   "division_balance": 0.17284,
-   "division_score": 0.761655,
-   "selection": "찬반 쟁점",
-   "summary": "여당의 조희대 대법원장 탄핵 추진 저지를 위한 단식 농성을 8일째 이어가고 있는 개혁신당 이기인 비상대책위원장이 7일 국회 본청 앞 단식장에서 기자회견하며 발언하고…",
-   "summary_long": "여당의 조희대 대법원장 탄핵 추진 저지를 위한 단식 농성을 8일째 이어가고 있는 개혁신당 이기인 비상대책위원장이 7일 국회 본청 앞 단식장에서 기자회견하며 발언하고 있다. 이기인 개혁신당 비상대책위원장은 7일 단식 농성한 지 8일째를 맞아 장동혁 국민의힘 대표를 향해 “제가 친 이 2평 반짜리의 ‘스몰텐트’를 사법부의 독립을 지키는 ‘빅텐트’로 만들어달라”고 호소했다. 이 비대위원장은 이날 국회 본청 앞 단식장에서 열린 기자회견을 통해 “제1야당의 대표께서 이제는 부디 사사로운 감정은 잠시 내려놓고 사법부 독립을 지키는 연대에 함께 동참해주길 바란다”며 이같이 제안했다.\n\n이 위원장은 “제 단식의 출구 전략을 찾지 말고 조 대법원장 탄핵 저지를 위한 전략을 찾아야 한다”며 “야당에 몸담은 우리부터 ‘어차피’라는 말을 거둬야 한다. 조 대법원장의 탄핵을 외치는 순간만큼은 김 대표를 몰아세우던 분들도 박수를 쳐주겠지만, 그 박수가 아무리 절실해도 민주당 집안싸움에 대한민국 대법원장 자리를 걸어서는 안 된다”고 강조했다. 이어 “정청래 전 대표가 깃발을 들면 그 뒤만 따라가는 ‘물민석’으로 남겠냐”며 “조 대법원장의 탄핵 추진을 즉각 철회하라.",
-   "quotes": [
-    "야당에 몸담은 우리부터 ‘어차피’라는 말을 거둬야 한다. ‘어차피 의석이 모자라니 국회에서는 못 막는다, ‘어차피 헌법재판소에 가면 기각될 테니 두고 보자’라는 식으로 기다린다면 우리는 대체 언제 제 몫을 하는 것인가",
-    "김 대표의 처지가 곤궁한 것은 알고 있다. 조 대법원장의 탄핵을 외치는 순간만큼은 김 대표를 몰아세우던 분들도 박수를 쳐주겠지만, 그 박수가 아무리 절실해도 민주당 집안싸움에 대한민국 대법원장 자리를 걸어서는 안 된다",
-    "저의 단식에 다른 목적 따위는 없다. 이 탄핵을 저지하고 나면 우리(보수 정당 간)는 또 물고 뜯고 싸울겠지만 외계인이 침공했으면 기꺼이 합작해야 되는 것 아니냐"
-   ],
-   "press": "디지털타임스",
-   "photo": "07.jpg",
-   "quoted": {
-    "quote": "야당에 몸담은 우리부터 ‘어차피’라는 말을 거둬야 한다. ‘어차피 의석이 모자라니 국회에서는 못 막는다, ‘어차피 헌법재판소에 가면 기각될 테니 두고 보자’라는 식으로 기다린다면 우리는 대체 언제 제 몫을 하는 것인가",
-    "n": 4,
-    "verified": 0,
-    "items": [
-     {
-      "press": "www.dt.co.kr",
-      "title": "이기인 “장동혁, 조희대 탄핵 저지 위한 ‘빅텐트’ 만들어 달라”",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5RamVNY3liWWhHeHVOSGpDWDVqVnJMQ1FHcG1NemVUNmxxNERIcUNWWFpGRzRLQmhzQVVSVTRLaEpPZVBDWXAwR0FzT3ExQQ?oc=5"
-     },
-     {
-      "press": "에브리뉴스 EveryNews",
-      "title": "개혁신당 이기인, 조희대 탄핵 반대 단식 8일차 “단식 만류하지 말고, 대법원장 탄핵을 만류해달라”",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PUGdOaDBOUVk3bDdqaUNVNWt1S0lqM3JEY2Eta2JCaVF3dlpuRkctN194Y0xuUzJLLTBVNVptcXhJWWZaQkhSa3NVVlZTRXhZd0N2Q3FENnNNN29YeEU0cmhjNTBCVi03ZGE2SHl3?oc=5"
-     },
-     {
-      "press": "더팩트",
-      "title": "'국힘 동참' 외친 이기인, 기자회견 참석한 윤상현 국민의힘 의원 [TF사진관]",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NNEJXMDlOS2ZkZFFBTXBfWl9TZmZpU2ljOVNLMkZDeEhHMmdWV3ZyMHR3ZVdLcm9VUUJuUmNxVWFqTE5uOGhJd25naGE4cmRyYzhmY2JGMWjSAVhBVV95cUxPTTRCVzA5TktmZGRRQU1wX1pfU2ZmaVNpYzlTSzJGQ3hIRzJnVld2cjB0d2VXS3JvVVFCblJjcVVhakxObjhoSXduZ2hhOHJkcmM4ZmNiRjFo?oc=5"
-     },
-     {
-      "press": "데일리안",
-      "title": "'단식 8일째' 이기인, 장동혁에 결단 촉구…\"사법부 수호 빅텐트 만들자\"",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNOE1DMk1wVTNNNGpweEJLVFF5V3FVbDFiWGRCUWJqd0Fzai11elRoX19fQkJaaUZVSmRPSWt4R3ZSNFA2TTlaVUdjVV9uc2pJel9HM3dvU3hfazY2bGtmNUJuVmhvZHN5eW1jZlJkdTVtWHFLTlNMdUlsX0d6OENrMVo5RVJzV09sNmVsQ2xjX29uUFNuemxzb2F6Sk1YQ2lrTFJCTVg3ZWJBczRFRmdQSWRSSUhMSEs3LXB4SWU4WjRkUG9uQ1JqR0dmUGszaVh4ejMyUjFmMzZOZnZlNEdqUDRiMVk1bUFqcUxIVk9odlFYMHFaU2tWcGp6aWtSbnY5Y2FpaUFoY3NtbnljY3c?oc=5"
-     }
-    ]
-   }
+   "prep_error": "The read operation timed out"
   }
  ],
  "cards": [
@@ -243,139 +306,139 @@
    "kind": "cover",
    "label": "표지",
    "file": "01.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-08/01.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-08/01.png",
-   "pngBytes": 1973383,
-   "feed": "오늘의 뉴스 2026-12-08\n\n· 강유정 \"세심히 살피지 못했다\"‥스쿨존 위반 8차례 '사과'\n· [단독] \"조종사 합격\", \"떨어져 좌절\"…한준호, 조종훈련생 시험 서사도 세 가지 버전\n· \"남편 생일인데 돈이 없어요\"…댓글창 '깜짝 선물'\n· \"2박 먼저 받아요\" 콧대 높았는데…텅텅 비더니 '폐업 위기' [프라이스&]\n· 청와대 관저 입주 이 대통령 첫 출근…“직주일치, 일할 시간 확보 기뻐”\n· '한동훈 복당'  갈라진 국힘…\"총선 승리 위해 필요\" vs \"분란의 씨앗\"\n· 이기인 “장동혁, 조희대 탄핵 저지 위한 ‘빅텐트’ 만들어 달라”"
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-09/01.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-09/01.png",
+   "pngBytes": 2291334,
+   "feed": "오늘의 뉴스 2026-12-09\n\n· 한준호, 투포환 전북 1위·수학 입상... 이젠 모든 걸 믿을 수 없게 됐다\n· \"하도 찍자 해서 찍었는데\"…정청래, 김민석과 '활짝' 웃는 사진 유출 '유감'\n· [단독] \"눈 뜨니 어금니 6개 갈렸다\"…'공장형 치과' 과잉진료 논란\n· \"내가 벌게, 오빠는 셔터맨 해\"…두 달 만에 7760만원 날렸다 [판결문 속의 세상]\n· [속보] 민주당, ‘조희대 대법원장 탄핵안’ 9일 오전 발의하기로\n· 현직 판사, ‘조희대 탄핵’ 추진에 “1971년 유신 연상…독재의 명분, ‘개혁’이었다”\n· 41년 전엔 국회서 부결…내일 오전 조희대 대법원장 탄핵안 발의"
   },
   {
    "no": 2,
    "kind": "point",
    "label": "뉴스 01",
    "file": "02.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-08/02.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-08/02.png",
-   "pngBytes": 1983162,
-   "title": "강유정 \"세심히 살피지 못했다\"‥스쿨존 위반 8차례 '사과'",
-   "summary": "강유정 문화체육관광부 장관 후보자가 어린이 보호구역에서 속도와 신호 위반으로 8차례 적발된 이력이 있는 것으로 나타났습니다. 강 후보자는 민주당 원내대변인이던 지난…",
-   "summary_long": "강유정 문화체육관광부 장관 후보자가 어린이 보호구역에서 속도와 신호 위반으로 8차례 적발된 이력이 있는 것으로 나타났습니다. 국민의힘 김석기 의원실이 경찰청에서 받은 자료에 따르면, 강 후보자는 지난 2022년부터 2025년까지 총 24차례 과태료를 납부했는데, 이 중 서울 서초구 서래초등학교와 경기 용인시 고기초등학교 스쿨존에서 속도위반과 신호 위반으로 8건이 적발됐습니다. 강 후보자는 민주당 원내대변인이던 지난 2024년 11월, 박장범 당시 KBS 사장 후보자가 스쿨존에서 4차례 과태료를 납부한 사실을 두고 \"스쿨존에서 난폭운전을 일삼았다\"며 \"송곳 검증으로 반드시 사장 선임을 막아내겠다\"고 밝힌 바 있습니다.\n\n강 후보자는 이 같은 논평을 내기 한 달 전인 2024년 10월에도 경기 용인시 고기초등학교 스쿨존에서 신호 위반으로 적발된 적이 있었습니다. 이에 대해 강 후보자 측은 \"후보자 명의의 차량에는 본인이 직접 운전한 경우 외에도 국회 업무 차량 등이 포함되어 있다\"고 밝혔습니다. 그러면서 \"모든 과태료가 후보자 본인의 자가 운전으로 발생한 것은 아니지만, 차량 명의자로 더 세심히 살피지 못한 점을 정중히 사과드린다\"고 밝혔습니다.",
-   "press": "MBC",
-   "source": "MBC",
-   "link": "https://n.news.naver.com/article/214/0001540415",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-09/02.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-09/02.png",
+   "pngBytes": 2306141,
+   "title": "한준호, 투포환 전북 1위·수학 입상... 이젠 모든 걸 믿을 수 없게 됐다",
+   "summary": "행정안전부 장관 후보자로 지명된 더불어민주당 한준호 의원의 학력·경력 관련 거짓말 논란이 연일 제기되는 가운데, ‘투포환 전북체전 1위’도 기록이 전무하다는 주장이…",
+   "summary_long": "행정안전부 장관 후보자로 지명된 더불어민주당 한준호 의원의 학력·경력 관련 거짓말 논란이 연일 제기되는 가운데, ‘투포환 전북체전 1위’도 기록이 전무하다는 주장이 나왔다. 국회 행정안전위원회 소속 국민의힘 진종오 의원은 8일 페이스북에서 “교육부 등에 확인한 결과, 한준호 후보자의 중·고교 시절 ‘투포환 전북체전 1위’ 수상 이력은 어디에도 확인되지 않았다”고 밝혔다. 대한체육회·전북체육회·대한육상연맹·전북육상연맹 등 그 어디에도 출전, 선수 이력 역시 찾을 수 없었다”며 “이번에도 기록에는 없고 후보자의 기억에만 있는 거냐”고 했다.\n\n한 후보자는 앞서 유튜브 인터뷰 등에서 “중학교 때 투포환으로 전북체전에서 1등을 했고, 전국체전에도 나갔다”는 취지로 밝힌 바 있다. 이에 대해 국민의힘 박정훈 의원도 “전북체전에 초·중등부가 신설된 건 2006년”이라며 “한 후보자가 중학교를 다닌 건 1986년부터 88년까지이기 때문에 당시엔 중등부가 없었다”고 지적했다. 또 한 후보자가 과거 인터뷰에서 ‘태권도 3단’이라고 밝힌 데 대해 진 의원은 “국기원 확인에 본인 동의가 필요하다”며 “늦기 전에 본인이 동의하고 단증이나 취득 기록을 공개하라”고 했다.",
+   "press": "조선일보",
+   "source": "조선일보",
+   "link": "https://n.news.naver.com/article/023/0004014059",
    "selection": "정치",
-   "feed": "뉴스 01. 강유정 \"세심히 살피지 못했다\"‥스쿨존 위반 8차례 '사과'\n\n강유정 문화체육관광부 장관 후보자가 어린이 보호구역에서 속도와 신호 위반으로 8차례 적발된 이력이 있는 것으로 나타났습니다. 국민의힘 김석기 의원실이 경찰청에서 받은 자료에 따르면, 강 후보자는 지난 2022년부터 2025년까지 총 24차례 과태료를 납부했는데, 이 중 서울 서초구 서래초등학교와 경기 용인시 고기초등학교 스쿨존에서 속도위반과 신호 위반으로 8건이 적발됐습니다. 강 후보자는 민주당 원내대변인이던 지난 2024년 11월, 박장범 당시 KBS 사장 후보자가 스쿨존에서 4차례 과태료를 납부한 사실을 두고 \"스쿨존에서 난폭운전을 일삼았다\"며 \"송곳 검증으로 반드시 사장 선임을 막아내겠다\"고 밝힌 바 있습니다.\n\n강 후보자는 이 같은 논평을 내기 한 달 전인 2024년 10월에도 경기 용인시 고기초등학교 스쿨존에서 신호 위반으로 적발된 적이 있었습니다. 이에 대해 강 후보자 측은 \"후보자 명의의 차량에는 본인이 직접 운전한 경우 외에도 국회 업무 차량 등이 포함되어 있다\"고 밝혔습니다. 그러면서 \"모든 과태료가 후보자 본인의 자가 운전으로 발생한 것은 아니지만, 차량 명의자로 더 세심히 살피지 못한 점을 정중히 사과드린다\"고 밝혔습니다.\n\n출처: MBC / https://n.news.naver.com/article/214/0001540415"
+   "feed": "뉴스 01. 한준호, 투포환 전북 1위·수학 입상... 이젠 모든 걸 믿을 수 없게 됐다\n\n행정안전부 장관 후보자로 지명된 더불어민주당 한준호 의원의 학력·경력 관련 거짓말 논란이 연일 제기되는 가운데, ‘투포환 전북체전 1위’도 기록이 전무하다는 주장이 나왔다. 국회 행정안전위원회 소속 국민의힘 진종오 의원은 8일 페이스북에서 “교육부 등에 확인한 결과, 한준호 후보자의 중·고교 시절 ‘투포환 전북체전 1위’ 수상 이력은 어디에도 확인되지 않았다”고 밝혔다. 대한체육회·전북체육회·대한육상연맹·전북육상연맹 등 그 어디에도 출전, 선수 이력 역시 찾을 수 없었다”며 “이번에도 기록에는 없고 후보자의 기억에만 있는 거냐”고 했다.\n\n한 후보자는 앞서 유튜브 인터뷰 등에서 “중학교 때 투포환으로 전북체전에서 1등을 했고, 전국체전에도 나갔다”는 취지로 밝힌 바 있다. 이에 대해 국민의힘 박정훈 의원도 “전북체전에 초·중등부가 신설된 건 2006년”이라며 “한 후보자가 중학교를 다닌 건 1986년부터 88년까지이기 때문에 당시엔 중등부가 없었다”고 지적했다. 또 한 후보자가 과거 인터뷰에서 ‘태권도 3단’이라고 밝힌 데 대해 진 의원은 “국기원 확인에 본인 동의가 필요하다”며 “늦기 전에 본인이 동의하고 단증이나 취득 기록을 공개하라”고 했다.\n\n출처: 조선일보 / https://n.news.naver.com/article/023/0004014059"
   },
   {
    "no": 3,
    "kind": "point",
    "label": "뉴스 02",
    "file": "03.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-08/03.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-08/03.png",
-   "pngBytes": 607326,
-   "title": "[단독] \"조종사 합격\", \"떨어져 좌절\"…한준호, 조종훈련생 시험 서사도 세 가지 버전",
-   "summary": "",
-   "summary_long": "",
-   "press": "JTBC",
-   "source": "JTBC",
-   "link": "https://n.news.naver.com/article/437/0000524285",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-09/03.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-09/03.png",
+   "pngBytes": 1812296,
+   "title": "\"하도 찍자 해서 찍었는데\"…정청래, 김민석과 '활짝' 웃는 사진 유출 '유감'",
+   "summary": "더불어민주당 김민석 대표와 정청래 전 대표가 7일 청와대에서 이재명 대통령 초청으로 열린 민주당 4선 국회의원 만찬 회동에서 밝게 웃고 있다. 이재명 대통령이…",
+   "summary_long": "더불어민주당 김민석 대표와 정청래 전 대표가 7일 청와대에서 이재명 대통령 초청으로 열린 민주당 4선 국회의원 만찬 회동에서 밝게 웃고 있다. 이재명 대통령이 더불어민주당 전·현직 대표 간의 갈등을 봉합하기 위해 청와대 만찬 회동을 주재한 지 불과 3시간여 만에, 정청래 전 대표가 김민석 대표와 나란히 찍은 사진 공개 경위에 대해 공개적으로 유감을 표명했다. 정 전 대표는 8일 새벽 자신의 페이스북에 김 대표와 손을 맞잡고 웃는 사진을 첨부하며 '이것은 비공식 사진'이라는 제목의 글을 올렸다.\n\n정 전 대표는 \"청와대에 방문하면 공식적인 사진 촬영을 한다\"며 \"이 사진은 대통령님을 잠시 기다리는 동안 하도 찍자고 해서 뿌리칠 수 없어서 비공식적으로 찍었는데, 유출될 줄은 미처 몰랐다. 앞서 이 대통령은 지난 7일 오후 6시 30분부터 4시간 30분 동안 김 대표와 정 전 대표를 비롯한 민주당 4선 의원 13명을 청와대로 초청해 만찬을 가졌다. 이 대통령은 만찬 종료 후에도 김 대표와 정 전 대표만 따로 불러 약 80분간 별도 회동을 이어가며 당내 갈등 해소에 앞장서 달라고 거듭 주문한 것으로 전해졌다.",
+   "press": "부산일보",
+   "source": "부산일보",
+   "link": "https://n.news.naver.com/article/082/0001410806",
    "selection": "정치",
-   "feed": "뉴스 02. [단독] \"조종사 합격\", \"떨어져 좌절\"…한준호, 조종훈련생 시험 서사도 세 가지 버전\n\n\n\n출처: JTBC / https://n.news.naver.com/article/437/0000524285"
+   "feed": "뉴스 02. \"하도 찍자 해서 찍었는데\"…정청래, 김민석과 '활짝' 웃는 사진 유출 '유감'\n\n더불어민주당 김민석 대표와 정청래 전 대표가 7일 청와대에서 이재명 대통령 초청으로 열린 민주당 4선 국회의원 만찬 회동에서 밝게 웃고 있다. 이재명 대통령이 더불어민주당 전·현직 대표 간의 갈등을 봉합하기 위해 청와대 만찬 회동을 주재한 지 불과 3시간여 만에, 정청래 전 대표가 김민석 대표와 나란히 찍은 사진 공개 경위에 대해 공개적으로 유감을 표명했다. 정 전 대표는 8일 새벽 자신의 페이스북에 김 대표와 손을 맞잡고 웃는 사진을 첨부하며 '이것은 비공식 사진'이라는 제목의 글을 올렸다.\n\n정 전 대표는 \"청와대에 방문하면 공식적인 사진 촬영을 한다\"며 \"이 사진은 대통령님을 잠시 기다리는 동안 하도 찍자고 해서 뿌리칠 수 없어서 비공식적으로 찍었는데, 유출될 줄은 미처 몰랐다. 앞서 이 대통령은 지난 7일 오후 6시 30분부터 4시간 30분 동안 김 대표와 정 전 대표를 비롯한 민주당 4선 의원 13명을 청와대로 초청해 만찬을 가졌다. 이 대통령은 만찬 종료 후에도 김 대표와 정 전 대표만 따로 불러 약 80분간 별도 회동을 이어가며 당내 갈등 해소에 앞장서 달라고 거듭 주문한 것으로 전해졌다.\n\n출처: 부산일보 / https://n.news.naver.com/article/082/0001410806"
   },
   {
    "no": 4,
    "kind": "point",
    "label": "뉴스 03",
    "file": "04.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-08/04.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-08/04.png",
-   "pngBytes": 559707,
-   "title": "\"남편 생일인데 돈이 없어요\"…댓글창 '깜짝 선물'",
-   "summary": "",
-   "summary_long": "",
-   "press": "SBS",
-   "source": "SBS",
-   "link": "https://n.news.naver.com/article/055/0001408551",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-09/04.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-09/04.png",
+   "pngBytes": 1650394,
+   "title": "[단독] \"눈 뜨니 어금니 6개 갈렸다\"…'공장형 치과' 과잉진료 논란",
+   "summary": "건강검진 연계 치과 과잉진료 부추기는 수익 구조. 해당 치과 관계자는 CBS노컷뉴스와의 통화에서 \"건강검진과 연계된 치과 진료는 환자 본인의 선택에 따라 이뤄진다\"며…",
+   "summary_long": "이 시려 다른 치과 갔더니 '진료 과했다' 설명 들어. 건강검진 연계 치과 과잉진료 부추기는 수익 구조. 서울 중구의 한 건강검진기관 연계 치과에서 수면내시경을 마친 환자들을 대상으로 정신이 몽롱한 틈을 타 과잉진료를 벌인다는 의혹이 제기됐다.\n\n건강검진기관을 통해 저렴한 비용으로 환자를 다수 확보하는 구조다 보니, 고액의 치과 치료를 유도해 수익을 올리도록 부추긴다는 지적이 나온다. A씨는 다른 치과를 방문했고, '기존 치과의 진료의 범위와 방식이 과도했다'는 취지의 설명을 들은 뒤 다시 레진 치료를 받았다. 해당 치과 관계자는 CBS노컷뉴스와의 통화에서 \"건강검진과 연계된 치과 진료는 환자 본인의 선택에 따라 이뤄진다\"며 \"당일 치료를 원하는 환자에게는 치아 사진 등 자료를 활용해 여러 차례 치료 내용을 충분히 설명하며 동의를 받는다\"고 해명했다.",
+   "press": "노컷뉴스",
+   "source": "노컷뉴스",
+   "link": "https://n.news.naver.com/article/079/0004217830",
    "selection": "경제·시사",
-   "feed": "뉴스 03. \"남편 생일인데 돈이 없어요\"…댓글창 '깜짝 선물'\n\n\n\n출처: SBS / https://n.news.naver.com/article/055/0001408551"
+   "feed": "뉴스 03. [단독] \"눈 뜨니 어금니 6개 갈렸다\"…'공장형 치과' 과잉진료 논란\n\n이 시려 다른 치과 갔더니 '진료 과했다' 설명 들어. 건강검진 연계 치과 과잉진료 부추기는 수익 구조. 서울 중구의 한 건강검진기관 연계 치과에서 수면내시경을 마친 환자들을 대상으로 정신이 몽롱한 틈을 타 과잉진료를 벌인다는 의혹이 제기됐다.\n\n건강검진기관을 통해 저렴한 비용으로 환자를 다수 확보하는 구조다 보니, 고액의 치과 치료를 유도해 수익을 올리도록 부추긴다는 지적이 나온다. A씨는 다른 치과를 방문했고, '기존 치과의 진료의 범위와 방식이 과도했다'는 취지의 설명을 들은 뒤 다시 레진 치료를 받았다. 해당 치과 관계자는 CBS노컷뉴스와의 통화에서 \"건강검진과 연계된 치과 진료는 환자 본인의 선택에 따라 이뤄진다\"며 \"당일 치료를 원하는 환자에게는 치아 사진 등 자료를 활용해 여러 차례 치료 내용을 충분히 설명하며 동의를 받는다\"고 해명했다.\n\n출처: 노컷뉴스 / https://n.news.naver.com/article/079/0004217830"
   },
   {
    "no": 5,
    "kind": "point",
    "label": "뉴스 04",
    "file": "05.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-08/05.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-08/05.png",
-   "pngBytes": 590580,
-   "title": "\"2박 먼저 받아요\" 콧대 높았는데…텅텅 비더니 '폐업 위기' [프라이스&]",
-   "summary": "",
-   "summary_long": "",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-09/05.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-09/05.png",
+   "pngBytes": 2519155,
+   "title": "\"내가 벌게, 오빠는 셔터맨 해\"…두 달 만에 7760만원 날렸다 [판결문 속의 세상]",
+   "summary": "판결문에는 한 사건이 어떻게 시작됐고 법원이 무엇을 근거로 판단했는지, 그 안에 사람들의 어떤 사연이 담겨 있는지 드러납니다. A씨가 공탁금 500만원을 냈지만, B씨는…",
+   "summary_long": "이웃 사이의 작은 오해부터 사회를 뒤흔든 사건까지, 세상에는 법정에서 시시비비를가리는 일이 많습니다. 판결문에는 한 사건이 어떻게 시작됐고 법원이 무엇을 근거로 판단했는지, 그 안에 사람들의 어떤 사연이 담겨 있는지 드러납니다. A씨는 B씨와 석 달 동안 만남을 이어가거나 앞으로 결혼할 의사가 없었다.\n\nA씨는 법정에서 범행을 인정했다. A씨가 공탁금 500만원을 냈지만, B씨는 받을 뜻이 없으며 여전히 처벌을 원한다는 의사를 밝혔다. 재판부는 A씨가 범행을 인정하고 반성하는 태도를 보인 점, 그동안 형사처벌을 받은 전력이 없는 점도 함께 고려했다.",
    "press": "한국경제",
    "source": "한국경제",
-   "link": "https://n.news.naver.com/article/015/0005362578",
+   "link": "https://n.news.naver.com/article/015/0005363081",
    "selection": "경제·시사",
-   "feed": "뉴스 04. \"2박 먼저 받아요\" 콧대 높았는데…텅텅 비더니 '폐업 위기' [프라이스&]\n\n\n\n출처: 한국경제 / https://n.news.naver.com/article/015/0005362578"
+   "feed": "뉴스 04. \"내가 벌게, 오빠는 셔터맨 해\"…두 달 만에 7760만원 날렸다 [판결문 속의 세상]\n\n이웃 사이의 작은 오해부터 사회를 뒤흔든 사건까지, 세상에는 법정에서 시시비비를가리는 일이 많습니다. 판결문에는 한 사건이 어떻게 시작됐고 법원이 무엇을 근거로 판단했는지, 그 안에 사람들의 어떤 사연이 담겨 있는지 드러납니다. A씨는 B씨와 석 달 동안 만남을 이어가거나 앞으로 결혼할 의사가 없었다.\n\nA씨는 법정에서 범행을 인정했다. A씨가 공탁금 500만원을 냈지만, B씨는 받을 뜻이 없으며 여전히 처벌을 원한다는 의사를 밝혔다. 재판부는 A씨가 범행을 인정하고 반성하는 태도를 보인 점, 그동안 형사처벌을 받은 전력이 없는 점도 함께 고려했다.\n\n출처: 한국경제 / https://n.news.naver.com/article/015/0005363081"
   },
   {
    "no": 6,
    "kind": "point",
    "label": "뉴스 05",
    "file": "06.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-08/06.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-08/06.png",
-   "pngBytes": 2210075,
-   "title": "청와대 관저 입주 이 대통령 첫 출근…“직주일치, 일할 시간 확보 기뻐”",
-   "summary": "청와대 관저 입주 절차를 마무리한 이재명 대통령은 오늘 관저에서 첫 출근에 나섰습니다. 이 대통령은 취재진을 향해 \"안녕하세요\"라고 인사했고, 김 여사도 \"좋은…",
-   "summary_long": "청와대 관저 입주 절차를 마무리한 이재명 대통령은 오늘(7일) 관저에서 첫 출근에 나섰습니다. 이 대통령은 김혜경 여사의 배웅을 받으며 우산을 쓰고 인수문 밖으로 나와 취재진들에게 인사했습니다. 이 대통령은 취재진을 향해 \"안녕하세요\"라고 인사했고, 김 여사도 \"좋은 아침\"이라고 말했습니다.\n\n이어 도착한 차량을 타고 이 대통령이 이동하자 김 여사는 손은 흔들며 배웅한 뒤 취재진을 향해 \"고생하셨다, 나중에 기회 되면 차라도 한잔하러 오세요\"라고 인사했습니다. 앞서 이 대통령과 김혜경 여사는 전날 서울 한남동 관저를 떠나 청와대 관저로 입주했습니다. 이 대통령은 SNS를 통해 청와대 입주 소식을 전하며 \"출퇴근이 따로 없는 '직주일치'가 됐다, 그만큼 일할 수 있는 시간을 조금이라도 더 확보하게 돼 기쁘다\"고 말했습니다.",
-   "press": "KBS",
-   "source": "KBS",
-   "link": "https://n.news.naver.com/article/056/0012307812",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-09/06.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-09/06.png",
+   "pngBytes": 1719026,
+   "title": "[속보] 민주당, ‘조희대 대법원장 탄핵안’ 9일 오전 발의하기로",
+   "summary": "전은수 원내대변인은 이날 국회에서 열린 의원총회 직후 기자들과 만나 “오늘 의원총회에서 공개된 대로 조희대 대법원장 탄핵소추 관련 소추안 내용이 자세히 설명됐다”며…",
+   "summary_long": "더불어민주당은 8일 조희대 대법원장에 대한 탄핵소추안을 오는 9일 오전 발의하겠다고 밝혔다. 전은수 원내대변인은 이날 국회에서 열린 의원총회 직후 기자들과 만나 “오늘 의원총회에서 공개된 대로 조희대 대법원장 탄핵소추 관련 소추안 내용이 자세히 설명됐다”며 “내일 오전 탄핵소추안을 발의하고, 이후 계획에 대해선 내일 오후 1시 의원총회를 열어 최종 처리 방식을 결정할 방침”이라고 말했다. 원내지도부는 이날 의원총회에서 탄핵소추안 발의 이후 국회 본회의 의결로 법제사법위원회 조사에 회부할 것을 제안했으나, 의원들 간 반대 의견이 여럿 나오면서 재차 논의하기로 한 것으로 알려졌다.\n\n전 원내대변인은 “의원총회는 비공개 진행됐고 여러 의견을 받은 바 있다”며 “일단 의원들의 조희대 대법원장 탄핵 소추 의지가 확고하다”고 말했다. 민주당은 오는 9일 탄핵소추안 발의 이후 조국혁신당 등 범여권 4당에 소추안을 전달하겠다고 밝혔다.",
+   "press": "경향신문",
+   "source": "경향신문",
+   "link": "https://n.news.naver.com/article/032/0003487700",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 05. 청와대 관저 입주 이 대통령 첫 출근…“직주일치, 일할 시간 확보 기뻐”\n\n청와대 관저 입주 절차를 마무리한 이재명 대통령은 오늘(7일) 관저에서 첫 출근에 나섰습니다. 이 대통령은 김혜경 여사의 배웅을 받으며 우산을 쓰고 인수문 밖으로 나와 취재진들에게 인사했습니다. 이 대통령은 취재진을 향해 \"안녕하세요\"라고 인사했고, 김 여사도 \"좋은 아침\"이라고 말했습니다.\n\n이어 도착한 차량을 타고 이 대통령이 이동하자 김 여사는 손은 흔들며 배웅한 뒤 취재진을 향해 \"고생하셨다, 나중에 기회 되면 차라도 한잔하러 오세요\"라고 인사했습니다. 앞서 이 대통령과 김혜경 여사는 전날 서울 한남동 관저를 떠나 청와대 관저로 입주했습니다. 이 대통령은 SNS를 통해 청와대 입주 소식을 전하며 \"출퇴근이 따로 없는 '직주일치'가 됐다, 그만큼 일할 수 있는 시간을 조금이라도 더 확보하게 돼 기쁘다\"고 말했습니다.\n\n출처: KBS / https://n.news.naver.com/article/056/0012307812"
+   "feed": "뉴스 05. [속보] 민주당, ‘조희대 대법원장 탄핵안’ 9일 오전 발의하기로\n\n더불어민주당은 8일 조희대 대법원장에 대한 탄핵소추안을 오는 9일 오전 발의하겠다고 밝혔다. 전은수 원내대변인은 이날 국회에서 열린 의원총회 직후 기자들과 만나 “오늘 의원총회에서 공개된 대로 조희대 대법원장 탄핵소추 관련 소추안 내용이 자세히 설명됐다”며 “내일 오전 탄핵소추안을 발의하고, 이후 계획에 대해선 내일 오후 1시 의원총회를 열어 최종 처리 방식을 결정할 방침”이라고 말했다. 원내지도부는 이날 의원총회에서 탄핵소추안 발의 이후 국회 본회의 의결로 법제사법위원회 조사에 회부할 것을 제안했으나, 의원들 간 반대 의견이 여럿 나오면서 재차 논의하기로 한 것으로 알려졌다.\n\n전 원내대변인은 “의원총회는 비공개 진행됐고 여러 의견을 받은 바 있다”며 “일단 의원들의 조희대 대법원장 탄핵 소추 의지가 확고하다”고 말했다. 민주당은 오는 9일 탄핵소추안 발의 이후 조국혁신당 등 범여권 4당에 소추안을 전달하겠다고 밝혔다.\n\n출처: 경향신문 / https://n.news.naver.com/article/032/0003487700"
   },
   {
    "no": 7,
    "kind": "point",
    "label": "뉴스 06",
    "file": "07.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-08/07.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-08/07.png",
-   "pngBytes": 1915383,
-   "title": "'한동훈 복당'  갈라진 국힘…\"총선 승리 위해 필요\" vs \"분란의 씨앗\"",
-   "summary": "박충권 \"韓, 보수궤멸의 중심…복당해도 단합 어려워\" 한동훈 무소속 의원의 국민의힘 복당을 놓고 당내 의견이 여전히 엇갈리고 있다. 윤상현 국민의힘 의원은 7일 SBS…",
-   "summary_long": "박충권 \"韓, 보수궤멸의 중심…복당해도 단합 어려워\" 한동훈 무소속 의원의 국민의힘 복당을 놓고 당내 의견이 여전히 엇갈리고 있다. 차기 총선에서 보수 진영이 승리하려면 한 의원과 힘을 합쳐야 한다는 주장과 한 의원의 복당이 오히려 당내 분열을 초래할 것이라는 반발이 맞서면서 내홍이 좀처럼 가라앉지 않는 모습이다. 윤상현 국민의힘 의원은 7일 SBS 라디오 ‘김태현의 정치쇼’에서 한 의원의 복당과 관련해 “한동훈 전 대표와 장동혁 대표, 이준석, 오세훈 이분들이 큰 틀에서 다 같이 가야 한다”며 “그렇게 가야 다음 총선에서 승리할 것 아닌가”라고 밝혔다.\n\n윤 의원은 “자유민주공화정 파괴에 맞서 싸우고 총선 승리를 위해 당연한 대의 아니겠느냐”며 한 의원에 대해 “종국적으로 복당할 수밖에 없다”고 강조했다. 한 의원을 향해서는 “복당의 문을 요란스럽게 두드리는 것보다는 당원이나 의원들이 열어주는 것이 가장 좋다”고 조언했다. 이어 “국민의힘을 지지하는 국민들은 한 인물을 보고 찍어주는 것이 아니라 국민의힘이라는 정당이 지향하는 가치를 지지하는 것”이라며 “굳이 한동훈 의원이 있어야만 이긴다는 것은 과대한 이야기”라고 평가했다.",
-   "press": "이데일리",
-   "source": "이데일리",
-   "link": "https://n.news.naver.com/article/018/0006421193",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-09/07.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-09/07.png",
+   "pngBytes": 1351055,
+   "title": "현직 판사, ‘조희대 탄핵’ 추진에 “1971년 유신 연상…독재의 명분, ‘개혁’이었다”",
+   "summary": "이 현직 판사는 당시 상황에 대해 “사법부가 삼권분립 헌법이 부여한 독립성을 박탈당학고, 철저히 정치권력에 예속됐다”며 상기시킨 뒤, “독재의 명분도 개혁이었다”고…",
+   "summary_long": "여권의 ‘조희대 대법원장 탄핵’ 추진과 궤를 같이하며 법조계 반발이 팽창하는 가운데, 이러한 상황을 ‘박정희 정권 유신 출범’ 직전에 빗대서 비판한 현직 부장판사가 등장했다. 이 현직 판사는 당시 상황에 대해 “사법부가 삼권분립 헌법이 부여한 독립성을 박탈당학고, 철저히 정치권력에 예속됐다”며 상기시킨 뒤, “독재의 명분도 개혁이었다”고 지적했다. 8일 법조계에 따르면 한윤옥 창원지법 밀양지원장은 이날 법원 내부망(코트넷)에 올린 ‘1971년 위기의 민주주의, 사법부독립을 외치다’라는 제목의 글에서 “유신 전야 1971년, 이 땅에 울렸던 사법부 독립의 외침이 아직도 역사에 선명히 남아 있건만, 2026년 흔들리는 삼권분립 및 재판 독립의 모습은…\n\n한 지원장이 특히 주목한 부분은 정권의 정책 기조에 반하는 판결을 계기로 사법권 침해가 본격화한 1971년 제1차 사법파동이다. 한 지원장은 지난해 5월 이재명 대통령의 공직선거법 위반 사건에 대한 대법원의 유죄 취지 파기환송 판결 이후 여권이 사법개혁에 속도를 내고 있는 상황과 함께 최근 한덕수 전 국무총리의 내란 사건 파기환송 판결을 계기로 대법원장 탄핵 추진을 공식화한 상황을 제1차 사법파동 당시 상황과 대비시켜 보인 것으… 한 지원장은 이러한 당시 상황을 주목하며, “사법부는 삼권분립 헌법이 부여한 독립성을 박탈당하고 철저히 정치권력에 예속됐다”며 “아이러니하게도 독재의 명분은 제도나 체제를 새롭게 한다는 뜻의 ‘유신’, 즉 개혁이었다”고 지적했다.",
+   "press": "디지털타임스",
+   "source": "디지털타임스",
+   "link": "https://n.news.naver.com/article/029/0003063384",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 06. '한동훈 복당'  갈라진 국힘…\"총선 승리 위해 필요\" vs \"분란의 씨앗\"\n\n박충권 \"韓, 보수궤멸의 중심…복당해도 단합 어려워\" 한동훈 무소속 의원의 국민의힘 복당을 놓고 당내 의견이 여전히 엇갈리고 있다. 차기 총선에서 보수 진영이 승리하려면 한 의원과 힘을 합쳐야 한다는 주장과 한 의원의 복당이 오히려 당내 분열을 초래할 것이라는 반발이 맞서면서 내홍이 좀처럼 가라앉지 않는 모습이다. 윤상현 국민의힘 의원은 7일 SBS 라디오 ‘김태현의 정치쇼’에서 한 의원의 복당과 관련해 “한동훈 전 대표와 장동혁 대표, 이준석, 오세훈 이분들이 큰 틀에서 다 같이 가야 한다”며 “그렇게 가야 다음 총선에서 승리할 것 아닌가”라고 밝혔다.\n\n윤 의원은 “자유민주공화정 파괴에 맞서 싸우고 총선 승리를 위해 당연한 대의 아니겠느냐”며 한 의원에 대해 “종국적으로 복당할 수밖에 없다”고 강조했다. 한 의원을 향해서는 “복당의 문을 요란스럽게 두드리는 것보다는 당원이나 의원들이 열어주는 것이 가장 좋다”고 조언했다. 이어 “국민의힘을 지지하는 국민들은 한 인물을 보고 찍어주는 것이 아니라 국민의힘이라는 정당이 지향하는 가치를 지지하는 것”이라며 “굳이 한동훈 의원이 있어야만 이긴다는 것은 과대한 이야기”라고 평가했다.\n\n출처: 이데일리 / https://n.news.naver.com/article/018/0006421193"
+   "feed": "뉴스 06. 현직 판사, ‘조희대 탄핵’ 추진에 “1971년 유신 연상…독재의 명분, ‘개혁’이었다”\n\n여권의 ‘조희대 대법원장 탄핵’ 추진과 궤를 같이하며 법조계 반발이 팽창하는 가운데, 이러한 상황을 ‘박정희 정권 유신 출범’ 직전에 빗대서 비판한 현직 부장판사가 등장했다. 이 현직 판사는 당시 상황에 대해 “사법부가 삼권분립 헌법이 부여한 독립성을 박탈당학고, 철저히 정치권력에 예속됐다”며 상기시킨 뒤, “독재의 명분도 개혁이었다”고 지적했다. 8일 법조계에 따르면 한윤옥 창원지법 밀양지원장은 이날 법원 내부망(코트넷)에 올린 ‘1971년 위기의 민주주의, 사법부독립을 외치다’라는 제목의 글에서 “유신 전야 1971년, 이 땅에 울렸던 사법부 독립의 외침이 아직도 역사에 선명히 남아 있건만, 2026년 흔들리는 삼권분립 및 재판 독립의 모습은…\n\n한 지원장이 특히 주목한 부분은 정권의 정책 기조에 반하는 판결을 계기로 사법권 침해가 본격화한 1971년 제1차 사법파동이다. 한 지원장은 지난해 5월 이재명 대통령의 공직선거법 위반 사건에 대한 대법원의 유죄 취지 파기환송 판결 이후 여권이 사법개혁에 속도를 내고 있는 상황과 함께 최근 한덕수 전 국무총리의 내란 사건 파기환송 판결을 계기로 대법원장 탄핵 추진을 공식화한 상황을 제1차 사법파동 당시 상황과 대비시켜 보인 것으… 한 지원장은 이러한 당시 상황을 주목하며, “사법부는 삼권분립 헌법이 부여한 독립성을 박탈당하고 철저히 정치권력에 예속됐다”며 “아이러니하게도 독재의 명분은 제도나 체제를 새롭게 한다는 뜻의 ‘유신’, 즉 개혁이었다”고 지적했다.\n\n출처: 디지털타임스 / https://n.news.naver.com/article/029/0003063384"
   },
   {
    "no": 8,
    "kind": "point",
    "label": "뉴스 07",
    "file": "08.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-08/08.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-08/08.png",
-   "pngBytes": 2097154,
-   "title": "이기인 “장동혁, 조희대 탄핵 저지 위한 ‘빅텐트’ 만들어 달라”",
-   "summary": "여당의 조희대 대법원장 탄핵 추진 저지를 위한 단식 농성을 8일째 이어가고 있는 개혁신당 이기인 비상대책위원장이 7일 국회 본청 앞 단식장에서 기자회견하며 발언하고…",
-   "summary_long": "여당의 조희대 대법원장 탄핵 추진 저지를 위한 단식 농성을 8일째 이어가고 있는 개혁신당 이기인 비상대책위원장이 7일 국회 본청 앞 단식장에서 기자회견하며 발언하고 있다. 이기인 개혁신당 비상대책위원장은 7일 단식 농성한 지 8일째를 맞아 장동혁 국민의힘 대표를 향해 “제가 친 이 2평 반짜리의 ‘스몰텐트’를 사법부의 독립을 지키는 ‘빅텐트’로 만들어달라”고 호소했다. 이 비대위원장은 이날 국회 본청 앞 단식장에서 열린 기자회견을 통해 “제1야당의 대표께서 이제는 부디 사사로운 감정은 잠시 내려놓고 사법부 독립을 지키는 연대에 함께 동참해주길 바란다”며 이같이 제안했다.\n\n이 위원장은 “제 단식의 출구 전략을 찾지 말고 조 대법원장 탄핵 저지를 위한 전략을 찾아야 한다”며 “야당에 몸담은 우리부터 ‘어차피’라는 말을 거둬야 한다. 조 대법원장의 탄핵을 외치는 순간만큼은 김 대표를 몰아세우던 분들도 박수를 쳐주겠지만, 그 박수가 아무리 절실해도 민주당 집안싸움에 대한민국 대법원장 자리를 걸어서는 안 된다”고 강조했다. 이어 “정청래 전 대표가 깃발을 들면 그 뒤만 따라가는 ‘물민석’으로 남겠냐”며 “조 대법원장의 탄핵 추진을 즉각 철회하라.",
-   "press": "디지털타임스",
-   "source": "디지털타임스",
-   "link": "https://n.news.naver.com/article/029/0003063115",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-09/08.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-09/08.png",
+   "pngBytes": 577524,
+   "title": "41년 전엔 국회서 부결…내일 오전 조희대 대법원장 탄핵안 발의",
+   "summary": "",
+   "summary_long": "",
+   "press": "JTBC",
+   "source": "JTBC",
+   "link": "https://n.news.naver.com/article/437/0000524514",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 07. 이기인 “장동혁, 조희대 탄핵 저지 위한 ‘빅텐트’ 만들어 달라”\n\n여당의 조희대 대법원장 탄핵 추진 저지를 위한 단식 농성을 8일째 이어가고 있는 개혁신당 이기인 비상대책위원장이 7일 국회 본청 앞 단식장에서 기자회견하며 발언하고 있다. 이기인 개혁신당 비상대책위원장은 7일 단식 농성한 지 8일째를 맞아 장동혁 국민의힘 대표를 향해 “제가 친 이 2평 반짜리의 ‘스몰텐트’를 사법부의 독립을 지키는 ‘빅텐트’로 만들어달라”고 호소했다. 이 비대위원장은 이날 국회 본청 앞 단식장에서 열린 기자회견을 통해 “제1야당의 대표께서 이제는 부디 사사로운 감정은 잠시 내려놓고 사법부 독립을 지키는 연대에 함께 동참해주길 바란다”며 이같이 제안했다.\n\n이 위원장은 “제 단식의 출구 전략을 찾지 말고 조 대법원장 탄핵 저지를 위한 전략을 찾아야 한다”며 “야당에 몸담은 우리부터 ‘어차피’라는 말을 거둬야 한다. 조 대법원장의 탄핵을 외치는 순간만큼은 김 대표를 몰아세우던 분들도 박수를 쳐주겠지만, 그 박수가 아무리 절실해도 민주당 집안싸움에 대한민국 대법원장 자리를 걸어서는 안 된다”고 강조했다. 이어 “정청래 전 대표가 깃발을 들면 그 뒤만 따라가는 ‘물민석’으로 남겠냐”며 “조 대법원장의 탄핵 추진을 즉각 철회하라.\n\n출처: 디지털타임스 / https://n.news.naver.com/article/029/0003063115"
+   "feed": "뉴스 07. 41년 전엔 국회서 부결…내일 오전 조희대 대법원장 탄핵안 발의\n\n\n\n출처: JTBC / https://n.news.naver.com/article/437/0000524514"
   },
   {
    "no": 9,
    "kind": "outro",
    "label": "뒷장",
    "file": "09.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-08/09.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-08/09.png",
-   "pngBytes": 1345998
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-09/09.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-09/09.png",
+   "pngBytes": 1346057
   }
  ],
- "caption": "📰 12월 8일 오늘의 뉴스\n\n1. 강유정 \"세심히 살피지 못했다\"‥스쿨존 위반 8차례 '사과'\n   강유정 문화체육관광부 장관 후보자가 어린이 보호구역에서 속도와 신호 위반으로 8차례 적발된 이력이 있는 것으로 나타났습니다. 강 후보자는 민주당 원내대변인이던 지난…\n2. [단독] \"조종사 합격\", \"떨어져 좌절\"…한준호, 조종훈련생 시험 서사도 세 가지 버전\n3. \"남편 생일인데 돈이 없어요\"…댓글창 '깜짝 선물'\n4. \"2박 먼저 받아요\" 콧대 높았는데…텅텅 비더니 '폐업 위기' [프라이스&]\n5. 청와대 관저 입주 이 대통령 첫 출근…“직주일치, 일할 시간 확보 기뻐”\n   청와대 관저 입주 절차를 마무리한 이재명 대통령은 오늘 관저에서 첫 출근에 나섰습니다. 이 대통령은 취재진을 향해 \"안녕하세요\"라고 인사했고, 김 여사도 \"좋은…\n6. '한동훈 복당'  갈라진 국힘…\"총선 승리 위해 필요\" vs \"분란의 씨앗\"\n   박충권 \"韓, 보수궤멸의 중심…복당해도 단합 어려워\" 한동훈 무소속 의원의 국민의힘 복당을 놓고 당내 의견이 여전히 엇갈리고 있다. 윤상현 국민의힘 의원은 7일 SBS…\n7. 이기인 “장동혁, 조희대 탄핵 저지 위한 ‘빅텐트’ 만들어 달라”\n   여당의 조희대 대법원장 탄핵 추진 저지를 위한 단식 농성을 8일째 이어가고 있는 개혁신당 이기인 비상대책위원장이 7일 국회 본청 앞 단식장에서 기자회견하며 발언하고…\n\n🗣 “온전한 모습을 갖추게 된 청와대에서 초심을 되새기면서, 국민의 삶이 나아질 수 있도록 온 힘을 다해 일하겠다”\n이 발언을 그대로 실은 보도 10건 · 연합뉴스 · 부산일보 · 시사뉴스 · 한겨레\n· 연합뉴스 — '靑 관저 입주' 李대통령 \"직주일치로 일할 시간 확보\"(종합)\n· 부산일보 — `청와대 관저 입주` 이 대통령 `직주일치로 일할 시간 확보`\n· 시사뉴스 — 이재명 대통령, 관저 입주에 “온전한 모습 청와대서 국민 삶 나아지도록 온 힘 다해 일하겠다”\n· 한겨레 — 이 대통령 “직주일치, 일할 시간 더 확보돼 기뻐”…청와대 관저 입주\n· 조선일보 — 李대통령 부부, 취임 1년 6개월 만에 靑 관저 입주\n\n자세한 내용은 각 카드에서 확인하세요.\n\n#뉴스 #뉴스요약 #시사 #대학생 #오늘의뉴스 #뉴보대 #한국대학생포럼 #대통령실\n\n출처: JTBC, KBS, MBC, SBS, 디지털타임스, 이데일리, 한국경제"
+ "caption": "📰 12월 9일 오늘의 뉴스\n\n1. 한준호, 투포환 전북 1위·수학 입상... 이젠 모든 걸 믿을 수 없게 됐다\n   행정안전부 장관 후보자로 지명된 더불어민주당 한준호 의원의 학력·경력 관련 거짓말 논란이 연일 제기되는 가운데, ‘투포환 전북체전 1위’도 기록이 전무하다는 주장이…\n2. \"하도 찍자 해서 찍었는데\"…정청래, 김민석과 '활짝' 웃는 사진 유출 '유감'\n   더불어민주당 김민석 대표와 정청래 전 대표가 7일 청와대에서 이재명 대통령 초청으로 열린 민주당 4선 국회의원 만찬 회동에서 밝게 웃고 있다. 이재명 대통령이…\n3. [단독] \"눈 뜨니 어금니 6개 갈렸다\"…'공장형 치과' 과잉진료 논란\n   건강검진 연계 치과 과잉진료 부추기는 수익 구조. 해당 치과 관계자는 CBS노컷뉴스와의 통화에서 \"건강검진과 연계된 치과 진료는 환자 본인의 선택에 따라 이뤄진다\"며…\n4. \"내가 벌게, 오빠는 셔터맨 해\"…두 달 만에 7760만원 날렸다 [판결문 속의 세상]\n   판결문에는 한 사건이 어떻게 시작됐고 법원이 무엇을 근거로 판단했는지, 그 안에 사람들의 어떤 사연이 담겨 있는지 드러납니다. A씨가 공탁금 500만원을 냈지만, B씨는…\n5. [속보] 민주당, ‘조희대 대법원장 탄핵안’ 9일 오전 발의하기로\n   전은수 원내대변인은 이날 국회에서 열린 의원총회 직후 기자들과 만나 “오늘 의원총회에서 공개된 대로 조희대 대법원장 탄핵소추 관련 소추안 내용이 자세히 설명됐다”며…\n6. 현직 판사, ‘조희대 탄핵’ 추진에 “1971년 유신 연상…독재의 명분, ‘개혁’이었다”\n   이 현직 판사는 당시 상황에 대해 “사법부가 삼권분립 헌법이 부여한 독립성을 박탈당학고, 철저히 정치권력에 예속됐다”며 상기시킨 뒤, “독재의 명분도 개혁이었다”고…\n7. 41년 전엔 국회서 부결…내일 오전 조희대 대법원장 탄핵안 발의\n\n🗣 “유신 전야 1971년, 이 땅에 울렸던 사법부 독립의 외침이 아직도 역사에 선명히 남아 있건만, 2026년 흔들리는 삼권분립 및 재판 독립의 모습은 풍전등화마냥 위태로워 보인다”\n이 발언을 그대로 실은 보도 10건 · 연합뉴스 · 주간조선 · 채널A · 뉴데일리\n· 연합뉴스 — 현직 부장판사, 曺탄핵 정국에 \"1971년 유신 전야 연상\" 비판\n· 주간조선 — \"유신 전야 같다\"…현직 부장판사, 조희대 탄핵 추진에 \"독재의 명분도 개혁\"\n· 채널A — 현직 부장판사 “1971년 유신 전야 연상”…조희대 탄핵 비판\n· 뉴데일리 — 현직 부장판사, '曺 탄핵' 추진에 \"사법부 독립 외침 기억해야 … 1971년 유신 전야 연상돼\"\n· 에너지경제신문 — 현직 부장판사 曺 탄핵 추진에 “유신 전야 연상”\n\n자세한 내용은 각 카드에서 확인하세요.\n\n#뉴스 #뉴스요약 #시사 #대학생 #오늘의뉴스 #뉴보대 #한국대학생포럼 #국회 #법원\n\n출처: JTBC, 경향신문, 노컷뉴스, 디지털타임스, 부산일보, 조선일보, 한국경제"
 }
