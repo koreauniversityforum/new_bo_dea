@@ -1,303 +1,218 @@
 {
- "date": "2026-12-12",
- "generated_at": "2026-12-12T21:04:12+09:00",
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T18:51:44+09:00",
  "mode": "daily",
- "window_start": "2026-12-11T00:00:00+09:00",
- "window_end": "2026-12-11T23:59:59+09:00",
+ "window_start": "2026-12-12T00:00:00+09:00",
+ "window_end": "2026-12-12T23:59:59+09:00",
  "outro": true,
  "items": [
   {
-   "title": "고개 숙인 한준호 \"모두 제 불찰\"…與의원들에 사과",
-   "source": "노컷뉴스",
-   "url": "https://n.news.naver.com/article/079/0004219458",
-   "published_at": "2026-12-11T17:03:10+09:00",
+   "title": "조희대 탄핵해 놓고 방중하려던 서영교, 논란 일자 취소",
+   "source": "조선일보",
+   "url": "https://n.news.naver.com/article/023/0004014991",
+   "published_at": "2026-12-12T14:01:06+09:00",
    "section_id": "100",
    "view_rank": 1,
    "selection": "정치",
-   "summary": "인사청문회를 치른 한준호 행정안전부 장관 후보자가 같은 당 의원들에게 고개를 숙였다. 더불어민주당 의원이기도 한 한 후보자는 11일 메시지에서 \"청문회 과정에서 충분히…",
-   "summary_long": "청문회 이튿날 \"책임 다른 분들께 돌리지 않겠다\" 인사청문회를 치른 한준호 행정안전부 장관 후보자가 같은 당 의원들에게 고개를 숙였다. 더불어민주당 의원이기도 한 한 후보자는 11일 메시지에서 \"청문회 과정에서 충분히 소명하지 못한 점과 부정확하게 답변드린 점 모두 제 불찰\"이라고 밝혔다.\n\n한 후보자는 \"장관 후보자로 지명된 이후 저의 부족함으로 국민 여러분께 실망을 드리고, 동료 의원님들께도 많은 심려를 끼쳐드렸다\"며 \"진심으로 송구하다\"고 했다. 한 후보자는 \"저에 대한 국민의 질책과 정치권, 시민사회의 비판을 무겁게 받아들이고 있다\"며 \"잘못된 부분은 바로잡고, 충분히 설명드리지 못한 부분은 책임 있게 확인하고 소명하겠다\"고 약속했다. 한 후보자는 지난달 23일 행안부 장관 후보자로 지명된 뒤 학력과 이력을 부풀렸다는 의혹에 휩싸였다.",
-   "quotes": [
-    "장관 후보자로 지명된 이후 저의 부족함으로 국민 여러분께 실망을 드리고, 동료 의원님들께도 많은 심려를 끼쳐드렸다",
-    "잘못된 부분은 바로잡고, 충분히 설명드리지 못한 부분은 책임 있게 확인하고 소명하겠다",
-    "청문회 과정에서 충분히 소명하지 못한 점과 부정확하게 답변드린 점 모두 제 불찰"
-   ],
-   "press": "노컷뉴스",
-   "photo": "01.jpg",
-   "quoted": {
-    "quote": "장관 후보자로 지명된 이후 저의 부족함으로 국민 여러분께 실망을 드리고, 동료 의원님들께도 많은 심려를 끼쳐드렸다",
-    "n": 4,
-    "verified": 0,
-    "items": [
-     {
-      "press": "뉴시스",
-      "title": "한준호, 민주당 의원들에 문자…\"잘못된 부분 바로잡고 추가 소명\"",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZM2RuRHdIZDJrNDhWaUV6Y2d6YzhXM19PQThMdVZOdjVjd291aVJPbE5OeGZDN2t0aXpYUGU0cVBkS1lUcUVPdUprcUdkRXZ0Yko5dnA1NG5YdE5Kb2lYaNIBeEFVX3lxTE1RTnR6b3ZqT2ZFSVhZNGJBYVpTMENmZjVmWUlsNFZrOTJibFhacVdXOWRvWUxSclZWM2ZpVzFBTW96TUZKczcwSHF1amRqVWpMZzJwbnFRd25aX0VVVnJmbHlYS0xGOENTSXVhZmlsdFBnX3Qxb25rOQ?oc=5"
-     },
-     {
-      "press": "경향신문",
-      "title": "[단독] 한준호, 민주당 의원들에 문자 “충분히 설명드리지 못한 부분, 책임있게 확인·소명하겠다…송구”",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sQXpPSGQxWkgzLWVtOG9MVVZKRllsTVlGREJhUVFrZHNjQkduV01fYVo1R3g3eVRpRUVucDJORzVMelZpY2U3bEhTS2FEQzhYUFk5aDFtOUc3dw?oc=5"
-     },
-     {
-      "press": "더팩트",
-      "title": "한준호, 민주 의원들에 사과 메시지…\"부정확한 답변 모두 제 불찰\"",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kWTRrdm42ZkNRcHFzeUw1b3c2cWxHaXdZXzd6UWZWelBtZ2dKTkhSTnB6R0JBay1kTlB3Q1ZTeElKZzM2bnFVWmhZZGZzYk9UVWJFeFNJTXfSAVNBVV95cUxQWlhfZFIzc1lOMV9fNFZMdlNqdWpJNWdMSEV6SmhCMjY2ZHkwUEVOUFhUNWxHbWp6VDRuR2JnWXlkVVFoNjgxMlIzODRoeGw1WXVMNA?oc=5"
-     },
-     {
-      "press": "노컷뉴스",
-      "title": "고개 숙인 한준호 \"모두 제 불찰\"…與의원들에 사과",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxSmtUTTgyRi1zQk00c2JPWjhFV29BV01mbXA1YlJxaGc2dkd2dF9ubG5JRDN4NVFHVmZKdzctS19UWXlCaVAyVU50YjA2V05laHc?oc=5"
-     }
-    ]
-   }
+   "summary": "서영교 국회 법사위원장이 지난 10일 오후 서울 종로구 헌법재판소에 조희대 대법원장 탄핵소추의결서 정본을 제출하고 있다./뉴스1. 국회 법제사법위원회에 따르면 민주당…",
+   "summary_long": "서영교 국회 법사위원장이 지난 10일 오후 서울 종로구 헌법재판소에 조희대 대법원장 탄핵소추의결서 정본을 제출하고 있다./뉴스1. 사상 초유의 대법원장 탄핵소추안을 가결시킨 더불어민주당 의원들이 해외 출장을 떠나려다 논란이 일자 이를 취소했다. 국회 법제사법위원회에 따르면 민주당 소속 서영교 국회 법사위원장을 비롯한 법사위 소속 의원 4명은 오는 16일부터 4박 5일간 중국 베이징으로 단체 출장을 떠나기로 했다가 이를 취소했다.\n\n이들은 당초 중국 전인대(전국인민대표대회) 헌법·법률위원회, 최고인민법원, 최고인민검찰원 등과 면담 등 교류 일정을 가지기로 했었다. 서 위원장은 법사위원장으로 국회를 대표하는 당연직 소추위원이고, 향후 헌재 탄핵 심판 과정에 국회 측 탄핵소추단장을 맡게 된다. 탄핵소추단을 이끌고 있는데 법사위 업무를 이유로 해외 출장을 떠나려 한다는 비판이 나왔다.",
+   "press": "조선일보",
+   "photo": "01.jpg"
   },
   {
-   "title": "정성호, '조희대 탄핵안' 통과 하루 만에 \"어떻게 될 지 우려된다\"",
-   "source": "연합뉴스TV",
-   "url": "https://n.news.naver.com/article/422/0000935274",
-   "published_at": "2026-12-11T11:54:08+09:00",
+   "title": "홍준표 “이재명 정권은 아는가? 학생들이 일어나면 체제가 무너지는 신호라는 걸” 경고",
+   "source": "국민일보",
+   "url": "https://n.news.naver.com/article/005/0001890808",
+   "published_at": "2026-12-12T15:41:06+09:00",
    "section_id": "100",
    "view_rank": 1,
    "selection": "정치",
-   "summary": "조희대 대법원장의 탄핵 소추안이 국회를 통과한 지 하루 만에 더불어민주당 정성호 의원이 “어떻게 될지 우려된다. 정 의원은 지난 4일 언론 인터뷰에서 \"대법원장 탄핵에서…",
-   "summary_long": "조희대 대법원장의 탄핵 소추안이 국회를 통과한 지 하루 만에 더불어민주당 정성호 의원이 “어떻게 될지 우려된다. 무거운 책임감을 느낀다”고 밝혔습니다. 이재명 정부 초대 법무부 장관을 지낸 정 의원은 오늘(11일) 자신의 페이스북에 '물극필반(物極必反), 기만즉경(器滿卽傾)'이라는 고사성어와 함께 이같이 적었습니다.\n\n'그릇에 물이 가득 차면 기울게 돼 있다', '지나치면 화를 부른다'는 의미로 조희대 대법원장에 대한 탄핵 가결을 두고 우려를 표한 것으로 풀이됩니다. 앞서 정 의원은 조 대법원장에 대한 탄핵 추진에 여러 차례 신중론을 제기해온 바 있습니다. 정 의원은 지난 4일 언론 인터뷰에서 \"대법원장 탄핵에서 국민적 지지가 압도적이지 않은 상황\"이라고 말했고, 또 다른 인터뷰에서는 “당론으로 결정됐으니까 따라가겠지만 후과에 대한 책임은 여당이 져야 된다”고 언급했습니다.",
+   "summary": "연합뉴스 홍준표 전 대구시장이 12일 “대학생들이 일어나면 그 체제가 무너지는 신호라는 걸 이재명 정권은 알고 있냐?”고 경고했다. 홍 전 시장은 이날 페이스북에 올린…",
+   "summary_long": "홍 전 시장은 이날 페이스북에 올린 글에서 “대학생들이 일어나면 그 체제가 무너지는 신호라는 걸 이재명 정권은 알고 있을까?”라며 “이승만 독재가 그랬고 유신체제가 그랬고 5공 독재가 그랬고 박근혜·윤석열 탄핵이 그랬다”고 적었다. 조희대 대법원장 탄핵소추안 가결과 관련, 사법부 독립과 삼권분립 훼손을 우려하는 목소리는 전국 대학 학생회 차원의 공동 대응까지 추진된다. 한국대학총학생회공동포럼은 11일 오후 전국 주요 대학 학생 대표들이 참여하는 2차 긴급회의를 열고 대법원장 탄핵소추안 가결과 관련해 전국 차원의 공동행동을 추진하기로 했다.\n\n당초 서울대와 고려대, 성균관대 등 15개 대학이 참여할 예정이었으나, 서울대 학생회는 밤샘 회의 끝에 공동 대응 참여와 시국선언 안건을 부결하고 자체 성명문을 작성하기로 했다. 앞서 서울대 총학생회 직무대행 기구인 단과대학생회장연석회의는 이날 오전 0시 21분부터 6시 33분까지 6시간 넘게 임시 운영위원회를 열고 대법원장 탄핵소추안 가결에 대한 대응 방안을 논의했다. 연석회의는 논의 끝에 대법원장 탄핵소추안 가결에 대한 우려를 밝히는 자체 성명문을 작성하는 안건을 재석 15개 단위 만장일치로 가결했다.",
    "quotes": [
-    "당론으로 결정됐으니까 따라가겠지만 후과에 대한 책임은 여당이 져야 된다",
-    "대법원장 탄핵에서 국민적 지지가 압도적이지 않은 상황",
-    "어떻게 될지 우려된다. 무거운 책임감을 느낀다"
+    "자칭 민주정부라는 이재명 정부가 저지르는 반민주 행태에 대학생들이 들고 일어나는 것은 그간 수인(受忍)의 한계를 넘었다는거다. 대법원장 탄핵에 이은 가짜인생 한준호 파동에서 청년들이 분노하는 거다",
+    "요원의 들불처럼 번질거다. 멈출 줄 모르는 권력은 반드시 파멸을 부른다. 그건 동서고금을 통한 경험이고 진리",
+    "이승만 독재가 그랬고 유신체제가 그랬고 5공 독재가 그랬고 박근혜·윤석열 탄핵이 그랬다"
    ],
-   "press": "연합뉴스TV",
+   "press": "국민일보",
    "photo": "02.jpg",
    "quoted": {
-    "quote": "어떻게 될지 우려된다. 무거운 책임감을 느낀다",
-    "n": 10,
+    "quote": "요원의 들불처럼 번질거다. 멈출 줄 모르는 권력은 반드시 파멸을 부른다. 그건 동서고금을 통한 경험이고 진리",
+    "n": 3,
     "verified": 0,
     "items": [
      {
-      "press": "연합뉴스TV",
-      "title": "정성호, ’조희대 탄핵안’ 통과 하루 만에 “어떻게 될 지 우려된다“",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zc1c4cGxFR3kzUUFjUHo0dWd3dzNFUmgyVk93TGNNYWdrUVVKVjJLcGZHemhPbXZ5bzJxVWtDenlZWFJqVXNqRXRSZWYxdzRpNnhIWmZhZ0JqNGRNM2ZUMXhqcUFoUUU?oc=5"
+      "press": "한국경제",
+      "title": "홍준표 \"李 정권은 알고 있나…학생들 일어나면 체제 붕괴 신호\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BYXllZXZUYUcyWWp4WUt5by1SWTlZZVk4LXNER1MwT2dmUjRmNjRoVWI3VEpuLUlzb0k2NVNCeGRYYUFxMXRZbXNnWE8xXzBiRzByVVE2VWhQUQ?oc=5"
      },
      {
-      "press": "KBS 뉴스",
-      "title": "[뉴스레터K] 정성호 “민생 챙기는 여당 되어야…단합 촉구”",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pREM3bU5pZ0lEWlhFWnEyMXhsbGU3U09SN1BoZWNQamtPdXFuc0x0b2gtR3AyU0FMQXpISGFnOFNjU0J3QmdOYldxWUpDc2xGRFdwRVEycnhIY1E?oc=5"
+      "press": "사이렌스",
+      "title": "홍준표 전 대구시장 \"이재명 정권은 아는가? 학생들 일어나면 체제 무너지는 신호다\"",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JQzM4M2F0a3E5TkJvdzczNjhRY1l1b2ZNX1luaFozTXZ2djdwdVFLWkUyT3R6NGxzQ2gzWVJuOFlvcU1xQS1Xb2NYbTFzNjA?oc=5"
      },
      {
-      "press": "한겨레",
-      "title": "정성호 ‘조희대 탄핵’에 “어떻게 될지 우려…무거운 책임감 느껴”",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zeGxCWUx3QmRlZU9tZDkyTEtjT2N2WFZISTVjNmY2UUt2dktRVi0xMFA1MWMwR1NQeVQxSWNiSzNDX09SZFp2VFZLRm4zaU1HS0dQU1I5U3lBd21sZ1ljcThncHNHekRwalBIbnk1VGwyM01s?oc=5"
-     },
-     {
-      "press": "조선일보",
-      "title": "‘曺 탄핵’ 다음날, 친명 좌장 정성호 “어떻게 될지 우려”",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ3Ztc0hUNGwwTVdYMVliYmFoVDkxSWdYT1FFejdrb1ZMWWNTRzFWSWRTTExsOXllSkktd2RhVV9Nb3dKNXFOZzFhbTVtbTk3QlRTcTlaSjVScEVzZ3Vud1l5bWJfVFc1aWRRZlptdUNZeFlMbUY5U1ZkWWFrd05Bb3ZrUXBSbjdxLTVlS3hKakY?oc=5"
-     },
-     {
-      "press": "경기일보",
-      "title": "친명 정성호, 조희대 탄핵에 “어떻게 될지 우려…무거운 책임감”",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjblROVTFCelZkNHh4OUtEMWlCRVUyeUdmT21SSEhNdk1hLWNTSDd6SWVRc3N1RHdSMDE0Q3A2LURSZC1BRXZ2T1MyYlJzSGZrdVJyc19YZFhwd00?oc=5"
-     },
-     {
-      "press": "뉴데일리",
-      "title": "'친명 좌장' 정성호, 조희대 탄핵 하루 만에 \"어떻게 될지 우려된다\"",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1nRjhlQnFWX2M3aDAxSlBoR0drY002cU9YejNJNzFVVmRXak1WNXFxMlZYZXBXZGlxdXdhcEczNktHZW1QMXZ6M01vVDcxck8tOWhEY0JPbk9POTJkS0tPWV9GOVF2SVExTHNZUWlKemYwdmNFZWlqd0NMTdIBgAFBVV95cUxOQ05ONUtTM29WV3V4Y1ZuQ0wwNXlnU0VBOUdhZXpTTEUwS0lJMlJfc2VNZWdKMFcwekxEWnFsVHdKZ2V4dWhYSjdrX0xmZElxeXRRbTdmZDRWRFhyV3VMVE5sYUZ3UjBSdmgzcmVYQW5vR0w4Z1FqVWxXcXFCd1ZDag?oc=5"
+      "press": "국민일보",
+      "title": "홍준표 “이재명 정권은 아는가? 학생들이 일어나면 체제가 무너지는 신호라는 걸” 경고",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9RMFNkS0EwV0FVRE1rNlhac3AySHFZUXpPNVBURWJtT2E5bHV0TU5mTkpETjhRU2Rlb2tzeTI0QnV3Tm1iNlRINzBHQVBDRVE5Tzg3MU1XalI?oc=5"
      }
     ]
    }
   },
   {
-   "title": "아파트 경비원에 빠진 91세 치매 엄마...딸은 슬프지만 고마웠다 [잘생, 잘사]",
-   "source": "한국일보",
-   "url": "https://n.news.naver.com/article/469/0000970772",
-   "published_at": "2026-12-11T04:31:51+09:00",
-   "section_id": "102",
+   "title": "\"하이닉스 8% 폭락에 못 버티고 팔았는데\"… 국장 문 닫자 터진 美 반도체의 잔인한 대반전 [머니시그널]",
+   "source": "파이낸셜뉴스",
+   "url": "https://n.news.naver.com/article/014/0005618121",
+   "published_at": "2026-12-12T13:22:17+09:00",
+   "section_id": "101",
    "view_rank": 1,
    "selection": "경제·시사",
-   "summary": "치매 엄마 6년간 혼자 돌본 여성학자 임옥희 인터뷰. 엄마를 돌보면서, 치매를 노화의 과정으로 받아들이는 것도 필요하다는 생각이 들어요.",
-   "summary_long": "치매 엄마 6년간 혼자 돌본 여성학자 임옥희 인터뷰. '살모사 같은 년'이라고 엄마가 부를 만큼 매정한 딸이었기 때문에 못 알아보는 게 당연한지도 몰라요.” 제가 일방적으로 엄마를 돌보는 게 아니라, 엄마가 저를 살게 하는 힘이기도 한 거예요.\n\n엄마를 돌보면서, 치매를 노화의 과정으로 받아들이는 것도 필요하다는 생각이 들어요. 엄마 이야기 쓴다고 허락을 구하지 못해 윤리적 책임을 느끼지만, 그래도 ‘네가 나를 팔아서 먹고살 수 있다면 다 팔아먹으라’고 하시지 않았을까 해요.\" 너무 미안해요, 엄마...\"",
-   "quotes": [
-    "책도, 오늘 하는 인터뷰도, ‘옥희’가 되라는 이야기가 결코 아니다",
-    "혼자가 아닌 함께 하는 돌봄에서 답을 찾아야 한다",
-    "치매 걸리면 죽겠다고요? 왜 그래야 하는데요"
-   ],
-   "press": "한국일보",
+   "summary": "외국인, 하루 만에 반도체 투톱 1조8633억원 순매도. 같은 금요일, 한국의 SK하이닉스가 8.12% 폭락한 반면 미국 반도체지수는 4.24% 뛰어오르며 하루 수익률…",
+   "summary_long": "외국인, 하루 만에 반도체 투톱 1조8633억원 순매도. 삼성전자는 5.89% 밀린 17만 5900원, SK하이닉스는 8.12% 추락한 116만 5000원으로 주저앉았다. 같은 금요일, 한국의 SK하이닉스가 8.12% 폭락한 반면 미국 반도체지수는 4.24% 뛰어오르며 하루 수익률 격차가 12%포인트를 넘어선 것이다.\n\n금요일 하루의 상처를 지우는 데만 8.84%, 지난 4일 고점 탈출까지는 SK하이닉스 22.8%, 삼성전자 19.7%의 상승이 필요하다. 게다가 미국 3대 지수와 엔비디아(주간 -8%대) 모두 주간 기준으로는 하락세를 면치 못했고, 연준 내부의 추가 금리 인상 경고와 AI 자금 조달 문제 역시 여전히 현재진행형이다. 결국 14일 월요일 증시의 향방은 미국발 반등 온기가 국내 투자심리를 얼마나 녹여줄지, 그리고 6거래일 연속 매도 폭탄을 던진 외국인이 반도체 투톱에서 매도 강도를 줄일지에 달려 있다.",
+   "press": "파이낸셜뉴스",
    "photo": "03.jpg"
   },
   {
-   "title": "[단독] 처음 모습 드러낸 수능 만점자... “친구·가족이 든든한 내 증인들, 두렵지 않아”",
-   "source": "조선일보",
-   "url": "https://n.news.naver.com/article/023/0004014764",
-   "published_at": "2026-12-11T09:01:11+09:00",
-   "section_id": "102",
+   "title": "이재용 회장 장녀 구글 입사, 아들은 중동 파병…파격 행보",
+   "source": "SBS Biz",
+   "url": "https://n.news.naver.com/article/374/0000549006",
+   "published_at": "2026-12-12T16:34:14+09:00",
+   "section_id": "101",
    "view_rank": 1,
    "selection": "경제·시사",
-   "summary": "전남광주에서 올해 수능 전 과목 만점자가 나왔다. 11일 오전 문성고에서 만난 박군은 ‘만점 받은 기분이 어떤가’ 묻는 질문에 “국어 한 문제가 마음에 걸려서 걱정을…",
-   "summary_long": "전남광주에서 올해 수능 전 과목 만점자가 나왔다. 한국교육과정평가원에 따르면 올해 수능 만점자는 총 4명(재학생 2명·졸업생 2명)이다. 11일 오전 문성고에서 만난 박군은 ‘만점 받은 기분이 어떤가’ 묻는 질문에 “국어 한 문제가 마음에 걸려서 걱정을 했는데 만점이 나와서 기분이 정말 좋다”고 말했다.\n\nAI 부정행위 논란으로 수능 만점 사실을 공개하기가 부담스럽지 않았냐는 질문엔 “친구들과 가족들이 내가 3년간 얼마나 열심히 공부했는지 알고 있다”며 “나에겐 든든한 증인들이 있기에 자신감 있게 밝힐 수 있었다”고 말했다. 박군은 “아무래도 시국이 이렇다보니 저를 비롯한 수능 만점자들을 의심하는 분들도 이해는 된다”고 했다. 박군은 “수능 만점을 받고도 침묵으로 일관하면 오히려 의심을 키울 수 있고, 감출 이유도 느끼지 못했다”며 “수학과 과학은 제가 정말 잘하는 것이기 때문에 검증하는 자리가 생기면 적극 임할 생각도 있다”고 말했다.",
-   "quotes": [
-    "인간의 탄생부터 죽음까지 함께하는 직업일 뿐 아니라, 사람들에게 도움을 줄 수 있다는 사실도 매력적이었다",
-    "병원에 안 가는 사람이 없다보니 의사만큼 사람을 많이 만나는 직업은 찾기 어렵겠다는 생각이 들었다",
-    "수능 만점을 받고도 침묵으로 일관하면 오히려 의심을 키울 수 있고, 감출 이유도 느끼지 못했다"
-   ],
-   "press": "조선일보",
-   "photo": "04.jpg",
-   "quoted": {
-    "quote": "인간의 탄생부터 죽음까지 함께하는 직업일 뿐 아니라, 사람들에게 도움을 줄 수 있다는 사실도 매력적이었다",
-    "n": 5,
-    "verified": 0,
-    "items": [
-     {
-      "press": "주간조선",
-      "title": "얼굴 드러낸 수능 만점자의 일침…\"능력에 맞지 않는 삶, 과연 행복할까\"",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95RHdjckRJWnJCTGwyRmJlZVNlc1dNVGwyQkQxOEJ0enNVcFNhWllUYU5qZDlscHFUbnM1WTliZkxGOVBQbTJYdktQbG5vTjZ5NE4wVm1KYVVCYVRIcloyeWtXZ3BtNzdBQjl3?oc=5"
-     },
-     {
-      "press": "매일경제",
-      "title": "올해 수능만점자 최초 공개…“친구들이 증인, 검증 자리도 적극 임할 것”",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8welJGeG1QbVVrQ1NqdlBNaVJsSnkyNkZNMG5YTl82UTFpV1pXdWt4dHFjSEMxUkdORm9XUkxqd1A0NVpDcGc?oc=5"
-     },
-     {
-      "press": "매일신문",
-      "title": "당당히 얼굴 공개한 수능 만점자 박준혁군 \"나에겐 든든한 증인 있다…검증 임할 생각도\"",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04b2xFRmtDNTBGVzExMHE2bHNmRE5QdjdjSV9rS01VM0RiZ3NTQ0UxN05mZVhhWlpNcDEyUkJWSnJDa29xN2tPNWVyRkJxY01oRnF4YWh3dzVWYzlJMEUxWjJ3?oc=5"
-     },
-     {
-      "press": "www.hidomin.com",
-      "title": "수능 만점자 첫 등장 …\"검증하는 자리 생기면 적극 임할 수도\"",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqZUZYUzF0dHRDNGlJNVpDSmhHV2IycXpQdjdCYm9kMU8za2ttRDNzX2JUeEFkXy1FYmNhMXBEcGJRbXBEUnpnZDAxV085ZTg5Nk9NdF9NakZwa0s1djlna3RJZmJWZFlESlE?oc=5"
-     },
-     {
-      "press": "조선일보",
-      "title": "[단독] 처음 모습 드러낸 수능 만점자... \"친구·가족이 든든한 내 증인들, 두렵지 않아\"",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOHdkMWJvTXNFbVN6Rm8yVkhITTRYcEswRDJMdDNKTjFlcjFiYlZuVEdtLTNFMzlwOW5Wdm9ja0p5WlBSemt4ZVhaM2JXTTJVc3dLV0lxVHhqVWJUOFFycVhsWEtPNzZDT0xXem5CeU1YSjltY05HZWZXelNIYms1bEw0bjFHNHM?oc=5"
-     }
-    ]
-   }
+   "prep_error": "The read operation timed out"
   },
   {
-   "title": "차기 대통령감? 野 오세훈 20.4%·한동훈 18.3%…與 조국 8.4%·김민석 8.3%",
-   "source": "TV조선",
-   "url": "https://n.news.naver.com/article/448/0000656801",
-   "published_at": "2026-12-11T14:33:16+09:00",
+   "title": "'조희대 탄핵' 버튼 누른 민주당…이탈표에 담긴 속사정",
+   "source": "노컷뉴스",
+   "url": "https://n.news.naver.com/article/079/0004219525",
+   "published_at": "2026-12-12T06:01:14+09:00",
    "section_id": "100",
-   "view_rank": 5,
-   "comment_count": 473,
-   "comment_agree": 195,
-   "comment_disagree": 30,
-   "division_balance": 0.266667,
-   "division_score": 1.445476,
+   "view_rank": 3,
+   "comment_count": 115,
+   "comment_agree": 98,
+   "comment_disagree": 36,
+   "division_balance": 0.537313,
+   "division_score": 2.63567,
    "selection": "찬반 쟁점",
-   "summary": "오세훈 서울시장, 한동훈 무소속 의원, 조국 조국혁신당 혁신정책연구원장, 김민석 더불어민주당 대표 /TV조선 방송화면 캡처차기 대통령으로 적합한 인물을 묻는 여론조사에서…",
-   "summary_long": "오세훈 서울시장, 한동훈 무소속 의원, 조국 조국혁신당 혁신정책연구원장, 김민석 더불어민주당 대표 /TV조선 방송화면 캡처차기 대통령으로 적합한 인물을 묻는 여론조사에서 범야권은 오세훈 서울시장과 한동훈 무소속 의원이 각각 20.4%, 18.3%를 기록했다. 11일 뉴데일리가 여론조사기관 리서치웰에 의뢰해 지난 9일부터 10일까지 전국 만 18세 이상 남녀 1000명을 대상으로 범야권과 범여권의 차기 대통령 적합도를 각각 조사한 결과다. 범야권에서는 장동혁 국민의힘 대표 14.1%, 이진숙 국민의힘 의원 6.2%, 이준석 개혁신당 의원 2.4%, 나경원 국민의힘 의원 1.9%로 나타났다.\n\n2주 전 조사와 비교하면 오 시장은 0.1%포인트, 한 의원은 4.4%포인트 상승했다. 한 의원은 50대에서 22.0%, 70세 이상에서 20.8%였으며 장 대표는 40대에서 16.5%로 집계됐다. 국민의힘 차기 당권 주자를 묻는 조사에서는 장동혁 대표 17.2%, 이진숙 의원 11.8%, 주진우 의원 7.1%, 안철수 의원 6.8%, 나경원 의원 6.1%, 김재섭 의원 4.0%, 권영세 의원 2.3%로 나타났다.",
-   "press": "TV조선",
-   "photo": "05.jpg"
+   "prep_error": "The read operation timed out"
   },
   {
-   "title": "노무현 사위 곽상언 “조희대 탄핵, 대법원장 목따는 행위”",
+   "title": "곽상언, “李, 노무현 추도사대로 정치하시길”",
    "source": "국민일보",
-   "url": "https://n.news.naver.com/article/005/0001890696",
-   "published_at": "2026-12-11T14:57:08+09:00",
+   "url": "https://n.news.naver.com/article/005/0001890812",
+   "published_at": "2026-12-12T16:59:09+09:00",
    "section_id": "100",
    "view_rank": 5,
-   "comment_count": 346,
-   "comment_agree": 298,
-   "comment_disagree": 33,
-   "division_balance": 0.199396,
-   "division_score": 1.157519,
+   "comment_count": 361,
+   "comment_agree": 190,
+   "comment_disagree": 20,
+   "division_balance": 0.190476,
+   "division_score": 1.019402,
    "selection": "찬반 쟁점",
-   "summary": "권현구 기자더불어민주당 곽상언 의원이 조희대 대법원장 탄핵소추안에 반대표를 던진 사실을 공개하며 자당 지도부의 탄핵 추진을 재차 비판했다. 곽 의원은 탄핵을 ‘대법원장의…",
-   "summary_long": "“탄핵 주도 세력, 정치의 역사 앞에 상응하는 책임 져야” 조희대 대법원장이 10일 서울 서초구 대법원에서 자신의 탄핵 소추안 가결에 대한 대국민 담화문 발표를 하고 있다. 권현구 기자더불어민주당 곽상언 의원이 조희대 대법원장 탄핵소추안에 반대표를 던진 사실을 공개하며 자당 지도부의 탄핵 추진을 재차 비판했다.\n\n곽 의원은 탄핵을 ‘대법원장의 목을 따는 행위’라고 표현하며 탄핵을 주도한 세력에도 정치적 책임을 물어야 한다고 주장했다. 고(故) 노무현 전 대통령의 사위인 곽 의원은 11일 페이스북에 글을 올려 전날 국회 본회의에서 조 대법원장 탄핵소추안에 반대표를 던졌다고 밝혔다. 조희대 대법원장 탄핵소추안에 대해 표결이 진행되고 있는 10일 서울 여의도 국회에서 열린 제440회국회(임시회) 1차 본회의에서 국민의힘 의원들이 항의 구호를 외치고 있다.",
+   "summary": "뉴시스곽상언 더불어민주당 의원이 이재명 대통령에 대해 ‘정치적 유불리보다 옳고 그름을 먼저 따지겠다’는 약속을 지켜달라고 쓴소리를 남겼다. 이 대통령은 지난 5월 열린…",
+   "summary_long": "곽상언(오른쪽) 더불어민주당 의원이 지난 10일 조희대 대법원장 탄핵소추안에 대해 투표하기 위해 이동하고 있다. 뉴시스곽상언 더불어민주당 의원이 이재명 대통령에 대해 ‘정치적 유불리보다 옳고 그름을 먼저 따지겠다’는 약속을 지켜달라고 쓴소리를 남겼다. 곽 의원은 여당 의원 중 유일하게 조희대 대법원장 탄핵소추안에 반대표를 던지겠다고 밝혔던 인물이다.\n\n곽 의원은 12일 공개된 영국 BBC와의 인터뷰에서 이 대통령을 언급하며 “(지난 5월) 추도사처럼 하셨으면 (지금과 같은) 문제가 없었을 텐데, 추도사대로 하셨는지 조만간 국민들이 물어볼지도 모르겠다는 생각이 든다”고 했다. 이 대통령은 지난 5월 열린 노무현 전 대통령 서거 17주기 추도식에서 “정치적 유불리보다 옳고 그름을 언제나 먼저 묻겠다”며 “타협보다 양심을, 계산보다 진심을 선택할 것이다\"고 밝혔다. 사진공동취재단 곽 의원은 인터뷰에서 거듭 민주당이 당론으로 ‘대법원장 탄핵’이라는 결정을 내렸다는 사실에 슬펐고, 해당 결정이 한국 정치와 국민들에게 악영향을 미칠 것이라고 생각한다고 밝혔다.",
    "quotes": [
-    "이번에는 ‘대통령 윤석열 탄핵소추’에 대한 표결과 같은 정도의 긴장과 고민이었다. 그 방향은 달랐지만",
-    "거칠게 표현하면 ‘대법원장을 날리는 권력작용’이다. 더 거칠게 표현하면 ‘대법원장의 목을 따는 행위’",
-    "국회법이 탄핵소추에 대한 표결을 ‘무기명투표’에 부치는 이유가 무엇인지는 우리 모두 잘 알고 있다"
+    "(지난 5월) 추도사처럼 하셨으면 (지금과 같은) 문제가 없었을 텐데, 추도사대로 하셨는지 조만간 국민들이 물어볼지도 모르겠다는 생각이 든다",
+    "사법권력이 마음에 들지 않는다고 사법권력의 수장을 탄핵한다면 사실상 한 개의 정당이 국가권력을 통째로 쥐게 되는 그런 결과에 이르게 되는 것",
+    "정치적 유불리보다 옳고 그름을 언제나 먼저 묻겠다"
    ],
    "press": "국민일보",
    "photo": "06.jpg",
    "quoted": {
-    "quote": "이번에는 ‘대통령 윤석열 탄핵소추’에 대한 표결과 같은 정도의 긴장과 고민이었다. 그 방향은 달랐지만",
-    "n": 4,
+    "quote": "사법권력이 마음에 들지 않는다고 사법권력의 수장을 탄핵한다면 사실상 한 개의 정당이 국가권력을 통째로 쥐게 되는 그런 결과에 이르게 되는 것",
+    "n": 7,
     "verified": 0,
     "items": [
      {
-      "press": "매일신문",
-      "title": "곽상언 `대법원장 목 따는 행위, 나는 `否` 썼다`…장인 盧 탄핵 발언도 소환",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJRzN1NkxSb3JMMFNNNGV1QktWbGlCbmx0QXVFN0doNTlLb0Mxb2htb3JXb2htZEZNNUZmaWxWZUFaRHpxeTBXNGxhZUI3UUxPQm0xZFJGQXNVYXRwajgzMWVR?oc=5"
+      "press": "매일경제",
+      "title": "“李, 노무현 추도사대로 정치하시길”…곽상언 작심발언",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5maGhqaHl4SVh6WjNTV3dqOXpLRjFIcXI5RVJvMjJISk1PV0ZoUEtxU2VwX2h3YWx3ZkdaRDBucWxSeUdNb1JsWnZ4cHpNTTFLV0pOQm1R?oc=5"
      },
      {
-      "press": "대전일보",
-      "title": "與곽상언 \"조희대 탄핵은 대법원장 목 따는 행위\"…탄핵 반대표 던졌다",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TZ2I4aEpsUUwwYkVBdDBSWWpncFpyN0lvSUNwRVhFV25NWFRVcW02c2RJU0JvSTJqenhlQkJWN0pXREwwU253bVUtZFN2YXdzd2hNWjBZTDh3QlI2N2EzSjhuMWgtOTgzQmhROU1qVQ?oc=5"
+      "press": "국민일보",
+      "title": "곽상언, “李, 노무현 추도사대로 정치하시길”",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zN3lORXBsTnNhanB6M3JKU09uV2wyb3pOUklad0FlUThtUnVEa2hwdTVmZE5RaDdqMGdvX1lzM1JPczl5RjRwYThtR0ZaNDU1dXhwMXhNWEU?oc=5"
      },
      {
-      "press": "문화일보",
-      "title": "‘조희대 탄핵 반대표’ 與곽상언 “대법원장 날리는 권력작용”",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE80RDhkb21uVE13Y25qaEV6R3B5UzBrdW9SSjNnN3FkbnU0S1Z6dlo2aTJJVWlrYmpBZ3FMcnR4SVdmOC1GUkR0aGlFQzJiT1F6?oc=5"
+      "press": "연합뉴스TV",
+      "title": "김민석, 탄핵 이견에 \"당론은 당론…비판에도 선 있어\"",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CWjI1NzE2TGJySFlobUxlTTFuekpwTGphUjlNVEJMRnhsVG8wcll4UURZcnFMRS11TzRDV3U3eTI3bFJET0JOVjF1YzJnY29fbEtfdy12S2FKaWlaVVVreTFjcV8tM3M?oc=5"
      },
      {
-      "press": "경인매일",
-      "title": "조희대 탄핵 반대표 행사 공개한 與 곽상언... \"탄핵 주도 세력 정치적 책임 져야\"",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SNVZLT080emRZWXBabXlfczhmVURhTDB3bTM4aGY1Vmd1Y2p5Y0FTY1FMX2o5cDZ1eWVQVWUxX0U2dzhxOTgxR1ZRYWJPUUk3M3d4cGs1YzNYcEp6cV9pcS0xOU1zcFhq?oc=5"
+      "press": "경기일보",
+      "title": "'曺 탄핵 반대' 곽상언 “李대통령, 노무현 추도사대로 했다면 문제 없었을 것”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4ydjlmLTVNZS1rd2FHUzNOUnFXS0I2VGJPc25LbXFkcUpIMlB0WmJvV0tabjl3S0VnT1VoZzljUGRfRG5xamVnRmpoVEpST1p3dGRHZXBmNVBNTWM?oc=5"
+     },
+     {
+      "press": "조선일보",
+      "title": "김민석, 탄핵 이견에 \"당론은 당론…자유의견에도 지켜야 할 선 있어\"",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONnNhS0hTTENfU2tTckpUbWN6WlNBOTFqbG4wTGtIaXBFenRudjNKV3hfVm1tajhvV0R5LXdLNEtJT19kMjlTVENNdEpxSFlyMTVKNm5nRGVTNlFjcUpiTFBnRElhVWdQSi1hS2ZQTmNaQ2luREdWR1ZrYWl1MzFOcFk5Y1lrUQ?oc=5"
+     },
+     {
+      "press": "중앙일보",
+      "title": "‘조희대 탄핵 반대’ 곽상언 “李대통령, 盧추도사대로 정치하길”",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WYVF6alFGMHlIczh0WHdjR0dWS25TQnI0YjNFdWRiVllVXzVZMVV4ekpWak1JRmVGckI4LW5yUHQwYmczQ1BhN1pVbFNPc0Z1NU5JUFln?oc=5"
      }
     ]
    }
   },
   {
-   "title": "\"선배의 정당이 사법부를 흔들고 있다\"…조희대 탄핵 파문, 대학가 대자보 잇따라",
-   "source": "JTBC",
-   "url": "https://n.news.naver.com/article/437/0000525152",
-   "published_at": "2026-12-11T16:01:20+09:00",
+   "title": "여당 내 일각 '문재인 탈당 요구'에‥친명도 \"당장 중단하라\"",
+   "source": "MBC",
+   "url": "https://n.news.naver.com/article/214/0001541707",
+   "published_at": "2026-12-12T11:23:48+09:00",
    "section_id": "100",
-   "view_rank": 2,
-   "comment_count": 704,
-   "comment_agree": 270,
-   "comment_disagree": 30,
-   "division_balance": 0.2,
-   "division_score": 1.141422,
+   "view_rank": 5,
+   "comment_count": 670,
+   "comment_agree": 167,
+   "comment_disagree": 18,
+   "division_balance": 0.194595,
+   "division_score": 1.016902,
    "selection": "찬반 쟁점",
-   "summary": "어제 조희대 대법원장 탄핵소추안이 헌정사상 처음으로 국회를 통과하자, 대학가에서 비판 성명과 대자보가 잇따르고 있습니다. 이재명 대통령의 모교인 중앙대에선 \"선배를…",
-   "summary_long": "어제(10일) 조희대 대법원장 탄핵소추안이 헌정사상 처음으로 국회를 통과하자, 대학가에서 비판 성명과 대자보가 잇따르고 있습니다. 이재명 대통령의 모교인 중앙대에선 \"선배를 지켜낸 바로 그 사법부의 독립을 오늘 선배의 정당이 흔들고 있다\"는 시국선언문이 나왔습니다. 고려대와 한양대, 2년 전 비상계엄을 규탄했던 동아대 학생회도 잇따라 성명을 내고 국회의 탄핵소추를 비판했습니다.\n\n반면 건국대에선 조 대법원장의 퇴진을 촉구하는 대자보가 붙기도 했습니다. 헌정사상 처음으로 조희대 대법원장 탄핵소추안이 국회를 통과하자, 이재명 대통령의 모교인 중앙대에서 나온 시국선언문의 한 대목입니다. 고려대 총학생회 중앙비상대책위원회는 \"국민의 총의는 탄핵소추안 어디에 있는가\"라고 반문했고, 한양대 정책과학대학 학생회는 \"조희대 대법원장 탄핵소추안에 찬성한 국회의원들은 즉각 국민 앞에 나와 사과하라\"고 촉구했습니다.",
+   "summary": "더불어민주당 일부 당원들이 문재인 전 대통령의 정치행보를 비판하며 탈당을 요구하는 집회를 예고한 가운데, 친문계 뿐 아니라 친명계에서도 일제히 비판에 나섰습니다. 친명계…",
+   "summary_long": "더불어민주당 일부 당원들이 문재인 전 대통령의 정치행보를 비판하며 탈당을 요구하는 집회를 예고한 가운데, 친문계 뿐 아니라 친명계에서도 일제히 비판에 나섰습니다. 친명계 인사인 박홍근 기획예산처 장관은 자신의 SNS를 통해 \"주도하는 분들이 어떤 분들인지 모르겠으나 당장 중단하라”고 밝혔습니다. 박 장관은 이번 집회를 두고 \"당내 갈등을 봉합하려 애쓰는 이재명 대통령의 노력을 수포로 만드는 행동\"이라며 \"한때의 섣부른 감정으로 당을 분열의 도가니로 몰아넣는 우를 범하지 말자\"고 주장했습니다.\n\n이른바 친청계 수장인 정청래 전 민주당 대표도 박 장관의 글을 자신의 SNS에 공유하며 \"적극 동의한다, 당장 멈춰야 한다”고 강조했습니다. 조국혁신당 임명희 대변인은 \"분열과 혐오를 부추기는 평산마을 집회 추진을 즉각 중단하라\"며 \"진영 갈라치기와 혐오를 배제하기 위한 전·현직 대통령의 노력을 생각한다면 당장 중단해야 한다\"고 밝혔습니다. 앞서 민주당 일부 당원들은 \"문 전 대통령의 최근 정치 행보를 보면, 민주당 전체의 단합보다 특정 계파의 이해를 앞세우고 조국혁신당에 힘을 실어주고 있다\"며 내년 1월 9일 경남 양산 평산마을에서 탈당을 요구하는 집회를 열겠다고 밝혔습니다.",
    "quotes": [
-    "그날 대법관들이 판결 뒤에 쏟아질 비난과 보복부터 헤아렸다면, 그 판결은 세상에 나올 수 있었겠느냐",
-    "조희대 대법원장 탄핵소추안에 찬성한 국회의원들은 즉각 국민 앞에 나와 사과하라",
-    "선배를 지켜낸 바로 그 사법부의 독립을 오늘 선배의 정당이 흔들고 있다"
+    "문 전 대통령의 최근 정치 행보를 보면, 민주당 전체의 단합보다 특정 계파의 이해를 앞세우고 조국혁신당에 힘을 실어주고 있다",
+    "저는 이들이 결코 당원일 리 없다고 생각하고, 이간질로 당을 분열시키려는 위험한 '반당 세력'이라고 믿는다",
+    "진영 갈라치기와 혐오를 배제하기 위한 전·현직 대통령의 노력을 생각한다면 당장 중단해야 한다"
    ],
-   "press": "JTBC",
+   "press": "MBC",
    "photo": "07.jpg",
    "quoted": {
-    "quote": "조희대 대법원장 탄핵소추안에 찬성한 국회의원들은 즉각 국민 앞에 나와 사과하라",
+    "quote": "문 전 대통령의 최근 정치 행보를 보면, 민주당 전체의 단합보다 특정 계파의 이해를 앞세우고 조국혁신당에 힘을 실어주고 있다",
     "n": 7,
     "verified": 0,
     "items": [
      {
-      "press": "JTBC",
-      "title": "\"선배의 정당이 사법부를 흔들고 있다\"…조희대 탄핵 파문, 대학가 대자보 잇따라",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qOUJMaUZObVJLZk84eXVvTG5IblFHZnBPcVBmU2Q4VGNrT2U3ejJCQW1IcW1OMDdhMTUyUWdyTWlTMVhuM183emNhSk9mUERZSFFaNA?oc=5"
+      "press": "조선일보",
+      "title": "뉴이재명 ‘文 탈당 요구 집회’ 예고에 윤건영 “선 넘어”",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSVFOX1hLQ09saWl4NEVGUDlmRVFHS0dwdzgzMFE5TnBUWXFUSkI1TE1iSGp3ZDZFRVlMTlJkOF9uOGR4N0I5RkdseFZudE15dkdvNE4xa1MxYVItekVNTkVkb04yQWY4RTFOLVVoZy14NGU1b1Y1WmhqQVkyNk1DZGI3ZlRTQQ?oc=5"
      },
      {
-      "press": "한국경제",
-      "title": "헌정사 첫 대법원장 탄핵심판에…고대·한양대 학생회 시국선언",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ibmlKVkVHMFo2X3dOQlVZUXFPbERPZ1N6M1NndGhLSWNSNEFldFhYZWwySnVnWjYzZGR0b0E0N25OY3JXeDF6Z0czbHlWT1FqekhCOGxGdldQdw?oc=5"
+      "press": "문화일보",
+      "title": "“지금은 이재명 정부…혁신당 힘싣는 文 탈당하라”",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ON0stSnpLUTJINWU2UDJZV0RtTG5kSVhpdlctd2Q1RThlV3lyaWRpdGhNOXNFZDJoMTBESy1jVFdQTml1V1ZoYmVORWFlUldf?oc=5"
      },
      {
-      "press": "뉴데일리",
-      "title": "조희대 탄핵에 대학가 시국선언 확산 … \"삼권분립 훼손 우려\"",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSW9wSUhHYWFJQjVwQlZ3UE52T3l0YUl5MVF2VnQxNnRoblVIQ0N5a21qZUpqT09yRENFSDROajBBUzhsRFBtOXdoZEl5WEg3U0l0MlFTeFgyN2pTcUV4UGNIdC1IX1RRdW9wc0hYWkI3U1RrQVNJLXVhSDNMTHRLddIBgAFBVV95cUxOSW9wSUhHYWFJQjVwQlZ3UE52T3l0YUl5MVF2VnQxNnRoblVIQ0N5a21qZUpqT09yRENFSDROajBBUzhsRFBtOXdoZEl5WEg3U0l0MlFTeFgyN2pTcUV4UGNIdC1IX1RRdW9wc0hYWkI3U1RrQVNJLXVhSDNMTHRLdQ?oc=5"
+      "press": "시사저널",
+      "title": "“문재인, 민주당 떠나라” 집회 예고에 친문·친청 “당장 멈춰라” 발끈",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uRTFOTlk5blpHSk9scVV2Z21vMWFOVVZqem9oYzI5SmN6cGt1dFVWcER5NmJiZ05pX1dZVkwtOENYa2pYVHNsT010RDV4N0V2ckZfMFR0QzVUUUgtNVJGekk5MFM3RlVjU3daeFVLa9IBc0FVX3lxTE9PUzNjLVhCMm1jZUUyUnB1UXhmTmlGcE5wSTZ3eXVnamR3R3ZCNWxLU2tlQzlFWENOQnplMVR0YkhXcjEzRlZ1T2ZENWNEYkJ0SHNJaWJ1YzE5VEVWMXRDU1hQbVNiREJCbmpsYzd2Tm1NQTA?oc=5"
      },
      {
-      "press": "더퍼블릭",
-      "title": "조희대 탄핵소추에 대학가 성명…한양대 정책과학대 학생회는 사과 요구, 자유연세는 민주당 비판",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uSXlNUDNCaWFsUmQ3SDZkUndEeU9HRm16LWVpMU8zUXctQ1hSR3ROV243MEZoaUNMSVhxV2NfVVBGS3NjdU5nUXduVVZvTmV0UWN0QmowbTY2V3JiOUtiOXJmaHd6RFZaR2x5WEVYQdIBb0FVX3lxTE5uSXlNUDNCaWFsUmQ3SDZkUndEeU9HRm16LWVpMU8zUXctQ1hSR3ROV243MEZoaUNMSVhxV2NfVVBGS3NjdU5nUXduVVZvTmV0UWN0QmowbTY2V3JiOUtiOXJmaHd6RFZaR2x5WEVYQQ?oc=5"
+      "press": "뉴스1",
+      "title": "최민희 \"대통령들 쌓아온 공든탑 지켜야…文 탈당 요구 강력 반대\"",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84elh6eEh0R3g5T2VHSnFBRGJNNVBfbVk4VHpZaEJKbHdONzRPVEFTM0xSSFFkR3J2ZE9OLXpvczRiT01nOGpfUmVzOFctbWtHbGdaX2V2Wmxja3hWX3M3dVFHenI?oc=5"
      },
      {
-      "press": "이데일리",
-      "title": "조희대 탄핵에 대학가 잇단 시국선언…“사법 독립 침해”",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY3kxZGIxNmFENFZaamRnc1gwd0VldVJsWG8yLWlSekxmMFZidVljclNJTDVqUDhNTXpOOTd4dTZtUU9Xc1JGZkFmT19wN3JDUG8xN2RWMF8tSWVQZGl4aGd5RWV6eWk4VXBpYlFoYWNLLUt6MWRudzVOWDUwUUtmRQ?oc=5"
+      "press": "폴리뉴스 Polinews",
+      "title": "[이슈] 민주 일각 '文 탈당 요구', 내년 1월 평산마을 집회 파장…친문·친청·친명까지 \"당장 멈춰야\"",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rRVlkcHpSdE10VGhrUXR6aWNBQ2hVWjU0eTk3V3lyb0k4MUxUWW9XQzVDNWYtSTBsWkRYczdHY2U4V3RIWkFrSnFoVVJVTURkRU42MFoxWVRVS1Nfa1YzYXJCYlBiX19xdVBtZFV3?oc=5"
      },
      {
-      "press": "서울경제",
-      "title": "“삼권분립 무너져”…헌정사 첫 탄핵소추에 대학가 시국선언 잇따라",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FMzBEQnlueXVGLVBXa090Ung5Y1lvVGVlMGFHalp3NS1Sb3dnVXFGSWFSSXgteExlRkFvZlhBR0FyOUs0UVJBUEZEVlhRdFJXdU1F0gFTQVVfeXFMTUUzMERCeW55dUYtUFdrT3RSeDljWW9UZWUwYUdqWnc1LVJvd2dVcUZJYVJJeC14TGVGQW9mWEFHQXI5SzRRUkFQRkRWWFF0Uld1TUU?oc=5"
+      "press": "헤럴드경제",
+      "title": "‘문재인 탈당 요구’에 친명·친문·친청 “당장 멈춰라”",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4U1F2eWZ4Sm15TXdUQ1BSWlFpcFRnY2pMWkhhcTFaQlRMeVRmZ3hQOFM3MUlnQkZFM2pSTXRLbGNOR0ZTby00SnJaRGtWMlktVU0xWlFn?oc=5"
      }
     ]
    }
@@ -309,139 +224,139 @@
    "kind": "cover",
    "label": "표지",
    "file": "01.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-12/01.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-12/01.png",
-   "pngBytes": 1302229,
-   "feed": "오늘의 뉴스 2026-12-12\n\n· 고개 숙인 한준호 \"모두 제 불찰\"…與의원들에 사과\n· 정성호, '조희대 탄핵안' 통과 하루 만에 \"어떻게 될 지 우려된다\"\n· 아파트 경비원에 빠진 91세 치매 엄마...딸은 슬프지만 고마웠다 [잘생, 잘사]\n· [단독] 처음 모습 드러낸 수능 만점자... “친구·가족이 든든한 내 증인들, 두렵지 않아”\n· 차기 대통령감? 野 오세훈 20.4%·한동훈 18.3%…與 조국 8.4%·김민석 8.3%\n· 노무현 사위 곽상언 “조희대 탄핵, 대법원장 목따는 행위”\n· \"선배의 정당이 사법부를 흔들고 있다\"…조희대 탄핵 파문, 대학가 대자보 잇따라"
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-13/01.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-13/01.png",
+   "pngBytes": 1661883,
+   "feed": "오늘의 뉴스 2026-12-13\n\n· 조희대 탄핵해 놓고 방중하려던 서영교, 논란 일자 취소\n· 홍준표 “이재명 정권은 아는가? 학생들이 일어나면 체제가 무너지는 신호라는 걸” 경고\n· \"하이닉스 8% 폭락에 못 버티고 팔았는데\"… 국장 문 닫자 터진 美 반도체의 잔인한 대반전 [머니시그널]\n· 이재용 회장 장녀 구글 입사, 아들은 중동 파병…파격 행보\n· '조희대 탄핵' 버튼 누른 민주당…이탈표에 담긴 속사정\n· 곽상언, “李, 노무현 추도사대로 정치하시길”\n· 여당 내 일각 '문재인 탈당 요구'에‥친명도 \"당장 중단하라\""
   },
   {
    "no": 2,
    "kind": "point",
    "label": "뉴스 01",
    "file": "02.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-12/02.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-12/02.png",
-   "pngBytes": 1325613,
-   "title": "고개 숙인 한준호 \"모두 제 불찰\"…與의원들에 사과",
-   "summary": "인사청문회를 치른 한준호 행정안전부 장관 후보자가 같은 당 의원들에게 고개를 숙였다. 더불어민주당 의원이기도 한 한 후보자는 11일 메시지에서 \"청문회 과정에서 충분히…",
-   "summary_long": "청문회 이튿날 \"책임 다른 분들께 돌리지 않겠다\" 인사청문회를 치른 한준호 행정안전부 장관 후보자가 같은 당 의원들에게 고개를 숙였다. 더불어민주당 의원이기도 한 한 후보자는 11일 메시지에서 \"청문회 과정에서 충분히 소명하지 못한 점과 부정확하게 답변드린 점 모두 제 불찰\"이라고 밝혔다.\n\n한 후보자는 \"장관 후보자로 지명된 이후 저의 부족함으로 국민 여러분께 실망을 드리고, 동료 의원님들께도 많은 심려를 끼쳐드렸다\"며 \"진심으로 송구하다\"고 했다. 한 후보자는 \"저에 대한 국민의 질책과 정치권, 시민사회의 비판을 무겁게 받아들이고 있다\"며 \"잘못된 부분은 바로잡고, 충분히 설명드리지 못한 부분은 책임 있게 확인하고 소명하겠다\"고 약속했다. 한 후보자는 지난달 23일 행안부 장관 후보자로 지명된 뒤 학력과 이력을 부풀렸다는 의혹에 휩싸였다.",
-   "press": "노컷뉴스",
-   "source": "노컷뉴스",
-   "link": "https://n.news.naver.com/article/079/0004219458",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-13/02.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-13/02.png",
+   "pngBytes": 1662757,
+   "title": "조희대 탄핵해 놓고 방중하려던 서영교, 논란 일자 취소",
+   "summary": "서영교 국회 법사위원장이 지난 10일 오후 서울 종로구 헌법재판소에 조희대 대법원장 탄핵소추의결서 정본을 제출하고 있다./뉴스1. 국회 법제사법위원회에 따르면 민주당…",
+   "summary_long": "서영교 국회 법사위원장이 지난 10일 오후 서울 종로구 헌법재판소에 조희대 대법원장 탄핵소추의결서 정본을 제출하고 있다./뉴스1. 사상 초유의 대법원장 탄핵소추안을 가결시킨 더불어민주당 의원들이 해외 출장을 떠나려다 논란이 일자 이를 취소했다. 국회 법제사법위원회에 따르면 민주당 소속 서영교 국회 법사위원장을 비롯한 법사위 소속 의원 4명은 오는 16일부터 4박 5일간 중국 베이징으로 단체 출장을 떠나기로 했다가 이를 취소했다.\n\n이들은 당초 중국 전인대(전국인민대표대회) 헌법·법률위원회, 최고인민법원, 최고인민검찰원 등과 면담 등 교류 일정을 가지기로 했었다. 서 위원장은 법사위원장으로 국회를 대표하는 당연직 소추위원이고, 향후 헌재 탄핵 심판 과정에 국회 측 탄핵소추단장을 맡게 된다. 탄핵소추단을 이끌고 있는데 법사위 업무를 이유로 해외 출장을 떠나려 한다는 비판이 나왔다.",
+   "press": "조선일보",
+   "source": "조선일보",
+   "link": "https://n.news.naver.com/article/023/0004014991",
    "selection": "정치",
-   "feed": "뉴스 01. 고개 숙인 한준호 \"모두 제 불찰\"…與의원들에 사과\n\n청문회 이튿날 \"책임 다른 분들께 돌리지 않겠다\" 인사청문회를 치른 한준호 행정안전부 장관 후보자가 같은 당 의원들에게 고개를 숙였다. 더불어민주당 의원이기도 한 한 후보자는 11일 메시지에서 \"청문회 과정에서 충분히 소명하지 못한 점과 부정확하게 답변드린 점 모두 제 불찰\"이라고 밝혔다.\n\n한 후보자는 \"장관 후보자로 지명된 이후 저의 부족함으로 국민 여러분께 실망을 드리고, 동료 의원님들께도 많은 심려를 끼쳐드렸다\"며 \"진심으로 송구하다\"고 했다. 한 후보자는 \"저에 대한 국민의 질책과 정치권, 시민사회의 비판을 무겁게 받아들이고 있다\"며 \"잘못된 부분은 바로잡고, 충분히 설명드리지 못한 부분은 책임 있게 확인하고 소명하겠다\"고 약속했다. 한 후보자는 지난달 23일 행안부 장관 후보자로 지명된 뒤 학력과 이력을 부풀렸다는 의혹에 휩싸였다.\n\n출처: 노컷뉴스 / https://n.news.naver.com/article/079/0004219458"
+   "feed": "뉴스 01. 조희대 탄핵해 놓고 방중하려던 서영교, 논란 일자 취소\n\n서영교 국회 법사위원장이 지난 10일 오후 서울 종로구 헌법재판소에 조희대 대법원장 탄핵소추의결서 정본을 제출하고 있다./뉴스1. 사상 초유의 대법원장 탄핵소추안을 가결시킨 더불어민주당 의원들이 해외 출장을 떠나려다 논란이 일자 이를 취소했다. 국회 법제사법위원회에 따르면 민주당 소속 서영교 국회 법사위원장을 비롯한 법사위 소속 의원 4명은 오는 16일부터 4박 5일간 중국 베이징으로 단체 출장을 떠나기로 했다가 이를 취소했다.\n\n이들은 당초 중국 전인대(전국인민대표대회) 헌법·법률위원회, 최고인민법원, 최고인민검찰원 등과 면담 등 교류 일정을 가지기로 했었다. 서 위원장은 법사위원장으로 국회를 대표하는 당연직 소추위원이고, 향후 헌재 탄핵 심판 과정에 국회 측 탄핵소추단장을 맡게 된다. 탄핵소추단을 이끌고 있는데 법사위 업무를 이유로 해외 출장을 떠나려 한다는 비판이 나왔다.\n\n출처: 조선일보 / https://n.news.naver.com/article/023/0004014991"
   },
   {
    "no": 3,
    "kind": "point",
    "label": "뉴스 02",
    "file": "03.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-12/03.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-12/03.png",
-   "pngBytes": 1845630,
-   "title": "정성호, '조희대 탄핵안' 통과 하루 만에 \"어떻게 될 지 우려된다\"",
-   "summary": "조희대 대법원장의 탄핵 소추안이 국회를 통과한 지 하루 만에 더불어민주당 정성호 의원이 “어떻게 될지 우려된다. 정 의원은 지난 4일 언론 인터뷰에서 \"대법원장 탄핵에서…",
-   "summary_long": "조희대 대법원장의 탄핵 소추안이 국회를 통과한 지 하루 만에 더불어민주당 정성호 의원이 “어떻게 될지 우려된다. 무거운 책임감을 느낀다”고 밝혔습니다. 이재명 정부 초대 법무부 장관을 지낸 정 의원은 오늘(11일) 자신의 페이스북에 '물극필반(物極必反), 기만즉경(器滿卽傾)'이라는 고사성어와 함께 이같이 적었습니다.\n\n'그릇에 물이 가득 차면 기울게 돼 있다', '지나치면 화를 부른다'는 의미로 조희대 대법원장에 대한 탄핵 가결을 두고 우려를 표한 것으로 풀이됩니다. 앞서 정 의원은 조 대법원장에 대한 탄핵 추진에 여러 차례 신중론을 제기해온 바 있습니다. 정 의원은 지난 4일 언론 인터뷰에서 \"대법원장 탄핵에서 국민적 지지가 압도적이지 않은 상황\"이라고 말했고, 또 다른 인터뷰에서는 “당론으로 결정됐으니까 따라가겠지만 후과에 대한 책임은 여당이 져야 된다”고 언급했습니다.",
-   "press": "연합뉴스TV",
-   "source": "연합뉴스TV",
-   "link": "https://n.news.naver.com/article/422/0000935274",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-13/03.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-13/03.png",
+   "pngBytes": 1835292,
+   "title": "홍준표 “이재명 정권은 아는가? 학생들이 일어나면 체제가 무너지는 신호라는 걸” 경고",
+   "summary": "연합뉴스 홍준표 전 대구시장이 12일 “대학생들이 일어나면 그 체제가 무너지는 신호라는 걸 이재명 정권은 알고 있냐?”고 경고했다. 홍 전 시장은 이날 페이스북에 올린…",
+   "summary_long": "홍 전 시장은 이날 페이스북에 올린 글에서 “대학생들이 일어나면 그 체제가 무너지는 신호라는 걸 이재명 정권은 알고 있을까?”라며 “이승만 독재가 그랬고 유신체제가 그랬고 5공 독재가 그랬고 박근혜·윤석열 탄핵이 그랬다”고 적었다. 조희대 대법원장 탄핵소추안 가결과 관련, 사법부 독립과 삼권분립 훼손을 우려하는 목소리는 전국 대학 학생회 차원의 공동 대응까지 추진된다. 한국대학총학생회공동포럼은 11일 오후 전국 주요 대학 학생 대표들이 참여하는 2차 긴급회의를 열고 대법원장 탄핵소추안 가결과 관련해 전국 차원의 공동행동을 추진하기로 했다.\n\n당초 서울대와 고려대, 성균관대 등 15개 대학이 참여할 예정이었으나, 서울대 학생회는 밤샘 회의 끝에 공동 대응 참여와 시국선언 안건을 부결하고 자체 성명문을 작성하기로 했다. 앞서 서울대 총학생회 직무대행 기구인 단과대학생회장연석회의는 이날 오전 0시 21분부터 6시 33분까지 6시간 넘게 임시 운영위원회를 열고 대법원장 탄핵소추안 가결에 대한 대응 방안을 논의했다. 연석회의는 논의 끝에 대법원장 탄핵소추안 가결에 대한 우려를 밝히는 자체 성명문을 작성하는 안건을 재석 15개 단위 만장일치로 가결했다.",
+   "press": "국민일보",
+   "source": "국민일보",
+   "link": "https://n.news.naver.com/article/005/0001890808",
    "selection": "정치",
-   "feed": "뉴스 02. 정성호, '조희대 탄핵안' 통과 하루 만에 \"어떻게 될 지 우려된다\"\n\n조희대 대법원장의 탄핵 소추안이 국회를 통과한 지 하루 만에 더불어민주당 정성호 의원이 “어떻게 될지 우려된다. 무거운 책임감을 느낀다”고 밝혔습니다. 이재명 정부 초대 법무부 장관을 지낸 정 의원은 오늘(11일) 자신의 페이스북에 '물극필반(物極必反), 기만즉경(器滿卽傾)'이라는 고사성어와 함께 이같이 적었습니다.\n\n'그릇에 물이 가득 차면 기울게 돼 있다', '지나치면 화를 부른다'는 의미로 조희대 대법원장에 대한 탄핵 가결을 두고 우려를 표한 것으로 풀이됩니다. 앞서 정 의원은 조 대법원장에 대한 탄핵 추진에 여러 차례 신중론을 제기해온 바 있습니다. 정 의원은 지난 4일 언론 인터뷰에서 \"대법원장 탄핵에서 국민적 지지가 압도적이지 않은 상황\"이라고 말했고, 또 다른 인터뷰에서는 “당론으로 결정됐으니까 따라가겠지만 후과에 대한 책임은 여당이 져야 된다”고 언급했습니다.\n\n출처: 연합뉴스TV / https://n.news.naver.com/article/422/0000935274"
+   "feed": "뉴스 02. 홍준표 “이재명 정권은 아는가? 학생들이 일어나면 체제가 무너지는 신호라는 걸” 경고\n\n홍 전 시장은 이날 페이스북에 올린 글에서 “대학생들이 일어나면 그 체제가 무너지는 신호라는 걸 이재명 정권은 알고 있을까?”라며 “이승만 독재가 그랬고 유신체제가 그랬고 5공 독재가 그랬고 박근혜·윤석열 탄핵이 그랬다”고 적었다. 조희대 대법원장 탄핵소추안 가결과 관련, 사법부 독립과 삼권분립 훼손을 우려하는 목소리는 전국 대학 학생회 차원의 공동 대응까지 추진된다. 한국대학총학생회공동포럼은 11일 오후 전국 주요 대학 학생 대표들이 참여하는 2차 긴급회의를 열고 대법원장 탄핵소추안 가결과 관련해 전국 차원의 공동행동을 추진하기로 했다.\n\n당초 서울대와 고려대, 성균관대 등 15개 대학이 참여할 예정이었으나, 서울대 학생회는 밤샘 회의 끝에 공동 대응 참여와 시국선언 안건을 부결하고 자체 성명문을 작성하기로 했다. 앞서 서울대 총학생회 직무대행 기구인 단과대학생회장연석회의는 이날 오전 0시 21분부터 6시 33분까지 6시간 넘게 임시 운영위원회를 열고 대법원장 탄핵소추안 가결에 대한 대응 방안을 논의했다. 연석회의는 논의 끝에 대법원장 탄핵소추안 가결에 대한 우려를 밝히는 자체 성명문을 작성하는 안건을 재석 15개 단위 만장일치로 가결했다.\n\n출처: 국민일보 / https://n.news.naver.com/article/005/0001890808"
   },
   {
    "no": 4,
    "kind": "point",
    "label": "뉴스 03",
    "file": "04.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-12/04.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-12/04.png",
-   "pngBytes": 1537047,
-   "title": "아파트 경비원에 빠진 91세 치매 엄마...딸은 슬프지만 고마웠다 [잘생, 잘사]",
-   "summary": "치매 엄마 6년간 혼자 돌본 여성학자 임옥희 인터뷰. 엄마를 돌보면서, 치매를 노화의 과정으로 받아들이는 것도 필요하다는 생각이 들어요.",
-   "summary_long": "치매 엄마 6년간 혼자 돌본 여성학자 임옥희 인터뷰. '살모사 같은 년'이라고 엄마가 부를 만큼 매정한 딸이었기 때문에 못 알아보는 게 당연한지도 몰라요.” 제가 일방적으로 엄마를 돌보는 게 아니라, 엄마가 저를 살게 하는 힘이기도 한 거예요.\n\n엄마를 돌보면서, 치매를 노화의 과정으로 받아들이는 것도 필요하다는 생각이 들어요. 엄마 이야기 쓴다고 허락을 구하지 못해 윤리적 책임을 느끼지만, 그래도 ‘네가 나를 팔아서 먹고살 수 있다면 다 팔아먹으라’고 하시지 않았을까 해요.\" 너무 미안해요, 엄마...\"",
-   "press": "한국일보",
-   "source": "한국일보",
-   "link": "https://n.news.naver.com/article/469/0000970772",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-13/04.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-13/04.png",
+   "pngBytes": 1572885,
+   "title": "\"하이닉스 8% 폭락에 못 버티고 팔았는데\"… 국장 문 닫자 터진 美 반도체의 잔인한 대반전 [머니시그널]",
+   "summary": "외국인, 하루 만에 반도체 투톱 1조8633억원 순매도. 같은 금요일, 한국의 SK하이닉스가 8.12% 폭락한 반면 미국 반도체지수는 4.24% 뛰어오르며 하루 수익률…",
+   "summary_long": "외국인, 하루 만에 반도체 투톱 1조8633억원 순매도. 삼성전자는 5.89% 밀린 17만 5900원, SK하이닉스는 8.12% 추락한 116만 5000원으로 주저앉았다. 같은 금요일, 한국의 SK하이닉스가 8.12% 폭락한 반면 미국 반도체지수는 4.24% 뛰어오르며 하루 수익률 격차가 12%포인트를 넘어선 것이다.\n\n금요일 하루의 상처를 지우는 데만 8.84%, 지난 4일 고점 탈출까지는 SK하이닉스 22.8%, 삼성전자 19.7%의 상승이 필요하다. 게다가 미국 3대 지수와 엔비디아(주간 -8%대) 모두 주간 기준으로는 하락세를 면치 못했고, 연준 내부의 추가 금리 인상 경고와 AI 자금 조달 문제 역시 여전히 현재진행형이다. 결국 14일 월요일 증시의 향방은 미국발 반등 온기가 국내 투자심리를 얼마나 녹여줄지, 그리고 6거래일 연속 매도 폭탄을 던진 외국인이 반도체 투톱에서 매도 강도를 줄일지에 달려 있다.",
+   "press": "파이낸셜뉴스",
+   "source": "파이낸셜뉴스",
+   "link": "https://n.news.naver.com/article/014/0005618121",
    "selection": "경제·시사",
-   "feed": "뉴스 03. 아파트 경비원에 빠진 91세 치매 엄마...딸은 슬프지만 고마웠다 [잘생, 잘사]\n\n치매 엄마 6년간 혼자 돌본 여성학자 임옥희 인터뷰. '살모사 같은 년'이라고 엄마가 부를 만큼 매정한 딸이었기 때문에 못 알아보는 게 당연한지도 몰라요.” 제가 일방적으로 엄마를 돌보는 게 아니라, 엄마가 저를 살게 하는 힘이기도 한 거예요.\n\n엄마를 돌보면서, 치매를 노화의 과정으로 받아들이는 것도 필요하다는 생각이 들어요. 엄마 이야기 쓴다고 허락을 구하지 못해 윤리적 책임을 느끼지만, 그래도 ‘네가 나를 팔아서 먹고살 수 있다면 다 팔아먹으라’고 하시지 않았을까 해요.\" 너무 미안해요, 엄마...\"\n\n출처: 한국일보 / https://n.news.naver.com/article/469/0000970772"
+   "feed": "뉴스 03. \"하이닉스 8% 폭락에 못 버티고 팔았는데\"… 국장 문 닫자 터진 美 반도체의 잔인한 대반전 [머니시그널]\n\n외국인, 하루 만에 반도체 투톱 1조8633억원 순매도. 삼성전자는 5.89% 밀린 17만 5900원, SK하이닉스는 8.12% 추락한 116만 5000원으로 주저앉았다. 같은 금요일, 한국의 SK하이닉스가 8.12% 폭락한 반면 미국 반도체지수는 4.24% 뛰어오르며 하루 수익률 격차가 12%포인트를 넘어선 것이다.\n\n금요일 하루의 상처를 지우는 데만 8.84%, 지난 4일 고점 탈출까지는 SK하이닉스 22.8%, 삼성전자 19.7%의 상승이 필요하다. 게다가 미국 3대 지수와 엔비디아(주간 -8%대) 모두 주간 기준으로는 하락세를 면치 못했고, 연준 내부의 추가 금리 인상 경고와 AI 자금 조달 문제 역시 여전히 현재진행형이다. 결국 14일 월요일 증시의 향방은 미국발 반등 온기가 국내 투자심리를 얼마나 녹여줄지, 그리고 6거래일 연속 매도 폭탄을 던진 외국인이 반도체 투톱에서 매도 강도를 줄일지에 달려 있다.\n\n출처: 파이낸셜뉴스 / https://n.news.naver.com/article/014/0005618121"
   },
   {
    "no": 5,
    "kind": "point",
    "label": "뉴스 04",
    "file": "05.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-12/05.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-12/05.png",
-   "pngBytes": 1730097,
-   "title": "[단독] 처음 모습 드러낸 수능 만점자... “친구·가족이 든든한 내 증인들, 두렵지 않아”",
-   "summary": "전남광주에서 올해 수능 전 과목 만점자가 나왔다. 11일 오전 문성고에서 만난 박군은 ‘만점 받은 기분이 어떤가’ 묻는 질문에 “국어 한 문제가 마음에 걸려서 걱정을…",
-   "summary_long": "전남광주에서 올해 수능 전 과목 만점자가 나왔다. 한국교육과정평가원에 따르면 올해 수능 만점자는 총 4명(재학생 2명·졸업생 2명)이다. 11일 오전 문성고에서 만난 박군은 ‘만점 받은 기분이 어떤가’ 묻는 질문에 “국어 한 문제가 마음에 걸려서 걱정을 했는데 만점이 나와서 기분이 정말 좋다”고 말했다.\n\nAI 부정행위 논란으로 수능 만점 사실을 공개하기가 부담스럽지 않았냐는 질문엔 “친구들과 가족들이 내가 3년간 얼마나 열심히 공부했는지 알고 있다”며 “나에겐 든든한 증인들이 있기에 자신감 있게 밝힐 수 있었다”고 말했다. 박군은 “아무래도 시국이 이렇다보니 저를 비롯한 수능 만점자들을 의심하는 분들도 이해는 된다”고 했다. 박군은 “수능 만점을 받고도 침묵으로 일관하면 오히려 의심을 키울 수 있고, 감출 이유도 느끼지 못했다”며 “수학과 과학은 제가 정말 잘하는 것이기 때문에 검증하는 자리가 생기면 적극 임할 생각도 있다”고 말했다.",
-   "press": "조선일보",
-   "source": "조선일보",
-   "link": "https://n.news.naver.com/article/023/0004014764",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-13/05.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-13/05.png",
+   "pngBytes": 575241,
+   "title": "이재용 회장 장녀 구글 입사, 아들은 중동 파병…파격 행보",
+   "summary": "",
+   "summary_long": "",
+   "press": "SBS Biz",
+   "source": "SBS Biz",
+   "link": "https://n.news.naver.com/article/374/0000549006",
    "selection": "경제·시사",
-   "feed": "뉴스 04. [단독] 처음 모습 드러낸 수능 만점자... “친구·가족이 든든한 내 증인들, 두렵지 않아”\n\n전남광주에서 올해 수능 전 과목 만점자가 나왔다. 한국교육과정평가원에 따르면 올해 수능 만점자는 총 4명(재학생 2명·졸업생 2명)이다. 11일 오전 문성고에서 만난 박군은 ‘만점 받은 기분이 어떤가’ 묻는 질문에 “국어 한 문제가 마음에 걸려서 걱정을 했는데 만점이 나와서 기분이 정말 좋다”고 말했다.\n\nAI 부정행위 논란으로 수능 만점 사실을 공개하기가 부담스럽지 않았냐는 질문엔 “친구들과 가족들이 내가 3년간 얼마나 열심히 공부했는지 알고 있다”며 “나에겐 든든한 증인들이 있기에 자신감 있게 밝힐 수 있었다”고 말했다. 박군은 “아무래도 시국이 이렇다보니 저를 비롯한 수능 만점자들을 의심하는 분들도 이해는 된다”고 했다. 박군은 “수능 만점을 받고도 침묵으로 일관하면 오히려 의심을 키울 수 있고, 감출 이유도 느끼지 못했다”며 “수학과 과학은 제가 정말 잘하는 것이기 때문에 검증하는 자리가 생기면 적극 임할 생각도 있다”고 말했다.\n\n출처: 조선일보 / https://n.news.naver.com/article/023/0004014764"
+   "feed": "뉴스 04. 이재용 회장 장녀 구글 입사, 아들은 중동 파병…파격 행보\n\n\n\n출처: SBS Biz / https://n.news.naver.com/article/374/0000549006"
   },
   {
    "no": 6,
    "kind": "point",
    "label": "뉴스 05",
    "file": "06.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-12/06.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-12/06.png",
-   "pngBytes": 1734477,
-   "title": "차기 대통령감? 野 오세훈 20.4%·한동훈 18.3%…與 조국 8.4%·김민석 8.3%",
-   "summary": "오세훈 서울시장, 한동훈 무소속 의원, 조국 조국혁신당 혁신정책연구원장, 김민석 더불어민주당 대표 /TV조선 방송화면 캡처차기 대통령으로 적합한 인물을 묻는 여론조사에서…",
-   "summary_long": "오세훈 서울시장, 한동훈 무소속 의원, 조국 조국혁신당 혁신정책연구원장, 김민석 더불어민주당 대표 /TV조선 방송화면 캡처차기 대통령으로 적합한 인물을 묻는 여론조사에서 범야권은 오세훈 서울시장과 한동훈 무소속 의원이 각각 20.4%, 18.3%를 기록했다. 11일 뉴데일리가 여론조사기관 리서치웰에 의뢰해 지난 9일부터 10일까지 전국 만 18세 이상 남녀 1000명을 대상으로 범야권과 범여권의 차기 대통령 적합도를 각각 조사한 결과다. 범야권에서는 장동혁 국민의힘 대표 14.1%, 이진숙 국민의힘 의원 6.2%, 이준석 개혁신당 의원 2.4%, 나경원 국민의힘 의원 1.9%로 나타났다.\n\n2주 전 조사와 비교하면 오 시장은 0.1%포인트, 한 의원은 4.4%포인트 상승했다. 한 의원은 50대에서 22.0%, 70세 이상에서 20.8%였으며 장 대표는 40대에서 16.5%로 집계됐다. 국민의힘 차기 당권 주자를 묻는 조사에서는 장동혁 대표 17.2%, 이진숙 의원 11.8%, 주진우 의원 7.1%, 안철수 의원 6.8%, 나경원 의원 6.1%, 김재섭 의원 4.0%, 권영세 의원 2.3%로 나타났다.",
-   "press": "TV조선",
-   "source": "TV조선",
-   "link": "https://n.news.naver.com/article/448/0000656801",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-13/06.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-13/06.png",
+   "pngBytes": 565258,
+   "title": "'조희대 탄핵' 버튼 누른 민주당…이탈표에 담긴 속사정",
+   "summary": "",
+   "summary_long": "",
+   "press": "노컷뉴스",
+   "source": "노컷뉴스",
+   "link": "https://n.news.naver.com/article/079/0004219525",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 05. 차기 대통령감? 野 오세훈 20.4%·한동훈 18.3%…與 조국 8.4%·김민석 8.3%\n\n오세훈 서울시장, 한동훈 무소속 의원, 조국 조국혁신당 혁신정책연구원장, 김민석 더불어민주당 대표 /TV조선 방송화면 캡처차기 대통령으로 적합한 인물을 묻는 여론조사에서 범야권은 오세훈 서울시장과 한동훈 무소속 의원이 각각 20.4%, 18.3%를 기록했다. 11일 뉴데일리가 여론조사기관 리서치웰에 의뢰해 지난 9일부터 10일까지 전국 만 18세 이상 남녀 1000명을 대상으로 범야권과 범여권의 차기 대통령 적합도를 각각 조사한 결과다. 범야권에서는 장동혁 국민의힘 대표 14.1%, 이진숙 국민의힘 의원 6.2%, 이준석 개혁신당 의원 2.4%, 나경원 국민의힘 의원 1.9%로 나타났다.\n\n2주 전 조사와 비교하면 오 시장은 0.1%포인트, 한 의원은 4.4%포인트 상승했다. 한 의원은 50대에서 22.0%, 70세 이상에서 20.8%였으며 장 대표는 40대에서 16.5%로 집계됐다. 국민의힘 차기 당권 주자를 묻는 조사에서는 장동혁 대표 17.2%, 이진숙 의원 11.8%, 주진우 의원 7.1%, 안철수 의원 6.8%, 나경원 의원 6.1%, 김재섭 의원 4.0%, 권영세 의원 2.3%로 나타났다.\n\n출처: TV조선 / https://n.news.naver.com/article/448/0000656801"
+   "feed": "뉴스 05. '조희대 탄핵' 버튼 누른 민주당…이탈표에 담긴 속사정\n\n\n\n출처: 노컷뉴스 / https://n.news.naver.com/article/079/0004219525"
   },
   {
    "no": 7,
    "kind": "point",
    "label": "뉴스 06",
    "file": "07.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-12/07.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-12/07.png",
-   "pngBytes": 1418125,
-   "title": "노무현 사위 곽상언 “조희대 탄핵, 대법원장 목따는 행위”",
-   "summary": "권현구 기자더불어민주당 곽상언 의원이 조희대 대법원장 탄핵소추안에 반대표를 던진 사실을 공개하며 자당 지도부의 탄핵 추진을 재차 비판했다. 곽 의원은 탄핵을 ‘대법원장의…",
-   "summary_long": "“탄핵 주도 세력, 정치의 역사 앞에 상응하는 책임 져야” 조희대 대법원장이 10일 서울 서초구 대법원에서 자신의 탄핵 소추안 가결에 대한 대국민 담화문 발표를 하고 있다. 권현구 기자더불어민주당 곽상언 의원이 조희대 대법원장 탄핵소추안에 반대표를 던진 사실을 공개하며 자당 지도부의 탄핵 추진을 재차 비판했다.\n\n곽 의원은 탄핵을 ‘대법원장의 목을 따는 행위’라고 표현하며 탄핵을 주도한 세력에도 정치적 책임을 물어야 한다고 주장했다. 고(故) 노무현 전 대통령의 사위인 곽 의원은 11일 페이스북에 글을 올려 전날 국회 본회의에서 조 대법원장 탄핵소추안에 반대표를 던졌다고 밝혔다. 조희대 대법원장 탄핵소추안에 대해 표결이 진행되고 있는 10일 서울 여의도 국회에서 열린 제440회국회(임시회) 1차 본회의에서 국민의힘 의원들이 항의 구호를 외치고 있다.",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-13/07.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-13/07.png",
+   "pngBytes": 1749202,
+   "title": "곽상언, “李, 노무현 추도사대로 정치하시길”",
+   "summary": "뉴시스곽상언 더불어민주당 의원이 이재명 대통령에 대해 ‘정치적 유불리보다 옳고 그름을 먼저 따지겠다’는 약속을 지켜달라고 쓴소리를 남겼다. 이 대통령은 지난 5월 열린…",
+   "summary_long": "곽상언(오른쪽) 더불어민주당 의원이 지난 10일 조희대 대법원장 탄핵소추안에 대해 투표하기 위해 이동하고 있다. 뉴시스곽상언 더불어민주당 의원이 이재명 대통령에 대해 ‘정치적 유불리보다 옳고 그름을 먼저 따지겠다’는 약속을 지켜달라고 쓴소리를 남겼다. 곽 의원은 여당 의원 중 유일하게 조희대 대법원장 탄핵소추안에 반대표를 던지겠다고 밝혔던 인물이다.\n\n곽 의원은 12일 공개된 영국 BBC와의 인터뷰에서 이 대통령을 언급하며 “(지난 5월) 추도사처럼 하셨으면 (지금과 같은) 문제가 없었을 텐데, 추도사대로 하셨는지 조만간 국민들이 물어볼지도 모르겠다는 생각이 든다”고 했다. 이 대통령은 지난 5월 열린 노무현 전 대통령 서거 17주기 추도식에서 “정치적 유불리보다 옳고 그름을 언제나 먼저 묻겠다”며 “타협보다 양심을, 계산보다 진심을 선택할 것이다\"고 밝혔다. 사진공동취재단 곽 의원은 인터뷰에서 거듭 민주당이 당론으로 ‘대법원장 탄핵’이라는 결정을 내렸다는 사실에 슬펐고, 해당 결정이 한국 정치와 국민들에게 악영향을 미칠 것이라고 생각한다고 밝혔다.",
    "press": "국민일보",
    "source": "국민일보",
-   "link": "https://n.news.naver.com/article/005/0001890696",
+   "link": "https://n.news.naver.com/article/005/0001890812",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 06. 노무현 사위 곽상언 “조희대 탄핵, 대법원장 목따는 행위”\n\n“탄핵 주도 세력, 정치의 역사 앞에 상응하는 책임 져야” 조희대 대법원장이 10일 서울 서초구 대법원에서 자신의 탄핵 소추안 가결에 대한 대국민 담화문 발표를 하고 있다. 권현구 기자더불어민주당 곽상언 의원이 조희대 대법원장 탄핵소추안에 반대표를 던진 사실을 공개하며 자당 지도부의 탄핵 추진을 재차 비판했다.\n\n곽 의원은 탄핵을 ‘대법원장의 목을 따는 행위’라고 표현하며 탄핵을 주도한 세력에도 정치적 책임을 물어야 한다고 주장했다. 고(故) 노무현 전 대통령의 사위인 곽 의원은 11일 페이스북에 글을 올려 전날 국회 본회의에서 조 대법원장 탄핵소추안에 반대표를 던졌다고 밝혔다. 조희대 대법원장 탄핵소추안에 대해 표결이 진행되고 있는 10일 서울 여의도 국회에서 열린 제440회국회(임시회) 1차 본회의에서 국민의힘 의원들이 항의 구호를 외치고 있다.\n\n출처: 국민일보 / https://n.news.naver.com/article/005/0001890696"
+   "feed": "뉴스 06. 곽상언, “李, 노무현 추도사대로 정치하시길”\n\n곽상언(오른쪽) 더불어민주당 의원이 지난 10일 조희대 대법원장 탄핵소추안에 대해 투표하기 위해 이동하고 있다. 뉴시스곽상언 더불어민주당 의원이 이재명 대통령에 대해 ‘정치적 유불리보다 옳고 그름을 먼저 따지겠다’는 약속을 지켜달라고 쓴소리를 남겼다. 곽 의원은 여당 의원 중 유일하게 조희대 대법원장 탄핵소추안에 반대표를 던지겠다고 밝혔던 인물이다.\n\n곽 의원은 12일 공개된 영국 BBC와의 인터뷰에서 이 대통령을 언급하며 “(지난 5월) 추도사처럼 하셨으면 (지금과 같은) 문제가 없었을 텐데, 추도사대로 하셨는지 조만간 국민들이 물어볼지도 모르겠다는 생각이 든다”고 했다. 이 대통령은 지난 5월 열린 노무현 전 대통령 서거 17주기 추도식에서 “정치적 유불리보다 옳고 그름을 언제나 먼저 묻겠다”며 “타협보다 양심을, 계산보다 진심을 선택할 것이다\"고 밝혔다. 사진공동취재단 곽 의원은 인터뷰에서 거듭 민주당이 당론으로 ‘대법원장 탄핵’이라는 결정을 내렸다는 사실에 슬펐고, 해당 결정이 한국 정치와 국민들에게 악영향을 미칠 것이라고 생각한다고 밝혔다.\n\n출처: 국민일보 / https://n.news.naver.com/article/005/0001890812"
   },
   {
    "no": 8,
    "kind": "point",
    "label": "뉴스 07",
    "file": "08.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-12/08.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-12/08.png",
-   "pngBytes": 1433229,
-   "title": "\"선배의 정당이 사법부를 흔들고 있다\"…조희대 탄핵 파문, 대학가 대자보 잇따라",
-   "summary": "어제 조희대 대법원장 탄핵소추안이 헌정사상 처음으로 국회를 통과하자, 대학가에서 비판 성명과 대자보가 잇따르고 있습니다. 이재명 대통령의 모교인 중앙대에선 \"선배를…",
-   "summary_long": "어제(10일) 조희대 대법원장 탄핵소추안이 헌정사상 처음으로 국회를 통과하자, 대학가에서 비판 성명과 대자보가 잇따르고 있습니다. 이재명 대통령의 모교인 중앙대에선 \"선배를 지켜낸 바로 그 사법부의 독립을 오늘 선배의 정당이 흔들고 있다\"는 시국선언문이 나왔습니다. 고려대와 한양대, 2년 전 비상계엄을 규탄했던 동아대 학생회도 잇따라 성명을 내고 국회의 탄핵소추를 비판했습니다.\n\n반면 건국대에선 조 대법원장의 퇴진을 촉구하는 대자보가 붙기도 했습니다. 헌정사상 처음으로 조희대 대법원장 탄핵소추안이 국회를 통과하자, 이재명 대통령의 모교인 중앙대에서 나온 시국선언문의 한 대목입니다. 고려대 총학생회 중앙비상대책위원회는 \"국민의 총의는 탄핵소추안 어디에 있는가\"라고 반문했고, 한양대 정책과학대학 학생회는 \"조희대 대법원장 탄핵소추안에 찬성한 국회의원들은 즉각 국민 앞에 나와 사과하라\"고 촉구했습니다.",
-   "press": "JTBC",
-   "source": "JTBC",
-   "link": "https://n.news.naver.com/article/437/0000525152",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-13/08.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-13/08.png",
+   "pngBytes": 1658513,
+   "title": "여당 내 일각 '문재인 탈당 요구'에‥친명도 \"당장 중단하라\"",
+   "summary": "더불어민주당 일부 당원들이 문재인 전 대통령의 정치행보를 비판하며 탈당을 요구하는 집회를 예고한 가운데, 친문계 뿐 아니라 친명계에서도 일제히 비판에 나섰습니다. 친명계…",
+   "summary_long": "더불어민주당 일부 당원들이 문재인 전 대통령의 정치행보를 비판하며 탈당을 요구하는 집회를 예고한 가운데, 친문계 뿐 아니라 친명계에서도 일제히 비판에 나섰습니다. 친명계 인사인 박홍근 기획예산처 장관은 자신의 SNS를 통해 \"주도하는 분들이 어떤 분들인지 모르겠으나 당장 중단하라”고 밝혔습니다. 박 장관은 이번 집회를 두고 \"당내 갈등을 봉합하려 애쓰는 이재명 대통령의 노력을 수포로 만드는 행동\"이라며 \"한때의 섣부른 감정으로 당을 분열의 도가니로 몰아넣는 우를 범하지 말자\"고 주장했습니다.\n\n이른바 친청계 수장인 정청래 전 민주당 대표도 박 장관의 글을 자신의 SNS에 공유하며 \"적극 동의한다, 당장 멈춰야 한다”고 강조했습니다. 조국혁신당 임명희 대변인은 \"분열과 혐오를 부추기는 평산마을 집회 추진을 즉각 중단하라\"며 \"진영 갈라치기와 혐오를 배제하기 위한 전·현직 대통령의 노력을 생각한다면 당장 중단해야 한다\"고 밝혔습니다. 앞서 민주당 일부 당원들은 \"문 전 대통령의 최근 정치 행보를 보면, 민주당 전체의 단합보다 특정 계파의 이해를 앞세우고 조국혁신당에 힘을 실어주고 있다\"며 내년 1월 9일 경남 양산 평산마을에서 탈당을 요구하는 집회를 열겠다고 밝혔습니다.",
+   "press": "MBC",
+   "source": "MBC",
+   "link": "https://n.news.naver.com/article/214/0001541707",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 07. \"선배의 정당이 사법부를 흔들고 있다\"…조희대 탄핵 파문, 대학가 대자보 잇따라\n\n어제(10일) 조희대 대법원장 탄핵소추안이 헌정사상 처음으로 국회를 통과하자, 대학가에서 비판 성명과 대자보가 잇따르고 있습니다. 이재명 대통령의 모교인 중앙대에선 \"선배를 지켜낸 바로 그 사법부의 독립을 오늘 선배의 정당이 흔들고 있다\"는 시국선언문이 나왔습니다. 고려대와 한양대, 2년 전 비상계엄을 규탄했던 동아대 학생회도 잇따라 성명을 내고 국회의 탄핵소추를 비판했습니다.\n\n반면 건국대에선 조 대법원장의 퇴진을 촉구하는 대자보가 붙기도 했습니다. 헌정사상 처음으로 조희대 대법원장 탄핵소추안이 국회를 통과하자, 이재명 대통령의 모교인 중앙대에서 나온 시국선언문의 한 대목입니다. 고려대 총학생회 중앙비상대책위원회는 \"국민의 총의는 탄핵소추안 어디에 있는가\"라고 반문했고, 한양대 정책과학대학 학생회는 \"조희대 대법원장 탄핵소추안에 찬성한 국회의원들은 즉각 국민 앞에 나와 사과하라\"고 촉구했습니다.\n\n출처: JTBC / https://n.news.naver.com/article/437/0000525152"
+   "feed": "뉴스 07. 여당 내 일각 '문재인 탈당 요구'에‥친명도 \"당장 중단하라\"\n\n더불어민주당 일부 당원들이 문재인 전 대통령의 정치행보를 비판하며 탈당을 요구하는 집회를 예고한 가운데, 친문계 뿐 아니라 친명계에서도 일제히 비판에 나섰습니다. 친명계 인사인 박홍근 기획예산처 장관은 자신의 SNS를 통해 \"주도하는 분들이 어떤 분들인지 모르겠으나 당장 중단하라”고 밝혔습니다. 박 장관은 이번 집회를 두고 \"당내 갈등을 봉합하려 애쓰는 이재명 대통령의 노력을 수포로 만드는 행동\"이라며 \"한때의 섣부른 감정으로 당을 분열의 도가니로 몰아넣는 우를 범하지 말자\"고 주장했습니다.\n\n이른바 친청계 수장인 정청래 전 민주당 대표도 박 장관의 글을 자신의 SNS에 공유하며 \"적극 동의한다, 당장 멈춰야 한다”고 강조했습니다. 조국혁신당 임명희 대변인은 \"분열과 혐오를 부추기는 평산마을 집회 추진을 즉각 중단하라\"며 \"진영 갈라치기와 혐오를 배제하기 위한 전·현직 대통령의 노력을 생각한다면 당장 중단해야 한다\"고 밝혔습니다. 앞서 민주당 일부 당원들은 \"문 전 대통령의 최근 정치 행보를 보면, 민주당 전체의 단합보다 특정 계파의 이해를 앞세우고 조국혁신당에 힘을 실어주고 있다\"며 내년 1월 9일 경남 양산 평산마을에서 탈당을 요구하는 집회를 열겠다고 밝혔습니다.\n\n출처: MBC / https://n.news.naver.com/article/214/0001541707"
   },
   {
    "no": 9,
    "kind": "outro",
    "label": "뒷장",
    "file": "09.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-12/09.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-12/09.png",
-   "pngBytes": 1345875
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-13/09.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-13/09.png",
+   "pngBytes": 1346038
   }
  ],
- "caption": "📰 12월 12일 오늘의 뉴스\n\n1. 고개 숙인 한준호 \"모두 제 불찰\"…與의원들에 사과\n   인사청문회를 치른 한준호 행정안전부 장관 후보자가 같은 당 의원들에게 고개를 숙였다. 더불어민주당 의원이기도 한 한 후보자는 11일 메시지에서 \"청문회 과정에서 충분히…\n2. 정성호, '조희대 탄핵안' 통과 하루 만에 \"어떻게 될 지 우려된다\"\n   조희대 대법원장의 탄핵 소추안이 국회를 통과한 지 하루 만에 더불어민주당 정성호 의원이 “어떻게 될지 우려된다. 정 의원은 지난 4일 언론 인터뷰에서 \"대법원장 탄핵에서…\n3. 아파트 경비원에 빠진 91세 치매 엄마...딸은 슬프지만 고마웠다 [잘생, 잘사]\n   치매 엄마 6년간 혼자 돌본 여성학자 임옥희 인터뷰. 엄마를 돌보면서, 치매를 노화의 과정으로 받아들이는 것도 필요하다는 생각이 들어요.\n4. [단독] 처음 모습 드러낸 수능 만점자... “친구·가족이 든든한 내 증인들, 두렵지 않아”\n   전남광주에서 올해 수능 전 과목 만점자가 나왔다. 11일 오전 문성고에서 만난 박군은 ‘만점 받은 기분이 어떤가’ 묻는 질문에 “국어 한 문제가 마음에 걸려서 걱정을…\n5. 차기 대통령감? 野 오세훈 20.4%·한동훈 18.3%…與 조국 8.4%·김민석 8.3%\n   오세훈 서울시장, 한동훈 무소속 의원, 조국 조국혁신당 혁신정책연구원장, 김민석 더불어민주당 대표 /TV조선 방송화면 캡처차기 대통령으로 적합한 인물을 묻는 여론조사에서…\n6. 노무현 사위 곽상언 “조희대 탄핵, 대법원장 목따는 행위”\n   권현구 기자더불어민주당 곽상언 의원이 조희대 대법원장 탄핵소추안에 반대표를 던진 사실을 공개하며 자당 지도부의 탄핵 추진을 재차 비판했다. 곽 의원은 탄핵을 ‘대법원장의…\n7. \"선배의 정당이 사법부를 흔들고 있다\"…조희대 탄핵 파문, 대학가 대자보 잇따라\n   어제 조희대 대법원장 탄핵소추안이 헌정사상 처음으로 국회를 통과하자, 대학가에서 비판 성명과 대자보가 잇따르고 있습니다. 이재명 대통령의 모교인 중앙대에선 \"선배를…\n\n🗣 “어떻게 될지 우려된다. 무거운 책임감을 느낀다”\n이 발언을 그대로 실은 보도 10건 · 연합뉴스TV · KBS 뉴스 · 한겨레 · 조선일보\n· 연합뉴스TV — 정성호, ’조희대 탄핵안’ 통과 하루 만에 “어떻게 될 지 우려된다“\n· KBS 뉴스 — [뉴스레터K] 정성호 “민생 챙기는 여당 되어야…단합 촉구”\n· 한겨레 — 정성호 ‘조희대 탄핵’에 “어떻게 될지 우려…무거운 책임감 느껴”\n· 조선일보 — ‘曺 탄핵’ 다음날, 친명 좌장 정성호 “어떻게 될지 우려”\n· 경기일보 — 친명 정성호, 조희대 탄핵에 “어떻게 될지 우려…무거운 책임감”\n\n자세한 내용은 각 카드에서 확인하세요.\n\n#뉴스 #뉴스요약 #시사 #대학생 #오늘의뉴스 #뉴보대 #한국대학생포럼 #대통령실 #법원\n\n출처: JTBC, TV조선, 국민일보, 노컷뉴스, 연합뉴스TV, 조선일보, 한국일보"
+ "caption": "📰 12월 13일 오늘의 뉴스\n\n1. 조희대 탄핵해 놓고 방중하려던 서영교, 논란 일자 취소\n   서영교 국회 법사위원장이 지난 10일 오후 서울 종로구 헌법재판소에 조희대 대법원장 탄핵소추의결서 정본을 제출하고 있다./뉴스1. 국회 법제사법위원회에 따르면 민주당…\n2. 홍준표 “이재명 정권은 아는가? 학생들이 일어나면 체제가 무너지는 신호라는 걸” 경고\n   연합뉴스 홍준표 전 대구시장이 12일 “대학생들이 일어나면 그 체제가 무너지는 신호라는 걸 이재명 정권은 알고 있냐?”고 경고했다. 홍 전 시장은 이날 페이스북에 올린…\n3. \"하이닉스 8% 폭락에 못 버티고 팔았는데\"… 국장 문 닫자 터진 美 반도체의 잔인한 대반전 [머니시그널]\n   외국인, 하루 만에 반도체 투톱 1조8633억원 순매도. 같은 금요일, 한국의 SK하이닉스가 8.12% 폭락한 반면 미국 반도체지수는 4.24% 뛰어오르며 하루 수익률…\n4. 이재용 회장 장녀 구글 입사, 아들은 중동 파병…파격 행보\n5. '조희대 탄핵' 버튼 누른 민주당…이탈표에 담긴 속사정\n6. 곽상언, “李, 노무현 추도사대로 정치하시길”\n   뉴시스곽상언 더불어민주당 의원이 이재명 대통령에 대해 ‘정치적 유불리보다 옳고 그름을 먼저 따지겠다’는 약속을 지켜달라고 쓴소리를 남겼다. 이 대통령은 지난 5월 열린…\n7. 여당 내 일각 '문재인 탈당 요구'에‥친명도 \"당장 중단하라\"\n   더불어민주당 일부 당원들이 문재인 전 대통령의 정치행보를 비판하며 탈당을 요구하는 집회를 예고한 가운데, 친문계 뿐 아니라 친명계에서도 일제히 비판에 나섰습니다. 친명계…\n\n🗣 “사법권력이 마음에 들지 않는다고 사법권력의 수장을 탄핵한다면 사실상 한 개의 정당이 국가권력을 통째로 쥐게 되는 그런 결과에 이르게 되는 것”\n이 발언을 그대로 실은 보도 7건 · 매일경제 · 국민일보 · 연합뉴스TV · 경기일보\n· 매일경제 — “李, 노무현 추도사대로 정치하시길”…곽상언 작심발언\n· 국민일보 — 곽상언, “李, 노무현 추도사대로 정치하시길”\n· 연합뉴스TV — 김민석, 탄핵 이견에 \"당론은 당론…비판에도 선 있어\"\n· 경기일보 — '曺 탄핵 반대' 곽상언 “李대통령, 노무현 추도사대로 했다면 문제 없었을 것”\n· 조선일보 — 김민석, 탄핵 이견에 \"당론은 당론…자유의견에도 지켜야 할 선 있어\"\n\n자세한 내용은 각 카드에서 확인하세요.\n\n#뉴스 #뉴스요약 #시사 #대학생 #오늘의뉴스 #뉴보대 #한국대학생포럼 #반도체\n\n출처: MBC, SBS Biz, 국민일보, 노컷뉴스, 조선일보, 파이낸셜뉴스"
 }
