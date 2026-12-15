@@ -1,175 +1,295 @@
 {
- "date": "2026-12-14",
- "generated_at": "2026-12-14T19:22:07+09:00",
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T01:20:50+09:00",
  "mode": "daily",
- "window_start": "2026-12-13T00:00:00+09:00",
- "window_end": "2026-12-13T23:59:59+09:00",
+ "window_start": "2026-12-15T00:00:00+09:00",
+ "window_end": "2026-12-15T23:59:59+09:00",
  "outro": true,
  "items": [
   {
-   "title": "[단독] “의원직 총사퇴 최악 자폭”…국힘 텔레방 발칵 뒤집혔다",
-   "source": "중앙일보",
-   "url": "https://n.news.naver.com/article/025/0003572088",
-   "published_at": "2026-12-13T12:49:47+09:00",
-   "section_id": "100",
-   "view_rank": 2,
-   "selection": "정치",
-   "prep_error": "The read operation timed out"
-  },
-  {
-   "title": "한준호, 이 대통령 글 30분 뒤 \"검증은 사실에 기초해야\"",
-   "source": "MBC",
-   "url": "https://n.news.naver.com/article/214/0001541777",
-   "published_at": "2026-12-13T10:54:33+09:00",
-   "section_id": "100",
-   "view_rank": 3,
-   "selection": "정치",
-   "prep_error": "The read operation timed out"
-  },
-  {
-   "title": "[단독]로스쿨생 대표 전원-재학생 1063명도 탄핵 반대…“권력분립 원칙 존중하라”",
-   "source": "동아일보",
-   "url": "https://n.news.naver.com/article/020/0003769341",
-   "published_at": "2026-12-13T14:35:11+09:00",
-   "section_id": "102",
-   "view_rank": 1,
-   "selection": "경제·시사",
-   "prep_error": "The read operation timed out"
-  },
-  {
-   "title": "\"영포티는 ㅇㅇ 금지\"... 나이 값 못하는 중년? 40대는 억울하다",
+   "title": "\"이제 망하는 일만\" 與 설득도 소용없었다… 李, 한준호 임명 강행한 '속사정'",
    "source": "한국일보",
-   "url": "https://n.news.naver.com/article/469/0000971033",
-   "published_at": "2026-12-13T07:00:21+09:00",
-   "section_id": "102",
-   "view_rank": 1,
-   "selection": "경제·시사",
-   "prep_error": "The read operation timed out"
-  },
-  {
-   "title": "“국민 분노 숫자로 보여줄 것”…주진우, 조희대 탄핵 반대 서명운동 돌입",
-   "source": "매일경제",
-   "url": "https://n.news.naver.com/article/009/0005777082",
-   "published_at": "2026-12-13T14:33:08+09:00",
-   "section_id": "100",
-   "view_rank": 3,
-   "comment_count": 570,
-   "comment_agree": 173,
-   "comment_disagree": 34,
-   "division_balance": 0.328502,
-   "division_score": 1.753394,
-   "selection": "찬반 쟁점",
-   "prep_error": "The read operation timed out"
-  },
-  {
-   "title": "오세훈, 조희대 탄핵 규탄 1인 시위…\"판결 불만에 법관 겁박은 독재\"",
-   "source": "아시아경제",
-   "url": "https://n.news.naver.com/article/277/0005855595",
-   "published_at": "2026-12-13T12:18:07+09:00",
+   "url": "https://n.news.naver.com/article/469/0000971427",
+   "published_at": "2026-12-15T04:31:55+09:00",
    "section_id": "100",
    "view_rank": 1,
-   "comment_count": 165,
-   "comment_agree": 86,
-   "comment_disagree": 19,
-   "division_balance": 0.361905,
-   "division_score": 1.687721,
-   "selection": "찬반 쟁점",
-   "summary": "정파·이념 초월한 연대 예고오세훈 서울시장이 조희대 대법원장 탄핵소추안의 국회 가결을 규탄하는 1인 시위에 나섰다. 오 시장은 \"국민이 국회에 탄핵소추권을 부여한 것은…",
-   "summary_long": "정파·이념 초월한 연대 예고오세훈 서울시장이 조희대 대법원장 탄핵소추안의 국회 가결을 규탄하는 1인 시위에 나섰다. 오세훈 서울시장이 13일 서울 세종대로 광화문광장에서 조희대 대법원장 탄핵을 규탄하고 민주주의 수호를 촉구하는 1인 시위를 하고 있다. 오 시장은 13일 오전 10시30분부터 약 30분간 서울 광화문광장에서 1인 피켓 시위를 벌이고 대국민 성명을 발표했다.\n\n오 시장은 \"국민이 국회에 탄핵소추권을 부여한 것은 헌법을 지키라는 것이지 헌법을 파괴하라는 것이 아니다\"라며 \"이번 탄핵에 찬성표를 던진 169명의 의원들 역시 독재를 위한 내란에 부역한 책임을 결코 면할 수 없을 것\"이라고 비판했다. 헌재를 향해서는 \"오직 헌법과 법률에 따라 이번 탄핵심판 청구를 신속히 심리하고 기각해 내란 시도를 무산시켜 주시기 바란다\"며 조 대법원장의 조속한 직무 복귀를 촉구했다. 성명 발표 후 기자들과 만나 구체적인 연대 방안에 대해 \"헌법정신이 중차대한 시점에 시민사회와 모든 정파가 마음을 모을 때 저지가 가능하다고 본다\"며 \"일단 헌법재판소 심리 경과를 지켜보면서 시기와 방법을 강구할 생각\"이라고 답했다.",
+   "selection": "정치",
+   "summary": "이재명 대통령이 14일 한준호 행정안전부 장관 임명을 재가하자 더불어민주당 곳곳에선 깊은 한숨이 터져 나왔다. 민주당 의원들은 이날 \"인사권자인 대통령의 임명 의지가…",
+   "summary_long": "이재명 대통령이 14일 한준호 행정안전부 장관 임명을 재가하자 더불어민주당 곳곳에선 깊은 한숨이 터져 나왔다. 민주당 의원들은 이날 \"인사권자인 대통령의 임명 의지가 강했다\"고 강변했지만, 국정 운영에 공동 책임을 지는 집권 여당으로서 정치적 후폭풍을 피하기 어려운 처지다. 민주당 의원들은 13일을 기점으로 이 대통령의 임명 의지가 뚜렷해지자 사실상 설득을 포기하는 분위기가 됐다고 입을 모았다.\n\n'이 대통령의 복심'으로 불리는 김남준 의원이 전날 오후 한 장관 임명을 촉구하는 기자회견에 나선 것도 당내에선 이 대통령이 임명 쪽으로 결심을 굳혔다는 신호로 받아들였다고 한다. 더불어민주당 김남준(오른쪽), 김문수 의원이 13일 서울 여의도 국회 소통관에서 한준호 행정안전부 장관 후보자 임명 촉구 관련 기자회견을 하고 있다. 이 대통령이 임명을 강행하자 민주당에선 \"이제 망하는 일만 남았다\"(수도권 초선 의원)는 자조가 나왔다.",
    "quotes": [
-    "이번 탄핵에 찬성표를 던진 169명의 의원들 역시 독재를 위한 내란에 부역한 책임을 결코 면할 수 없을 것",
-    "오직 헌법과 법률에 따라 이번 탄핵심판 청구를 신속히 심리하고 기각해 내란 시도를 무산시켜 주시기 바란다",
-    "대통령 개인의 유불리를 따져 헌법마저 유린하는 이 오만하고 무도한 내란 정권을 더 이상 좌시할 수 없다"
+    "여권 지지층이 (친명과 비명) 두 쪽으로 나뉘어 있는 상황에서 한 장관을 임명하지 않으면 자신을 강하게 지지해 온 지지자들마저 등 돌릴 수 있다는 위기감이 큰 것 같았다",
+    "모든 가용 수단을 동원해 대통령에게 '2030 여론이 너무 안 좋다' '중도층이 대거 이탈할 수 있다'는 의견을 전했지만 설득이 안 됐다",
+    "조희대 대법원장 탄핵에 대한 비판이 들끓는 상황에서 한 장관 임명을 강행했으니 국민 눈에는 정부·여당이 오만하게 비칠 것"
    ],
-   "press": "아시아경제",
-   "photo": "06.jpg",
+   "press": "한국일보",
+   "photo": "01.jpg",
    "quoted": {
-    "quote": "이번 탄핵에 찬성표를 던진 169명의 의원들 역시 독재를 위한 내란에 부역한 책임을 결코 면할 수 없을 것",
+    "quote": "조희대 대법원장 탄핵에 대한 비판이 들끓는 상황에서 한 장관 임명을 강행했으니 국민 눈에는 정부·여당이 오만하게 비칠 것",
+    "n": 2,
+    "verified": 0,
+    "items": [
+     {
+      "press": "한국일보",
+      "title": "\"이제 망하는 일만\" 與 설득도 소용없었다… 李, 한준호 임명 강행한 '속사정'",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5WV01rcGtSRmhGeWNxaExCRzlCMF9kaTFIX0dJYXBLZF9ZMEl1aG1qTkg1M243Z3VCdmFuZnVCRUZBMjU3dFh1NzN1MmYzM0hkdEVpQnh2WHc4V002bElPUENFazgyWXVydkNGSGx30gFzQVVfeXFMT2MyOEdMSm5TVG55b3JBUjBqUVpvaGs2Uk5lVnZ5a0xSVXQza3V4R0VRcXVGQnlObmEwQTVvTVR1ZUlQZHJvM0l6dDllQ0JySkVwNEhNWEZQQzZWdm11VmdOYjZXN1E5WWpTZXBQc0dvV0Jsbw?oc=5"
+     },
+     {
+      "press": "미디어오늘",
+      "title": "한준호 임명에 조선 “거짓 인생 살아도 장관” 경향 “대통령 ‘오기’ 국정 패착으로”",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByN1drTkYyZXlQZzR0aThrQ05lUU1lM0JwSWlnRmFXNllraUQzay1wSC1QNkdwV0RlVlFtOUtKRGZzSHVtOFFzdGljQmxXZm5TR0dycTJWQkJKREpGUnc5Sy0zb3RzMEQzVEYzYl9IRWk?oc=5"
+     }
+    ]
+   }
+  },
+  {
+   "title": "\"국민 언제나 옳다\"던 李대통령, '찬성 17%' 한준호 임명 밀어붙인 속사정",
+   "source": "파이낸셜뉴스",
+   "url": "https://n.news.naver.com/article/014/0005619171",
+   "published_at": "2026-12-15T07:39:09+09:00",
+   "section_id": "100",
+   "view_rank": 1,
+   "selection": "정치",
+   "summary": "이재명 대통령이 부정적인 여론과 더불어민주당 내부의 만류에도 한준호 행정안전부 장관의 임명을 강행했다. 민주당 의원들이 청년층과 중도층의 이탈을 우려하며 설득에 나섰지만…",
+   "summary_long": "이재명 대통령이 부정적인 여론과 더불어민주당 내부의 만류에도 한준호 행정안전부 장관의 임명을 강행했다. 민주당 의원들이 청년층과 중도층의 이탈을 우려하며 설득에 나섰지만 이 대통령의 임명 의지는 확고했던 것으로 전해졌다. 한 장관 임명한 날, 대통령 지지율 취임 이후 최저치.\n\n정치권에 따르면 민주당 의원들은 여러 경로를 통해 이 대통령에게 한 장관의 임명을 재고해 달라는 의견을 전달했으나 설득에 실패한 것으로 전해졌다. 민주당 내부에서는 지난 13일부터 이 대통령의 임명 의지가 분명해지면서 사실상 설득을 포기한 것으로 알려졌다. 여기에 이 대통령의 측근으로 알려진 김남준 민주당 의원이 같은 날 한 장관의 임명을 촉구하는 기자회견에 나선 것도 당내에서는 대통령의 임명 의지를 보여주는 신호로 받아들여졌다.",
+   "quotes": [
+    "한 후보자가 (학력 누락 의혹 등을) 인정하고 사과하고 반성하지 않았나. 그 잘못이 그렇게 결정적 한 방이었나",
+    "그러나 많은 시간 숙고하고 성찰한 결과는 '언제나 국민은 옳다'입니다. 모두 저의 부족함 때문입니다",
+    "허위 사실을 만들어 퍼뜨리는 행위에 대해서는 그에 상응하는 책임을 반드시 묻겠다"
+   ],
+   "press": "파이낸셜뉴스",
+   "photo": "02.jpg",
+   "quoted": {
+    "quote": "허위 사실을 만들어 퍼뜨리는 행위에 대해서는 그에 상응하는 책임을 반드시 묻겠다",
     "n": 10,
     "verified": 0,
     "items": [
      {
-      "press": "주간조선",
-      "title": "1인 시위 나선 오세훈 \"조희대 탄핵 찬성 169명, 내란 부역 책임 못 면할 것\"",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NSVNQYkVyalFaT0tmTi1xajJRM3Ztd29xZnU5NjF4cGVuX2h3V09YOFI2c2hrYy11ajdQRVlKQXN4STNLU2dKcjduX1hWdWZySlhiakl6VkZjWGNsQnZhR1Zuc3FXUjRaQUJV?oc=5"
+      "press": "한국일보",
+      "title": "\"이제 망하는 일만\" 與 설득도 소용없었다… 李, 한준호 임명 강행한 '속사정'",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5WV01rcGtSRmhGeWNxaExCRzlCMF9kaTFIX0dJYXBLZF9ZMEl1aG1qTkg1M243Z3VCdmFuZnVCRUZBMjU3dFh1NzN1MmYzM0hkdEVpQnh2WHc4V002bElPUENFazgyWXVydkNGSGx30gFzQVVfeXFMT2MyOEdMSm5TVG55b3JBUjBqUVpvaGs2Uk5lVnZ5a0xSVXQza3V4R0VRcXVGQnlObmEwQTVvTVR1ZUlQZHJvM0l6dDllQ0JySkVwNEhNWEZQQzZWdm11VmdOYjZXN1E5WWpTZXBQc0dvV0Jsbw?oc=5"
      },
      {
-      "press": "천지일보",
-      "title": "오세훈 “대법원장 탄핵 찬성 169명… 독재 위한 내란 부역책임 면할 수 없어”",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9aY2VZZkJMNTcyWEVIbkhIVEJ1MUtKeXJUbmRkYm1MWFdVZnNOT3BNRjh0N05QV2t2V290enFiZy1MdGcwbHVOcXZkYXVHX2RWSWtheU1tRjlIY0IyNFVjOW1sVXFVM3FJVEE?oc=5"
+      "press": "부산파이낸셜뉴스",
+      "title": "\"국민 언제나 옳다\"던 李대통령, '찬성 17%' 한준호 임명 밀어붙인 속사정",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxcG1VRTFWa2wzQ0NmVHhKZl9lVnFBR2lRSzF3RTZwRmtJNnoxZ010Vm81RmRnbEhJTEpKOHVoRjNrVkhEMTVMSm5LNjYyOXZ5UXFkZmhHbG9pZFRQ?oc=5"
      },
      {
-      "press": "경기일보",
-      "title": "오세훈 “대한민국은 이재명 한 사람 위한 나라 아냐…법관 겁박이 바로 독재”",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yc3NMWWd2MXBUbkdsa3Bqa0tZR0lWeHpKVnUwSjRwS1ZiMTRLeHN1UEpjQ2tTSEpwRktHNTA4dHRVYkRCWk9wZFNtYmtac1B0N2d1SlhobG4xOUk?oc=5"
+      "press": "KBC광주방송",
+      "title": "한준호 \"유흥업소 동영상·스폰서 의혹 모두 사실무근…반드시 책임 묻겠다\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sVGZpZGxmbjZBUjRlckpsTE8wcnZhUFpubG9IU3lvY3JuQ3gwSExoV3p1dlB2b0p2STlxeUtwQkN1YUNZSGFRSEFIUkJ5NFV5NGk1ekpCbHFQRS1WVFJtWg?oc=5"
      },
      {
-      "press": "미주중앙일보",
-      "title": "오세훈, 광화문서 1인 시위…“대법원장 탄핵 찬성 169명, 내란에 부역”",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mZ1lnWTlEN1lhS0NzazhjVkFaRWRTQ1hyVXJHWjdGdjZoQVVFSmdMQk90NW05bDB6c1hSTXJYanNLWmhaUVdmUkZoWW83YllHV0FTT3VwVXpSUUpSSm1BZnln?oc=5"
+      "press": "연합뉴스TV",
+      "title": "한준호, 스폰서 의혹 부인…\"허위사실 유포 책임\"",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FZHNYdldXLWh0UGJxQkROV1NRSU9xM1c4eDBuWTVmY0tvQWNpUzMtUVUwZTRzSXNuc2s5SUZvcnJmZnlLS0trdFByTks4OFpDRm1GWU83MHFzMW55Wlg4bEgyM2tlSmM?oc=5"
      },
      {
-      "press": "프레시안",
-      "title": "[속보] 오세훈 \"청년·학생 들고일어났을 때 정권 유지된 적 없어\"",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLOXE5b1UzS0pXVXdnbF9SbzY3dm1XVU0xY21FSmU4bEhxcmkySXltWDBtbjl3NHBVS1FzYXRTNlB0a2NadnpQaExTQlhwQVAtZ3hmVTdWVnc0N2RQTUNQdEVyM2pxTHgwRHVUcFJNZlN0aW5FR1ZmbWhaXzNpYU0?oc=5"
+      "press": "연합뉴스",
+      "title": "한준호 \"스폰서 의혹 등 사실무근…허위사실 유포 책임 묻겠다\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UbjFCTjlJZ2EwLTRQeFhPaTlacHhUMTF3LThNYncyTzhUb0J1Rm54Qy1uUUNRTzU4UkJpZVFsWU9rVlBqbFcxQzhHa1plYkl1cU1NU3UyNmRLdW8?oc=5"
      },
      {
-      "press": "뉴스1",
-      "title": "오세훈, 광화문서 1인 시위…\"대법원장 탄핵 찬성 169명, 내란 부역 책임 못 면해\"",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DUzM4cXc2alpidmZoRExTSFo5UFNWWkdIc1pBMV9XbmVEanlmS3JneVRGZ3J0d3cwSDBMeElybGRGTk1VOGRvRWZhaXpHRzg?oc=5"
+      "press": "경향신문",
+      "title": "한준호 “허위사실 만들어 퍼뜨리면 상응 책임 물을 것”",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kV094b0YzeVA0MUo3TE5JOVg1U01obzNDTXBaS29pcGt0dlFfREhjeDBtR0NERVpSZGFROHhiN2hNelotTzZyUDJEek9Kbk5FVXRicXJHSEhBUQ?oc=5"
      }
     ]
    }
   },
   {
-   "title": "주진우, ‘조희대 탄핵 반대’ 서명운동 돌입…“분노, 숫자로 보여주겠다”",
-   "source": "KBS",
-   "url": "https://n.news.naver.com/article/056/0012312200",
-   "published_at": "2026-12-13T11:39:52+09:00",
-   "section_id": "100",
-   "view_rank": 5,
-   "comment_count": 237,
-   "comment_agree": 122,
-   "comment_disagree": 22,
-   "division_balance": 0.305556,
-   "division_score": 1.520669,
-   "selection": "찬반 쟁점",
-   "summary": "국민의힘 주진우 의원은 조희대 대법원장 탄핵 반대 범국민 서명운동을 시작하겠다며, “탄핵에 대한 국민의 분노를 숫자로 보여주겠다”고 밝혔습니다. 주 의원은 서명운동에…",
-   "summary_long": "국민의힘 주진우 의원은 조희대 대법원장 탄핵 반대 범국민 서명운동을 시작하겠다며, “탄핵에 대한 국민의 분노를 숫자로 보여주겠다”고 밝혔습니다. 주 의원은 오늘(13일) 국회에서 기자회견을 열고 “온라인은 물론, 집회 현장을 방문해 광장에서 (탄핵 반대) 오프라인 서명 운동도 동시에 진행할 것”이라며 이같이 말했습니다. 주 의원은 서명운동에 조희대 대법원장 탄핵 반대, 삼권분립 수호, 헌재의 신속한 기각 촉구 등의 내용을 담을 거라며, 모인 서명들을 헌법재판소에 제출할 계획이라고 설명했습니다.\n\n그러면서 헌법재판소에는 “대법원장 직무 정지가 길어질수록 삼권분립이 완전히 붕괴할 수밖에 없다”며 “국민에게 고스란히 피해가 전가되는 만큼 헌재는 신속히 탄핵을 기각해야 한다”고 촉구했습니다.",
+   "title": "세탁바구니엔 5천만원, 서랍엔 10억 전환사채…체납자 백태",
+   "source": "연합뉴스",
+   "url": "https://n.news.naver.com/article/001/0016499756",
+   "published_at": "2026-12-15T12:00:18+09:00",
+   "section_id": "101",
+   "view_rank": 1,
+   "selection": "경제·시사",
+   "summary": "강제징수를 피하려는 정황을 포착한 국세청 직원들이 A씨의 고급 아파트를 찾아갔지만 A씨의 어머니는 A씨가 살지 않는다며 문을 열어주지 않았다. \"내년부터 신고포상금 한도…",
+   "summary_long": "강제징수를 피하려는 정황을 포착한 국세청 직원들이 A씨의 고급 아파트를 찾아갔지만 A씨의 어머니는 A씨가 살지 않는다며 문을 열어주지 않았다. 국세청은 A씨 등 고액 체납자 914명을 대상으로 재산추적조사를 벌여 지금까지 현금과 채권 519억원을 확보했다며 주요 사례를 15일 공개했다. 탐문·잠복 끝에 국세청은 D씨가 배우자 소유 아파트 같은 동 위층에서 거주한다는 사실을 확인했다.\n\n자녀 명의 가등기로 공매 막았지만…계약금 오간 흔적 없어　　건축업체 대표 F씨가 종합소득세 약 5억원을 체납하자 국세청은 F씨의 부동산을 압류하고 한국자산관리공사(캠코)에 공매를 의뢰했다. \"내년부터 신고포상금 한도 없어…은닉재산 적극 신고\" 당부　　국세청은 올해 들어 지난달까지 고액·상습 체납자에 대한 재산추적조사로 총 3조2천억원어치를 확보했다고 밝혔다. 국세청 강종훈 징세법무국장은 \"국세청 홈페이지에 공개된 고액·상습 체납자 명단을 참고해 적극적으로 신고해 달라\"며 \"앞으로도 고의적 납부 기피자에 대해 재산추적 조사, 행정제재 등 가용한 모든 수단을 동원해 끝까지 추적·환수할 방침\"이라고 강조했다.",
    "quotes": [
-    "온라인은 물론, 집회 현장을 방문해 광장에서 (탄핵 반대) 오프라인 서명 운동도 동시에 진행할 것",
-    "국민에게 고스란히 피해가 전가되는 만큼 헌재는 신속히 탄핵을 기각해야 한다",
-    "대법원장 직무 정지가 길어질수록 삼권분립이 완전히 붕괴할 수밖에 없다"
+    "앞으로도 고의적 납부 기피자에 대해 재산추적 조사, 행정제재 등 가용한 모든 수단을 동원해 끝까지 추적·환수할 방침",
+    "국세청 홈페이지에 공개된 고액·상습 체납자 명단을 참고해 적극적으로 신고해 달라",
+    "내년부터 신고포상금 한도 없어…은닉재산 적극 신고"
    ],
-   "press": "KBS",
-   "photo": "07.jpg",
+   "press": "연합뉴스",
+   "photo": "03.jpg",
    "quoted": {
-    "quote": "국민에게 고스란히 피해가 전가되는 만큼 헌재는 신속히 탄핵을 기각해야 한다",
-    "n": 4,
+    "quote": "앞으로도 고의적 납부 기피자에 대해 재산추적 조사, 행정제재 등 가용한 모든 수단을 동원해 끝까지 추적·환수할 방침",
+    "n": 7,
     "verified": 0,
     "items": [
      {
-      "press": "KBS 뉴스",
-      "title": "주진우, ‘조희대 탄핵 반대’ 서명운동 돌입…“분노, 숫자로 보여주겠다”",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pTHdtQVp3bThTTzIyMU5fRGRWaU8zeUplN2ZHX25OSGRrWUlXQjBXaTZ5ajVkY21IRUdIb1pJUy1kU3JfY3hFUF91dUVnbXNwVFBUSF91M2V3OU0?oc=5"
+      "press": "KB Think",
+      "title": "서랍 속에 10억 전환사채까지 숨겨…국세청, 고액체납 914명 재산추적",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDS3c0bEpkakZiVVZIbWtZV1BibmFtQzJUa2cwU21SX1l4bXU4ODlPazBKdk9wYzNnWkJmTERNYzlFczRCd3FNV1B1dzN3cGpnR2dtYW8xQXpoY2lPeG05WDNhUS1GcDRhc2Z0QS1INkYyZw?oc=5"
      },
      {
-      "press": "MBC 뉴스",
-      "title": "야당, '조희대 탄핵 반대' 범국민 서명운동‥\"청년 외침 거세질 것\"",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvaGhkelBobHhOMG9ValZIeVp1S0ZxOGxkWlpkQ0ljYWZlZU9VZXNrMmwtdmFBb0w5ZG5yUVRKWWFqdWt0TjZmMU80S3lvQUVKbnlCZjhab3dJdlNvWXhNSElocmlBQXZfakk2M2FBNHNKZTBfZFhjMmtB0gF6QVVfeXFMUENUaTFMa1BxcTRpYmM4TFl5Zm5NREdSVERLeHRsZkNvSkh4MURidTVGTjlhYUhoWm4xOTZVd3FqS1huNXRWRHVwQjZPdWhSTENMaE1wbjV2OEYwUllBWGtZblBJSFFsMHc3V3d0eHFDN1FYWDd4RG83M1E?oc=5"
+      "press": "한국세정신문",
+      "title": "국세청, 호화 생활하면서 고액 체납한 914명 재산추적조사",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCdTZtandMeDlaU0dUelBlTko2WGc4RWl1Q0thUXhzZFMyYzR5QUtXenBsU2RqWTdFMzJfSnlQb09PRDlrZ0Nxb0RzTnAzc28tSmExZEFXM2xDd0VIdDdv?oc=5"
      },
      {
-      "press": "뉴시스",
-      "title": "국힘, '조희대 탄핵 반대' 서명운동 돌입…\"국민 분노 숫자로 보여줄 것\"",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11dzlxeURNaThROExqRU9QNnRvY2ZIMkNfRWNLdVFoYWVzOGVKYmE1U3ZudEtWZDR3Y1R5czFLS3RXc2VTLXIxWUpuRGJaWGVsR2Y3MVpYWWprVk0xRkd4NdIBeEFVX3lxTFAxVTZkVWNOaUJ5aDV0NGVpLVVaelg2YW1ob1J5STRMRmNMa2NRZFdBUThISXZjdGplbk1JS2loWXdnVmlLN29URW9xNkNoLTlTNWRQa0pJdlJFMmhuNUZrWmlWaUdfZzhGWlQzYmhRR25yZ3VNQUhtTw?oc=5"
+      "press": "조세금융신문",
+      "title": "돈 없어 세금 못 낸다더니, 명품시계‧돈다발 ‘우수수’…국세청, 고액체납자 추적 착수",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE03MlExTUpCb0VGbTFSdUQyX3NJanQ4bHVEbzlrSW5UeUpQbG5KNmJ6OE45ZUdyUzBDNDN1bEkzdGJ2UEF4RGdyU0wyZ2YzN3FOLWo2U0x2X1VhMFBLMGpKLTZLQQ?oc=5"
      },
      {
-      "press": "www.4ihjnews.com",
-      "title": "[현장] \"조희대 탄핵? 이게 나라냐\"…오세훈 1인 시위·주진우 서명운동",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuc0gxd2hoZzdibjZhUm1hS1Y1RWpsTkRnOGRXbTBueTdVVkt1Ukt5MzVYekhiZHZpUkNfNDktX01zWkI4TjBoNzRCT0hTaDB6NGt2UjdXUFJSSmZfaDU5WkFEYkR5bjNrNzR5eGVB?oc=5"
+      "press": "국제신문",
+      "title": "세탁물 속 현금다발, 안방엔 명품시계…고액체납 914명 덜미",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUDJBWnNUa1lwUzA5ZjJRTGF3Y09neWh4N3FaWWJ0SGpSTzdOcS1TNXN0bTlZOWZaOEZBeDFadlN4a3FCMXlNTWJNU1FlS0NRb3BiM1JqZkZrQV94R1lNM3JGQXBpdVIzQS1mWTdxY0ktbWoycDJub0sxa2NMTi1NT1gyTFVuYk9RSHRuMzJB?oc=5"
+     },
+     {
+      "press": "연합뉴스",
+      "title": "세탁바구니엔 5천만원, 서랍엔 10억 전환사채…체납자 백태",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDamdmVDVWaDF3U1VGMThxU0VaV3o3YUZkYlZXT0Jza1FEUjhTRFpITFpEWVRPVm1KVzNwRVVEbnVPQ2FaNFYzQWJSX1MzcWRremR2Zm16MVlOb3pxYnNRUtIBYEFVX3lxTFBDamdmVDVWaDF3U1VGMThxU0VaV3o3YUZkYlZXT0Jza1FEUjhTRFpITFpEWVRPVm1KVzNwRVVEbnVPQ2FaNFYzQWJSX1MzcWRremR2Zm16MVlOb3pxYnNRUg?oc=5"
+     },
+     {
+      "press": "한경매거진",
+      "title": "세탁바구니엔 현금다발, 외제차에 명품 수두룩…체납자의 두 얼굴",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EU2tyZmlpWXdEQkY5RWpOMUU5STdUeTk1a0hfa1NPbWlRMHhMWV8yX1BEaDlsQVJabXliZ2dEdUZybjRxQlNyZVpSYXctcmt6aF9iNWpSTFQ3dlhIcTNEbzhSM0JUaE81VDFVRg?oc=5"
      }
     ]
    }
+  },
+  {
+   "title": "15살 소녀와 연인 관계?…실체는 120차례 끔찍한 성착취",
+   "source": "JTBC",
+   "url": "https://n.news.naver.com/article/437/0000525616",
+   "published_at": "2026-12-15T10:48:57+09:00",
+   "section_id": "102",
+   "view_rank": 1,
+   "selection": "경제·시사",
+   "summary": "10대 청소년을 성폭행한 뒤 연인 관계를 유지하며 장기간 성적으로 착취한 30대 남성이 실형을 선고받고 법정구속됐습니다. 재판부는 \"지적·사회적 능력과 성적 자기정체성이…",
+   "summary_long": "10대 청소년을 성폭행한 뒤 연인 관계를 유지하며 장기간 성적으로 착취한 30대 남성이 실형을 선고받고 법정구속됐습니다. 대전지법 천안지원 형사1부(부장판사 조영진)는 아동·청소년의 성보호에 관한 법률 위반(위계 등 간음) 등 혐의로 불구속 기소된 A씨에게 징역 5년을 선고했다고 밝혔습니다. A씨는 자신의 집에서 B양을 성폭행한 것을 비롯해 이후 약 2년 동안 120여 차례에 걸쳐 성적 착취를 한 혐의를 받습니다.\n\n이후 성인이 된 B양은 A씨를 고소했고, 법원은 A씨가 피해자를 장기간 성적으로 학대한 것으로 판단했습니다. 재판부는 \"지적·사회적 능력과 성적 자기정체성이 형성되는 과정에 있던 피해자를 성폭행한 뒤 관계를 이어간 것은 비정상적이고 왜곡된 성적 자기정체성의 발현으로 봐야 한다\"고 지적했습니다. 그러면서 \"나이 어린 피해자를 장기간 성폭행한 죄질이 매우 좋지 않다\"며 \"피해자는 정신과 치료를 받을 정도의 고통을 겪고 있지만 피고인은 납득하기 어려운 변명으로 책임을 회피하고 있어 엄한 처벌이 불가피하다\"고 밝혔습니다.",
+   "quotes": [
+    "지적·사회적 능력과 성적 자기정체성이 형성되는 과정에 있던 피해자를 성폭행한 뒤 관계를 이어간 것은 비정상적이고 왜곡된 성적 자기정체성의 발현으로 봐야 한다",
+    "피해자는 정신과 치료를 받을 정도의 고통을 겪고 있지만 피고인은 납득하기 어려운 변명으로 책임을 회피하고 있어 엄한 처벌이 불가피하다",
+    "나이 어린 피해자를 장기간 성폭행한 죄질이 매우 좋지 않다"
+   ],
+   "press": "JTBC",
+   "photo": "04.png",
+   "quoted": {
+    "quote": "지적·사회적 능력과 성적 자기정체성이 형성되는 과정에 있던 피해자를 성폭행한 뒤 관계를 이어간 것은 비정상적이고 왜곡된 성적 자기정체성의 발현으로 봐야 한다",
+    "n": 5,
+    "verified": 0,
+    "items": [
+     {
+      "press": "JTBC",
+      "title": "15살 소녀와 연인 관계?…실체는 120차례 끔찍한 성착취",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXSkZ0VmJ5MmxDNHQ3el9oSWpMdjBDVFUyeWFaUFNyYnE1Wk1IcVJUZW5tNHBHVjZMVUFRY2psd1dEeHFXT2w1aHVpTGhjV0tPOEJGZA?oc=5"
+     },
+     {
+      "press": "대전일보",
+      "title": "15세 때부터 성적 학대, 성인 된 뒤 고소…30대 男 법정구속",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XdzJKZ1NMZ0tXQUFGYkpYYUlDNlZSYnR4ZmdIenVUMmRRTnFlSUdncnpaa3lTcmlyT0lVSnZodkU4c0dKLUNrMWQ3N3JaaEY3UjhlU1pXejRPN0l1TzZseWNIRHJFU2hlaDRRNlpUeGptdTjSAXNBVV95cUxOV3cySmdTTGdLV0FBRmJKWGFJQzZWUmJ0eGZnSHp1VDJkUU5xZUlHZ3J6Wmt5U3Jpck9JVUp2aHZFOHNHSi1DazFkNzdyWmhGN1I4ZVNaV3o0TzdJdU82bHljSERyRVNoZWg0UTZaVHhqbXU4?oc=5"
+     },
+     {
+      "press": "한국일보",
+      "title": "10대 성폭행 뒤 그루밍해 2년간 성적 학대···30대 징역 5년 법정구속",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE83d2ktcE1ETEt4V1hET2RWQWFRcXY0VVhQX25yVFR5Y2g3Y3lxeU1haTV4LVNCRzZGbmNjamNwbGVVTUtSWUtKN3ViOExLNzJLUkFPSEZaZ3N2T3lDWXJWcUNCRC1fTmZVLUxGZnRDbTFMTEXSAXNBVV95cUxPN3dpLXBNRExLeFdYRE9kVkFhUXF2NFVYUF9uclRUeWNoN2N5cXlNYWk1eC1TQkc2Rm5jY2pjcGxlVU1LUllLSjd1YjhMSzcyS1JBT0hGWmdzdk95Q1lyVnFDQkQtX05mVS1MRmZ0Q20xTExF?oc=5"
+     },
+     {
+      "press": "뉴시스",
+      "title": "10대 청소년 성폭행하고 2년 '그루밍'…징역5년·법정구속",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RdXFJYmhTaXZrS25qdUc2cU9GLTNoNWxFZlpIdHBENkZnNTJqdVR0ejd4bk92aDdWZkZ6ZTY2RDhOR0JYZXVaQ20ta0VVMjRhaE1wTGRfcDJDV1RHUTZvS9IBeEFVX3lxTFBJTUdIUlI3VE5sX3h3cjBHekJXWWtqMjBIX1FNam5VNUhXQ2pkQXU2OVJHNV9UeVVBbmF2TVBtOXlRZUlnSjByUHUwdzgtYzJBVnVGSkFCdU02N1VSNUx1U05BTTZOVldjZGRKVUFaZW5hLVR5RlVXMg?oc=5"
+     },
+     {
+      "press": "뉴스1",
+      "title": "10대 청소년 성폭행하고 2년간 '그루밍'…30대 법정구속",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ENzBxaTBXVzVJLWEzc0xxa054bDM4bGJqWVZEbm5vOFMxamJxQXFYLTloT08yZWdqSmFpWXdESW16aU43QTREc0NxTEF1Vk5CQWlfU3pvc0JYOURhTG5STw?oc=5"
+     }
+    ]
+   }
+  },
+  {
+   "title": "조희대 탄핵 후 쏟아진 대학가 시국선언…김동아 \"복붙 수준\" 박균택 \"경위 의심\"",
+   "source": "JTBC",
+   "url": "https://n.news.naver.com/article/437/0000525620",
+   "published_at": "2026-12-15T10:55:56+09:00",
+   "section_id": "100",
+   "view_rank": 3,
+   "comment_count": 490,
+   "comment_agree": 185,
+   "comment_disagree": 34,
+   "division_balance": 0.310502,
+   "division_score": 1.674734,
+   "selection": "찬반 쟁점",
+   "prep_error": "The read operation timed out"
+  },
+  {
+   "title": "曺 탄핵 규탄 집회 참석한 한동훈...70대 여성이 던진 물건 맞아 '봉변'",
+   "source": "세계일보",
+   "url": "https://n.news.naver.com/article/022/0004183322",
+   "published_at": "2026-12-15T20:16:09+09:00",
+   "section_id": "100",
+   "view_rank": 4,
+   "comment_count": 250,
+   "comment_agree": 258,
+   "comment_disagree": 41,
+   "division_balance": 0.274247,
+   "division_score": 1.564248,
+   "selection": "찬반 쟁점",
+   "summary": "경북 경산시 영남대 정문앞에서 15일 오후 열린 '조희대 대법원장 탄핵 규탄 집회'에 참석한 무소속 한동훈 의원이 시민이 던진 물건에 얼굴을 맞아 쓰러지는 초유의 사건이…",
+   "summary_long": "경북 경산시 영남대 정문앞에서 15일 오후 열린 '조희대 대법원장 탄핵 규탄 집회'에 참석한 무소속 한동훈 의원이 시민이 던진 물건에 얼굴을 맞아 쓰러지는 초유의 사건이 발생했다. 15일 오후 경북 경산시 대구도시철도 영남대역 4번 출구 앞에서 열린 조희대 대법원장 탄핵 추진 규탄 집회에 참석한 무소속 한동훈 의원이 시민이 던진물건에 얼굴을 맞는 돌발 상황이 일어났다. 연합뉴스 한 의원은 이날 5시55분쯤 영남대 총학생회가 주관한 '대한민국 헌정 질서와 법치주의를 위한 대학생 공동집회'에 참석했다.\n\n영남대 총학생회가 주관한 '대한민국 헌정질서와 법치주의를 위한 대학생 공동집회'에서 학생과 시민들이 조희대 대법원장 탄핵 추진 규탄 집회에 참석하고 있다. 독자 제공 이 과정에서 한 의원이 자신을 향해 날아든 물체에 얼굴을 맞고 주저앉았다가, 다시 일어나기도 했다. 경찰 관계자는 \"해당 여성에 대해 폭행 또는 특수 폭행 등 혐의로 수사 착수 여부를 검토하는 중\"이라고 말했다.",
+   "quotes": [
+    "해당 여성에 대해 폭행 또는 특수 폭행 등 혐의로 수사 착수 여부를 검토하는 중",
+    "윤석열 대통령을 배신한 사람이 여기 왜 왔느냐",
+    "딱딱한 물체에 눈 부위를 맞았다"
+   ],
+   "press": "세계일보",
+   "photo": "06.jpg",
+   "quoted": {
+    "quote": "윤석열 대통령을 배신한 사람이 여기 왜 왔느냐",
+    "n": 8,
+    "verified": 0,
+    "items": [
+     {
+      "press": "세계일보",
+      "title": "曺 탄핵 규탄 집회 참석한 한동훈...70대 여성이 던진 물건 맞아 '봉변'",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41dXNOc1JwQ2lGOHpGQmRNMDJTQ2dTX3YwOVFMZHF0Rmd5N2Q4bjA4a1dhUDRQVUpDbEJHVzc3VEpGUzhKd2FnczAwakZYa1dIbWJrM0tXWE0?oc=5"
+     },
+     {
+      "press": "연합뉴스",
+      "title": "대법원장 탄핵 규탄집회 참석한 한동훈, 물체에 얼굴 맞아(종합2보)",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxcWdTaUVUX3c4dlMwczFrX3FsVDFJcFdGbVVaTllJLTFaLUxhZzBtMnBnVVhSUC1PcFdfOVNKY1lzWG1ZS184X0szd21GRVpOSlI5b0RqdnI0LVnSAWBBVV95cUxQbUUyeHZ6VnNlcGJka3diREdvbFBtRi1HRllHbXhJSVJHVHhaVV9XWlB1WVUzMDBwT2x4NDRudEdWS2ZOR1NzN1FFb1ZaZjRJTnFZbHdlMXR2amhMWFdLUGY?oc=5"
+     },
+     {
+      "press": "경향신문",
+      "title": "[포토뉴스]‘에코백’에 쓰러진 한동훈",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9qcG55RTBKNnZKTUxGZ1dudEtNY1gxWFhKM2N2ZFJvTER2aEk3V2dBdHpfeXA0dHhPU3NVTjJySkwwd2czdjQ5d3JMX084Q01VajY0MU5QX2JsYk9FcEZV0gFfQVVfeXFMT2pwbnlFMEo2dkpNTEZnV250S01jWDFYWEozY3ZkUm9MRHZoSTdXZ0F0el95cDR0eE9Tc1VOMnJKTDB3ZzN2NDl3ckxfTzhDTVVqNjQxTlBfYmxiT0VwRlU?oc=5"
+     },
+     {
+      "press": "www.hidomin.com",
+      "title": "영남대 총학생회, '한동훈 봉변'에 \"특정 정치인 초청한 적 없다\"",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oU0JRM2o5dUo4eWQ2S0ZwdVhHb0lDbDEwM0pxN3FTS0ZiRkFBaTBrRDFjUGRrYnJ4b25uSW9ZUkp2RG51Qlh3NWlabjlJWmZQVEE2VlBmQ2ZzeV9PRmtuckhpbDFVczJkWWc?oc=5"
+     },
+     {
+      "press": "부산일보",
+      "title": "`집회서 폭행 당한` 한동훈 `전 괜찮다…학생들의 결연한 의기에 집중해달라`",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FRUFvQXdtOUk2d1VsWWc5TGw3ajRVQktid3d2NmdPNXdQbGRMWWpwaHZOVFVwS0puNTU2ZVBRbEVub1lBd01GbGNlSGt3ZldpQ0hhSFk4SVBzQTNXM052a1l4Yl9GOVd4N1FLYmU4MzdjZzdw?oc=5"
+     },
+     {
+      "press": "매일신문",
+      "title": "한동훈, 경산 집회서 시민이 던진 물체에 얼굴 맞아…경찰, 70대 여성 신병 확보",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBDVTlLeVNnVzZ6UkZhOTVmX2pqMmpGUldmbGNyeldLTDNUc2Q0bXJVNktWTV9UNVUxMDF1eTNvU21YLW5TVkVSTGJXQjlpWVhxcS1XaHM3bXEzbG4wV0ZMUkVB?oc=5"
+     }
+    ]
+   }
+  },
+  {
+   "title": "\"배신자!\" 집회 현장서 봉변 당한 한동훈…\"저는 괜찮습니다\"",
+   "source": "이데일리",
+   "url": "https://n.news.naver.com/article/018/0006425930",
+   "published_at": "2026-12-15T19:47:09+09:00",
+   "section_id": "100",
+   "view_rank": 5,
+   "comment_count": 170,
+   "comment_agree": 263,
+   "comment_disagree": 41,
+   "division_balance": 0.269737,
+   "division_score": 1.542979,
+   "selection": "찬반 쟁점",
+   "prep_error": "The read operation timed out"
   }
  ],
  "cards": [
@@ -178,139 +298,139 @@
    "kind": "cover",
    "label": "표지",
    "file": "01.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-14/01.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-14/01.png",
-   "pngBytes": 1180629,
-   "feed": "오늘의 뉴스 2026-12-14\n\n· [단독] “의원직 총사퇴 최악 자폭”…국힘 텔레방 발칵 뒤집혔다\n· 한준호, 이 대통령 글 30분 뒤 \"검증은 사실에 기초해야\"\n· [단독]로스쿨생 대표 전원-재학생 1063명도 탄핵 반대…“권력분립 원칙 존중하라”\n· \"영포티는 ㅇㅇ 금지\"... 나이 값 못하는 중년? 40대는 억울하다\n· “국민 분노 숫자로 보여줄 것”…주진우, 조희대 탄핵 반대 서명운동 돌입\n· 오세훈, 조희대 탄핵 규탄 1인 시위…\"판결 불만에 법관 겁박은 독재\"\n· 주진우, ‘조희대 탄핵 반대’ 서명운동 돌입…“분노, 숫자로 보여주겠다”"
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-16/01.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-16/01.png",
+   "pngBytes": 1495455,
+   "feed": "오늘의 뉴스 2026-12-16\n\n· \"이제 망하는 일만\" 與 설득도 소용없었다… 李, 한준호 임명 강행한 '속사정'\n· \"국민 언제나 옳다\"던 李대통령, '찬성 17%' 한준호 임명 밀어붙인 속사정\n· 세탁바구니엔 5천만원, 서랍엔 10억 전환사채…체납자 백태\n· 15살 소녀와 연인 관계?…실체는 120차례 끔찍한 성착취\n· 조희대 탄핵 후 쏟아진 대학가 시국선언…김동아 \"복붙 수준\" 박균택 \"경위 의심\"\n· 曺 탄핵 규탄 집회 참석한 한동훈...70대 여성이 던진 물건 맞아 '봉변'\n· \"배신자!\" 집회 현장서 봉변 당한 한동훈…\"저는 괜찮습니다\""
   },
   {
    "no": 2,
    "kind": "point",
    "label": "뉴스 01",
    "file": "02.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-14/02.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-14/02.png",
-   "pngBytes": 579460,
-   "title": "[단독] “의원직 총사퇴 최악 자폭”…국힘 텔레방 발칵 뒤집혔다",
-   "summary": "",
-   "summary_long": "",
-   "press": "중앙일보",
-   "source": "중앙일보",
-   "link": "https://n.news.naver.com/article/025/0003572088",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-16/02.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-16/02.png",
+   "pngBytes": 1540546,
+   "title": "\"이제 망하는 일만\" 與 설득도 소용없었다… 李, 한준호 임명 강행한 '속사정'",
+   "summary": "이재명 대통령이 14일 한준호 행정안전부 장관 임명을 재가하자 더불어민주당 곳곳에선 깊은 한숨이 터져 나왔다. 민주당 의원들은 이날 \"인사권자인 대통령의 임명 의지가…",
+   "summary_long": "이재명 대통령이 14일 한준호 행정안전부 장관 임명을 재가하자 더불어민주당 곳곳에선 깊은 한숨이 터져 나왔다. 민주당 의원들은 이날 \"인사권자인 대통령의 임명 의지가 강했다\"고 강변했지만, 국정 운영에 공동 책임을 지는 집권 여당으로서 정치적 후폭풍을 피하기 어려운 처지다. 민주당 의원들은 13일을 기점으로 이 대통령의 임명 의지가 뚜렷해지자 사실상 설득을 포기하는 분위기가 됐다고 입을 모았다.\n\n'이 대통령의 복심'으로 불리는 김남준 의원이 전날 오후 한 장관 임명을 촉구하는 기자회견에 나선 것도 당내에선 이 대통령이 임명 쪽으로 결심을 굳혔다는 신호로 받아들였다고 한다. 더불어민주당 김남준(오른쪽), 김문수 의원이 13일 서울 여의도 국회 소통관에서 한준호 행정안전부 장관 후보자 임명 촉구 관련 기자회견을 하고 있다. 이 대통령이 임명을 강행하자 민주당에선 \"이제 망하는 일만 남았다\"(수도권 초선 의원)는 자조가 나왔다.",
+   "press": "한국일보",
+   "source": "한국일보",
+   "link": "https://n.news.naver.com/article/469/0000971427",
    "selection": "정치",
-   "feed": "뉴스 01. [단독] “의원직 총사퇴 최악 자폭”…국힘 텔레방 발칵 뒤집혔다\n\n\n\n출처: 중앙일보 / https://n.news.naver.com/article/025/0003572088"
+   "feed": "뉴스 01. \"이제 망하는 일만\" 與 설득도 소용없었다… 李, 한준호 임명 강행한 '속사정'\n\n이재명 대통령이 14일 한준호 행정안전부 장관 임명을 재가하자 더불어민주당 곳곳에선 깊은 한숨이 터져 나왔다. 민주당 의원들은 이날 \"인사권자인 대통령의 임명 의지가 강했다\"고 강변했지만, 국정 운영에 공동 책임을 지는 집권 여당으로서 정치적 후폭풍을 피하기 어려운 처지다. 민주당 의원들은 13일을 기점으로 이 대통령의 임명 의지가 뚜렷해지자 사실상 설득을 포기하는 분위기가 됐다고 입을 모았다.\n\n'이 대통령의 복심'으로 불리는 김남준 의원이 전날 오후 한 장관 임명을 촉구하는 기자회견에 나선 것도 당내에선 이 대통령이 임명 쪽으로 결심을 굳혔다는 신호로 받아들였다고 한다. 더불어민주당 김남준(오른쪽), 김문수 의원이 13일 서울 여의도 국회 소통관에서 한준호 행정안전부 장관 후보자 임명 촉구 관련 기자회견을 하고 있다. 이 대통령이 임명을 강행하자 민주당에선 \"이제 망하는 일만 남았다\"(수도권 초선 의원)는 자조가 나왔다.\n\n출처: 한국일보 / https://n.news.naver.com/article/469/0000971427"
   },
   {
    "no": 3,
    "kind": "point",
    "label": "뉴스 02",
    "file": "03.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-14/03.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-14/03.png",
-   "pngBytes": 572165,
-   "title": "한준호, 이 대통령 글 30분 뒤 \"검증은 사실에 기초해야\"",
-   "summary": "",
-   "summary_long": "",
-   "press": "MBC",
-   "source": "MBC",
-   "link": "https://n.news.naver.com/article/214/0001541777",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-16/03.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-16/03.png",
+   "pngBytes": 1900495,
+   "title": "\"국민 언제나 옳다\"던 李대통령, '찬성 17%' 한준호 임명 밀어붙인 속사정",
+   "summary": "이재명 대통령이 부정적인 여론과 더불어민주당 내부의 만류에도 한준호 행정안전부 장관의 임명을 강행했다. 민주당 의원들이 청년층과 중도층의 이탈을 우려하며 설득에 나섰지만…",
+   "summary_long": "이재명 대통령이 부정적인 여론과 더불어민주당 내부의 만류에도 한준호 행정안전부 장관의 임명을 강행했다. 민주당 의원들이 청년층과 중도층의 이탈을 우려하며 설득에 나섰지만 이 대통령의 임명 의지는 확고했던 것으로 전해졌다. 한 장관 임명한 날, 대통령 지지율 취임 이후 최저치.\n\n정치권에 따르면 민주당 의원들은 여러 경로를 통해 이 대통령에게 한 장관의 임명을 재고해 달라는 의견을 전달했으나 설득에 실패한 것으로 전해졌다. 민주당 내부에서는 지난 13일부터 이 대통령의 임명 의지가 분명해지면서 사실상 설득을 포기한 것으로 알려졌다. 여기에 이 대통령의 측근으로 알려진 김남준 민주당 의원이 같은 날 한 장관의 임명을 촉구하는 기자회견에 나선 것도 당내에서는 대통령의 임명 의지를 보여주는 신호로 받아들여졌다.",
+   "press": "파이낸셜뉴스",
+   "source": "파이낸셜뉴스",
+   "link": "https://n.news.naver.com/article/014/0005619171",
    "selection": "정치",
-   "feed": "뉴스 02. 한준호, 이 대통령 글 30분 뒤 \"검증은 사실에 기초해야\"\n\n\n\n출처: MBC / https://n.news.naver.com/article/214/0001541777"
+   "feed": "뉴스 02. \"국민 언제나 옳다\"던 李대통령, '찬성 17%' 한준호 임명 밀어붙인 속사정\n\n이재명 대통령이 부정적인 여론과 더불어민주당 내부의 만류에도 한준호 행정안전부 장관의 임명을 강행했다. 민주당 의원들이 청년층과 중도층의 이탈을 우려하며 설득에 나섰지만 이 대통령의 임명 의지는 확고했던 것으로 전해졌다. 한 장관 임명한 날, 대통령 지지율 취임 이후 최저치.\n\n정치권에 따르면 민주당 의원들은 여러 경로를 통해 이 대통령에게 한 장관의 임명을 재고해 달라는 의견을 전달했으나 설득에 실패한 것으로 전해졌다. 민주당 내부에서는 지난 13일부터 이 대통령의 임명 의지가 분명해지면서 사실상 설득을 포기한 것으로 알려졌다. 여기에 이 대통령의 측근으로 알려진 김남준 민주당 의원이 같은 날 한 장관의 임명을 촉구하는 기자회견에 나선 것도 당내에서는 대통령의 임명 의지를 보여주는 신호로 받아들여졌다.\n\n출처: 파이낸셜뉴스 / https://n.news.naver.com/article/014/0005619171"
   },
   {
    "no": 4,
    "kind": "point",
    "label": "뉴스 03",
    "file": "04.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-14/04.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-14/04.png",
-   "pngBytes": 605537,
-   "title": "[단독]로스쿨생 대표 전원-재학생 1063명도 탄핵 반대…“권력분립 원칙 존중하라”",
-   "summary": "",
-   "summary_long": "",
-   "press": "동아일보",
-   "source": "동아일보",
-   "link": "https://n.news.naver.com/article/020/0003769341",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-16/04.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-16/04.png",
+   "pngBytes": 1428607,
+   "title": "세탁바구니엔 5천만원, 서랍엔 10억 전환사채…체납자 백태",
+   "summary": "강제징수를 피하려는 정황을 포착한 국세청 직원들이 A씨의 고급 아파트를 찾아갔지만 A씨의 어머니는 A씨가 살지 않는다며 문을 열어주지 않았다. \"내년부터 신고포상금 한도…",
+   "summary_long": "강제징수를 피하려는 정황을 포착한 국세청 직원들이 A씨의 고급 아파트를 찾아갔지만 A씨의 어머니는 A씨가 살지 않는다며 문을 열어주지 않았다. 국세청은 A씨 등 고액 체납자 914명을 대상으로 재산추적조사를 벌여 지금까지 현금과 채권 519억원을 확보했다며 주요 사례를 15일 공개했다. 탐문·잠복 끝에 국세청은 D씨가 배우자 소유 아파트 같은 동 위층에서 거주한다는 사실을 확인했다.\n\n자녀 명의 가등기로 공매 막았지만…계약금 오간 흔적 없어　　건축업체 대표 F씨가 종합소득세 약 5억원을 체납하자 국세청은 F씨의 부동산을 압류하고 한국자산관리공사(캠코)에 공매를 의뢰했다. \"내년부터 신고포상금 한도 없어…은닉재산 적극 신고\" 당부　　국세청은 올해 들어 지난달까지 고액·상습 체납자에 대한 재산추적조사로 총 3조2천억원어치를 확보했다고 밝혔다. 국세청 강종훈 징세법무국장은 \"국세청 홈페이지에 공개된 고액·상습 체납자 명단을 참고해 적극적으로 신고해 달라\"며 \"앞으로도 고의적 납부 기피자에 대해 재산추적 조사, 행정제재 등 가용한 모든 수단을 동원해 끝까지 추적·환수할 방침\"이라고 강조했다.",
+   "press": "연합뉴스",
+   "source": "연합뉴스",
+   "link": "https://n.news.naver.com/article/001/0016499756",
    "selection": "경제·시사",
-   "feed": "뉴스 03. [단독]로스쿨생 대표 전원-재학생 1063명도 탄핵 반대…“권력분립 원칙 존중하라”\n\n\n\n출처: 동아일보 / https://n.news.naver.com/article/020/0003769341"
+   "feed": "뉴스 03. 세탁바구니엔 5천만원, 서랍엔 10억 전환사채…체납자 백태\n\n강제징수를 피하려는 정황을 포착한 국세청 직원들이 A씨의 고급 아파트를 찾아갔지만 A씨의 어머니는 A씨가 살지 않는다며 문을 열어주지 않았다. 국세청은 A씨 등 고액 체납자 914명을 대상으로 재산추적조사를 벌여 지금까지 현금과 채권 519억원을 확보했다며 주요 사례를 15일 공개했다. 탐문·잠복 끝에 국세청은 D씨가 배우자 소유 아파트 같은 동 위층에서 거주한다는 사실을 확인했다.\n\n자녀 명의 가등기로 공매 막았지만…계약금 오간 흔적 없어　　건축업체 대표 F씨가 종합소득세 약 5억원을 체납하자 국세청은 F씨의 부동산을 압류하고 한국자산관리공사(캠코)에 공매를 의뢰했다. \"내년부터 신고포상금 한도 없어…은닉재산 적극 신고\" 당부　　국세청은 올해 들어 지난달까지 고액·상습 체납자에 대한 재산추적조사로 총 3조2천억원어치를 확보했다고 밝혔다. 국세청 강종훈 징세법무국장은 \"국세청 홈페이지에 공개된 고액·상습 체납자 명단을 참고해 적극적으로 신고해 달라\"며 \"앞으로도 고의적 납부 기피자에 대해 재산추적 조사, 행정제재 등 가용한 모든 수단을 동원해 끝까지 추적·환수할 방침\"이라고 강조했다.\n\n출처: 연합뉴스 / https://n.news.naver.com/article/001/0016499756"
   },
   {
    "no": 5,
    "kind": "point",
    "label": "뉴스 04",
    "file": "05.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-14/05.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-14/05.png",
-   "pngBytes": 578804,
-   "title": "\"영포티는 ㅇㅇ 금지\"... 나이 값 못하는 중년? 40대는 억울하다",
-   "summary": "",
-   "summary_long": "",
-   "press": "한국일보",
-   "source": "한국일보",
-   "link": "https://n.news.naver.com/article/469/0000971033",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-16/05.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-16/05.png",
+   "pngBytes": 1712334,
+   "title": "15살 소녀와 연인 관계?…실체는 120차례 끔찍한 성착취",
+   "summary": "10대 청소년을 성폭행한 뒤 연인 관계를 유지하며 장기간 성적으로 착취한 30대 남성이 실형을 선고받고 법정구속됐습니다. 재판부는 \"지적·사회적 능력과 성적 자기정체성이…",
+   "summary_long": "10대 청소년을 성폭행한 뒤 연인 관계를 유지하며 장기간 성적으로 착취한 30대 남성이 실형을 선고받고 법정구속됐습니다. 대전지법 천안지원 형사1부(부장판사 조영진)는 아동·청소년의 성보호에 관한 법률 위반(위계 등 간음) 등 혐의로 불구속 기소된 A씨에게 징역 5년을 선고했다고 밝혔습니다. A씨는 자신의 집에서 B양을 성폭행한 것을 비롯해 이후 약 2년 동안 120여 차례에 걸쳐 성적 착취를 한 혐의를 받습니다.\n\n이후 성인이 된 B양은 A씨를 고소했고, 법원은 A씨가 피해자를 장기간 성적으로 학대한 것으로 판단했습니다. 재판부는 \"지적·사회적 능력과 성적 자기정체성이 형성되는 과정에 있던 피해자를 성폭행한 뒤 관계를 이어간 것은 비정상적이고 왜곡된 성적 자기정체성의 발현으로 봐야 한다\"고 지적했습니다. 그러면서 \"나이 어린 피해자를 장기간 성폭행한 죄질이 매우 좋지 않다\"며 \"피해자는 정신과 치료를 받을 정도의 고통을 겪고 있지만 피고인은 납득하기 어려운 변명으로 책임을 회피하고 있어 엄한 처벌이 불가피하다\"고 밝혔습니다.",
+   "press": "JTBC",
+   "source": "JTBC",
+   "link": "https://n.news.naver.com/article/437/0000525616",
    "selection": "경제·시사",
-   "feed": "뉴스 04. \"영포티는 ㅇㅇ 금지\"... 나이 값 못하는 중년? 40대는 억울하다\n\n\n\n출처: 한국일보 / https://n.news.naver.com/article/469/0000971033"
+   "feed": "뉴스 04. 15살 소녀와 연인 관계?…실체는 120차례 끔찍한 성착취\n\n10대 청소년을 성폭행한 뒤 연인 관계를 유지하며 장기간 성적으로 착취한 30대 남성이 실형을 선고받고 법정구속됐습니다. 대전지법 천안지원 형사1부(부장판사 조영진)는 아동·청소년의 성보호에 관한 법률 위반(위계 등 간음) 등 혐의로 불구속 기소된 A씨에게 징역 5년을 선고했다고 밝혔습니다. A씨는 자신의 집에서 B양을 성폭행한 것을 비롯해 이후 약 2년 동안 120여 차례에 걸쳐 성적 착취를 한 혐의를 받습니다.\n\n이후 성인이 된 B양은 A씨를 고소했고, 법원은 A씨가 피해자를 장기간 성적으로 학대한 것으로 판단했습니다. 재판부는 \"지적·사회적 능력과 성적 자기정체성이 형성되는 과정에 있던 피해자를 성폭행한 뒤 관계를 이어간 것은 비정상적이고 왜곡된 성적 자기정체성의 발현으로 봐야 한다\"고 지적했습니다. 그러면서 \"나이 어린 피해자를 장기간 성폭행한 죄질이 매우 좋지 않다\"며 \"피해자는 정신과 치료를 받을 정도의 고통을 겪고 있지만 피고인은 납득하기 어려운 변명으로 책임을 회피하고 있어 엄한 처벌이 불가피하다\"고 밝혔습니다.\n\n출처: JTBC / https://n.news.naver.com/article/437/0000525616"
   },
   {
    "no": 6,
    "kind": "point",
    "label": "뉴스 05",
    "file": "06.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-14/06.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-14/06.png",
-   "pngBytes": 590468,
-   "title": "“국민 분노 숫자로 보여줄 것”…주진우, 조희대 탄핵 반대 서명운동 돌입",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-16/06.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-16/06.png",
+   "pngBytes": 600568,
+   "title": "조희대 탄핵 후 쏟아진 대학가 시국선언…김동아 \"복붙 수준\" 박균택 \"경위 의심\"",
    "summary": "",
    "summary_long": "",
-   "press": "매일경제",
-   "source": "매일경제",
-   "link": "https://n.news.naver.com/article/009/0005777082",
+   "press": "JTBC",
+   "source": "JTBC",
+   "link": "https://n.news.naver.com/article/437/0000525620",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 05. “국민 분노 숫자로 보여줄 것”…주진우, 조희대 탄핵 반대 서명운동 돌입\n\n\n\n출처: 매일경제 / https://n.news.naver.com/article/009/0005777082"
+   "feed": "뉴스 05. 조희대 탄핵 후 쏟아진 대학가 시국선언…김동아 \"복붙 수준\" 박균택 \"경위 의심\"\n\n\n\n출처: JTBC / https://n.news.naver.com/article/437/0000525620"
   },
   {
    "no": 7,
    "kind": "point",
    "label": "뉴스 06",
    "file": "07.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-14/07.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-14/07.png",
-   "pngBytes": 1218433,
-   "title": "오세훈, 조희대 탄핵 규탄 1인 시위…\"판결 불만에 법관 겁박은 독재\"",
-   "summary": "정파·이념 초월한 연대 예고오세훈 서울시장이 조희대 대법원장 탄핵소추안의 국회 가결을 규탄하는 1인 시위에 나섰다. 오 시장은 \"국민이 국회에 탄핵소추권을 부여한 것은…",
-   "summary_long": "정파·이념 초월한 연대 예고오세훈 서울시장이 조희대 대법원장 탄핵소추안의 국회 가결을 규탄하는 1인 시위에 나섰다. 오세훈 서울시장이 13일 서울 세종대로 광화문광장에서 조희대 대법원장 탄핵을 규탄하고 민주주의 수호를 촉구하는 1인 시위를 하고 있다. 오 시장은 13일 오전 10시30분부터 약 30분간 서울 광화문광장에서 1인 피켓 시위를 벌이고 대국민 성명을 발표했다.\n\n오 시장은 \"국민이 국회에 탄핵소추권을 부여한 것은 헌법을 지키라는 것이지 헌법을 파괴하라는 것이 아니다\"라며 \"이번 탄핵에 찬성표를 던진 169명의 의원들 역시 독재를 위한 내란에 부역한 책임을 결코 면할 수 없을 것\"이라고 비판했다. 헌재를 향해서는 \"오직 헌법과 법률에 따라 이번 탄핵심판 청구를 신속히 심리하고 기각해 내란 시도를 무산시켜 주시기 바란다\"며 조 대법원장의 조속한 직무 복귀를 촉구했다. 성명 발표 후 기자들과 만나 구체적인 연대 방안에 대해 \"헌법정신이 중차대한 시점에 시민사회와 모든 정파가 마음을 모을 때 저지가 가능하다고 본다\"며 \"일단 헌법재판소 심리 경과를 지켜보면서 시기와 방법을 강구할 생각\"이라고 답했다.",
-   "press": "아시아경제",
-   "source": "아시아경제",
-   "link": "https://n.news.naver.com/article/277/0005855595",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-16/07.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-16/07.png",
+   "pngBytes": 2345784,
+   "title": "曺 탄핵 규탄 집회 참석한 한동훈...70대 여성이 던진 물건 맞아 '봉변'",
+   "summary": "경북 경산시 영남대 정문앞에서 15일 오후 열린 '조희대 대법원장 탄핵 규탄 집회'에 참석한 무소속 한동훈 의원이 시민이 던진 물건에 얼굴을 맞아 쓰러지는 초유의 사건이…",
+   "summary_long": "경북 경산시 영남대 정문앞에서 15일 오후 열린 '조희대 대법원장 탄핵 규탄 집회'에 참석한 무소속 한동훈 의원이 시민이 던진 물건에 얼굴을 맞아 쓰러지는 초유의 사건이 발생했다. 15일 오후 경북 경산시 대구도시철도 영남대역 4번 출구 앞에서 열린 조희대 대법원장 탄핵 추진 규탄 집회에 참석한 무소속 한동훈 의원이 시민이 던진물건에 얼굴을 맞는 돌발 상황이 일어났다. 연합뉴스 한 의원은 이날 5시55분쯤 영남대 총학생회가 주관한 '대한민국 헌정 질서와 법치주의를 위한 대학생 공동집회'에 참석했다.\n\n영남대 총학생회가 주관한 '대한민국 헌정질서와 법치주의를 위한 대학생 공동집회'에서 학생과 시민들이 조희대 대법원장 탄핵 추진 규탄 집회에 참석하고 있다. 독자 제공 이 과정에서 한 의원이 자신을 향해 날아든 물체에 얼굴을 맞고 주저앉았다가, 다시 일어나기도 했다. 경찰 관계자는 \"해당 여성에 대해 폭행 또는 특수 폭행 등 혐의로 수사 착수 여부를 검토하는 중\"이라고 말했다.",
+   "press": "세계일보",
+   "source": "세계일보",
+   "link": "https://n.news.naver.com/article/022/0004183322",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 06. 오세훈, 조희대 탄핵 규탄 1인 시위…\"판결 불만에 법관 겁박은 독재\"\n\n정파·이념 초월한 연대 예고오세훈 서울시장이 조희대 대법원장 탄핵소추안의 국회 가결을 규탄하는 1인 시위에 나섰다. 오세훈 서울시장이 13일 서울 세종대로 광화문광장에서 조희대 대법원장 탄핵을 규탄하고 민주주의 수호를 촉구하는 1인 시위를 하고 있다. 오 시장은 13일 오전 10시30분부터 약 30분간 서울 광화문광장에서 1인 피켓 시위를 벌이고 대국민 성명을 발표했다.\n\n오 시장은 \"국민이 국회에 탄핵소추권을 부여한 것은 헌법을 지키라는 것이지 헌법을 파괴하라는 것이 아니다\"라며 \"이번 탄핵에 찬성표를 던진 169명의 의원들 역시 독재를 위한 내란에 부역한 책임을 결코 면할 수 없을 것\"이라고 비판했다. 헌재를 향해서는 \"오직 헌법과 법률에 따라 이번 탄핵심판 청구를 신속히 심리하고 기각해 내란 시도를 무산시켜 주시기 바란다\"며 조 대법원장의 조속한 직무 복귀를 촉구했다. 성명 발표 후 기자들과 만나 구체적인 연대 방안에 대해 \"헌법정신이 중차대한 시점에 시민사회와 모든 정파가 마음을 모을 때 저지가 가능하다고 본다\"며 \"일단 헌법재판소 심리 경과를 지켜보면서 시기와 방법을 강구할 생각\"이라고 답했다.\n\n출처: 아시아경제 / https://n.news.naver.com/article/277/0005855595"
+   "feed": "뉴스 06. 曺 탄핵 규탄 집회 참석한 한동훈...70대 여성이 던진 물건 맞아 '봉변'\n\n경북 경산시 영남대 정문앞에서 15일 오후 열린 '조희대 대법원장 탄핵 규탄 집회'에 참석한 무소속 한동훈 의원이 시민이 던진 물건에 얼굴을 맞아 쓰러지는 초유의 사건이 발생했다. 15일 오후 경북 경산시 대구도시철도 영남대역 4번 출구 앞에서 열린 조희대 대법원장 탄핵 추진 규탄 집회에 참석한 무소속 한동훈 의원이 시민이 던진물건에 얼굴을 맞는 돌발 상황이 일어났다. 연합뉴스 한 의원은 이날 5시55분쯤 영남대 총학생회가 주관한 '대한민국 헌정 질서와 법치주의를 위한 대학생 공동집회'에 참석했다.\n\n영남대 총학생회가 주관한 '대한민국 헌정질서와 법치주의를 위한 대학생 공동집회'에서 학생과 시민들이 조희대 대법원장 탄핵 추진 규탄 집회에 참석하고 있다. 독자 제공 이 과정에서 한 의원이 자신을 향해 날아든 물체에 얼굴을 맞고 주저앉았다가, 다시 일어나기도 했다. 경찰 관계자는 \"해당 여성에 대해 폭행 또는 특수 폭행 등 혐의로 수사 착수 여부를 검토하는 중\"이라고 말했다.\n\n출처: 세계일보 / https://n.news.naver.com/article/022/0004183322"
   },
   {
    "no": 8,
    "kind": "point",
    "label": "뉴스 07",
    "file": "08.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-14/08.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-14/08.png",
-   "pngBytes": 1617805,
-   "title": "주진우, ‘조희대 탄핵 반대’ 서명운동 돌입…“분노, 숫자로 보여주겠다”",
-   "summary": "국민의힘 주진우 의원은 조희대 대법원장 탄핵 반대 범국민 서명운동을 시작하겠다며, “탄핵에 대한 국민의 분노를 숫자로 보여주겠다”고 밝혔습니다. 주 의원은 서명운동에…",
-   "summary_long": "국민의힘 주진우 의원은 조희대 대법원장 탄핵 반대 범국민 서명운동을 시작하겠다며, “탄핵에 대한 국민의 분노를 숫자로 보여주겠다”고 밝혔습니다. 주 의원은 오늘(13일) 국회에서 기자회견을 열고 “온라인은 물론, 집회 현장을 방문해 광장에서 (탄핵 반대) 오프라인 서명 운동도 동시에 진행할 것”이라며 이같이 말했습니다. 주 의원은 서명운동에 조희대 대법원장 탄핵 반대, 삼권분립 수호, 헌재의 신속한 기각 촉구 등의 내용을 담을 거라며, 모인 서명들을 헌법재판소에 제출할 계획이라고 설명했습니다.\n\n그러면서 헌법재판소에는 “대법원장 직무 정지가 길어질수록 삼권분립이 완전히 붕괴할 수밖에 없다”며 “국민에게 고스란히 피해가 전가되는 만큼 헌재는 신속히 탄핵을 기각해야 한다”고 촉구했습니다.",
-   "press": "KBS",
-   "source": "KBS",
-   "link": "https://n.news.naver.com/article/056/0012312200",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-16/08.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-16/08.png",
+   "pngBytes": 575996,
+   "title": "\"배신자!\" 집회 현장서 봉변 당한 한동훈…\"저는 괜찮습니다\"",
+   "summary": "",
+   "summary_long": "",
+   "press": "이데일리",
+   "source": "이데일리",
+   "link": "https://n.news.naver.com/article/018/0006425930",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 07. 주진우, ‘조희대 탄핵 반대’ 서명운동 돌입…“분노, 숫자로 보여주겠다”\n\n국민의힘 주진우 의원은 조희대 대법원장 탄핵 반대 범국민 서명운동을 시작하겠다며, “탄핵에 대한 국민의 분노를 숫자로 보여주겠다”고 밝혔습니다. 주 의원은 오늘(13일) 국회에서 기자회견을 열고 “온라인은 물론, 집회 현장을 방문해 광장에서 (탄핵 반대) 오프라인 서명 운동도 동시에 진행할 것”이라며 이같이 말했습니다. 주 의원은 서명운동에 조희대 대법원장 탄핵 반대, 삼권분립 수호, 헌재의 신속한 기각 촉구 등의 내용을 담을 거라며, 모인 서명들을 헌법재판소에 제출할 계획이라고 설명했습니다.\n\n그러면서 헌법재판소에는 “대법원장 직무 정지가 길어질수록 삼권분립이 완전히 붕괴할 수밖에 없다”며 “국민에게 고스란히 피해가 전가되는 만큼 헌재는 신속히 탄핵을 기각해야 한다”고 촉구했습니다.\n\n출처: KBS / https://n.news.naver.com/article/056/0012312200"
+   "feed": "뉴스 07. \"배신자!\" 집회 현장서 봉변 당한 한동훈…\"저는 괜찮습니다\"\n\n\n\n출처: 이데일리 / https://n.news.naver.com/article/018/0006425930"
   },
   {
    "no": 9,
    "kind": "outro",
    "label": "뒷장",
    "file": "09.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-14/09.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-14/09.png",
-   "pngBytes": 1346388
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-16/09.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-16/09.png",
+   "pngBytes": 1345919
   }
  ],
- "caption": "📰 12월 14일 오늘의 뉴스\n\n1. [단독] “의원직 총사퇴 최악 자폭”…국힘 텔레방 발칵 뒤집혔다\n2. 한준호, 이 대통령 글 30분 뒤 \"검증은 사실에 기초해야\"\n3. [단독]로스쿨생 대표 전원-재학생 1063명도 탄핵 반대…“권력분립 원칙 존중하라”\n4. \"영포티는 ㅇㅇ 금지\"... 나이 값 못하는 중년? 40대는 억울하다\n5. “국민 분노 숫자로 보여줄 것”…주진우, 조희대 탄핵 반대 서명운동 돌입\n6. 오세훈, 조희대 탄핵 규탄 1인 시위…\"판결 불만에 법관 겁박은 독재\"\n   정파·이념 초월한 연대 예고오세훈 서울시장이 조희대 대법원장 탄핵소추안의 국회 가결을 규탄하는 1인 시위에 나섰다. 오 시장은 \"국민이 국회에 탄핵소추권을 부여한 것은…\n7. 주진우, ‘조희대 탄핵 반대’ 서명운동 돌입…“분노, 숫자로 보여주겠다”\n   국민의힘 주진우 의원은 조희대 대법원장 탄핵 반대 범국민 서명운동을 시작하겠다며, “탄핵에 대한 국민의 분노를 숫자로 보여주겠다”고 밝혔습니다. 주 의원은 서명운동에…\n\n🗣 “이번 탄핵에 찬성표를 던진 169명의 의원들 역시 독재를 위한 내란에 부역한 책임을 결코 면할 수 없을 것”\n이 발언을 그대로 실은 보도 10건 · 주간조선 · 천지일보 · 경기일보 · 미주중앙일보\n· 주간조선 — 1인 시위 나선 오세훈 \"조희대 탄핵 찬성 169명, 내란 부역 책임 못 면할 것\"\n· 천지일보 — 오세훈 “대법원장 탄핵 찬성 169명… 독재 위한 내란 부역책임 면할 수 없어”\n· 경기일보 — 오세훈 “대한민국은 이재명 한 사람 위한 나라 아냐…법관 겁박이 바로 독재”\n· 미주중앙일보 — 오세훈, 광화문서 1인 시위…“대법원장 탄핵 찬성 169명, 내란에 부역”\n· 프레시안 — [속보] 오세훈 \"청년·학생 들고일어났을 때 정권 유지된 적 없어\"\n\n자세한 내용은 각 카드에서 확인하세요.\n\n#뉴스 #뉴스요약 #시사 #대학생 #오늘의뉴스 #뉴보대 #한국대학생포럼 #대통령실\n\n출처: KBS, MBC, 동아일보, 매일경제, 아시아경제, 중앙일보, 한국일보"
+ "caption": "📰 12월 16일 오늘의 뉴스\n\n1. \"이제 망하는 일만\" 與 설득도 소용없었다… 李, 한준호 임명 강행한 '속사정'\n   이재명 대통령이 14일 한준호 행정안전부 장관 임명을 재가하자 더불어민주당 곳곳에선 깊은 한숨이 터져 나왔다. 민주당 의원들은 이날 \"인사권자인 대통령의 임명 의지가…\n2. \"국민 언제나 옳다\"던 李대통령, '찬성 17%' 한준호 임명 밀어붙인 속사정\n   이재명 대통령이 부정적인 여론과 더불어민주당 내부의 만류에도 한준호 행정안전부 장관의 임명을 강행했다. 민주당 의원들이 청년층과 중도층의 이탈을 우려하며 설득에 나섰지만…\n3. 세탁바구니엔 5천만원, 서랍엔 10억 전환사채…체납자 백태\n   강제징수를 피하려는 정황을 포착한 국세청 직원들이 A씨의 고급 아파트를 찾아갔지만 A씨의 어머니는 A씨가 살지 않는다며 문을 열어주지 않았다. \"내년부터 신고포상금 한도…\n4. 15살 소녀와 연인 관계?…실체는 120차례 끔찍한 성착취\n   10대 청소년을 성폭행한 뒤 연인 관계를 유지하며 장기간 성적으로 착취한 30대 남성이 실형을 선고받고 법정구속됐습니다. 재판부는 \"지적·사회적 능력과 성적 자기정체성이…\n5. 조희대 탄핵 후 쏟아진 대학가 시국선언…김동아 \"복붙 수준\" 박균택 \"경위 의심\"\n6. 曺 탄핵 규탄 집회 참석한 한동훈...70대 여성이 던진 물건 맞아 '봉변'\n   경북 경산시 영남대 정문앞에서 15일 오후 열린 '조희대 대법원장 탄핵 규탄 집회'에 참석한 무소속 한동훈 의원이 시민이 던진 물건에 얼굴을 맞아 쓰러지는 초유의 사건이…\n7. \"배신자!\" 집회 현장서 봉변 당한 한동훈…\"저는 괜찮습니다\"\n\n🗣 “허위 사실을 만들어 퍼뜨리는 행위에 대해서는 그에 상응하는 책임을 반드시 묻겠다”\n이 발언을 그대로 실은 보도 10건 · 한국일보 · 부산파이낸셜뉴스 · KBC광주방송 · 연합뉴스TV\n· 한국일보 — \"이제 망하는 일만\" 與 설득도 소용없었다… 李, 한준호 임명 강행한 '속사정'\n· 부산파이낸셜뉴스 — \"국민 언제나 옳다\"던 李대통령, '찬성 17%' 한준호 임명 밀어붙인 속사정\n· KBC광주방송 — 한준호 \"유흥업소 동영상·스폰서 의혹 모두 사실무근…반드시 책임 묻겠다\"\n· 연합뉴스TV — 한준호, 스폰서 의혹 부인…\"허위사실 유포 책임\"\n· 연합뉴스 — 한준호 \"스폰서 의혹 등 사실무근…허위사실 유포 책임 묻겠다\"\n\n자세한 내용은 각 카드에서 확인하세요.\n\n#뉴스 #뉴스요약 #시사 #대학생 #오늘의뉴스 #뉴보대 #한국대학생포럼 #대통령실\n\n출처: JTBC, 세계일보, 연합뉴스, 이데일리, 파이낸셜뉴스, 한국일보"
 }
