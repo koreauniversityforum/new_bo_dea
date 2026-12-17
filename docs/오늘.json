@@ -1,263 +1,208 @@
 {
- "date": "2026-12-16",
- "generated_at": "2026-12-16T19:01:49+09:00",
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T11:56:21+09:00",
  "mode": "daily",
- "window_start": "2026-12-15T00:00:00+09:00",
- "window_end": "2026-12-15T23:59:59+09:00",
+ "window_start": "2026-12-16T00:00:00+09:00",
+ "window_end": "2026-12-16T23:59:59+09:00",
  "outro": true,
  "items": [
   {
-   "title": "한동훈 의원 영남대 집회에서 ‘배신자’ 항의와 함께 봉변",
-   "source": "대구MBC",
-   "url": "https://n.news.naver.com/article/657/0000058557",
-   "published_at": "2026-12-15T18:18:16+09:00",
+   "title": "이 대통령, 강금실 등 임명 수순...지지율 첫 20%대",
+   "source": "YTN",
+   "url": "https://n.news.naver.com/article/052/0002447792",
+   "published_at": "2026-12-16T18:21:44+09:00",
    "section_id": "100",
-   "view_rank": 1,
+   "view_rank": 2,
    "selection": "정치",
-   "summary": "한동훈 의원 영남대 집회에서 ‘배신자’ 항의와 함께 봉변. 기사의 섹션 정보는 해당 언론사의 분류를 따르고 있습니다.",
-   "summary_long": "한동훈 의원 영남대 집회에서 ‘배신자’ 항의와 함께 봉변. 이동 통신망을 이용하여 음성을 재생하면 별도의 데이터 통화료가 부과될 수 있습니다. 기사의 섹션 정보는 해당 언론사의 분류를 따르고 있습니다.\n\n언론사는 개별 기사를 2개 이상 섹션으로 중복 분류할 수 있습니다.닫기. AI가 생성한 요약으로 정확하지 않을 수 있어요.트럼프 명령 시 96시간 내 작전 개시 이스라엘 협력 및 중간선거 이후 전망. AI가 생성한 요약으로 정확하지 않을 수 있어요.내란 특검 구형에 새공무원노조 대구시정 공백 우려 및 대책 촉구.",
-   "press": "대구MBC",
+   "summary": "이재명 대통령이 강금실 국정원장 후보자와 임웅순 외교부 장관 후보자 등의 청문보고서 재송부를 국회에 요청하며, 임명 수순에 돌입했습니다. 이재명 대통령이 임웅순 외교부…",
+   "summary_long": "이재명 대통령이 강금실 국정원장 후보자와 임웅순 외교부 장관 후보자 등의 청문보고서 재송부를 국회에 요청하며, 임명 수순에 돌입했습니다. 청와대는 한미정상회담이 임박했고, 엄중한 외교 안보 상황을 염두에 둔 조치라고 설명했는데, 일부 여론조사에서 대통령 지지율은 처음 20%대를 기록했습니다. 이와 함께, 보고서 채택 시한이 끝난 강금실 국정원장 후보자와 홍익표 통일부 장관 후보자에 대해서도 모레(18일)까지 재송부를 요구했습니다.\n\n인사청문회법상 청문보고서 채택 시한이 만료된 이후부터 10일 이내로 기간을 정해 청문보고서 재송부를 요청할 수 있고, 이후부턴 대통령이 채택 없이 임명이 가능합니다. 이 대통령 지지율은 조희대 대법원장 탄핵 소추 사태와 한준호 행정안전부 장관 논란을 거치며, 처음 20%대를 기록했단 여론조사가 나왔습니다. 대법원장 탄핵 소추 사태 여파가 지속되고 있는 데다, 이 대통령의 한준호 장관 임명 후폭풍까지 겹치면서, 당분간 지지율 하락 흐름이 이어질 수 있단 관측도 나옵니다.",
+   "press": "YTN",
    "photo": "01.jpg"
   },
   {
-   "title": "\"이제 망하는 일만\" 與 설득도 소용없었다… 李, 한준호 임명 강행한 '속사정'",
-   "source": "한국일보",
-   "url": "https://n.news.naver.com/article/469/0000971427",
-   "published_at": "2026-12-15T04:31:55+09:00",
+   "title": "민주당에 '한준호 강행' 이유 물었더니…\"추미애 견제\" \"레임덕 될까봐\"",
+   "source": "시사저널",
+   "url": "https://n.news.naver.com/article/586/0000144517",
+   "published_at": "2026-12-16T19:00:10+09:00",
    "section_id": "100",
-   "view_rank": 1,
+   "view_rank": 3,
    "selection": "정치",
-   "summary": "이재명 대통령이 14일 한준호 행정안전부 장관 임명을 재가하자 더불어민주당 곳곳에선 깊은 한숨이 터져 나왔다. 민주당 의원들은 이날 \"인사권자인 대통령의 임명 의지가…",
-   "summary_long": "이재명 대통령이 14일 한준호 행정안전부 장관 임명을 재가하자 더불어민주당 곳곳에선 깊은 한숨이 터져 나왔다. 민주당 의원들은 이날 \"인사권자인 대통령의 임명 의지가 강했다\"고 강변했지만, 국정 운영에 공동 책임을 지는 집권 여당으로서 정치적 후폭풍을 피하기 어려운 처지다. 민주당 의원들은 13일을 기점으로 이 대통령의 임명 의지가 뚜렷해지자 사실상 설득을 포기하는 분위기가 됐다고 입을 모았다.\n\n'이 대통령의 복심'으로 불리는 김남준 의원이 전날 오후 한 장관 임명을 촉구하는 기자회견에 나선 것도 당내에선 이 대통령이 임명 쪽으로 결심을 굳혔다는 신호로 받아들였다고 한다. 더불어민주당 김남준(오른쪽), 김문수 의원이 13일 서울 여의도 국회 소통관에서 한준호 행정안전부 장관 후보자 임명 촉구 관련 기자회견을 하고 있다. 이 대통령이 임명을 강행하자 민주당에선 \"이제 망하는 일만 남았다\"(수도권 초선 의원)는 자조가 나왔다.",
+   "summary": "16일 시사저널 취재에 따르면, 여권 내부에서는 대통령이 한준호 장관 임명을 강행한 이유로 국민 눈높이보다 이재명 정부의 정치적 셈법이 더 강하게 작용된 것으로 보는…",
+   "summary_long": "거짓말과 전문성 부족, 인종차별 발언 등 각종 논란에 휩싸인 한준호 행정안전부 장관이 임명된 지 이틀 차, 민심은 여전히 차갑다. 한 장관에 대한 임명이 '부적합'하다고 생각하는 여론이 과반 이상인 상황에도 이재명 대통령이 12월14일 그를 임명하는 데 걸린 시간이다. 16일 시사저널 취재에 따르면, 여권 내부에서는 대통령이 한준호 장관 임명을 강행한 이유로 국민 눈높이보다 이재명 정부의 정치적 셈법이 더 강하게 작용된 것으로 보는 기류가 강하게 감지됐다.\n\n대통령 국정 지지율이 20%대로 추락할 수 있다는 우려가 강해지는 상황에서 한 장관을 낙마시킬 경우 인사 검증 실패를 인정하는 데 그치지 않고 대통령 리더십이 더욱 흔들릴 것이라는 판단이다. 한 친명계(親이재명) 의원도 \"기본적으로 한준호 장관에 대한 공격을 끊고 가려는 의도가 깔렸을 것\"이라면서 \"대통령 입장에서는 사퇴를 시켰을 때 상황을 수습할 수 있을까라는 고민이 있었을 것이라고 본다. 그러면서 \"당 내홍이 심한 상황에서 한 장관을 사퇴시키면 오히려 역풍이 더 커질 것이라고 본다.",
    "quotes": [
-    "여권 지지층이 (친명과 비명) 두 쪽으로 나뉘어 있는 상황에서 한 장관을 임명하지 않으면 자신을 강하게 지지해 온 지지자들마저 등 돌릴 수 있다는 위기감이 큰 것 같았다",
-    "모든 가용 수단을 동원해 대통령에게 '2030 여론이 너무 안 좋다' '중도층이 대거 이탈할 수 있다'는 의견을 전했지만 설득이 안 됐다",
-    "조희대 대법원장 탄핵에 대한 비판이 들끓는 상황에서 한 장관 임명을 강행했으니 국민 눈에는 정부·여당이 오만하게 비칠 것"
+    "대통령 입장에서는 사퇴를 시켰을 때 상황을 수습할 수 있을까라는 고민이 있었을 것이라고 본다. 다만 국정 지지율이 60% 이상이었다면 오히려 사퇴시켰을 수 있었지만, 지금처럼 지지율이 낮은 상황에서 사퇴시키는 것은 같이 죽자는 것",
+    "대통령이 지지율 반등의 모멘텀을 당장 만들기 어려운데, 대통령이 본인 인사에 문제가 없다는 판단 하에 우선 임명을 강행한 뒤 이후에 성과로 반전의 모멘텀을 만드는 게 낫다는 전략적 판단을 한 것으로 보인다",
+    "행안부가 담당하는 분야는 굉장히 광범위한데, 관할 영역에서 조금이라도 문제가 발생하면 정치적 파괴력이 상당히 클 것이다. 정권에 굉장히 큰 타격이 갈 수 있다"
    ],
-   "press": "한국일보",
+   "press": "시사저널",
    "photo": "02.jpg",
    "quoted": {
-    "quote": "조희대 대법원장 탄핵에 대한 비판이 들끓는 상황에서 한 장관 임명을 강행했으니 국민 눈에는 정부·여당이 오만하게 비칠 것",
-    "n": 2,
+    "quote": "행안부가 담당하는 분야는 굉장히 광범위한데, 관할 영역에서 조금이라도 문제가 발생하면 정치적 파괴력이 상당히 클 것이다. 정권에 굉장히 큰 타격이 갈 수 있다",
+    "n": 1,
     "verified": 0,
     "items": [
      {
-      "press": "한국일보",
-      "title": "\"이제 망하는 일만\" 與 설득도 소용없었다… 李, 한준호 임명 강행한 '속사정'",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5WV01rcGtSRmhGeWNxaExCRzlCMF9kaTFIX0dJYXBLZF9ZMEl1aG1qTkg1M243Z3VCdmFuZnVCRUZBMjU3dFh1NzN1MmYzM0hkdEVpQnh2WHc4V002bElPUENFazgyWXVydkNGSGx30gFzQVVfeXFMT2MyOEdMSm5TVG55b3JBUjBqUVpvaGs2Uk5lVnZ5a0xSVXQza3V4R0VRcXVGQnlObmEwQTVvTVR1ZUlQZHJvM0l6dDllQ0JySkVwNEhNWEZQQzZWdm11VmdOYjZXN1E5WWpTZXBQc0dvV0Jsbw?oc=5"
-     },
-     {
-      "press": "미디어오늘",
-      "title": "한준호 임명에 조선 “거짓 인생 살아도 장관” 경향 “대통령 ‘오기’ 국정 패착으로”",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByN1drTkYyZXlQZzR0aThrQ05lUU1lM0JwSWlnRmFXNllraUQzay1wSC1QNkdwV0RlVlFtOUtKRGZzSHVtOFFzdGljQmxXZm5TR0dycTJWQkJKREpGUnc5Sy0zb3RzMEQzVEYzYl9IRWk?oc=5"
+      "press": "시사저널",
+      "title": "민주당에 ‘한준호 강행’ 이유 물었더니…“추미애 견제” “레임덕 될까봐”",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XOTlkdHVBcDJjcDBqRmREdlBDN3p5X25pWElQeVM4QzBQUE9JYXBKQ28zaFN2dFdGQkFzYkxUTG14dDdWcVF1LTUtU1NBaUNHVGFRalZxVUFZLUVpLXNIZWxMRHpZNG1XTTd1bzFJVdIBc0FVX3lxTFBjOHNBSlE1cUpUcVlTd0RQeG5PeFBTcFZIQ0hTSUJOeDNVSjNmQ3JCZUdjR1JrbzAzNzVZVGQyTFQ3cjRJN3RKRk1JRUtxOVNUbTFJMkJXdVZISlE1SnpqdXpINlVSRElGVGFSajQ1NWZUaTg?oc=5"
      }
     ]
    }
   },
   {
-   "title": "\"내 딸 앗아가고도 아무렇지 않은 장윤기\"…엄마는 울부짖었다",
-   "source": "노컷뉴스",
-   "url": "https://n.news.naver.com/article/079/0004220346",
-   "published_at": "2026-12-15T13:17:11+09:00",
-   "section_id": "102",
-   "view_rank": 1,
-   "selection": "경제·시사",
-   "summary": "성범죄를 저지를 목적으로 접근해 여고생을 살해한 혐의로 1심에서 무기징역을 선고받은 장윤기의 항소심 재판이 열리자 유가족은 법정 최고형인 사형을 선고해달라고 호소했다.…",
-   "summary_long": "장윤기 항소심 첫 공판 지켜본 피해자 유가족 '통곡'. \"사형수 되고 싶다 조롱하던 장윤기, 형량 무겁다며 항소\" 성범죄를 저지를 목적으로 접근해 여고생을 살해한 혐의로 1심에서 무기징역을 선고받은 장윤기의 항소심 재판이 열리자 유가족은 법정 최고형인 사형을 선고해달라고 호소했다.\n\n강간 등 살인 혐의로 기소된 피고인 장윤기의 항소심 첫 공판을 지켜보고 나온 고(故) 이채원양의 어머니는 말을 잇지 못하고 흐느꼈다. 이 양의 어머니는 \"(사형수가 받는) 빨간 명찰이 멋있다며 사형수가 되고 싶다고 조롱하듯 외치면서도 정작 선고된 형량이 무겁다며 항소하는 등 장윤기는 여전히 파렴치한 태도로 일관하고 있다\"고 규탄했다. 이 양의 어머니는 \"무기징역은 20년 뒤 가석방의 문이 열려 있다\"며 \"제2, 제3의 채원이가 생기는 것을 막을 수 있는 유일한 방법은 장윤기에게 오직 사형 선고뿐\"이라고 강조했다.",
-   "quotes": [
-    "(사형수가 받는) 빨간 명찰이 멋있다며 사형수가 되고 싶다고 조롱하듯 외치면서도 정작 선고된 형량이 무겁다며 항소하는 등 장윤기는 여전히 파렴치한 태도로 일관하고 있다",
-    "아무렇지 않은 표정으로 앉아 있는 장윤기를 보며 반드시 사형을 받도록 내가 할 수 있는 모든 것을 해야겠다고 또 한 번 다짐했다",
-    "채원이가 차가운 길바닥에서 쓰러진 지 반년이 넘었지만 저희 가족의 시간은 여전히 5월 5일 그 새벽에 갇혀 멈춰 서 있다"
-   ],
-   "press": "노컷뉴스",
-   "photo": "03.jpg",
-   "quoted": {
-    "quote": "채원이가 차가운 길바닥에서 쓰러진 지 반년이 넘었지만 저희 가족의 시간은 여전히 5월 5일 그 새벽에 갇혀 멈춰 서 있다",
-    "n": 2,
-    "verified": 0,
-    "items": [
-     {
-      "press": "광주노컷",
-      "title": "\"내 딸 앗아가고도 아무렇지 않은 장윤기\"…엄마는 울부짖었다",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pU1JOWldSdkhQY2ZRR2Z0a0pVYnozbHBjeGF5RUdtN09vLU9yaHBKVjNYMFltXzY5WGpDeS1fdG9FaXZ0SV9WRkpxRVhlRnZH?oc=5"
-     },
-     {
-      "press": "프레시안",
-      "title": "\"악마 장윤기에게 사형을\"…故이채원양 어머니의 피맺힌 절규",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1reHA4dWd2eW1WQVhtN0xyYXQyejVUT0JwTUp1SnVrclMxRTNXbjJjeFNwOTNoMlBqbnlKT1VKdnpEamxEdE9nVWprRTZCanlUYTNFalhnbHVUU2F6UjlLQnZhZXBCMUNsT013?oc=5"
-     }
-    ]
-   }
-  },
-  {
-   "title": "윤석열이 용인서 친 사고, 이 대통령은 왜 방치하나 [반도체 특별과외]",
-   "source": "오마이뉴스",
-   "url": "https://n.news.naver.com/article/047/0002539526",
-   "published_at": "2026-12-15T07:52:17+09:00",
-   "section_id": "102",
-   "view_rank": 1,
-   "selection": "경제·시사",
-   "summary": "용인 반도체 국가산업단지의 민낯을 보여 주는 일곱 장면 시장 현실 외면한 '300조 원' 깜짝 발표. 2023년 3월 15일, 윤석열 전 대통령은 비상경제민생회의에서…",
-   "summary_long": "용인 반도체 국가산업단지의 민낯을 보여 주는 일곱 장면 시장 현실 외면한 '300조 원' 깜짝 발표. 2023년 3월 15일, 윤석열 전 대통령은 비상경제민생회의에서 경기 용인에 300조 원 규모의 '세계 최대 첨단 시스템 반도체 클러스터'를 만들겠다고 발표했습니다. 국토교통부가 국가산업단지를 조성하고, 삼성전자가 이곳에 반도체 위탁생산(파운드리) 공장 5기를 짓는다는 구상이었습니다.\n\n하지만 발표 시점이 포함된 2023년 1분기, 삼성전자의 세계 파운드리 시장 점유율은 12.4%에 그쳤습니다. 대통령 스스로 용인 반도체 산단에 전기와 물을 대기 어렵다고 진단해 놓고도, 이는 임기 이후의 과제라며 \"이미 결정된 계획을 내가 바꾸지는 않는다\"고 선을 그었습니다. 용인 반도체 국가산업단지는 시작부터 지금까지 경제적 타당성, 전기·물 공급의 현실성, 정당한 행정 절차, 그리고 공익적 명분까지 모든 것이 총체적으로 엉망이어서 추진해선 안 될 국가 프로젝트라는 점입니다.",
-   "quotes": [
-    "2023년 3월 15일 국가산업단지 후보지 선정 공고를 통해 결과를 알게 되었고, 사전 통보 받은 바 없다",
-    "이라고 꼬집었고, 11월 29일 기자간담회에서는 용인·평택 단지의 전력과 용수 공급에 대해",
-    "제조 시설을 지속 건설할 계획이나 규모와 시기는 시황과 경영상황을 고려해 결정할 예정"
-   ],
-   "press": "오마이뉴스",
-   "photo": "04.jpg",
-   "quoted": {
-    "quote": "제조 시설을 지속 건설할 계획이나 규모와 시기는 시황과 경영상황을 고려해 결정할 예정",
-    "n": 2,
-    "verified": 0,
-    "items": [
-     {
-      "press": "OhmyNews",
-      "title": "윤석열이 용인서 친 사고, 이 대통령은 왜 방치하나",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObmNsV2lvRGNvUnh3N05BcEszWlF6bWF4anF6THlUZkRPRTdST1UzQ0Jfd0F2aDBWc1R6MFJJc0k2UXpyeGNERHBEcHhrYUl2TFZZSTEwUXYzakl3Yy00dVhqZmdxZEM2WkpDckU5WWRWUlo1S09jLTNyZHg3NUw5ZjBlXzFFZmFhNlHSAXRBVV95cUxQejdma1ZCallUWk5LeEUwbDFydndvSWc1OGoxRWtqblRBdDR5T01RNzJtaXFwdnlHbnBLMV9vWDFSOFpyeHRnS09hYUtWQjRlQVlLX1ZyRG8wZGdRb0lPVmMwdzRMUHFWRXNMQWUxZk1yaTk2eg?oc=5"
-     },
-     {
-      "press": "환경운동연합",
-      "title": "[오늘의경보 #20] 멈출 수 있습니다!",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iX1NFUmt6d04xWndLZlhyMk4xTzJtU3dneUtSdW1lRWVEaHhDVzA1ZGJwY2R3ajRkMnNZZHBwSmx1QnhtQjdNSHFaUFFfT0hwazlFMWhrWkxJeXNaRlNIX3R6TkRFcE0?oc=5"
-     }
-    ]
-   }
-  },
-  {
-   "title": "[속보]한동훈, 대법원장 탄핵 규탄 영남대 집회서 봉변",
+   "title": "삼성전자, 돈 그렇게 많이 번다는데 연봉 동결이라니…임원 600여명에 무슨 일",
    "source": "아시아경제",
-   "url": "https://n.news.naver.com/article/277/0005856871",
-   "published_at": "2026-12-15T18:13:10+09:00",
-   "section_id": "100",
-   "view_rank": 2,
-   "comment_count": 103,
-   "comment_agree": 119,
-   "comment_disagree": 43,
-   "division_balance": 0.530864,
-   "division_score": 2.70409,
-   "selection": "찬반 쟁점",
-   "summary": "AI가 생성한 요약으로 정확하지 않을 수 있어요.외인 1.5조 순매도에 코스피 3%대 하락 코스닥 1%대 약세. AI가 생성한 요약으로 정확하지 않을 수 있어요.내년…",
-   "summary_long": "한동훈, 대법원장 탄핵 규탄 영남대 집회서 봉변. AI가 생성한 요약으로 정확하지 않을 수 있어요.외인 1.5조 순매도에 코스피 3%대 하락 코스닥 1%대 약세. AI가 생성한 요약으로 정확하지 않을 수 있어요.한준호 후보자 서식·가상자산 표출은 공직윤리시스템 전산 방식 문제.\n\nAI가 생성한 요약으로 정확하지 않을 수 있어요.내년 21.8만 가구 공급 통합지원센터 출범 및 수도권 10만 가구 입주 추진. AI가 생성한 요약으로 정확하지 않을 수 있어요.뮤즈 참 미국 판매 시작 5G 지원 299달러 스마트폰 없는 AI 비서 구현. AI가 생성한 요약으로 정확하지 않을 수 있어요.중간선거 참패 후 MAGA 정체성 및 이란 전쟁 노선 갈등 격화.",
+   "url": "https://n.news.naver.com/article/277/0005857312",
+   "published_at": "2026-12-16T14:07:00+09:00",
+   "section_id": "101",
+   "view_rank": 1,
+   "selection": "경제·시사",
+   "summary": "노태문 사장 \"시장 환경 탓할 수만은 없다\"삼성전자 완제품 사업을 이끄는 디바이스 경험 부문 임원 전원이 내년 연봉을 동결하기로 결단했다. 삼성전자는 DX 부문 소속…",
+   "summary_long": "노태문 사장 \"시장 환경 탓할 수만은 없다\"삼성전자 완제품 사업을 이끄는 디바이스 경험(DX) 부문 임원 전원이 내년 연봉을 동결하기로 결단했다. 전사 실적 호조와 달리 완제품 부문에서 적자가 이어지자 경영진부터 책임을 지고 내년 흑자 전환을 이뤄내겠다는 의지다. 삼성전자는 DX 부문 소속 임원 600여명 전원이 내년 연봉을 동결하기로 뜻을 모았다고 16일 밝혔다.\n\n이번 결정은 경영 일선에 있는 경영진과 임원들부터 실적 부진의 책임을 통감하고, 내년에 반드시 흑자 전환을 달성하겠다는 결의를 다지기 위해 추진됐다. 업계에서는 이번 DX 부문 임원 연봉 동결을 올해 전 사업부가 진행 중인 비상 경영 체제와 같은 맥락으로 받아들이고 있다. 삼성전자 디바이스솔루션(DS)부문 임원들 역시 반도체 불황으로 창사 이래 최대 적자를 낸 직후인 2024년 연봉을 동결했다.",
    "quotes": [
-    "외국선 상상도 못할 일…한국은 이런 나라",
-    "일본 여행만 다시 가는 게 아니었네",
-    "저 정도도 못 하면 잘라야"
+    "부품 가격 상승 등 여러 가지 대내외적인 어려움이 있었지만, 그렇다고 시장 환경을 탓하고 있을 수만은 없다",
+    "사업 경쟁력 강화와 흑자 전환을 최우선 목표로 삼아 온 힘을 다해 조기에 달성하자",
+    "시장 환경 탓할 수만은 없다"
    ],
    "press": "아시아경제",
-   "photo": "05.png",
+   "photo": "03.jpg",
    "quoted": {
-    "quote": "외국선 상상도 못할 일…한국은 이런 나라",
+    "quote": "부품 가격 상승 등 여러 가지 대내외적인 어려움이 있었지만, 그렇다고 시장 환경을 탓하고 있을 수만은 없다",
     "n": 10,
     "verified": 0,
     "items": [
      {
-      "press": "아시아경제",
-      "title": "\"외국선 상상도 못할 일…한국은 이런 나라\" SNS 난리난 이유",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAycG5xWkhzSTBJa0paM1BTVEZMNjJjUWloZjNsLU1jQlYzamFLS01Yclo2MTNmeHVvMk5GY19BY1QtaUNPUkp5V0R0dUMtY3BZdDRHWkdCNWJhaHRoMXh4VA?oc=5"
+      "press": "비즈워치",
+      "title": "\"환경 탓만 할 수 없다\"…삼성전자, '적자' DX 임원 연봉 동결",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uZmJPTFFPcmN0WmROZVRXOVd4SHV4TVBqMUhkd29MQk50elFhNUtPRV9kWmREek5OYWYtQU4tbmE3aXA3blk1eVpHcGo0ZkwyVFBqTERPc1hHd1V0R250TFVYNnktVUxtWWFheA?oc=5"
      },
      {
-      "press": "네이트",
-      "title": "\"저 정도도 못 하면 잘라야?\" 4년 차 토스트 알바생에 김어준 '라떼는' 뭇매",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WTlpMM3hsazBqdlRQdzFYbTZ4TDFEV3B2WkdfY1J0c3B5eW5HNHplcmM3bkVBTFZFTWlxYy1PZk5wR3g2S3BnemVpY1ZpOXQtanhV?oc=5"
+      "press": "인공지능신문",
+      "title": "반도체는 수백조원 이익, 스마트폰·가전은 적자…삼성전자, DX부문 임원 600여명 연봉 동결",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13ZFVKMkJla3BtV1lNUjMxT19zLXQ5SER4cmtJSXl0c3JVb1FQckU5VVl1SFQ2T0FvSUdzbVNqMnR0X05McWp4OXlqRkFYd203bHd5d0hlN1Y1UWJyZlEzaDYwRG1XdWs?oc=5"
      },
      {
-      "press": "아시아경제",
-      "title": "[포토] 서울보호관찰소 방문한 한성숙 총리",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EX3l4Q3V3eng5a2t3WnZPTmVoWDFmOEpqU3ZBRTI1WlY2aWRUeVctbGRaZm1wN1ZleGRZWUYtMXY2eTJqSFR6V2p6MHBuZnViM2E4Rm50eFc2d09NRF9UN0k1cGF5NmFfOENsaW93?oc=5"
+      "press": "주간조선",
+      "title": "삼성전자 DX부문 임원 600여명 내년 연봉 동결…“흑자 전환 결의”",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTeXJNX0cxMmxSUDJJdWVUT3JEeTJjU0NlSktKM01HdnVsMmROcHJfc2VCR1RBQUx3OU9ZVFo1cktiTVdWVVhVZnBHQ2lONUdYTUZTdU5WTmNfMk0wNXBRenJobnFkM2JpVjNR?oc=5"
      },
      {
-      "press": "네이트",
-      "title": "전세계 정상 모이는데…\"G20에 놀러 왔나\" 옷차림 논란된 러 외무장관",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE84U3R2OGJWS1dMNW5oTjUzSlctdmEyQlVkTzdPZkJ6V05uUlJnYzN1Nk1uMEtjYVl4NXV4Q2t3SDJKR29PLTFLMG5kMjRMZmZxd2E4?oc=5"
+      "press": "KB Think",
+      "title": "삼성전자 DX부문 임원 600여명 내년 연봉 동결…실적부진 책임",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzakN1aHAyQTVXaVFNZDctUVZzNno0V2FmUjNPZElWN3B1MXhLMjRoTGdPc3gwLVhsbG1MbDltdUtwQldXQzZfak9SX05ReW53UkFrZEp4eC1VNng3QUR3TlNCdXFLamFfMm9PR3YyUWFQZw?oc=5"
      },
      {
-      "press": "아시아경제",
-      "title": "서울호랭이, 명동 1호점 오픈…노희영 손잡고 '한국 대표 K디저트' 도전",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB5THF1R2ZXX3V0ZXJDZUpCNnpDRlNuSi0ycGEtYU83cGZJVWNOakRxQTFCZzBGSS1MZnVseFBNbUxDOUxNLTg2RWhDMGptcG5oc21mRGdlVFdNenRBWmhFYTZ1dHR5RWpZWUZzYTVCWHFPckg2eDhv?oc=5"
+      "press": "연합뉴스 한민족센터",
+      "title": "삼성전자 DX부문 임원 전원 내년 연봉 동결…\"흑자전환 결의\"",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmZzNGRVo5ZzA1ZUNGSklFNUxuaFF0ZllNOWl2eEJZQ2lrUHF1ajRFQUJGRDVsTXl2bl9OVldTV1VqTkNPQnFsQUxKWEVvV0ZrSVBnMUdJWV83ekNFRFBueU1zSjJWLW0zQ3dvYTI3VUs1VGxj?oc=5"
      },
      {
-      "press": "네이트",
-      "title": "\"서울 못 잊어\" 난리더니 결국 일냈다…사상 첫 '세계 5위' 도시 등극",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2RVZPemc1X2pzYlJnUlZlT1BzekQzcjdGYW9BRDFyOUJJdDFISGhuZUJFcHlrMlhKUDd4QVBCM0VMZ0d6WEk4dHY4ZlY5Rml5Tmxv?oc=5"
+      "press": "아시아투데이",
+      "title": "노태문 사장, DX부문 임원 전원과 내년도 연봉 동결…“흑자 전환 최우선 목표”",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zVHNwMHp4NUJoX2V3R0xGSGZBTXo2Umk2VUZfc1FpWGNGSmhqMV91X01CTFNLdkhxMGJaN2I1cE15VFNvMzJhMjlKcUtxNnZPVG5aZW1OXy1ja3k0cWlvb2pnR1RCZmJLT05kazNR?oc=5"
      }
     ]
    }
   },
   {
-   "title": "조희대 탄핵 후 쏟아진 대학가 시국선언…김동아 \"복붙 수준\" 박균택 \"경위 의심\"",
-   "source": "JTBC",
-   "url": "https://n.news.naver.com/article/437/0000525620",
-   "published_at": "2026-12-15T10:55:56+09:00",
+   "title": "서울 20억 집 10년 살고 팔면 세금 2.1억원…해외 평균의 45%",
+   "source": "연합뉴스",
+   "url": "https://n.news.naver.com/article/001/0016502493",
+   "published_at": "2026-12-16T12:04:57+09:00",
+   "section_id": "101",
+   "view_rank": 1,
+   "selection": "경제·시사",
+   "prep_error": "The read operation timed out"
+  },
+  {
+   "title": "김혜경 여사 '12만 원대 국산 시계', 온라인 품절…어떤 제품?",
+   "source": "연합뉴스TV",
+   "url": "https://n.news.naver.com/article/422/0000936948",
+   "published_at": "2026-12-16T17:25:11+09:00",
    "section_id": "100",
-   "view_rank": 3,
-   "comment_count": 501,
-   "comment_agree": 186,
-   "comment_disagree": 34,
-   "division_balance": 0.309091,
-   "division_score": 1.668523,
+   "view_rank": 4,
+   "comment_count": 261,
+   "comment_agree": 179,
+   "comment_disagree": 40,
+   "division_balance": 0.365297,
+   "division_score": 1.970275,
    "selection": "찬반 쟁점",
    "prep_error": "The read operation timed out"
   },
   {
-   "title": "거리로 나간 국힘 “조희대 탄핵 기각”·“한준호는 사퇴”",
-   "source": "헤럴드경제",
-   "url": "https://n.news.naver.com/article/016/0002737085",
-   "published_at": "2026-12-15T10:32:11+09:00",
+   "title": "한동훈 폭행 영남대 집회...총학 “정치인 초청한 적 없어”…韓 측 “사전 동의 얻어 참석” [영상]",
+   "source": "경기일보",
+   "url": "https://n.news.naver.com/article/666/0000136862",
+   "published_at": "2026-12-16T07:29:11+09:00",
    "section_id": "100",
-   "view_rank": 4,
-   "comment_count": 257,
-   "comment_agree": 142,
-   "comment_disagree": 20,
-   "division_balance": 0.246914,
-   "division_score": 1.257716,
+   "view_rank": 5,
+   "comment_count": 231,
+   "comment_agree": 140,
+   "comment_disagree": 30,
+   "division_balance": 0.352941,
+   "division_score": 1.814705,
    "selection": "찬반 쟁점",
-   "summary": "이들은 “사법정의 회복 위해 이재명 재판 재개하라”, “대법원장 위헌 탄핵 지금 즉시 기각하라”, “국민 기만 사기꾼 장관 한준호는 사퇴하라” 등의 구호를 외쳤다.…",
-   "summary_long": "이들은 “사법정의 회복 위해 이재명 재판 재개하라”, “대법원장 위헌 탄핵 지금 즉시 기각하라”, “국민 기만 사기꾼 장관 한준호는 사퇴하라” 등의 구호를 외쳤다. 국민의힘은 더불어민주당 주도로 조희대 대법원장 탄핵소추안을 가결한 데 이어 이재명 대통령이 한준호 행정안전부 장관을 임명하자 장외투쟁 수위를 높였다. 지난 주말 조 대법원장 탄핵 추진에 반대하는 대규모 집회를 개최한 데 이어 이날은 출근길 시민들을 만나 접촉면을 넓혔다.\n\n이어 “이 대통령은 국민을 버리고 측근을 지켰다”며 “한준호를 지키기 위해 국민과 맞서 싸우는 길을 선택했다”고 지적했다. 국민의힘 의원들은 강남역 출구마다 자리를 잡고 출근길 지하철을 이용하는 시민들과 이동하는 차량에 피켓을 흔들거나 전단을 나눠줬다. 12일에는 울산에서 ‘조희대 대법원장 탄핵·이재명 재판 취소 규탄대회’를 개최했다.",
+   "summary": "영남대학교 총학생회가 주관한 조희대 대법원장 탄핵 추진 규탄 집회에서 한동훈 무소속 의원이 봉변을 당한 사건과 관련해, 주최 측인 총학생회와 한 의원 측이 참석 경위를…",
+   "summary_long": "영남대학교 총학생회가 주관한 조희대 대법원장 탄핵 추진 규탄 집회에서 한동훈 무소속 의원이 봉변을 당한 사건과 관련해, 주최 측인 총학생회와 한 의원 측이 참석 경위를 두고 서로 다른 입장을 내놓았다. 영남대 총학생회는 특정 정치인을 초청한 사실이 없다며 선을 그은 반면, 한 의원 측은 사전에 주최 측 동의를 얻어 참석했다고 반박했다. 영남대 제59대 ‘도약’ 총학생회는 15일 입장문을 내고 이날 열린 ‘대한민국 헌정질서와 법치주의를 위한 대학생 공동집회’와 관련해 “특정 정당이나 정치인을 초청한 사실이 없으며, 어떠한 정당의 인터뷰 요청에도 응하지 않았다”고 밝혔다.\n\n총학생회는 이번 집회가 11일 오후 5시 열린 중앙운영위원회 회의의 논의와 결정을 거쳐 마련된 자리라며 “특정 정당이나 정치인을 옹호하기 위한 것이 아니라 대한민국의 헌정질서와 법치주의에 대한 대학생들의 목소리를 전달하고자 했다”고 설명했다. 그러면서 “집회 과정에서 정치인의 참석과 외부 인원들의 개입으로 인해 집회의 본래 취지가 흐려지고 학생들의 목소리보다 정치적 갈등이 부각되는 상황에 대해 싶은 유감을 표한다”고 덧붙였다. 한 의원 측은 이날 “사전에 주최 측과 소통했고, 와도 좋다는 이야기를 듣고 참석한 것은 명백한 사실”이라며 “무단으로 찾아가거나 일부러 집회 참석자들을 자극하려는 의도는 전혀 없었다”고 밝혔다.",
    "quotes": [
-    "오래 끌면 끌수록 권력의 눈치를 본다는 의심만 살 것이다. 오직 신속한 기각만이 헌재가 법과 양심에 따라 판결한 증거가 될 것",
-    "민주당이 제시한 탄핵 사유는 징계사유도 못 되는 허접한 생떼",
-    "한준호를 지키기 위해 국민과 맞서 싸우는 길을 선택했다"
+    "집회 과정에서 정치인의 참석과 외부 인원들의 개입으로 인해 집회의 본래 취지가 흐려지고 학생들의 목소리보다 정치적 갈등이 부각되는 상황에 대해 싶은 유감을 표한다",
+    "제가 당한 폭행이 아니라 오늘 영남대 학생들과 전국 학생들의 결연한 의기에 집중해 달라. 저는 괜찮다. 힘들어도 함께 가겠다",
+    "특정 정당이나 정치인을 옹호하기 위한 것이 아니라 대한민국의 헌정질서와 법치주의에 대한 대학생들의 목소리를 전달하고자 했다"
    ],
-   "press": "헤럴드경제",
-   "photo": "07.png",
+   "press": "경기일보",
+   "photo": "06.jpg",
    "quoted": {
-    "quote": "민주당이 제시한 탄핵 사유는 징계사유도 못 되는 허접한 생떼",
-    "n": 10,
+    "quote": "집회 과정에서 정치인의 참석과 외부 인원들의 개입으로 인해 집회의 본래 취지가 흐려지고 학생들의 목소리보다 정치적 갈등이 부각되는 상황에 대해 싶은 유감을 표한다",
+    "n": 9,
     "verified": 0,
     "items": [
      {
-      "press": "위키트리",
-      "title": "\"이 대통령, 본인 탈옥 위해 민주당의 의회 쿠데타 사주\"",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00SjBKaWxiRmlKRURNckU5bDJCaV9BYk84YkxZTGl3VFRCNTJIOUZXbklCVXBZWmxVUmxWWXR5RGNya0VuUk9LZlhkUEc2X0R6MVVFOUZ3?oc=5"
+      "press": "연합뉴스",
+      "title": "영남대학교 총학생회 \"특정 정당·정치인 초청한 사실 없어\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXM3RZZXg1N0R5RnBaRGpFNEpFbkwxWTZpUE1vQk5PNjRzN2ZBcXdfVnR4TEpHc1FGMTJ2NGd3Q3ZYa3dYRGM3RXc4b1hiRmptenQxR29ac0RmV2PSAWBBVV95cUxQRC1hSjlROGNtSHZzT1l1UDM3RnNpTTNyM0MzYTQxYlg1UEUzM09IOEhrOU5CamZuT2RJZW11alM3Z2lrbDZnSEFzNXN0NjlxN016MXNJNXViaEw2MzU1blI?oc=5"
      },
      {
-      "press": "헤럴드경제",
-      "title": "“曺탄핵 기각, 韓 사퇴” 거리로 나선 국힘",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YeGRLYUpSYk83WmZiakg5a1ZHazlwYmlNS0hOd1kzeUg5U3FuVkRkZl9SS3g1aGFMakZuaUdqdUlNQWkzS2ljcDNHUThTVTdJRVZmdTdB?oc=5"
+      "press": "연합뉴스TV",
+      "title": "’한동훈 봉변 집회’ 영남대 총학생회 “특정 정치인 초청 안해“",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81WjZLUmJaRXE3LUFEWnUtSDJGZHpjci1wZGtkWExMcDY1TUh0QnFNcTFsYnJ6aGsxOXdLbHJFNjY3WjFPSE1rcDJIWHo4TnF6YmMxWXB0Y2xEQW9aQTFvanJuU1ZyWEk?oc=5"
      },
      {
       "press": "JTBC",
-      "title": "[맞수토론] 130곳 넘는 대학서 시국선언…민주당 일각서 \"경위 의심\"",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92aTk0MU5JUEVXWm9qVjRtSjVTNW9ma3A5dXFFM0FHQWFnMXBNRjZkOXozazBIc3ZfQW85UjR0ckZJa2laNGNxTDRjOVZKemM3U21Cbg?oc=5"
+      "title": "영남대 총학생회 “특정 정당·정치인 초청한 적 없어”",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14SUNVd2xqWjRqcWNmRzZ2TWRfaXZhUGdVYmcxdVNMZkNUVTF5RVRHQkRwUzlKdGFMSS1mWGVsRzFZVU0wczVKaVlUZ1UzNUdBa3VLVQ?oc=5"
      },
      {
-      "press": "뉴스웍스",
-      "title": "정점식 \"김상환·오영준, 대법원장 탄핵심판 스스로 회피해야\"",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMaFpOYWdmc2wzR2R0NmE4ZVdlTXpyRnpJOWNrb3VRMDFGcG9UcG9fZkZLSmR1am1DS19WVVB1MWRoRTRzVDhnNFdvc1cyNmZKNXNYV1FOUWwyMkhhYjMyMnRETnlVeXdTaFQtYmNwY9IBc0FVX3lxTFBBVm0wejlpbjVwbHlpNUtpOE5PQXZyWHlDaU1IWi1qVUlLUm42XzdjUHpReWxmVElwXzh1ckVmZXBnU2pHUGxWNzRBYmtPWGh3cTNlZGVpRmZSeUFxcFZXRDZXRDRsWm02Q1lucmlObGFyODA?oc=5"
+      "press": "주간경향",
+      "title": "영남대 총학 “정치인 초청 안 해” vs 한동훈측 “사전 동의 얻었다”",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEZDhtMmtkdFlESXdxbDYyUUd1OG1qZDRTZWlpSFhzM1RabEZQM0tXLWNWVG1PRUQtOFdOc3ptdzFuMlhKaUlzREJmMmwzZU5aZXFPMXpSXzhjeXZ5X3c?oc=5"
      },
      {
-      "press": "월요신문",
-      "title": "조희대 탄핵에 한준호 임명까지…여론전에 빠진 연말 국회",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IZnFRd3dLdkh6RzRTTUZsYWdaQjN6YksxdjRRTzJJcDNsclcyMVFLeldmWWlZVTlwN3hjQUJCcFhtdWJKUnFldzVsTnlYeTZYWUFESUFQSU5oS2lEak1PRzZqZkVBak5QLVE?oc=5"
+      "press": "경기일보",
+      "title": "한동훈 폭행 영남대 집회...총학 “정치인 초청한 적 없어”…韓 측 “사전 동의 얻어 참석” [영상]",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPdmRrbE4zUlhtTU1qVmRRbE01T09ROVQzeXQ4MHhNb3ZCX1NuQzFYenMzX1g0ZVpVanMyV3VkUUtXZ1UyYzMxNXM5eWVsamFvNU9ET1dNcXFqb0k?oc=5"
      },
      {
-      "press": "프레시안",
-      "title": "국힘, 장외에 '올인'…국회 떠나 \"조희대 탄핵 기각\" 여론전 확대",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90ZmxoRkk0QjM3NkVDcUtfWWZQWGdmOFBMQnUwdUFIR3BUZ1Q4SXF1dkdPbjR2aW1LeGJSSU0yTm5IZ1hacHdSQ1BBaTR5cmtoaV96V0R1SEFWOUdWOHo1STUwejM3eTljOXJF?oc=5"
+      "press": "매일신문",
+      "title": "영남대 총학생회 \"특정 정치인 초청한 적 없다\"…한동훈 입장 반박",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPOFZWclQxdXc5dWNiRnZDOFR0cHZUQmVpNGxwcWdMQ3dZX1AtRXVYT3FxN2czTFJfVHQxTENzZTlSWkNOaUM5ZDNxUzMtYW5NZG9IRW9TR3oyXzNXOE5HOVh3?oc=5"
      }
     ]
    }
+  },
+  {
+   "title": "이 대통령, 여사 명품 팔찌 의혹에 \"남대문서 만 몇천원 주고 산 것\"",
+   "source": "한국일보",
+   "url": "https://n.news.naver.com/article/469/0000971675",
+   "published_at": "2026-12-16T06:30:18+09:00",
+   "section_id": "100",
+   "view_rank": 1,
+   "comment_count": 471,
+   "comment_agree": 217,
+   "comment_disagree": 39,
+   "division_balance": 0.304688,
+   "division_score": 1.690734,
+   "selection": "찬반 쟁점",
+   "prep_error": "The read operation timed out"
   }
  ],
  "cards": [
@@ -266,139 +211,139 @@
    "kind": "cover",
    "label": "표지",
    "file": "01.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-16/01.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-16/01.png",
-   "pngBytes": 1619893,
-   "feed": "오늘의 뉴스 2026-12-16\n\n· 한동훈 의원 영남대 집회에서 ‘배신자’ 항의와 함께 봉변\n· \"이제 망하는 일만\" 與 설득도 소용없었다… 李, 한준호 임명 강행한 '속사정'\n· \"내 딸 앗아가고도 아무렇지 않은 장윤기\"…엄마는 울부짖었다\n· 윤석열이 용인서 친 사고, 이 대통령은 왜 방치하나 [반도체 특별과외]\n· [속보]한동훈, 대법원장 탄핵 규탄 영남대 집회서 봉변\n· 조희대 탄핵 후 쏟아진 대학가 시국선언…김동아 \"복붙 수준\" 박균택 \"경위 의심\"\n· 거리로 나간 국힘 “조희대 탄핵 기각”·“한준호는 사퇴”"
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-17/01.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-17/01.png",
+   "pngBytes": 1374089,
+   "feed": "오늘의 뉴스 2026-12-17\n\n· 이 대통령, 강금실 등 임명 수순...지지율 첫 20%대\n· 민주당에 '한준호 강행' 이유 물었더니…\"추미애 견제\" \"레임덕 될까봐\"\n· 삼성전자, 돈 그렇게 많이 번다는데 연봉 동결이라니…임원 600여명에 무슨 일\n· 서울 20억 집 10년 살고 팔면 세금 2.1억원…해외 평균의 45%\n· 김혜경 여사 '12만 원대 국산 시계', 온라인 품절…어떤 제품?\n· 한동훈 폭행 영남대 집회...총학 “정치인 초청한 적 없어”…韓 측 “사전 동의 얻어 참석” [영상]\n· 이 대통령, 여사 명품 팔찌 의혹에 \"남대문서 만 몇천원 주고 산 것\""
   },
   {
    "no": 2,
    "kind": "point",
    "label": "뉴스 01",
    "file": "02.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-16/02.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-16/02.png",
-   "pngBytes": 1589561,
-   "title": "한동훈 의원 영남대 집회에서 ‘배신자’ 항의와 함께 봉변",
-   "summary": "한동훈 의원 영남대 집회에서 ‘배신자’ 항의와 함께 봉변. 기사의 섹션 정보는 해당 언론사의 분류를 따르고 있습니다.",
-   "summary_long": "한동훈 의원 영남대 집회에서 ‘배신자’ 항의와 함께 봉변. 이동 통신망을 이용하여 음성을 재생하면 별도의 데이터 통화료가 부과될 수 있습니다. 기사의 섹션 정보는 해당 언론사의 분류를 따르고 있습니다.\n\n언론사는 개별 기사를 2개 이상 섹션으로 중복 분류할 수 있습니다.닫기. AI가 생성한 요약으로 정확하지 않을 수 있어요.트럼프 명령 시 96시간 내 작전 개시 이스라엘 협력 및 중간선거 이후 전망. AI가 생성한 요약으로 정확하지 않을 수 있어요.내란 특검 구형에 새공무원노조 대구시정 공백 우려 및 대책 촉구.",
-   "press": "대구MBC",
-   "source": "대구MBC",
-   "link": "https://n.news.naver.com/article/657/0000058557",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-17/02.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-17/02.png",
+   "pngBytes": 1402305,
+   "title": "이 대통령, 강금실 등 임명 수순...지지율 첫 20%대",
+   "summary": "이재명 대통령이 강금실 국정원장 후보자와 임웅순 외교부 장관 후보자 등의 청문보고서 재송부를 국회에 요청하며, 임명 수순에 돌입했습니다. 이재명 대통령이 임웅순 외교부…",
+   "summary_long": "이재명 대통령이 강금실 국정원장 후보자와 임웅순 외교부 장관 후보자 등의 청문보고서 재송부를 국회에 요청하며, 임명 수순에 돌입했습니다. 청와대는 한미정상회담이 임박했고, 엄중한 외교 안보 상황을 염두에 둔 조치라고 설명했는데, 일부 여론조사에서 대통령 지지율은 처음 20%대를 기록했습니다. 이와 함께, 보고서 채택 시한이 끝난 강금실 국정원장 후보자와 홍익표 통일부 장관 후보자에 대해서도 모레(18일)까지 재송부를 요구했습니다.\n\n인사청문회법상 청문보고서 채택 시한이 만료된 이후부터 10일 이내로 기간을 정해 청문보고서 재송부를 요청할 수 있고, 이후부턴 대통령이 채택 없이 임명이 가능합니다. 이 대통령 지지율은 조희대 대법원장 탄핵 소추 사태와 한준호 행정안전부 장관 논란을 거치며, 처음 20%대를 기록했단 여론조사가 나왔습니다. 대법원장 탄핵 소추 사태 여파가 지속되고 있는 데다, 이 대통령의 한준호 장관 임명 후폭풍까지 겹치면서, 당분간 지지율 하락 흐름이 이어질 수 있단 관측도 나옵니다.",
+   "press": "YTN",
+   "source": "YTN",
+   "link": "https://n.news.naver.com/article/052/0002447792",
    "selection": "정치",
-   "feed": "뉴스 01. 한동훈 의원 영남대 집회에서 ‘배신자’ 항의와 함께 봉변\n\n한동훈 의원 영남대 집회에서 ‘배신자’ 항의와 함께 봉변. 이동 통신망을 이용하여 음성을 재생하면 별도의 데이터 통화료가 부과될 수 있습니다. 기사의 섹션 정보는 해당 언론사의 분류를 따르고 있습니다.\n\n언론사는 개별 기사를 2개 이상 섹션으로 중복 분류할 수 있습니다.닫기. AI가 생성한 요약으로 정확하지 않을 수 있어요.트럼프 명령 시 96시간 내 작전 개시 이스라엘 협력 및 중간선거 이후 전망. AI가 생성한 요약으로 정확하지 않을 수 있어요.내란 특검 구형에 새공무원노조 대구시정 공백 우려 및 대책 촉구.\n\n출처: 대구MBC / https://n.news.naver.com/article/657/0000058557"
+   "feed": "뉴스 01. 이 대통령, 강금실 등 임명 수순...지지율 첫 20%대\n\n이재명 대통령이 강금실 국정원장 후보자와 임웅순 외교부 장관 후보자 등의 청문보고서 재송부를 국회에 요청하며, 임명 수순에 돌입했습니다. 청와대는 한미정상회담이 임박했고, 엄중한 외교 안보 상황을 염두에 둔 조치라고 설명했는데, 일부 여론조사에서 대통령 지지율은 처음 20%대를 기록했습니다. 이와 함께, 보고서 채택 시한이 끝난 강금실 국정원장 후보자와 홍익표 통일부 장관 후보자에 대해서도 모레(18일)까지 재송부를 요구했습니다.\n\n인사청문회법상 청문보고서 채택 시한이 만료된 이후부터 10일 이내로 기간을 정해 청문보고서 재송부를 요청할 수 있고, 이후부턴 대통령이 채택 없이 임명이 가능합니다. 이 대통령 지지율은 조희대 대법원장 탄핵 소추 사태와 한준호 행정안전부 장관 논란을 거치며, 처음 20%대를 기록했단 여론조사가 나왔습니다. 대법원장 탄핵 소추 사태 여파가 지속되고 있는 데다, 이 대통령의 한준호 장관 임명 후폭풍까지 겹치면서, 당분간 지지율 하락 흐름이 이어질 수 있단 관측도 나옵니다.\n\n출처: YTN / https://n.news.naver.com/article/052/0002447792"
   },
   {
    "no": 3,
    "kind": "point",
    "label": "뉴스 02",
    "file": "03.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-16/03.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-16/03.png",
-   "pngBytes": 1541004,
-   "title": "\"이제 망하는 일만\" 與 설득도 소용없었다… 李, 한준호 임명 강행한 '속사정'",
-   "summary": "이재명 대통령이 14일 한준호 행정안전부 장관 임명을 재가하자 더불어민주당 곳곳에선 깊은 한숨이 터져 나왔다. 민주당 의원들은 이날 \"인사권자인 대통령의 임명 의지가…",
-   "summary_long": "이재명 대통령이 14일 한준호 행정안전부 장관 임명을 재가하자 더불어민주당 곳곳에선 깊은 한숨이 터져 나왔다. 민주당 의원들은 이날 \"인사권자인 대통령의 임명 의지가 강했다\"고 강변했지만, 국정 운영에 공동 책임을 지는 집권 여당으로서 정치적 후폭풍을 피하기 어려운 처지다. 민주당 의원들은 13일을 기점으로 이 대통령의 임명 의지가 뚜렷해지자 사실상 설득을 포기하는 분위기가 됐다고 입을 모았다.\n\n'이 대통령의 복심'으로 불리는 김남준 의원이 전날 오후 한 장관 임명을 촉구하는 기자회견에 나선 것도 당내에선 이 대통령이 임명 쪽으로 결심을 굳혔다는 신호로 받아들였다고 한다. 더불어민주당 김남준(오른쪽), 김문수 의원이 13일 서울 여의도 국회 소통관에서 한준호 행정안전부 장관 후보자 임명 촉구 관련 기자회견을 하고 있다. 이 대통령이 임명을 강행하자 민주당에선 \"이제 망하는 일만 남았다\"(수도권 초선 의원)는 자조가 나왔다.",
-   "press": "한국일보",
-   "source": "한국일보",
-   "link": "https://n.news.naver.com/article/469/0000971427",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-17/03.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-17/03.png",
+   "pngBytes": 1524130,
+   "title": "민주당에 '한준호 강행' 이유 물었더니…\"추미애 견제\" \"레임덕 될까봐\"",
+   "summary": "16일 시사저널 취재에 따르면, 여권 내부에서는 대통령이 한준호 장관 임명을 강행한 이유로 국민 눈높이보다 이재명 정부의 정치적 셈법이 더 강하게 작용된 것으로 보는…",
+   "summary_long": "거짓말과 전문성 부족, 인종차별 발언 등 각종 논란에 휩싸인 한준호 행정안전부 장관이 임명된 지 이틀 차, 민심은 여전히 차갑다. 한 장관에 대한 임명이 '부적합'하다고 생각하는 여론이 과반 이상인 상황에도 이재명 대통령이 12월14일 그를 임명하는 데 걸린 시간이다. 16일 시사저널 취재에 따르면, 여권 내부에서는 대통령이 한준호 장관 임명을 강행한 이유로 국민 눈높이보다 이재명 정부의 정치적 셈법이 더 강하게 작용된 것으로 보는 기류가 강하게 감지됐다.\n\n대통령 국정 지지율이 20%대로 추락할 수 있다는 우려가 강해지는 상황에서 한 장관을 낙마시킬 경우 인사 검증 실패를 인정하는 데 그치지 않고 대통령 리더십이 더욱 흔들릴 것이라는 판단이다. 한 친명계(親이재명) 의원도 \"기본적으로 한준호 장관에 대한 공격을 끊고 가려는 의도가 깔렸을 것\"이라면서 \"대통령 입장에서는 사퇴를 시켰을 때 상황을 수습할 수 있을까라는 고민이 있었을 것이라고 본다. 그러면서 \"당 내홍이 심한 상황에서 한 장관을 사퇴시키면 오히려 역풍이 더 커질 것이라고 본다.",
+   "press": "시사저널",
+   "source": "시사저널",
+   "link": "https://n.news.naver.com/article/586/0000144517",
    "selection": "정치",
-   "feed": "뉴스 02. \"이제 망하는 일만\" 與 설득도 소용없었다… 李, 한준호 임명 강행한 '속사정'\n\n이재명 대통령이 14일 한준호 행정안전부 장관 임명을 재가하자 더불어민주당 곳곳에선 깊은 한숨이 터져 나왔다. 민주당 의원들은 이날 \"인사권자인 대통령의 임명 의지가 강했다\"고 강변했지만, 국정 운영에 공동 책임을 지는 집권 여당으로서 정치적 후폭풍을 피하기 어려운 처지다. 민주당 의원들은 13일을 기점으로 이 대통령의 임명 의지가 뚜렷해지자 사실상 설득을 포기하는 분위기가 됐다고 입을 모았다.\n\n'이 대통령의 복심'으로 불리는 김남준 의원이 전날 오후 한 장관 임명을 촉구하는 기자회견에 나선 것도 당내에선 이 대통령이 임명 쪽으로 결심을 굳혔다는 신호로 받아들였다고 한다. 더불어민주당 김남준(오른쪽), 김문수 의원이 13일 서울 여의도 국회 소통관에서 한준호 행정안전부 장관 후보자 임명 촉구 관련 기자회견을 하고 있다. 이 대통령이 임명을 강행하자 민주당에선 \"이제 망하는 일만 남았다\"(수도권 초선 의원)는 자조가 나왔다.\n\n출처: 한국일보 / https://n.news.naver.com/article/469/0000971427"
+   "feed": "뉴스 02. 민주당에 '한준호 강행' 이유 물었더니…\"추미애 견제\" \"레임덕 될까봐\"\n\n거짓말과 전문성 부족, 인종차별 발언 등 각종 논란에 휩싸인 한준호 행정안전부 장관이 임명된 지 이틀 차, 민심은 여전히 차갑다. 한 장관에 대한 임명이 '부적합'하다고 생각하는 여론이 과반 이상인 상황에도 이재명 대통령이 12월14일 그를 임명하는 데 걸린 시간이다. 16일 시사저널 취재에 따르면, 여권 내부에서는 대통령이 한준호 장관 임명을 강행한 이유로 국민 눈높이보다 이재명 정부의 정치적 셈법이 더 강하게 작용된 것으로 보는 기류가 강하게 감지됐다.\n\n대통령 국정 지지율이 20%대로 추락할 수 있다는 우려가 강해지는 상황에서 한 장관을 낙마시킬 경우 인사 검증 실패를 인정하는 데 그치지 않고 대통령 리더십이 더욱 흔들릴 것이라는 판단이다. 한 친명계(親이재명) 의원도 \"기본적으로 한준호 장관에 대한 공격을 끊고 가려는 의도가 깔렸을 것\"이라면서 \"대통령 입장에서는 사퇴를 시켰을 때 상황을 수습할 수 있을까라는 고민이 있었을 것이라고 본다. 그러면서 \"당 내홍이 심한 상황에서 한 장관을 사퇴시키면 오히려 역풍이 더 커질 것이라고 본다.\n\n출처: 시사저널 / https://n.news.naver.com/article/586/0000144517"
   },
   {
    "no": 4,
    "kind": "point",
    "label": "뉴스 03",
    "file": "04.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-16/04.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-16/04.png",
-   "pngBytes": 1762784,
-   "title": "\"내 딸 앗아가고도 아무렇지 않은 장윤기\"…엄마는 울부짖었다",
-   "summary": "성범죄를 저지를 목적으로 접근해 여고생을 살해한 혐의로 1심에서 무기징역을 선고받은 장윤기의 항소심 재판이 열리자 유가족은 법정 최고형인 사형을 선고해달라고 호소했다.…",
-   "summary_long": "장윤기 항소심 첫 공판 지켜본 피해자 유가족 '통곡'. \"사형수 되고 싶다 조롱하던 장윤기, 형량 무겁다며 항소\" 성범죄를 저지를 목적으로 접근해 여고생을 살해한 혐의로 1심에서 무기징역을 선고받은 장윤기의 항소심 재판이 열리자 유가족은 법정 최고형인 사형을 선고해달라고 호소했다.\n\n강간 등 살인 혐의로 기소된 피고인 장윤기의 항소심 첫 공판을 지켜보고 나온 고(故) 이채원양의 어머니는 말을 잇지 못하고 흐느꼈다. 이 양의 어머니는 \"(사형수가 받는) 빨간 명찰이 멋있다며 사형수가 되고 싶다고 조롱하듯 외치면서도 정작 선고된 형량이 무겁다며 항소하는 등 장윤기는 여전히 파렴치한 태도로 일관하고 있다\"고 규탄했다. 이 양의 어머니는 \"무기징역은 20년 뒤 가석방의 문이 열려 있다\"며 \"제2, 제3의 채원이가 생기는 것을 막을 수 있는 유일한 방법은 장윤기에게 오직 사형 선고뿐\"이라고 강조했다.",
-   "press": "노컷뉴스",
-   "source": "노컷뉴스",
-   "link": "https://n.news.naver.com/article/079/0004220346",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-17/04.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-17/04.png",
+   "pngBytes": 2464627,
+   "title": "삼성전자, 돈 그렇게 많이 번다는데 연봉 동결이라니…임원 600여명에 무슨 일",
+   "summary": "노태문 사장 \"시장 환경 탓할 수만은 없다\"삼성전자 완제품 사업을 이끄는 디바이스 경험 부문 임원 전원이 내년 연봉을 동결하기로 결단했다. 삼성전자는 DX 부문 소속…",
+   "summary_long": "노태문 사장 \"시장 환경 탓할 수만은 없다\"삼성전자 완제품 사업을 이끄는 디바이스 경험(DX) 부문 임원 전원이 내년 연봉을 동결하기로 결단했다. 전사 실적 호조와 달리 완제품 부문에서 적자가 이어지자 경영진부터 책임을 지고 내년 흑자 전환을 이뤄내겠다는 의지다. 삼성전자는 DX 부문 소속 임원 600여명 전원이 내년 연봉을 동결하기로 뜻을 모았다고 16일 밝혔다.\n\n이번 결정은 경영 일선에 있는 경영진과 임원들부터 실적 부진의 책임을 통감하고, 내년에 반드시 흑자 전환을 달성하겠다는 결의를 다지기 위해 추진됐다. 업계에서는 이번 DX 부문 임원 연봉 동결을 올해 전 사업부가 진행 중인 비상 경영 체제와 같은 맥락으로 받아들이고 있다. 삼성전자 디바이스솔루션(DS)부문 임원들 역시 반도체 불황으로 창사 이래 최대 적자를 낸 직후인 2024년 연봉을 동결했다.",
+   "press": "아시아경제",
+   "source": "아시아경제",
+   "link": "https://n.news.naver.com/article/277/0005857312",
    "selection": "경제·시사",
-   "feed": "뉴스 03. \"내 딸 앗아가고도 아무렇지 않은 장윤기\"…엄마는 울부짖었다\n\n장윤기 항소심 첫 공판 지켜본 피해자 유가족 '통곡'. \"사형수 되고 싶다 조롱하던 장윤기, 형량 무겁다며 항소\" 성범죄를 저지를 목적으로 접근해 여고생을 살해한 혐의로 1심에서 무기징역을 선고받은 장윤기의 항소심 재판이 열리자 유가족은 법정 최고형인 사형을 선고해달라고 호소했다.\n\n강간 등 살인 혐의로 기소된 피고인 장윤기의 항소심 첫 공판을 지켜보고 나온 고(故) 이채원양의 어머니는 말을 잇지 못하고 흐느꼈다. 이 양의 어머니는 \"(사형수가 받는) 빨간 명찰이 멋있다며 사형수가 되고 싶다고 조롱하듯 외치면서도 정작 선고된 형량이 무겁다며 항소하는 등 장윤기는 여전히 파렴치한 태도로 일관하고 있다\"고 규탄했다. 이 양의 어머니는 \"무기징역은 20년 뒤 가석방의 문이 열려 있다\"며 \"제2, 제3의 채원이가 생기는 것을 막을 수 있는 유일한 방법은 장윤기에게 오직 사형 선고뿐\"이라고 강조했다.\n\n출처: 노컷뉴스 / https://n.news.naver.com/article/079/0004220346"
+   "feed": "뉴스 03. 삼성전자, 돈 그렇게 많이 번다는데 연봉 동결이라니…임원 600여명에 무슨 일\n\n노태문 사장 \"시장 환경 탓할 수만은 없다\"삼성전자 완제품 사업을 이끄는 디바이스 경험(DX) 부문 임원 전원이 내년 연봉을 동결하기로 결단했다. 전사 실적 호조와 달리 완제품 부문에서 적자가 이어지자 경영진부터 책임을 지고 내년 흑자 전환을 이뤄내겠다는 의지다. 삼성전자는 DX 부문 소속 임원 600여명 전원이 내년 연봉을 동결하기로 뜻을 모았다고 16일 밝혔다.\n\n이번 결정은 경영 일선에 있는 경영진과 임원들부터 실적 부진의 책임을 통감하고, 내년에 반드시 흑자 전환을 달성하겠다는 결의를 다지기 위해 추진됐다. 업계에서는 이번 DX 부문 임원 연봉 동결을 올해 전 사업부가 진행 중인 비상 경영 체제와 같은 맥락으로 받아들이고 있다. 삼성전자 디바이스솔루션(DS)부문 임원들 역시 반도체 불황으로 창사 이래 최대 적자를 낸 직후인 2024년 연봉을 동결했다.\n\n출처: 아시아경제 / https://n.news.naver.com/article/277/0005857312"
   },
   {
    "no": 5,
    "kind": "point",
    "label": "뉴스 04",
    "file": "05.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-16/05.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-16/05.png",
-   "pngBytes": 1735226,
-   "title": "윤석열이 용인서 친 사고, 이 대통령은 왜 방치하나 [반도체 특별과외]",
-   "summary": "용인 반도체 국가산업단지의 민낯을 보여 주는 일곱 장면 시장 현실 외면한 '300조 원' 깜짝 발표. 2023년 3월 15일, 윤석열 전 대통령은 비상경제민생회의에서…",
-   "summary_long": "용인 반도체 국가산업단지의 민낯을 보여 주는 일곱 장면 시장 현실 외면한 '300조 원' 깜짝 발표. 2023년 3월 15일, 윤석열 전 대통령은 비상경제민생회의에서 경기 용인에 300조 원 규모의 '세계 최대 첨단 시스템 반도체 클러스터'를 만들겠다고 발표했습니다. 국토교통부가 국가산업단지를 조성하고, 삼성전자가 이곳에 반도체 위탁생산(파운드리) 공장 5기를 짓는다는 구상이었습니다.\n\n하지만 발표 시점이 포함된 2023년 1분기, 삼성전자의 세계 파운드리 시장 점유율은 12.4%에 그쳤습니다. 대통령 스스로 용인 반도체 산단에 전기와 물을 대기 어렵다고 진단해 놓고도, 이는 임기 이후의 과제라며 \"이미 결정된 계획을 내가 바꾸지는 않는다\"고 선을 그었습니다. 용인 반도체 국가산업단지는 시작부터 지금까지 경제적 타당성, 전기·물 공급의 현실성, 정당한 행정 절차, 그리고 공익적 명분까지 모든 것이 총체적으로 엉망이어서 추진해선 안 될 국가 프로젝트라는 점입니다.",
-   "press": "오마이뉴스",
-   "source": "오마이뉴스",
-   "link": "https://n.news.naver.com/article/047/0002539526",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-17/05.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-17/05.png",
+   "pngBytes": 583153,
+   "title": "서울 20억 집 10년 살고 팔면 세금 2.1억원…해외 평균의 45%",
+   "summary": "",
+   "summary_long": "",
+   "press": "연합뉴스",
+   "source": "연합뉴스",
+   "link": "https://n.news.naver.com/article/001/0016502493",
    "selection": "경제·시사",
-   "feed": "뉴스 04. 윤석열이 용인서 친 사고, 이 대통령은 왜 방치하나 [반도체 특별과외]\n\n용인 반도체 국가산업단지의 민낯을 보여 주는 일곱 장면 시장 현실 외면한 '300조 원' 깜짝 발표. 2023년 3월 15일, 윤석열 전 대통령은 비상경제민생회의에서 경기 용인에 300조 원 규모의 '세계 최대 첨단 시스템 반도체 클러스터'를 만들겠다고 발표했습니다. 국토교통부가 국가산업단지를 조성하고, 삼성전자가 이곳에 반도체 위탁생산(파운드리) 공장 5기를 짓는다는 구상이었습니다.\n\n하지만 발표 시점이 포함된 2023년 1분기, 삼성전자의 세계 파운드리 시장 점유율은 12.4%에 그쳤습니다. 대통령 스스로 용인 반도체 산단에 전기와 물을 대기 어렵다고 진단해 놓고도, 이는 임기 이후의 과제라며 \"이미 결정된 계획을 내가 바꾸지는 않는다\"고 선을 그었습니다. 용인 반도체 국가산업단지는 시작부터 지금까지 경제적 타당성, 전기·물 공급의 현실성, 정당한 행정 절차, 그리고 공익적 명분까지 모든 것이 총체적으로 엉망이어서 추진해선 안 될 국가 프로젝트라는 점입니다.\n\n출처: 오마이뉴스 / https://n.news.naver.com/article/047/0002539526"
+   "feed": "뉴스 04. 서울 20억 집 10년 살고 팔면 세금 2.1억원…해외 평균의 45%\n\n\n\n출처: 연합뉴스 / https://n.news.naver.com/article/001/0016502493"
   },
   {
    "no": 6,
    "kind": "point",
    "label": "뉴스 05",
    "file": "06.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-16/06.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-16/06.png",
-   "pngBytes": 737400,
-   "title": "[속보]한동훈, 대법원장 탄핵 규탄 영남대 집회서 봉변",
-   "summary": "AI가 생성한 요약으로 정확하지 않을 수 있어요.외인 1.5조 순매도에 코스피 3%대 하락 코스닥 1%대 약세. AI가 생성한 요약으로 정확하지 않을 수 있어요.내년…",
-   "summary_long": "한동훈, 대법원장 탄핵 규탄 영남대 집회서 봉변. AI가 생성한 요약으로 정확하지 않을 수 있어요.외인 1.5조 순매도에 코스피 3%대 하락 코스닥 1%대 약세. AI가 생성한 요약으로 정확하지 않을 수 있어요.한준호 후보자 서식·가상자산 표출은 공직윤리시스템 전산 방식 문제.\n\nAI가 생성한 요약으로 정확하지 않을 수 있어요.내년 21.8만 가구 공급 통합지원센터 출범 및 수도권 10만 가구 입주 추진. AI가 생성한 요약으로 정확하지 않을 수 있어요.뮤즈 참 미국 판매 시작 5G 지원 299달러 스마트폰 없는 AI 비서 구현. AI가 생성한 요약으로 정확하지 않을 수 있어요.중간선거 참패 후 MAGA 정체성 및 이란 전쟁 노선 갈등 격화.",
-   "press": "아시아경제",
-   "source": "아시아경제",
-   "link": "https://n.news.naver.com/article/277/0005856871",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-17/06.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-17/06.png",
+   "pngBytes": 576444,
+   "title": "김혜경 여사 '12만 원대 국산 시계', 온라인 품절…어떤 제품?",
+   "summary": "",
+   "summary_long": "",
+   "press": "연합뉴스TV",
+   "source": "연합뉴스TV",
+   "link": "https://n.news.naver.com/article/422/0000936948",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 05. [속보]한동훈, 대법원장 탄핵 규탄 영남대 집회서 봉변\n\n한동훈, 대법원장 탄핵 규탄 영남대 집회서 봉변. AI가 생성한 요약으로 정확하지 않을 수 있어요.외인 1.5조 순매도에 코스피 3%대 하락 코스닥 1%대 약세. AI가 생성한 요약으로 정확하지 않을 수 있어요.한준호 후보자 서식·가상자산 표출은 공직윤리시스템 전산 방식 문제.\n\nAI가 생성한 요약으로 정확하지 않을 수 있어요.내년 21.8만 가구 공급 통합지원센터 출범 및 수도권 10만 가구 입주 추진. AI가 생성한 요약으로 정확하지 않을 수 있어요.뮤즈 참 미국 판매 시작 5G 지원 299달러 스마트폰 없는 AI 비서 구현. AI가 생성한 요약으로 정확하지 않을 수 있어요.중간선거 참패 후 MAGA 정체성 및 이란 전쟁 노선 갈등 격화.\n\n출처: 아시아경제 / https://n.news.naver.com/article/277/0005856871"
+   "feed": "뉴스 05. 김혜경 여사 '12만 원대 국산 시계', 온라인 품절…어떤 제품?\n\n\n\n출처: 연합뉴스TV / https://n.news.naver.com/article/422/0000936948"
   },
   {
    "no": 7,
    "kind": "point",
    "label": "뉴스 06",
    "file": "07.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-16/07.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-16/07.png",
-   "pngBytes": 601468,
-   "title": "조희대 탄핵 후 쏟아진 대학가 시국선언…김동아 \"복붙 수준\" 박균택 \"경위 의심\"",
-   "summary": "",
-   "summary_long": "",
-   "press": "JTBC",
-   "source": "JTBC",
-   "link": "https://n.news.naver.com/article/437/0000525620",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-17/07.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-17/07.png",
+   "pngBytes": 1924703,
+   "title": "한동훈 폭행 영남대 집회...총학 “정치인 초청한 적 없어”…韓 측 “사전 동의 얻어 참석” [영상]",
+   "summary": "영남대학교 총학생회가 주관한 조희대 대법원장 탄핵 추진 규탄 집회에서 한동훈 무소속 의원이 봉변을 당한 사건과 관련해, 주최 측인 총학생회와 한 의원 측이 참석 경위를…",
+   "summary_long": "영남대학교 총학생회가 주관한 조희대 대법원장 탄핵 추진 규탄 집회에서 한동훈 무소속 의원이 봉변을 당한 사건과 관련해, 주최 측인 총학생회와 한 의원 측이 참석 경위를 두고 서로 다른 입장을 내놓았다. 영남대 총학생회는 특정 정치인을 초청한 사실이 없다며 선을 그은 반면, 한 의원 측은 사전에 주최 측 동의를 얻어 참석했다고 반박했다. 영남대 제59대 ‘도약’ 총학생회는 15일 입장문을 내고 이날 열린 ‘대한민국 헌정질서와 법치주의를 위한 대학생 공동집회’와 관련해 “특정 정당이나 정치인을 초청한 사실이 없으며, 어떠한 정당의 인터뷰 요청에도 응하지 않았다”고 밝혔다.\n\n총학생회는 이번 집회가 11일 오후 5시 열린 중앙운영위원회 회의의 논의와 결정을 거쳐 마련된 자리라며 “특정 정당이나 정치인을 옹호하기 위한 것이 아니라 대한민국의 헌정질서와 법치주의에 대한 대학생들의 목소리를 전달하고자 했다”고 설명했다. 그러면서 “집회 과정에서 정치인의 참석과 외부 인원들의 개입으로 인해 집회의 본래 취지가 흐려지고 학생들의 목소리보다 정치적 갈등이 부각되는 상황에 대해 싶은 유감을 표한다”고 덧붙였다. 한 의원 측은 이날 “사전에 주최 측과 소통했고, 와도 좋다는 이야기를 듣고 참석한 것은 명백한 사실”이라며 “무단으로 찾아가거나 일부러 집회 참석자들을 자극하려는 의도는 전혀 없었다”고 밝혔다.",
+   "press": "경기일보",
+   "source": "경기일보",
+   "link": "https://n.news.naver.com/article/666/0000136862",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 06. 조희대 탄핵 후 쏟아진 대학가 시국선언…김동아 \"복붙 수준\" 박균택 \"경위 의심\"\n\n\n\n출처: JTBC / https://n.news.naver.com/article/437/0000525620"
+   "feed": "뉴스 06. 한동훈 폭행 영남대 집회...총학 “정치인 초청한 적 없어”…韓 측 “사전 동의 얻어 참석” [영상]\n\n영남대학교 총학생회가 주관한 조희대 대법원장 탄핵 추진 규탄 집회에서 한동훈 무소속 의원이 봉변을 당한 사건과 관련해, 주최 측인 총학생회와 한 의원 측이 참석 경위를 두고 서로 다른 입장을 내놓았다. 영남대 총학생회는 특정 정치인을 초청한 사실이 없다며 선을 그은 반면, 한 의원 측은 사전에 주최 측 동의를 얻어 참석했다고 반박했다. 영남대 제59대 ‘도약’ 총학생회는 15일 입장문을 내고 이날 열린 ‘대한민국 헌정질서와 법치주의를 위한 대학생 공동집회’와 관련해 “특정 정당이나 정치인을 초청한 사실이 없으며, 어떠한 정당의 인터뷰 요청에도 응하지 않았다”고 밝혔다.\n\n총학생회는 이번 집회가 11일 오후 5시 열린 중앙운영위원회 회의의 논의와 결정을 거쳐 마련된 자리라며 “특정 정당이나 정치인을 옹호하기 위한 것이 아니라 대한민국의 헌정질서와 법치주의에 대한 대학생들의 목소리를 전달하고자 했다”고 설명했다. 그러면서 “집회 과정에서 정치인의 참석과 외부 인원들의 개입으로 인해 집회의 본래 취지가 흐려지고 학생들의 목소리보다 정치적 갈등이 부각되는 상황에 대해 싶은 유감을 표한다”고 덧붙였다. 한 의원 측은 이날 “사전에 주최 측과 소통했고, 와도 좋다는 이야기를 듣고 참석한 것은 명백한 사실”이라며 “무단으로 찾아가거나 일부러 집회 참석자들을 자극하려는 의도는 전혀 없었다”고 밝혔다.\n\n출처: 경기일보 / https://n.news.naver.com/article/666/0000136862"
   },
   {
    "no": 8,
    "kind": "point",
    "label": "뉴스 07",
    "file": "08.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-16/08.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-16/08.png",
-   "pngBytes": 2108187,
-   "title": "거리로 나간 국힘 “조희대 탄핵 기각”·“한준호는 사퇴”",
-   "summary": "이들은 “사법정의 회복 위해 이재명 재판 재개하라”, “대법원장 위헌 탄핵 지금 즉시 기각하라”, “국민 기만 사기꾼 장관 한준호는 사퇴하라” 등의 구호를 외쳤다.…",
-   "summary_long": "이들은 “사법정의 회복 위해 이재명 재판 재개하라”, “대법원장 위헌 탄핵 지금 즉시 기각하라”, “국민 기만 사기꾼 장관 한준호는 사퇴하라” 등의 구호를 외쳤다. 국민의힘은 더불어민주당 주도로 조희대 대법원장 탄핵소추안을 가결한 데 이어 이재명 대통령이 한준호 행정안전부 장관을 임명하자 장외투쟁 수위를 높였다. 지난 주말 조 대법원장 탄핵 추진에 반대하는 대규모 집회를 개최한 데 이어 이날은 출근길 시민들을 만나 접촉면을 넓혔다.\n\n이어 “이 대통령은 국민을 버리고 측근을 지켰다”며 “한준호를 지키기 위해 국민과 맞서 싸우는 길을 선택했다”고 지적했다. 국민의힘 의원들은 강남역 출구마다 자리를 잡고 출근길 지하철을 이용하는 시민들과 이동하는 차량에 피켓을 흔들거나 전단을 나눠줬다. 12일에는 울산에서 ‘조희대 대법원장 탄핵·이재명 재판 취소 규탄대회’를 개최했다.",
-   "press": "헤럴드경제",
-   "source": "헤럴드경제",
-   "link": "https://n.news.naver.com/article/016/0002737085",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-17/08.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-17/08.png",
+   "pngBytes": 585382,
+   "title": "이 대통령, 여사 명품 팔찌 의혹에 \"남대문서 만 몇천원 주고 산 것\"",
+   "summary": "",
+   "summary_long": "",
+   "press": "한국일보",
+   "source": "한국일보",
+   "link": "https://n.news.naver.com/article/469/0000971675",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 07. 거리로 나간 국힘 “조희대 탄핵 기각”·“한준호는 사퇴”\n\n이들은 “사법정의 회복 위해 이재명 재판 재개하라”, “대법원장 위헌 탄핵 지금 즉시 기각하라”, “국민 기만 사기꾼 장관 한준호는 사퇴하라” 등의 구호를 외쳤다. 국민의힘은 더불어민주당 주도로 조희대 대법원장 탄핵소추안을 가결한 데 이어 이재명 대통령이 한준호 행정안전부 장관을 임명하자 장외투쟁 수위를 높였다. 지난 주말 조 대법원장 탄핵 추진에 반대하는 대규모 집회를 개최한 데 이어 이날은 출근길 시민들을 만나 접촉면을 넓혔다.\n\n이어 “이 대통령은 국민을 버리고 측근을 지켰다”며 “한준호를 지키기 위해 국민과 맞서 싸우는 길을 선택했다”고 지적했다. 국민의힘 의원들은 강남역 출구마다 자리를 잡고 출근길 지하철을 이용하는 시민들과 이동하는 차량에 피켓을 흔들거나 전단을 나눠줬다. 12일에는 울산에서 ‘조희대 대법원장 탄핵·이재명 재판 취소 규탄대회’를 개최했다.\n\n출처: 헤럴드경제 / https://n.news.naver.com/article/016/0002737085"
+   "feed": "뉴스 07. 이 대통령, 여사 명품 팔찌 의혹에 \"남대문서 만 몇천원 주고 산 것\"\n\n\n\n출처: 한국일보 / https://n.news.naver.com/article/469/0000971675"
   },
   {
    "no": 9,
    "kind": "outro",
    "label": "뒷장",
    "file": "09.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-16/09.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-16/09.png",
-   "pngBytes": 1345908
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-17/09.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-17/09.png",
+   "pngBytes": 1345874
   }
  ],
- "caption": "📰 12월 16일 오늘의 뉴스\n\n1. 한동훈 의원 영남대 집회에서 ‘배신자’ 항의와 함께 봉변\n   한동훈 의원 영남대 집회에서 ‘배신자’ 항의와 함께 봉변. 기사의 섹션 정보는 해당 언론사의 분류를 따르고 있습니다.\n2. \"이제 망하는 일만\" 與 설득도 소용없었다… 李, 한준호 임명 강행한 '속사정'\n   이재명 대통령이 14일 한준호 행정안전부 장관 임명을 재가하자 더불어민주당 곳곳에선 깊은 한숨이 터져 나왔다. 민주당 의원들은 이날 \"인사권자인 대통령의 임명 의지가…\n3. \"내 딸 앗아가고도 아무렇지 않은 장윤기\"…엄마는 울부짖었다\n   성범죄를 저지를 목적으로 접근해 여고생을 살해한 혐의로 1심에서 무기징역을 선고받은 장윤기의 항소심 재판이 열리자 유가족은 법정 최고형인 사형을 선고해달라고 호소했다.…\n4. 윤석열이 용인서 친 사고, 이 대통령은 왜 방치하나 [반도체 특별과외]\n   용인 반도체 국가산업단지의 민낯을 보여 주는 일곱 장면 시장 현실 외면한 '300조 원' 깜짝 발표. 2023년 3월 15일, 윤석열 전 대통령은 비상경제민생회의에서…\n5. [속보]한동훈, 대법원장 탄핵 규탄 영남대 집회서 봉변\n   AI가 생성한 요약으로 정확하지 않을 수 있어요.외인 1.5조 순매도에 코스피 3%대 하락 코스닥 1%대 약세. AI가 생성한 요약으로 정확하지 않을 수 있어요.내년…\n6. 조희대 탄핵 후 쏟아진 대학가 시국선언…김동아 \"복붙 수준\" 박균택 \"경위 의심\"\n7. 거리로 나간 국힘 “조희대 탄핵 기각”·“한준호는 사퇴”\n   이들은 “사법정의 회복 위해 이재명 재판 재개하라”, “대법원장 위헌 탄핵 지금 즉시 기각하라”, “국민 기만 사기꾼 장관 한준호는 사퇴하라” 등의 구호를 외쳤다.…\n\n🗣 “외국선 상상도 못할 일…한국은 이런 나라”\n이 발언을 그대로 실은 보도 10건 · 아시아경제 · 네이트\n· 아시아경제 — \"외국선 상상도 못할 일…한국은 이런 나라\" SNS 난리난 이유\n· 네이트 — \"저 정도도 못 하면 잘라야?\" 4년 차 토스트 알바생에 김어준 '라떼는' 뭇매\n· 아시아경제 — [포토] 서울보호관찰소 방문한 한성숙 총리\n· 네이트 — 전세계 정상 모이는데…\"G20에 놀러 왔나\" 옷차림 논란된 러 외무장관\n· 아시아경제 — 서울호랭이, 명동 1호점 오픈…노희영 손잡고 '한국 대표 K디저트' 도전\n\n자세한 내용은 각 카드에서 확인하세요.\n\n#뉴스 #뉴스요약 #시사 #대학생 #오늘의뉴스 #뉴보대 #한국대학생포럼 #반도체 #대통령실 #법원\n\n출처: JTBC, 노컷뉴스, 대구MBC, 아시아경제, 오마이뉴스, 한국일보, 헤럴드경제"
+ "caption": "📰 12월 17일 오늘의 뉴스\n\n1. 이 대통령, 강금실 등 임명 수순...지지율 첫 20%대\n   이재명 대통령이 강금실 국정원장 후보자와 임웅순 외교부 장관 후보자 등의 청문보고서 재송부를 국회에 요청하며, 임명 수순에 돌입했습니다. 이재명 대통령이 임웅순 외교부…\n2. 민주당에 '한준호 강행' 이유 물었더니…\"추미애 견제\" \"레임덕 될까봐\"\n   16일 시사저널 취재에 따르면, 여권 내부에서는 대통령이 한준호 장관 임명을 강행한 이유로 국민 눈높이보다 이재명 정부의 정치적 셈법이 더 강하게 작용된 것으로 보는…\n3. 삼성전자, 돈 그렇게 많이 번다는데 연봉 동결이라니…임원 600여명에 무슨 일\n   노태문 사장 \"시장 환경 탓할 수만은 없다\"삼성전자 완제품 사업을 이끄는 디바이스 경험 부문 임원 전원이 내년 연봉을 동결하기로 결단했다. 삼성전자는 DX 부문 소속…\n4. 서울 20억 집 10년 살고 팔면 세금 2.1억원…해외 평균의 45%\n5. 김혜경 여사 '12만 원대 국산 시계', 온라인 품절…어떤 제품?\n6. 한동훈 폭행 영남대 집회...총학 “정치인 초청한 적 없어”…韓 측 “사전 동의 얻어 참석” [영상]\n   영남대학교 총학생회가 주관한 조희대 대법원장 탄핵 추진 규탄 집회에서 한동훈 무소속 의원이 봉변을 당한 사건과 관련해, 주최 측인 총학생회와 한 의원 측이 참석 경위를…\n7. 이 대통령, 여사 명품 팔찌 의혹에 \"남대문서 만 몇천원 주고 산 것\"\n\n🗣 “부품 가격 상승 등 여러 가지 대내외적인 어려움이 있었지만, 그렇다고 시장 환경을 탓하고 있을 수만은 없다”\n이 발언을 그대로 실은 보도 10건 · 비즈워치 · 인공지능신문 · 주간조선 · KB Think\n· 비즈워치 — \"환경 탓만 할 수 없다\"…삼성전자, '적자' DX 임원 연봉 동결\n· 인공지능신문 — 반도체는 수백조원 이익, 스마트폰·가전은 적자…삼성전자, DX부문 임원 600여명 연봉 동결\n· 주간조선 — 삼성전자 DX부문 임원 600여명 내년 연봉 동결…“흑자 전환 결의”\n· KB Think — 삼성전자 DX부문 임원 600여명 내년 연봉 동결…실적부진 책임\n· 연합뉴스 한민족센터 — 삼성전자 DX부문 임원 전원 내년 연봉 동결…\"흑자전환 결의\"\n\n자세한 내용은 각 카드에서 확인하세요.\n\n#뉴스 #뉴스요약 #시사 #대학생 #오늘의뉴스 #뉴보대 #한국대학생포럼 #대통령실\n\n출처: YTN, 경기일보, 시사저널, 아시아경제, 연합뉴스, 연합뉴스TV, 한국일보"
 }
