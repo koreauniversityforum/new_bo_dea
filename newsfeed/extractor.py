@@ -41,7 +41,11 @@ NOISE_LINE = re.compile(
     r"^\s*자동요약\s*$|기사 제목과 주요 문장을 기반으로 자동요약|"
     r"전체 맥락을 이해하기 위해서는|본문 보기를 권장|요약봇이 자동 요약한|"
     r"[〈<＜《]\s*(?:사진|자료|그래픽)\s*[=＝]|"
-    r"^\s*이미지\s*확대|^\s*확대\s*보기|크게\s*보기|^\s*원본\s*보기)", re.I)
+    r"^\s*이미지\s*확대|^\s*확대\s*보기|크게\s*보기|^\s*원본\s*보기|"
+    # 네이버 기사 화면의 안내문 (2026-12-17, 정기 뉴스 카드 요약에 그대로 실렸다)
+    r"데이터\s*통화료|섹션\s*정보는|섹션\s*분류\s*안내|섹션으로\s*분류했습니다|"
+    r"개별\s*기사를\s*2개\s*이상|AI가\s*생성한\s*요약|언론사가\s*주요기사로|"
+    r"언론사가\s*직접\s*선정한|^\s*이슈\s*NOW|^\s*글자\s*크기|^\s*말하기\s*속도)", re.I)
 
 # ── 언론사 상투·홍보 문구 ────────────────────────────────────────────────
 # 코너 소개문이 본문에 섞여 들어오면 캡션에 "그 매체가 다르게 짚은 대목" 인 것처럼
@@ -400,10 +404,29 @@ def extract(url: str) -> dict:
         s = _score(n)
         if s > best_s:
             best, best_s = n, s
+    # 🔴 2026-12-17: 네이버, 다음은 기사 본문 칸이 정해져 있다. 점수로 고르면 짧은 기사에서
+    #    화면 틀 전체(추천 단추, 글자 크기, 다른 기사 제목)가 뽑혔다. 그 칸이 있으면 그것을 쓴다.
+    for n in t.root.iter():
+        if (n.attrs.get("id") or "") in ("dic_area", "newsct_article", "harmonyContainer") \
+                or "article_view" in (n.attrs.get("class") or "").split():
+            best = n
+            break
 
     body = _clean_text(best.all_text()) if best is not None else ""
+    portal_short = False
     if len(re.sub(r"\s", "", body)) < 150:
-        body = _clean_text(t.root.all_text())
+        # 🔴 2026-12-17: 포털(네이버, 다음)의 영상 기사처럼 본문이 짧은 기사에서 페이지 전체를
+        #    읽으면 단추 글, 안내문, **다른 기사의 AI 요약**(「이슈NOW」)까지 본문이 되어
+        #    카드 요약에 엉뚱한 기사 문장이 실렸다. 포털은 본문 + 기사 설명(og:description)만 쓴다.
+        host = urlparse(final).netloc.lower()
+        if re.search(r"(^|\.)(naver|daum)\.(com|net)$", host):
+            portal_short = True
+            desc = _clean_text(_meta(t.meta, "og:description", "description") or "")
+            # 설명이 본문과 같은 말이면(앞머리 [속보] 정도만 다름) 한 번만 쓴다
+            core = re.sub(r"^\s*\[[^\]]{1,8}\]\s*", "", desc)[:30]
+            body = body if (core and core in body) else "\n".join(x for x in (body, desc) if x)
+        else:
+            body = _clean_text(t.root.all_text())
 
     imgs = []
     for u in ([_meta(t.meta, "og:image", "twitter:image")] +
@@ -413,6 +436,9 @@ def extract(url: str) -> dict:
             imgs.append(urljoin(final, u))
 
     why = looks_like_error_page(title, body)
+    # 포털 영상 기사는 본문이 한두 문장뿐이어도 기사다(기사 설명까지 붙여 20자 이상이면 받는다)
+    if why.startswith("본문이 너무 짧습니다") and portal_short and len(re.sub(r"\s", "", body)) >= 20:
+        why = ""
     if why:
         raise ValueError(why + " 기사 본문을 직접 붙여넣어 주세요.")
 

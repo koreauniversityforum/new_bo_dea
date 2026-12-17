@@ -54,6 +54,11 @@ jobs:
       - name: 사진과 요약 준비
         run: python .github/cards/prep.py --data .cards/기사.json --photos .cards/사진
 
+      - name: 한자 서체 설치
+        # 🔴 2026-12-17: 실행기에 한자 서체가 없어 제목의 「與」「李」 같은 한자가 네모(☒)로 구워졌다.
+        #    카드 서체(Pretendard 등)에 없는 글자는 크롬이 시스템 서체로 대신 그리므로 Noto CJK 를 깐다.
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk >/dev/null && fc-match "sans-serif:lang=zh-cn" || echo "::warning::한자 서체 설치 실패 - 한자가 네모로 나올 수 있습니다"
+
       - name: 카드 원본 렌더
         run: node .github/cards/render.js --data .cards/기사.json --photos .cards/사진 --out .cards/그림 --quality 0.9
 
