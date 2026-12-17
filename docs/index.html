@@ -361,6 +361,22 @@
     </div>
     <div id="bands"></div>
 
+    <div class="subhead">분야 날짜 표식 <span class="hint">첫 장 왼쪽 위, 프로필 격자에서 보이는 자리</span></div>
+    <div id="tagBox">
+      <div class="ctl"><label>표식 넣기</label><input id="tagOn" type="checkbox" checked></div>
+      <div class="ctl"><label>분야</label><select id="tagCat"></select></div>
+      <div class="ctl"><label>날짜</label><input id="tagDate" type="date"><button id="tagToday" class="sm ghost" type="button">오늘</button></div>
+      <div class="ctl"><label>날짜 꼴</label>
+        <div class="seg" id="tagFmt"><button data-v="dot">12.16</button><button data-v="dow">12.16 수</button><button data-v="kor">12월 16일</button></div>
+      </div>
+      <div class="ctl"><label>모양</label>
+        <div class="seg" id="tagStyle"><button data-v="split">나눔</button><button data-v="solid">한 색</button><button data-v="white">흰색</button><button data-v="block">블록</button></div>
+      </div>
+      <div class="ctl"><label>크기</label><input id="tagSize" type="range" min="36" max="96" step="2" value="58"><span class="val" id="tagSizeV"></span></div>
+      <div class="row"><button id="tagReset" class="sm ghost" type="button">자리 초기화</button></div>
+      <p class="tip" id="tagNote"></p>
+    </div>
+
     <div class="subhead">부속</div>
     <div class="ctl"><label>» 화살표</label><input id="chevOn" type="checkbox" checked></div>
     <div class="ctl"><label>화살표 색</label><input id="chevColor" type="color" value="#ffffff"></div>
@@ -396,6 +412,8 @@
 <!-- 브랜드 토큰(브랜드_동기화.py 가 만든 정적 파일). 없어도 앱은 그대로 돈다 -->
 <script src="brands.js" onerror="window.BRAND_STYLES = window.BRAND_STYLES || []"></script>
 <script src="bgm.js"></script>
+<!-- 분야 날짜 표식 — app.js 의 defaults() 가 쓰므로 먼저 싣는다 (2026-12-17) -->
+<script src="tag.js"></script>
 <script src="app.js"></script>
 <script src="stickers.js"></script>
 <!-- 시리즈(캐러셀) 편집기 — 뒷장을 같은 장으로 그리려면 outro.js·outrostate.js 가 먼저 와야 한다 -->

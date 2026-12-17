@@ -54,10 +54,11 @@
    *    못 만든다. 담은 것을 비우는 일은 올리기 화면의 `임시 그림 지우기` 가 맡는다.
    */
   async function stageAndGo(btn, getItems, getDraft) {
-    const items = (getItems() || []).filter(it => it && it.canvas);
-    if (!items.length) return;
-    const p = global.PROG ? global.PROG.start(btn, 'PNG 만드는 중') : null;
+    const p = global.PROG ? global.PROG.start(btn, '장 준비 중') : null;
     try {
+      // getItems 는 비동기일 수 있다(시리즈는 사진·뒷장을 먼저 싣고 그린다, 2026-12-17)
+      const items = ((await getItems()) || []).filter(it => it && it.canvas);
+      if (!items.length) throw new Error('담을 카드가 없습니다.');
       const payload = [];
       for (let i = 0; i < items.length; i++) {
         if (p) await p.at(0.1 + 0.4 * (i / items.length), 'PNG 만드는 중');

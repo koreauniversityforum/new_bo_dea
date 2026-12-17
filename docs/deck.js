@@ -180,6 +180,8 @@
     const base = fromS || (baseCard() ? baseCard().S : S);
     const st = freshFrom(base);
     (TEMPLATES[tpl] || TEMPLATES.blank)(st, data || {});
+    // 분야 날짜 표식은 첫 장(표지)에만 켠다 — 프로필 격자에는 첫 장만 보인다(2026-12-17)
+    if (st.tag) st.tag.on = tpl === 'cover';
     const bg = fromBg !== undefined ? fromBg : (baseCard() ? baseCard().bgImg : bgImg);
     return { id: uid(), kind: 'card', tpl, S: st, bgImg: bg || null, thumb: null };
   }
@@ -379,6 +381,12 @@
       cover.layers.kicker.text = '오늘의 뉴스';
       cover.layers.title.text = briefTitle(d.date);
       cover.layers.body.text = items.slice(0, 3).map(x => '· ' + x.title).join('\n');
+      // 분야 날짜 표식: 표지 = 기사들 중 가장 많은 분야, 날짜 = 정기 뉴스 날짜(2026-12-17)
+      if (cover.tag && typeof TAG !== 'undefined') {
+        cover.tag.on = true; cover.tag.manual = false;
+        cover.tag.cat = TAG.majority(items);
+        cover.tag.date = /^\d{4}-\d{2}-\d{2}/.test(d.date || '') ? d.date.slice(0, 10) : '';
+      }
       // 표지에도 첫 기사 사진을 깔아 준다(사진이 하나도 없으면 지금 카드 그대로).
       const 표지감 = items.find(x => x.photo && 사진[x.photo]);
       cover.bg.src = 표지감 ? 표지감.photo : '';
@@ -396,6 +404,11 @@
           body: (it.summary || '').trim() || it.press || it.source || ''
         }, cover, img || null);
         card.S.bg.src = img ? it.photo : '';
+        // 본문 장은 표식을 꺼 두되, 켜면 바로 맞는 분야가 나오게 채워 둔다
+        if (card.S.tag && typeof TAG !== 'undefined') {
+          TAG.fromArticle(card.S.tag, { section: it.section_id, url: it.url, title: it.title, body: it.summary });
+          card.S.tag.date = cover.tag ? cover.tag.date : '';
+        }
         list.push(card);
       });
       if (d.outro) list.push(makeOutro());
@@ -460,7 +473,10 @@
       pages.forEach((p, i) => {
         cur = i;
         if (isOutro(p)) {
-          if (outroST) drawOutroTo(p);
+          // 🔴 뒷장 설정이 안 실렸으면 그리지 못한다. 그대로 fn 을 부르면 캔버스에 남은
+          //    앞 장 그림이 뒷장 자리로 나간다(2026-12-17 「앞장 2장, 뒷장 없음」). 멈춘다.
+          if (!outroST) throw new Error('뒷장 그림을 아직 불러오지 못했습니다. 위 띠에서 뒷장을 한 번 누른 뒤 다시 해 주세요.');
+          drawOutroTo(p);
         } else {
           S = p.S; bgImg = p.bgImg || null;
           render();
@@ -479,10 +495,20 @@
     sweep((p, i) => items.push({ canvas: outCanvas(), name: `${baseName()}_${pad2(i + 1)}` }));
     return items;
   }
+  /** 「인스타 올리기」용: 모든 장의 사진·뒷장 설정·글꼴을 먼저 싣고 그린다(2026-12-17). */
+  async function stageReady() {
+    await preloadAll();
+    if (typeof loadFonts === 'function') await loadFonts();
+    return stageItems();
+  }
   async function preloadAll() {
     // 안 열어 본 장의 사진을 미리 실어 둔다 — 그래야 stageItems() 가 사진 있는 그림을 준다
     for (const p of pages) {
-      if (isOutro(p)) { await loadOutro(false); continue; }
+      if (isOutro(p)) {
+        await loadOutro(false);
+        if (typeof OUTRO !== 'undefined' && OUTRO.loadFonts) await OUTRO.loadFonts();
+        continue;
+      }
       if (!p.bgImg && p.S && p.S.bg && p.S.bg.src) {
         try { p.bgImg = await loadImage(p.S.bg.src); } catch (e) { /* */ }
       }
@@ -539,7 +565,7 @@
     // 안 열어 본 장은 작은 그림이 없다 — 조용히 한 번 훑어 채운다(사진은 preloadAll 뒤에)
     setTimeout(async () => {
       await preloadAll();
-      sweep((p) => { thumbOf(p); });
+      try { sweep((p) => { thumbOf(p); }); } catch (e) { /* 뒷장을 못 실었으면 작은 그림만 건너뛴다 */ }
       paint();
     }, 50);
   }
@@ -700,7 +726,7 @@
     activate, add, remove, removeMany, move, duplicate, resetToOne, autoCompose, applyDesignAll,
     pick: { open: openPick, close: closePick, picked: () => [...picked], deletePicked },
     briefFrom,
-    stageItems, saveAll, afterRender, renderOutro, paint,
+    stageItems, stageReady, preloadAll, saveAll, afterRender, renderOutro, paint,
     isOutroActive: () => isOutro(pages[cur])
   };
 

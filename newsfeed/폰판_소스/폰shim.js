@@ -153,6 +153,8 @@
                      (meta('og:article:author') || '').split('|')[0]),
       date: firstOf(meta('article:published_time'),
                     stamp && stamp.getAttribute('data-date-time')),
+      // 네이버 분류 번호(100 정치 … 105 IT 과학). 분야 날짜 표식이 쓴다(2026-12-17)
+      section: ((html.match(/sectionId\s*:\s*["'](\d{3})/) || url.match(/[?&]sid1?=(\d{3})/) || [])[1]) || '',
     };
   }
 
@@ -496,6 +498,7 @@
           res.images = got.images;
           res.press = got.press;
           res.date = got.date;
+          res.section = got.section;
           res.url = url;
         } catch (e) {
           return err('기사를 가져오지 못했습니다: ' + e.message

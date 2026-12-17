@@ -33,7 +33,9 @@ function defaults() {
     deco: 'none',                // 스타일 모드 장식: none | tag | band
     decoColor: '#ff6b00',
     bands: { top: bandDefault(), bottom: bandDefault() },  // 위/아래 띠 (BREAKING NEWS 등)
-    stickers: []                 // 삽입 사진(배경 위에 자유롭게 올림) — stickers.js
+    stickers: [],                // 삽입 사진(배경 위에 자유롭게 올림) — stickers.js
+    // 분야 날짜 표식(「정치 12.16」) — tag.js. 2026-12-17
+    tag: (typeof TAG !== 'undefined') ? TAG.defaults() : { on: false }
   };
 }
 
@@ -386,6 +388,8 @@ function render() {
 
   drawDeco();
   drawBands();
+  // 분야 날짜 표식 — 띠 위, 글자 아래(tag.js)
+  boxes.tag = (typeof TAG !== 'undefined') ? TAG.draw(ctx, S) : null;
   drawLogo();
   if (typeof STK !== 'undefined') STK.draw(ctx);   // 삽입 사진 — 글자보다 아래
   TEXT_KEYS.forEach(drawLayer);
@@ -425,7 +429,7 @@ async function setBg(src, resetView = true) {
 }
 
 /* ─────────────────────── 마우스 조작 ─────────────────────── */
-const HIT_ORDER = ['credit', 'body', 'title', 'kicker', 'chev', 'logo'];
+const HIT_ORDER = ['tag', 'credit', 'body', 'title', 'kicker', 'chev', 'logo'];
 let drag = null;
 
 function toCanvas(ev) {
@@ -454,7 +458,8 @@ cv.addEventListener('pointerdown', (ev) => {
   } else if (k) {
     if (typeof STK !== 'undefined') STK.select(null);
     if (TEXT_KEYS.includes(k)) selectLayer(k);
-    const o = k === 'chev' ? S.chev : k === 'logo' ? S.logo : S.layers[k];
+    const o = k === 'chev' ? S.chev : k === 'logo' ? S.logo : k === 'tag' ? S.tag : S.layers[k];
+    if (k === 'tag') S.tag.center = false;   // 끌어 옮기면 그 자리에 둔다
     drag = { mode: 'obj', o, ox: o.x - p.x, oy: o.y - p.y };
   } else {
     if (typeof STK !== 'undefined') STK.select(null);
@@ -1325,6 +1330,7 @@ function newArticle(opt) {
   mixed = [];
   paintMix();
   TEXT_KEYS.forEach(k => { S.layers[k].text = ''; $(TA[k]).value = ''; });
+  if (S.tag) { S.tag.cat = ''; S.tag.manual = false; S.tag.date = ''; if (typeof TAG !== 'undefined') TAG.sync(); }
   $('saveName').value = '';
   // 🔴 지난 기사의 피드 글이 남으면 **다음 게시물의 문구**가 되어 조용히 틀린다
   NAV.setFeedText('');
@@ -1352,6 +1358,7 @@ $('btnFetch').addEventListener('click', async () => {
     else if (bodyBox) handwritten = true;                            // 사람이 쓴 것 → 남긴다
     if (titleBox && titleBox === AUTO.title) $('inTitle').value = '';
     mixed = []; paintMix();                 // 고른 사진도 지난 기사 것이다
+    if (S.tag) S.tag.manual = false;        // 새 기사면 분야도 새로 고른다
     NAV.setFeedText('');
   }
 
@@ -1363,6 +1370,11 @@ $('btnFetch').addEventListener('click', async () => {
     S.layers.credit.text = [j.press, j.date ? j.date.slice(0, 10) : ''].filter(Boolean).join(' · ');
     $('txtCredit').value = S.layers.credit.text;
     applyAnalysis(j.analysis);
+    // 분야 날짜 표식: 네이버 분류 번호 → 주소의 sid → 제목·본문 낱말 순서로 분야를 고른다
+    if (typeof TAG !== 'undefined' && S.tag) {
+      TAG.fromArticle(S.tag, { section: j.section, url: j.url || url, title: j.title, body: j.body });
+      TAG.sync(); render();
+    }
     showImages(j.images || [], j.url);
     // 자동 배경도 **거른 뒤** 첫 장으로 — 안 그러면 언론사 로고가 배경이 된다(실측)
     const first = cleanImages(j.images || [])[0];
@@ -1495,7 +1507,8 @@ function designOf(st) {
   return {
     v: 1,
     overlay: { ...st.overlay }, paper: st.paper, deco: st.deco, decoColor: st.decoColor,
-    chev: { ...st.chev }, logo: { ...st.logo }, bands, layers, bgAdj
+    chev: { ...st.chev }, logo: { ...st.logo }, bands, layers, bgAdj,
+    tag: (typeof TAG !== 'undefined') ? TAG.design(st.tag) : undefined
   };
 }
 function applyDesign(st, d) {
@@ -1508,6 +1521,7 @@ function applyDesign(st, d) {
   if (d.chev) out.chev = { ...out.chev, ...d.chev };
   if (d.logo) out.logo = { ...out.logo, ...d.logo };
   if (d.bgAdj) out.bg = { ...out.bg, ...d.bgAdj };
+  if (d.tag) out.tag = { ...out.tag, ...d.tag };
   TEXT_KEYS.forEach(k => {
     if (!d.layers || !d.layers[k]) return;
     const text = out.layers[k].text;
@@ -1754,9 +1768,13 @@ const cardDraft = () => {
   const rows = [t('kicker'), t('title'), t('body')].filter(Boolean);
   return rows.length ? rows.join('\n\n') : '';
 };
+if (typeof TAG !== 'undefined') TAG.mount();
 NAV.mount({
   // 시리즈가 두 장 이상이면 **전부** 담는다(표지→본문→뒷장 순서 그대로 캐러셀).
-  stage: () => (window.DECK && DECK.count() > 1) ? DECK.stageItems() : [{ canvas: outCanvas(), name: outName() }],
+  // 🔴 2026-12-17: 담기 전에 모든 장의 사진·뒷장 설정을 먼저 싣는다(stageReady).
+  //    전에는 stageItems() 를 바로 불러, 이번 화면에서 뒷장을 한 번도 안 열었으면
+  //    뒷장 자리에 앞장 그림이 한 번 더 담겼다(「앞장 2장, 뒷장 없음」으로 올라감).
+  stage: async () => (window.DECK && DECK.count() > 1) ? await DECK.stageReady() : [{ canvas: outCanvas(), name: outName() }],
   draft: cardDraft
 });
 $('inUrl').addEventListener('input', () => NAV.setUrl($('inUrl').value));
@@ -1828,7 +1846,9 @@ function mergeState(old) {
     bands: Object.fromEntries(BAND_KEYS.map(k =>
       [k, { ...d.bands[k], ...((old.bands || {})[k] || {}) }])),
     // 삽입 사진도 나중에 생겼다 — 옛 상태엔 없다
-    stickers: Array.isArray(old.stickers) ? old.stickers.map(o => ({ ...o })) : []
+    stickers: Array.isArray(old.stickers) ? old.stickers.map(o => ({ ...o })) : [],
+    // 분야 날짜 표식도 나중에 생겼다(2026-12-17) — 옛 상태엔 없다
+    tag: { ...d.tag, ...(old.tag || {}) }
   };
 }
 
@@ -1844,6 +1864,8 @@ function syncAllFromState() {
   syncOverlayControls();
   syncBandControls();
   if ($('logoSel')) $('logoSel').value = S.logo.src || '';
+  if (!S.tag) S.tag = defaults().tag;
+  if (typeof TAG !== 'undefined') TAG.sync();
   selectLayer(sel && S.layers[sel] ? sel : 'title');
 }
 

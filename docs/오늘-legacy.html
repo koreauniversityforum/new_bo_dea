@@ -520,6 +520,7 @@
         ((x.summary_long || '').trim().split(/(?<=[.!?…])\s+/)[0] || '');
       const 짐 = items.map(x => ({
         url: x.url, title: x.title, source: x.source || '',
+        section_id: x.section_id || '',   // 분야 날짜 표식용 네이버 분류 번호 (2026-12-17)
         press: x.press || '', summary: 두줄(x), summary_long: x.summary_long || '',
         photo: 쓸사진(x),
       }));
