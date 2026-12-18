@@ -1,206 +1,206 @@
 {
- "date": "2026-12-17",
- "generated_at": "2026-12-17T11:56:21+09:00",
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T10:53:16+09:00",
  "mode": "daily",
- "window_start": "2026-12-16T00:00:00+09:00",
- "window_end": "2026-12-16T23:59:59+09:00",
+ "window_start": "2026-12-17T00:00:00+09:00",
+ "window_end": "2026-12-17T23:59:59+09:00",
  "outro": true,
  "items": [
   {
-   "title": "이 대통령, 강금실 등 임명 수순...지지율 첫 20%대",
-   "source": "YTN",
-   "url": "https://n.news.naver.com/article/052/0002447792",
-   "published_at": "2026-12-16T18:21:44+09:00",
+   "title": "지지율 뚝뚝 떨어지자... 與, 현금 뿌리기 검토",
+   "source": "조선일보",
+   "url": "https://n.news.naver.com/article/023/0004015958",
+   "published_at": "2026-12-17T14:09:10+09:00",
+   "section_id": "100",
+   "view_rank": 1,
+   "selection": "정치",
+   "summary": "권칠승 더불어민주당 정책위의장은 17일 김민석 대표가 제안한 ‘국민배당’ ‘K보너스’ 구상과 관련해 현금 지급 방식을 검토하고 있다고 밝혔다. 그는 “싱가포르나 대만을…",
+   "summary_long": "당내 “내년초 추경 통해 현금 지원” 주장까지. 김민석 더불어민주당 대표와 권칠승 정책위의장이 지난 10월 서울 여의도 국회 의원회관에서 열린 당정협의회에서 대화하고 있다./뉴스1. 권칠승 더불어민주당 정책위의장은 17일 김민석 대표가 제안한 ‘국민배당’ ‘K보너스’ 구상과 관련해 현금 지급 방식을 검토하고 있다고 밝혔다.\n\n권 정책위의장은 이날 당 공식 유튜브 민주당TV에 출연해 김민석 대표가 양극화 완화 방안으로 제안한 ‘K보너스’ ‘국민 배당’ 아이디어에 대해 “지금의 경제·사회 시스템으로 성장의 과실이 제대로 국민 전체에게 퍼질 수 있는가에 대해 근본적인 회의를 하지 않을 수 없다”며 “우리가 만들어 놓은 상당한 부… 그는 “싱가포르나 대만을 보면 현금 지급 이런 방식들을 했지 않느냐”라며 “그것보다도 우리 지역화폐 방식 등 여러 가지 방식들이 있을 수 있다. 일본도 그런 걸(현금 지급 등) 한 적이 있다”며 ‘현금 지급’ 방식도 언급했다.",
+   "quotes": [
+    "‘한국형 급여보호 프로그램’, 간병비 국가책임제 등을 진보 진영의 새로운 복지 프로젝트로 추진하자. 그래야 비로소 총선에서 승리할 수 있다",
+    "초과 세수에, 반도체 영업이익이 80%를 넘는 어마어마한 현상이 벌어지고 있는데도 양극화가 쉽게 해소 안 되는 어려움이 있다",
+    "지금의 경제·사회 시스템으로 성장의 과실이 제대로 국민 전체에게 퍼질 수 있는가에 대해 근본적인 회의를 하지 않을 수 없다"
+   ],
+   "press": "조선일보",
+   "photo": "01.jpg",
+   "quoted": {
+    "quote": "‘한국형 급여보호 프로그램’, 간병비 국가책임제 등을 진보 진영의 새로운 복지 프로젝트로 추진하자. 그래야 비로소 총선에서 승리할 수 있다",
+    "n": 8,
+    "verified": 0,
+    "items": [
+     {
+      "press": "조선일보",
+      "title": "지지율 뚝뚝 떨어지자... 與, 현금 뿌리기 검토",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY3RuU0hIWnFScDRaajdZNHcteXFFdUpGQjJUbnNPSmtRdkkyVDA1MFVhUUpVZ2paZVBJcjB2OGI0RGVGakZWN0xoY05Zc2FySTRETDBNV1NHckhIalZ6UHRJYjlxR2V3WlhRaVM0MjN0a0h6Sm5pOVl3NjdYZEVpSlNQSGxxdw?oc=5"
+     },
+     {
+      "press": "한국경제",
+      "title": "민주당 'K보너스' 현금 검토…조국 \"제2·제3 무상급식 필요\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rMGoxOV9tVHFkYUtPZGZIZG1MOE5VV2hEVllyd3l6OUktc05BMHFqNGZENjhqRGJZQi01c0h3Zmh2WGtTLU1WWVE4Q1gzMEE5V0cybE9ua1c5QQ?oc=5"
+     },
+     {
+      "press": "연합뉴스",
+      "title": "조국 \"총선 승리하려면 제2·제3의 무상급식 추진해야\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjMEJUWWdNNzVvUHlDelFuejgxQ0pMc2o0Mm1tR2FTdnhDNkJEQ0VBaUxES1R0dzdmVzBZMFVSbFdOZjRjUTFKaHNpMFdOOTM1amNQRHh5Vml6YVnSAWBBVV95cUxQdFlXUHQ1N3Bhcy1Jd21UcWZmLTlyRDJvWlhLUVVDT2YtVkkzR1htMXhvS0JuS1JidWNTaDVNS2lLU2JFdWxMVU00ZjZIbzhNX3d5eE93NUkwOGJ5dXJ5WnQ?oc=5"
+     },
+     {
+      "press": "매일경제",
+      "title": "조국 “현금 배당만으론 안 돼…‘제2·제3의 무상급식’으로 총선 준비해야”",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA4OEMydmFEM2VLZEdJZm1Nc0t1cC1IY1I0TkpUMmxrYjFucjRxZmlUR0dqTW5tejhoUklfODdxbTNpUW0tNHc?oc=5"
+     },
+     {
+      "press": "서울경제",
+      "title": "K-배당에 제2의 무상급식까지...범여권 돈풀기 경쟁",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GcFE2emtrZHA5WkhZYy1OTTZPWlU4VEJSbEcwNFcxcGZmNFZUNE5VMDl0TDhhUDByeFpHUWxnZUJncGJMa2FmYVBCQkg1RXdURnhz0gFTQVVfeXFMTkZwUTZ6a2tkcDlaSFljLU5NNk9aVThUQlJsRzA0VzFwZmY0VlQ0TlUwOXRMOGFQMHJ4WkdRbGdlQmdwYkxrYWZhUEJCSDVFd1RGeHM?oc=5"
+     },
+     {
+      "press": "스페셜타임스",
+      "title": "조국 \"총선 승리하려면 제2·제3 무상급식 추진해야\"…현금성 지원 비판",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HbGhDdGQzbms3c1A0cldVbE45bzJwc2RsTUlMOW1qVkh0RklpMUF4X0dOMTZPQUJnZlVaaGVQeWVfWk5rMWdlX2pMbGlSS1BvNDBXdVEyMkRVYlVkb3RWVms1MzgtMW5td3owMG9sb2Judw?oc=5"
+     }
+    ]
+   }
+  },
+  {
+   "title": "[단독] 北이 미사일 쏠 때도 오물 풍선 보낼 때도… 김규하, 골프장 갔다",
+   "source": "조선일보",
+   "url": "https://n.news.naver.com/article/023/0004015866",
+   "published_at": "2026-12-17T05:01:07+09:00",
    "section_id": "100",
    "view_rank": 2,
    "selection": "정치",
-   "summary": "이재명 대통령이 강금실 국정원장 후보자와 임웅순 외교부 장관 후보자 등의 청문보고서 재송부를 국회에 요청하며, 임명 수순에 돌입했습니다. 이재명 대통령이 임웅순 외교부…",
-   "summary_long": "이재명 대통령이 강금실 국정원장 후보자와 임웅순 외교부 장관 후보자 등의 청문보고서 재송부를 국회에 요청하며, 임명 수순에 돌입했습니다. 청와대는 한미정상회담이 임박했고, 엄중한 외교 안보 상황을 염두에 둔 조치라고 설명했는데, 일부 여론조사에서 대통령 지지율은 처음 20%대를 기록했습니다. 이와 함께, 보고서 채택 시한이 끝난 강금실 국정원장 후보자와 홍익표 통일부 장관 후보자에 대해서도 모레(18일)까지 재송부를 요구했습니다.\n\n인사청문회법상 청문보고서 채택 시한이 만료된 이후부터 10일 이내로 기간을 정해 청문보고서 재송부를 요청할 수 있고, 이후부턴 대통령이 채택 없이 임명이 가능합니다. 이 대통령 지지율은 조희대 대법원장 탄핵 소추 사태와 한준호 행정안전부 장관 논란을 거치며, 처음 20%대를 기록했단 여론조사가 나왔습니다. 대법원장 탄핵 소추 사태 여파가 지속되고 있는 데다, 이 대통령의 한준호 장관 임명 후폭풍까지 겹치면서, 당분간 지지율 하락 흐름이 이어질 수 있단 관측도 나옵니다.",
-   "press": "YTN",
-   "photo": "01.jpg"
-  },
-  {
-   "title": "민주당에 '한준호 강행' 이유 물었더니…\"추미애 견제\" \"레임덕 될까봐\"",
-   "source": "시사저널",
-   "url": "https://n.news.naver.com/article/586/0000144517",
-   "published_at": "2026-12-16T19:00:10+09:00",
-   "section_id": "100",
-   "view_rank": 3,
-   "selection": "정치",
-   "summary": "16일 시사저널 취재에 따르면, 여권 내부에서는 대통령이 한준호 장관 임명을 강행한 이유로 국민 눈높이보다 이재명 정부의 정치적 셈법이 더 강하게 작용된 것으로 보는…",
-   "summary_long": "거짓말과 전문성 부족, 인종차별 발언 등 각종 논란에 휩싸인 한준호 행정안전부 장관이 임명된 지 이틀 차, 민심은 여전히 차갑다. 한 장관에 대한 임명이 '부적합'하다고 생각하는 여론이 과반 이상인 상황에도 이재명 대통령이 12월14일 그를 임명하는 데 걸린 시간이다. 16일 시사저널 취재에 따르면, 여권 내부에서는 대통령이 한준호 장관 임명을 강행한 이유로 국민 눈높이보다 이재명 정부의 정치적 셈법이 더 강하게 작용된 것으로 보는 기류가 강하게 감지됐다.\n\n대통령 국정 지지율이 20%대로 추락할 수 있다는 우려가 강해지는 상황에서 한 장관을 낙마시킬 경우 인사 검증 실패를 인정하는 데 그치지 않고 대통령 리더십이 더욱 흔들릴 것이라는 판단이다. 한 친명계(親이재명) 의원도 \"기본적으로 한준호 장관에 대한 공격을 끊고 가려는 의도가 깔렸을 것\"이라면서 \"대통령 입장에서는 사퇴를 시켰을 때 상황을 수습할 수 있을까라는 고민이 있었을 것이라고 본다. 그러면서 \"당 내홍이 심한 상황에서 한 장관을 사퇴시키면 오히려 역풍이 더 커질 것이라고 본다.",
+   "summary": "김규하 합동참모의장 후보자가 17일 오전 서울 여의도 국회에서 열린 합동참모의장후보자 인사청문회에 참석해 있다. 김규하 합동참모의장 후보자가 최전방 지상 작전을 총괄하는…",
+   "summary_long": "김규하 합동참모의장 후보자가 17일 오전 서울 여의도 국회에서 열린 합동참모의장후보자(김규하) 인사청문회에 참석해 있다. 김규하 합동참모의장 후보자(육군 대장)가 최전방 지상 작전을 총괄하는 육군 지상작전사령부 부사령관이었던 2024년 1월 북한이 해안포 200발을 발사하고 있는 와중에도 골프를 쳤던 것으로 16일 확인됐다. 17일 국회 인사청문회를 앞두고 김 후보자 측이 국회에 제출한 자료에 따르면, 김 후보자는 2024년 총 37번 군 골프장(체력단련장)을 찾았다.\n\n김규하 합동참모본부 의장 후보자가 서울 용산구 합참 합동전쟁수행모의본부에 마련된 청문회 준비사무실로 출근하며 취재진 질문에 답하고 있다./뉴스1. 국민의힘 한기호 의원 분석에 따르면 김 후보자의 골프 라운드 37번 중 7번은 북한의 도발 당일에 있었다. 한기호 의원은 “군의 핵심 작전지휘관이 북한의 도발 당일은 물론 도발 직후에도 골프장을 이용한 것은 매우 부적절하다”며 “과연 긴급 상황 발생 시 즉각적인 지휘 통제가 가능했을지 의문”이라고 말했다.",
    "quotes": [
-    "대통령 입장에서는 사퇴를 시켰을 때 상황을 수습할 수 있을까라는 고민이 있었을 것이라고 본다. 다만 국정 지지율이 60% 이상이었다면 오히려 사퇴시켰을 수 있었지만, 지금처럼 지지율이 낮은 상황에서 사퇴시키는 것은 같이 죽자는 것",
-    "대통령이 지지율 반등의 모멘텀을 당장 만들기 어려운데, 대통령이 본인 인사에 문제가 없다는 판단 하에 우선 임명을 강행한 뒤 이후에 성과로 반전의 모멘텀을 만드는 게 낫다는 전략적 판단을 한 것으로 보인다",
-    "행안부가 담당하는 분야는 굉장히 광범위한데, 관할 영역에서 조금이라도 문제가 발생하면 정치적 파괴력이 상당히 클 것이다. 정권에 굉장히 큰 타격이 갈 수 있다"
+    "중장에서 더 진급이 안 될 거라 판단해 열심히 골프를 치다가, 새 정부 출범 후 대장 진급을 하면서 다시 ‘경력 관리’에 들어간 것 아닌가",
+    "군의 핵심 작전지휘관이 북한의 도발 당일은 물론 도발 직후에도 골프장을 이용한 것은 매우 부적절하다",
+    "과연 긴급 상황 발생 시 즉각적인 지휘 통제가 가능했을지 의문"
    ],
-   "press": "시사저널",
+   "press": "조선일보",
    "photo": "02.jpg",
    "quoted": {
-    "quote": "행안부가 담당하는 분야는 굉장히 광범위한데, 관할 영역에서 조금이라도 문제가 발생하면 정치적 파괴력이 상당히 클 것이다. 정권에 굉장히 큰 타격이 갈 수 있다",
+    "quote": "군의 핵심 작전지휘관이 북한의 도발 당일은 물론 도발 직후에도 골프장을 이용한 것은 매우 부적절하다",
+    "n": 2,
+    "verified": 0,
+    "items": [
+     {
+      "press": "조선일보",
+      "title": "[단독] 北이 미사일 쏠 때도 오물 풍선 보낼 때도… 김규하, 골프장 갔다",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcGdpbGtMZ0piZ0hqSnhwU1JUaEhPNm9aU1MxN1VvbGNhZ3ZWWXpkY1ZvTnpzQmVGMUZKTEh2OUV4UGVLS2ktOURlSzd5YXJqc1RLbHI3dUhiVWRvVEJqaktQSnFGYzNZNW9PZzdDbHNkd21kMDJVNXEyRG4wUGRwZExvZWFkUU9xOU1WVzF5enB4QQ?oc=5"
+     },
+     {
+      "press": "위키트리",
+      "title": "평일 오전 9시 북한 해안포 사격 시작…그때 '골프장'에 있던 육군 장군",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RWjcxaXNDYjRFcDFzX3BnZHB1ZkN5WVFnVkhLLXRWYWJOSlVsdEJNXzVpQkIwRjJLb3ZqSlF2dTlMbTRGdGxCQW5nbkYxVXRVTk5NM1ZR?oc=5"
+     }
+    ]
+   }
+  },
+  {
+   "title": "치킨 한 마리 다 못 먹은 여학생 둘…냅킨에 적은 '진심'",
+   "source": "연합뉴스TV",
+   "url": "https://n.news.naver.com/article/422/0000937149",
+   "published_at": "2026-12-17T09:32:15+09:00",
+   "section_id": "102",
+   "view_rank": 1,
+   "selection": "경제·시사",
+   "summary": "치킨집에서 치킨 한 마리를 나눠 먹은 여학생 두 명이 양이 모자랄까 걱정해 준 사장에게 몰래 감사 쪽지를 남기고 간 사연이 알려져 연말에 훈훈함을 더하고 있습니다.…",
+   "summary_long": "학생 손님들이 치킨집 사장 A씨에게 남기고 간 쪽지. 치킨집에서 치킨 한 마리를 나눠 먹은 여학생 두 명이 양이 모자랄까 걱정해 준 사장에게 몰래 감사 쪽지를 남기고 간 사연이 알려져 연말에 훈훈함을 더하고 있습니다. 치킨집을 운영하는 A씨는 지난 14일, 중학생 정도로 보이는 여학생 두 명이 가게에서 치킨 한 마리를 시켜 나눠 먹은 사연을 소개했습니다.\n\n평소 혼자서도 치킨 한 마리를 다 먹는다는 A씨는 학생들에게 양이 부족할 것 같아 서비스를 더 주겠다고 했지만, 학생들은 배가 부르다며 사양했습니다. A씨는 \"혹시나 양이 모자른데 용돈을 걱정해서 주문을 안 하진 않았을까 해서 서비스 주려고 했던 것\"이라고 설명했습니다. 누리꾼들은 \"사장님도 학생들도 다 예쁘다\", \"치킨 한 마리로 둘 다 배불렀다니 귀엽다.",
+   "quotes": [
+    "혹시나 양이 모자른데 용돈을 걱정해서 주문을 안 하진 않았을까 해서 서비스 주려고 했던 것",
+    "치킨 한 마리로 둘 다 배불렀다니 귀엽다. 몰래 쪽지 두고 간 건 더 귀엽다",
+    "다음에 친구를 더 데리고 오면 꼭 더 챙겨 주고 싶다"
+   ],
+   "press": "연합뉴스TV",
+   "photo": "03.jpg",
+   "quoted": {
+    "quote": "치킨 한 마리로 둘 다 배불렀다니 귀엽다. 몰래 쪽지 두고 간 건 더 귀엽다",
     "n": 1,
     "verified": 0,
     "items": [
      {
-      "press": "시사저널",
-      "title": "민주당에 ‘한준호 강행’ 이유 물었더니…“추미애 견제” “레임덕 될까봐”",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XOTlkdHVBcDJjcDBqRmREdlBDN3p5X25pWElQeVM4QzBQUE9JYXBKQ28zaFN2dFdGQkFzYkxUTG14dDdWcVF1LTUtU1NBaUNHVGFRalZxVUFZLUVpLXNIZWxMRHpZNG1XTTd1bzFJVdIBc0FVX3lxTFBjOHNBSlE1cUpUcVlTd0RQeG5PeFBTcFZIQ0hTSUJOeDNVSjNmQ3JCZUdjR1JrbzAzNzVZVGQyTFQ3cjRJN3RKRk1JRUtxOVNUbTFJMkJXdVZISlE1SnpqdXpINlVSRElGVGFSajQ1NWZUaTg?oc=5"
+      "press": "네이트",
+      "title": "치킨 한 마리 다 못 먹은 여학생 둘…냅킨에 적은 '진심'",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9heUM4VlVoaDVRckFIMU1QSjg3eXNwbldraHBVZnJMMm1WM3FSU3dJZHRJVVNmN19oVzV5NVhkUXhCakF3a2taV3FTMUdpbjV1bFFV?oc=5"
      }
     ]
    }
   },
   {
-   "title": "삼성전자, 돈 그렇게 많이 번다는데 연봉 동결이라니…임원 600여명에 무슨 일",
-   "source": "아시아경제",
-   "url": "https://n.news.naver.com/article/277/0005857312",
-   "published_at": "2026-12-16T14:07:00+09:00",
-   "section_id": "101",
-   "view_rank": 1,
-   "selection": "경제·시사",
-   "summary": "노태문 사장 \"시장 환경 탓할 수만은 없다\"삼성전자 완제품 사업을 이끄는 디바이스 경험 부문 임원 전원이 내년 연봉을 동결하기로 결단했다. 삼성전자는 DX 부문 소속…",
-   "summary_long": "노태문 사장 \"시장 환경 탓할 수만은 없다\"삼성전자 완제품 사업을 이끄는 디바이스 경험(DX) 부문 임원 전원이 내년 연봉을 동결하기로 결단했다. 전사 실적 호조와 달리 완제품 부문에서 적자가 이어지자 경영진부터 책임을 지고 내년 흑자 전환을 이뤄내겠다는 의지다. 삼성전자는 DX 부문 소속 임원 600여명 전원이 내년 연봉을 동결하기로 뜻을 모았다고 16일 밝혔다.\n\n이번 결정은 경영 일선에 있는 경영진과 임원들부터 실적 부진의 책임을 통감하고, 내년에 반드시 흑자 전환을 달성하겠다는 결의를 다지기 위해 추진됐다. 업계에서는 이번 DX 부문 임원 연봉 동결을 올해 전 사업부가 진행 중인 비상 경영 체제와 같은 맥락으로 받아들이고 있다. 삼성전자 디바이스솔루션(DS)부문 임원들 역시 반도체 불황으로 창사 이래 최대 적자를 낸 직후인 2024년 연봉을 동결했다.",
-   "quotes": [
-    "부품 가격 상승 등 여러 가지 대내외적인 어려움이 있었지만, 그렇다고 시장 환경을 탓하고 있을 수만은 없다",
-    "사업 경쟁력 강화와 흑자 전환을 최우선 목표로 삼아 온 힘을 다해 조기에 달성하자",
-    "시장 환경 탓할 수만은 없다"
-   ],
-   "press": "아시아경제",
-   "photo": "03.jpg",
-   "quoted": {
-    "quote": "부품 가격 상승 등 여러 가지 대내외적인 어려움이 있었지만, 그렇다고 시장 환경을 탓하고 있을 수만은 없다",
-    "n": 10,
-    "verified": 0,
-    "items": [
-     {
-      "press": "비즈워치",
-      "title": "\"환경 탓만 할 수 없다\"…삼성전자, '적자' DX 임원 연봉 동결",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uZmJPTFFPcmN0WmROZVRXOVd4SHV4TVBqMUhkd29MQk50elFhNUtPRV9kWmREek5OYWYtQU4tbmE3aXA3blk1eVpHcGo0ZkwyVFBqTERPc1hHd1V0R250TFVYNnktVUxtWWFheA?oc=5"
-     },
-     {
-      "press": "인공지능신문",
-      "title": "반도체는 수백조원 이익, 스마트폰·가전은 적자…삼성전자, DX부문 임원 600여명 연봉 동결",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13ZFVKMkJla3BtV1lNUjMxT19zLXQ5SER4cmtJSXl0c3JVb1FQckU5VVl1SFQ2T0FvSUdzbVNqMnR0X05McWp4OXlqRkFYd203bHd5d0hlN1Y1UWJyZlEzaDYwRG1XdWs?oc=5"
-     },
-     {
-      "press": "주간조선",
-      "title": "삼성전자 DX부문 임원 600여명 내년 연봉 동결…“흑자 전환 결의”",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTeXJNX0cxMmxSUDJJdWVUT3JEeTJjU0NlSktKM01HdnVsMmROcHJfc2VCR1RBQUx3OU9ZVFo1cktiTVdWVVhVZnBHQ2lONUdYTUZTdU5WTmNfMk0wNXBRenJobnFkM2JpVjNR?oc=5"
-     },
-     {
-      "press": "KB Think",
-      "title": "삼성전자 DX부문 임원 600여명 내년 연봉 동결…실적부진 책임",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzakN1aHAyQTVXaVFNZDctUVZzNno0V2FmUjNPZElWN3B1MXhLMjRoTGdPc3gwLVhsbG1MbDltdUtwQldXQzZfak9SX05ReW53UkFrZEp4eC1VNng3QUR3TlNCdXFLamFfMm9PR3YyUWFQZw?oc=5"
-     },
-     {
-      "press": "연합뉴스 한민족센터",
-      "title": "삼성전자 DX부문 임원 전원 내년 연봉 동결…\"흑자전환 결의\"",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmZzNGRVo5ZzA1ZUNGSklFNUxuaFF0ZllNOWl2eEJZQ2lrUHF1ajRFQUJGRDVsTXl2bl9OVldTV1VqTkNPQnFsQUxKWEVvV0ZrSVBnMUdJWV83ekNFRFBueU1zSjJWLW0zQ3dvYTI3VUs1VGxj?oc=5"
-     },
-     {
-      "press": "아시아투데이",
-      "title": "노태문 사장, DX부문 임원 전원과 내년도 연봉 동결…“흑자 전환 최우선 목표”",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zVHNwMHp4NUJoX2V3R0xGSGZBTXo2Umk2VUZfc1FpWGNGSmhqMV91X01CTFNLdkhxMGJaN2I1cE15VFNvMzJhMjlKcUtxNnZPVG5aZW1OXy1ja3k0cWlvb2pnR1RCZmJLT05kazNR?oc=5"
-     }
-    ]
-   }
-  },
-  {
-   "title": "서울 20억 집 10년 살고 팔면 세금 2.1억원…해외 평균의 45%",
-   "source": "연합뉴스",
-   "url": "https://n.news.naver.com/article/001/0016502493",
-   "published_at": "2026-12-16T12:04:57+09:00",
+   "title": "\"복수는 이렇게 하는 것\" 찬사 쏟아진 노소영 '1조 3800억' 기부 글 진짜 진실은?",
+   "source": "파이낸셜뉴스",
+   "url": "https://n.news.naver.com/article/014/0005620497",
+   "published_at": "2026-12-17T05:40:13+09:00",
    "section_id": "101",
    "view_rank": 1,
    "selection": "경제·시사",
    "prep_error": "The read operation timed out"
   },
   {
-   "title": "김혜경 여사 '12만 원대 국산 시계', 온라인 품절…어떤 제품?",
-   "source": "연합뉴스TV",
-   "url": "https://n.news.naver.com/article/422/0000936948",
-   "published_at": "2026-12-16T17:25:11+09:00",
+   "title": "[속보]뻔하다? 1001명에게 차기 대선 물은 결과",
+   "source": "문화일보",
+   "url": "https://n.news.naver.com/article/021/0002840682",
+   "published_at": "2026-12-17T10:01:12+09:00",
    "section_id": "100",
    "view_rank": 4,
-   "comment_count": 261,
+   "comment_count": 351,
    "comment_agree": 179,
-   "comment_disagree": 40,
-   "division_balance": 0.365297,
-   "division_score": 1.970275,
+   "comment_disagree": 31,
+   "division_balance": 0.295238,
+   "division_score": 1.580072,
    "selection": "찬반 쟁점",
-   "prep_error": "The read operation timed out"
+   "summary": "장동혁 국민의힘 대표, 오세훈 서울시장, 한동훈 무소속 의원이 4일 서울 중구 소공동 더그랜드롯데 서울에서 열린 ‘2026 중앙포럼’에 참석해 기념 촬영하고 있다.…",
+   "summary_long": "장동혁 국민의힘 대표(왼쪽부터), 오세훈 서울시장, 한동훈 무소속 의원이 4일 서울 중구 소공동 더그랜드롯데 서울에서 열린 ‘2026 중앙포럼’에 참석해 기념 촬영하고 있다. 이어 장동혁 국민의힘 대표 12.9%, 김민석 더불어민주당 대표 10.0%, 조국 조국혁신당 혁신정책연구원장 8.1%, 이진숙 국민의힘 의원 7.9%, 정청래 민주당 의원 4.6%, 서영교 민주당 의원 3.0%였다. 지역별로는 서울에서 오 시장 24.9%, 한 의원 16.8%, 장 대표 12.9%, 김 대표 10.8%였다.\n\n경기·인천에서는 오 시장 16.0%, 한 의원 15.0%, 장 대표 13.5%, 이 의원 12.6%로 집계됐다. 부산·울산·경남에서는 오 시장 25.9%, 한 의원 17.4%, 조 원장 10.6%, 김 대표 9.8%였다. 국민의힘 지지층에서는 오 시장 30.9%, 장 대표 21.4%, 한 의원 19.8%, 이 의원 13.5%로 조사됐다.",
+   "press": "문화일보",
+   "photo": "05.jpg"
   },
   {
-   "title": "한동훈 폭행 영남대 집회...총학 “정치인 초청한 적 없어”…韓 측 “사전 동의 얻어 참석” [영상]",
-   "source": "경기일보",
-   "url": "https://n.news.naver.com/article/666/0000136862",
-   "published_at": "2026-12-16T07:29:11+09:00",
+   "title": "국힘 지지율 50% 넘어선 조사 등장…'장동혁 교체론'에 변수 [신현보의 딥데이터]",
+   "source": "한국경제",
+   "url": "https://n.news.naver.com/article/015/0005367103",
+   "published_at": "2026-12-17T20:01:21+09:00",
    "section_id": "100",
-   "view_rank": 5,
-   "comment_count": 231,
-   "comment_agree": 140,
-   "comment_disagree": 30,
-   "division_balance": 0.352941,
-   "division_score": 1.814705,
+   "view_rank": 2,
+   "comment_count": 937,
+   "comment_agree": 244,
+   "comment_disagree": 38,
+   "division_balance": 0.269504,
+   "division_score": 1.521468,
    "selection": "찬반 쟁점",
-   "summary": "영남대학교 총학생회가 주관한 조희대 대법원장 탄핵 추진 규탄 집회에서 한동훈 무소속 의원이 봉변을 당한 사건과 관련해, 주최 측인 총학생회와 한 의원 측이 참석 경위를…",
-   "summary_long": "영남대학교 총학생회가 주관한 조희대 대법원장 탄핵 추진 규탄 집회에서 한동훈 무소속 의원이 봉변을 당한 사건과 관련해, 주최 측인 총학생회와 한 의원 측이 참석 경위를 두고 서로 다른 입장을 내놓았다. 영남대 총학생회는 특정 정치인을 초청한 사실이 없다며 선을 그은 반면, 한 의원 측은 사전에 주최 측 동의를 얻어 참석했다고 반박했다. 영남대 제59대 ‘도약’ 총학생회는 15일 입장문을 내고 이날 열린 ‘대한민국 헌정질서와 법치주의를 위한 대학생 공동집회’와 관련해 “특정 정당이나 정치인을 초청한 사실이 없으며, 어떠한 정당의 인터뷰 요청에도 응하지 않았다”고 밝혔다.\n\n총학생회는 이번 집회가 11일 오후 5시 열린 중앙운영위원회 회의의 논의와 결정을 거쳐 마련된 자리라며 “특정 정당이나 정치인을 옹호하기 위한 것이 아니라 대한민국의 헌정질서와 법치주의에 대한 대학생들의 목소리를 전달하고자 했다”고 설명했다. 그러면서 “집회 과정에서 정치인의 참석과 외부 인원들의 개입으로 인해 집회의 본래 취지가 흐려지고 학생들의 목소리보다 정치적 갈등이 부각되는 상황에 대해 싶은 유감을 표한다”고 덧붙였다. 한 의원 측은 이날 “사전에 주최 측과 소통했고, 와도 좋다는 이야기를 듣고 참석한 것은 명백한 사실”이라며 “무단으로 찾아가거나 일부러 집회 참석자들을 자극하려는 의도는 전혀 없었다”고 밝혔다.",
+   "summary": "이날 공개된 코리아정보리서치 조사에서는 국민의힘 지지율이 50.1%로 집계됐다. 앞서 여론조사공정 조사에서는 국민의힘 지지율이 49.6%에 달했다.",
+   "summary_long": "\"이 체제로 총선 어렵다\"더니…국힘 지지율 50% 돌파했다. 이재명 대통령과 민주당의 지지율 동반 하락에 따른 반사이익이라는 해석이 나오는 가운데, 장동혁 국민의힘 대표 체제에서 보수 지지층이 결집하고 있다는 평가도 제기된다. ◇ 여론조사 10건 중 9건 앞섰다…국힘 지지율 상승세17일 정치권에 따르면 이번 주 발표된 전국 단위 정당 지지도 여론조사 10건 중 국민의힘은 9건에서 민주당보다 높은 지지율을 기록했다.\n\n앞서 여론조사공정(13~14일, 1003명, 무선 ARS, 응답률 3.6%) 조사에서는 국민의힘 지지율이 49.6%에 달했다. 자동응답(ARS) 조사에 비해 상대적으로 국민의힘 지지율이 낮게 나오는 전화면접 조사에서도 변화가 감지된다. 한 국민의힘 관계자는 \"현재 국민의힘이 유리하다고 나오는 여론조사는 민주당보다는 국민의힘에게 잘 나왔던 여론조사인 것은 사실\"이라면서도 \"당 지지율이 50%까지 오른 이유 중 '장동혁'이라는 상수를 빼놓고 이야기할 수는 없다\"고 평가했다.",
    "quotes": [
-    "집회 과정에서 정치인의 참석과 외부 인원들의 개입으로 인해 집회의 본래 취지가 흐려지고 학생들의 목소리보다 정치적 갈등이 부각되는 상황에 대해 싶은 유감을 표한다",
-    "제가 당한 폭행이 아니라 오늘 영남대 학생들과 전국 학생들의 결연한 의기에 집중해 달라. 저는 괜찮다. 힘들어도 함께 가겠다",
-    "특정 정당이나 정치인을 옹호하기 위한 것이 아니라 대한민국의 헌정질서와 법치주의에 대한 대학생들의 목소리를 전달하고자 했다"
+    "장 대표가 선명한 야당의 모습으로 민주당의 잘못된 부분을 정확하게 짚어 공격하고 있기 때문에 국민적 대안으로서 지지를 받고 있다",
+    "선출된 지도부가 마음에 들지 않는다는 이유만으로 흔들고 해체하려는 행태는 정당민주주의를 약화할 수 있다",
+    "현재 국민의힘이 유리하다고 나오는 여론조사는 민주당보다는 국민의힘에게 잘 나왔던 여론조사인 것은 사실"
    ],
-   "press": "경기일보",
+   "press": "한국경제",
    "photo": "06.jpg",
    "quoted": {
-    "quote": "집회 과정에서 정치인의 참석과 외부 인원들의 개입으로 인해 집회의 본래 취지가 흐려지고 학생들의 목소리보다 정치적 갈등이 부각되는 상황에 대해 싶은 유감을 표한다",
-    "n": 9,
+    "quote": "현재 국민의힘이 유리하다고 나오는 여론조사는 민주당보다는 국민의힘에게 잘 나왔던 여론조사인 것은 사실",
+    "n": 1,
     "verified": 0,
     "items": [
      {
-      "press": "연합뉴스",
-      "title": "영남대학교 총학생회 \"특정 정당·정치인 초청한 사실 없어\"",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXM3RZZXg1N0R5RnBaRGpFNEpFbkwxWTZpUE1vQk5PNjRzN2ZBcXdfVnR4TEpHc1FGMTJ2NGd3Q3ZYa3dYRGM3RXc4b1hiRmptenQxR29ac0RmV2PSAWBBVV95cUxQRC1hSjlROGNtSHZzT1l1UDM3RnNpTTNyM0MzYTQxYlg1UEUzM09IOEhrOU5CamZuT2RJZW11alM3Z2lrbDZnSEFzNXN0NjlxN016MXNJNXViaEw2MzU1blI?oc=5"
-     },
-     {
-      "press": "연합뉴스TV",
-      "title": "’한동훈 봉변 집회’ 영남대 총학생회 “특정 정치인 초청 안해“",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81WjZLUmJaRXE3LUFEWnUtSDJGZHpjci1wZGtkWExMcDY1TUh0QnFNcTFsYnJ6aGsxOXdLbHJFNjY3WjFPSE1rcDJIWHo4TnF6YmMxWXB0Y2xEQW9aQTFvanJuU1ZyWEk?oc=5"
-     },
-     {
-      "press": "JTBC",
-      "title": "영남대 총학생회 “특정 정당·정치인 초청한 적 없어”",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14SUNVd2xqWjRqcWNmRzZ2TWRfaXZhUGdVYmcxdVNMZkNUVTF5RVRHQkRwUzlKdGFMSS1mWGVsRzFZVU0wczVKaVlUZ1UzNUdBa3VLVQ?oc=5"
-     },
-     {
-      "press": "주간경향",
-      "title": "영남대 총학 “정치인 초청 안 해” vs 한동훈측 “사전 동의 얻었다”",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEZDhtMmtkdFlESXdxbDYyUUd1OG1qZDRTZWlpSFhzM1RabEZQM0tXLWNWVG1PRUQtOFdOc3ptdzFuMlhKaUlzREJmMmwzZU5aZXFPMXpSXzhjeXZ5X3c?oc=5"
-     },
-     {
-      "press": "경기일보",
-      "title": "한동훈 폭행 영남대 집회...총학 “정치인 초청한 적 없어”…韓 측 “사전 동의 얻어 참석” [영상]",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPdmRrbE4zUlhtTU1qVmRRbE01T09ROVQzeXQ4MHhNb3ZCX1NuQzFYenMzX1g0ZVpVanMyV3VkUUtXZ1UyYzMxNXM5eWVsamFvNU9ET1dNcXFqb0k?oc=5"
-     },
-     {
-      "press": "매일신문",
-      "title": "영남대 총학생회 \"특정 정치인 초청한 적 없다\"…한동훈 입장 반박",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPOFZWclQxdXc5dWNiRnZDOFR0cHZUQmVpNGxwcWdMQ3dZX1AtRXVYT3FxN2czTFJfVHQxTENzZTlSWkNOaUM5ZDNxUzMtYW5NZG9IRW9TR3oyXzNXOE5HOVh3?oc=5"
+      "press": "한국경제",
+      "title": "국힘 지지율 50% 넘어선 조사 등장…'장동혁 교체론'에 변수 [신현보의 딥데이터]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJOWJJdk52WUJCUV9KVnNiNkw0TjRtelZzbDU0eElnZnM0UGZtWEFTOGExdTY5eTRmSFp0U2thSUxfRmdFS0Q4SndpYjZHeGIyVlBVLXI0WUFadw?oc=5"
      }
     ]
    }
   },
   {
-   "title": "이 대통령, 여사 명품 팔찌 의혹에 \"남대문서 만 몇천원 주고 산 것\"",
-   "source": "한국일보",
-   "url": "https://n.news.naver.com/article/469/0000971675",
-   "published_at": "2026-12-16T06:30:18+09:00",
+   "title": "김종인 \"李 20%대 지지율은 최악, 수도권 총선 굉장히 어려울듯\"[월간]",
+   "source": "노컷뉴스",
+   "url": "https://n.news.naver.com/article/079/0004221188",
+   "published_at": "2026-12-17T09:49:15+09:00",
    "section_id": "100",
-   "view_rank": 1,
-   "comment_count": 471,
-   "comment_agree": 217,
-   "comment_disagree": 39,
-   "division_balance": 0.304688,
-   "division_score": 1.690734,
+   "view_rank": 5,
+   "comment_count": 207,
+   "comment_agree": 74,
+   "comment_disagree": 15,
+   "division_balance": 0.337079,
+   "division_score": 1.51679,
    "selection": "찬반 쟁점",
    "prep_error": "The read operation timed out"
   }
@@ -211,139 +211,139 @@
    "kind": "cover",
    "label": "표지",
    "file": "01.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-17/01.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-17/01.png",
-   "pngBytes": 1374089,
-   "feed": "오늘의 뉴스 2026-12-17\n\n· 이 대통령, 강금실 등 임명 수순...지지율 첫 20%대\n· 민주당에 '한준호 강행' 이유 물었더니…\"추미애 견제\" \"레임덕 될까봐\"\n· 삼성전자, 돈 그렇게 많이 번다는데 연봉 동결이라니…임원 600여명에 무슨 일\n· 서울 20억 집 10년 살고 팔면 세금 2.1억원…해외 평균의 45%\n· 김혜경 여사 '12만 원대 국산 시계', 온라인 품절…어떤 제품?\n· 한동훈 폭행 영남대 집회...총학 “정치인 초청한 적 없어”…韓 측 “사전 동의 얻어 참석” [영상]\n· 이 대통령, 여사 명품 팔찌 의혹에 \"남대문서 만 몇천원 주고 산 것\""
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-18/01.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-18/01.png",
+   "pngBytes": 1758578,
+   "feed": "오늘의 뉴스 2026-12-18\n\n· 지지율 뚝뚝 떨어지자... 與, 현금 뿌리기 검토\n· [단독] 北이 미사일 쏠 때도 오물 풍선 보낼 때도… 김규하, 골프장 갔다\n· 치킨 한 마리 다 못 먹은 여학생 둘…냅킨에 적은 '진심'\n· \"복수는 이렇게 하는 것\" 찬사 쏟아진 노소영 '1조 3800억' 기부 글 진짜 진실은?\n· [속보]뻔하다? 1001명에게 차기 대선 물은 결과\n· 국힘 지지율 50% 넘어선 조사 등장…'장동혁 교체론'에 변수 [신현보의 딥데이터]\n· 김종인 \"李 20%대 지지율은 최악, 수도권 총선 굉장히 어려울듯\"[월간]"
   },
   {
    "no": 2,
    "kind": "point",
    "label": "뉴스 01",
    "file": "02.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-17/02.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-17/02.png",
-   "pngBytes": 1402305,
-   "title": "이 대통령, 강금실 등 임명 수순...지지율 첫 20%대",
-   "summary": "이재명 대통령이 강금실 국정원장 후보자와 임웅순 외교부 장관 후보자 등의 청문보고서 재송부를 국회에 요청하며, 임명 수순에 돌입했습니다. 이재명 대통령이 임웅순 외교부…",
-   "summary_long": "이재명 대통령이 강금실 국정원장 후보자와 임웅순 외교부 장관 후보자 등의 청문보고서 재송부를 국회에 요청하며, 임명 수순에 돌입했습니다. 청와대는 한미정상회담이 임박했고, 엄중한 외교 안보 상황을 염두에 둔 조치라고 설명했는데, 일부 여론조사에서 대통령 지지율은 처음 20%대를 기록했습니다. 이와 함께, 보고서 채택 시한이 끝난 강금실 국정원장 후보자와 홍익표 통일부 장관 후보자에 대해서도 모레(18일)까지 재송부를 요구했습니다.\n\n인사청문회법상 청문보고서 채택 시한이 만료된 이후부터 10일 이내로 기간을 정해 청문보고서 재송부를 요청할 수 있고, 이후부턴 대통령이 채택 없이 임명이 가능합니다. 이 대통령 지지율은 조희대 대법원장 탄핵 소추 사태와 한준호 행정안전부 장관 논란을 거치며, 처음 20%대를 기록했단 여론조사가 나왔습니다. 대법원장 탄핵 소추 사태 여파가 지속되고 있는 데다, 이 대통령의 한준호 장관 임명 후폭풍까지 겹치면서, 당분간 지지율 하락 흐름이 이어질 수 있단 관측도 나옵니다.",
-   "press": "YTN",
-   "source": "YTN",
-   "link": "https://n.news.naver.com/article/052/0002447792",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-18/02.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-18/02.png",
+   "pngBytes": 1767757,
+   "title": "지지율 뚝뚝 떨어지자... 與, 현금 뿌리기 검토",
+   "summary": "권칠승 더불어민주당 정책위의장은 17일 김민석 대표가 제안한 ‘국민배당’ ‘K보너스’ 구상과 관련해 현금 지급 방식을 검토하고 있다고 밝혔다. 그는 “싱가포르나 대만을…",
+   "summary_long": "당내 “내년초 추경 통해 현금 지원” 주장까지. 김민석 더불어민주당 대표와 권칠승 정책위의장이 지난 10월 서울 여의도 국회 의원회관에서 열린 당정협의회에서 대화하고 있다./뉴스1. 권칠승 더불어민주당 정책위의장은 17일 김민석 대표가 제안한 ‘국민배당’ ‘K보너스’ 구상과 관련해 현금 지급 방식을 검토하고 있다고 밝혔다.\n\n권 정책위의장은 이날 당 공식 유튜브 민주당TV에 출연해 김민석 대표가 양극화 완화 방안으로 제안한 ‘K보너스’ ‘국민 배당’ 아이디어에 대해 “지금의 경제·사회 시스템으로 성장의 과실이 제대로 국민 전체에게 퍼질 수 있는가에 대해 근본적인 회의를 하지 않을 수 없다”며 “우리가 만들어 놓은 상당한 부… 그는 “싱가포르나 대만을 보면 현금 지급 이런 방식들을 했지 않느냐”라며 “그것보다도 우리 지역화폐 방식 등 여러 가지 방식들이 있을 수 있다. 일본도 그런 걸(현금 지급 등) 한 적이 있다”며 ‘현금 지급’ 방식도 언급했다.",
+   "press": "조선일보",
+   "source": "조선일보",
+   "link": "https://n.news.naver.com/article/023/0004015958",
    "selection": "정치",
-   "feed": "뉴스 01. 이 대통령, 강금실 등 임명 수순...지지율 첫 20%대\n\n이재명 대통령이 강금실 국정원장 후보자와 임웅순 외교부 장관 후보자 등의 청문보고서 재송부를 국회에 요청하며, 임명 수순에 돌입했습니다. 청와대는 한미정상회담이 임박했고, 엄중한 외교 안보 상황을 염두에 둔 조치라고 설명했는데, 일부 여론조사에서 대통령 지지율은 처음 20%대를 기록했습니다. 이와 함께, 보고서 채택 시한이 끝난 강금실 국정원장 후보자와 홍익표 통일부 장관 후보자에 대해서도 모레(18일)까지 재송부를 요구했습니다.\n\n인사청문회법상 청문보고서 채택 시한이 만료된 이후부터 10일 이내로 기간을 정해 청문보고서 재송부를 요청할 수 있고, 이후부턴 대통령이 채택 없이 임명이 가능합니다. 이 대통령 지지율은 조희대 대법원장 탄핵 소추 사태와 한준호 행정안전부 장관 논란을 거치며, 처음 20%대를 기록했단 여론조사가 나왔습니다. 대법원장 탄핵 소추 사태 여파가 지속되고 있는 데다, 이 대통령의 한준호 장관 임명 후폭풍까지 겹치면서, 당분간 지지율 하락 흐름이 이어질 수 있단 관측도 나옵니다.\n\n출처: YTN / https://n.news.naver.com/article/052/0002447792"
+   "feed": "뉴스 01. 지지율 뚝뚝 떨어지자... 與, 현금 뿌리기 검토\n\n당내 “내년초 추경 통해 현금 지원” 주장까지. 김민석 더불어민주당 대표와 권칠승 정책위의장이 지난 10월 서울 여의도 국회 의원회관에서 열린 당정협의회에서 대화하고 있다./뉴스1. 권칠승 더불어민주당 정책위의장은 17일 김민석 대표가 제안한 ‘국민배당’ ‘K보너스’ 구상과 관련해 현금 지급 방식을 검토하고 있다고 밝혔다.\n\n권 정책위의장은 이날 당 공식 유튜브 민주당TV에 출연해 김민석 대표가 양극화 완화 방안으로 제안한 ‘K보너스’ ‘국민 배당’ 아이디어에 대해 “지금의 경제·사회 시스템으로 성장의 과실이 제대로 국민 전체에게 퍼질 수 있는가에 대해 근본적인 회의를 하지 않을 수 없다”며 “우리가 만들어 놓은 상당한 부… 그는 “싱가포르나 대만을 보면 현금 지급 이런 방식들을 했지 않느냐”라며 “그것보다도 우리 지역화폐 방식 등 여러 가지 방식들이 있을 수 있다. 일본도 그런 걸(현금 지급 등) 한 적이 있다”며 ‘현금 지급’ 방식도 언급했다.\n\n출처: 조선일보 / https://n.news.naver.com/article/023/0004015958"
   },
   {
    "no": 3,
    "kind": "point",
    "label": "뉴스 02",
    "file": "03.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-17/03.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-17/03.png",
-   "pngBytes": 1524130,
-   "title": "민주당에 '한준호 강행' 이유 물었더니…\"추미애 견제\" \"레임덕 될까봐\"",
-   "summary": "16일 시사저널 취재에 따르면, 여권 내부에서는 대통령이 한준호 장관 임명을 강행한 이유로 국민 눈높이보다 이재명 정부의 정치적 셈법이 더 강하게 작용된 것으로 보는…",
-   "summary_long": "거짓말과 전문성 부족, 인종차별 발언 등 각종 논란에 휩싸인 한준호 행정안전부 장관이 임명된 지 이틀 차, 민심은 여전히 차갑다. 한 장관에 대한 임명이 '부적합'하다고 생각하는 여론이 과반 이상인 상황에도 이재명 대통령이 12월14일 그를 임명하는 데 걸린 시간이다. 16일 시사저널 취재에 따르면, 여권 내부에서는 대통령이 한준호 장관 임명을 강행한 이유로 국민 눈높이보다 이재명 정부의 정치적 셈법이 더 강하게 작용된 것으로 보는 기류가 강하게 감지됐다.\n\n대통령 국정 지지율이 20%대로 추락할 수 있다는 우려가 강해지는 상황에서 한 장관을 낙마시킬 경우 인사 검증 실패를 인정하는 데 그치지 않고 대통령 리더십이 더욱 흔들릴 것이라는 판단이다. 한 친명계(親이재명) 의원도 \"기본적으로 한준호 장관에 대한 공격을 끊고 가려는 의도가 깔렸을 것\"이라면서 \"대통령 입장에서는 사퇴를 시켰을 때 상황을 수습할 수 있을까라는 고민이 있었을 것이라고 본다. 그러면서 \"당 내홍이 심한 상황에서 한 장관을 사퇴시키면 오히려 역풍이 더 커질 것이라고 본다.",
-   "press": "시사저널",
-   "source": "시사저널",
-   "link": "https://n.news.naver.com/article/586/0000144517",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-18/03.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-18/03.png",
+   "pngBytes": 1769363,
+   "title": "[단독] 北이 미사일 쏠 때도 오물 풍선 보낼 때도… 김규하, 골프장 갔다",
+   "summary": "김규하 합동참모의장 후보자가 17일 오전 서울 여의도 국회에서 열린 합동참모의장후보자 인사청문회에 참석해 있다. 김규하 합동참모의장 후보자가 최전방 지상 작전을 총괄하는…",
+   "summary_long": "김규하 합동참모의장 후보자가 17일 오전 서울 여의도 국회에서 열린 합동참모의장후보자(김규하) 인사청문회에 참석해 있다. 김규하 합동참모의장 후보자(육군 대장)가 최전방 지상 작전을 총괄하는 육군 지상작전사령부 부사령관이었던 2024년 1월 북한이 해안포 200발을 발사하고 있는 와중에도 골프를 쳤던 것으로 16일 확인됐다. 17일 국회 인사청문회를 앞두고 김 후보자 측이 국회에 제출한 자료에 따르면, 김 후보자는 2024년 총 37번 군 골프장(체력단련장)을 찾았다.\n\n김규하 합동참모본부 의장 후보자가 서울 용산구 합참 합동전쟁수행모의본부에 마련된 청문회 준비사무실로 출근하며 취재진 질문에 답하고 있다./뉴스1. 국민의힘 한기호 의원 분석에 따르면 김 후보자의 골프 라운드 37번 중 7번은 북한의 도발 당일에 있었다. 한기호 의원은 “군의 핵심 작전지휘관이 북한의 도발 당일은 물론 도발 직후에도 골프장을 이용한 것은 매우 부적절하다”며 “과연 긴급 상황 발생 시 즉각적인 지휘 통제가 가능했을지 의문”이라고 말했다.",
+   "press": "조선일보",
+   "source": "조선일보",
+   "link": "https://n.news.naver.com/article/023/0004015866",
    "selection": "정치",
-   "feed": "뉴스 02. 민주당에 '한준호 강행' 이유 물었더니…\"추미애 견제\" \"레임덕 될까봐\"\n\n거짓말과 전문성 부족, 인종차별 발언 등 각종 논란에 휩싸인 한준호 행정안전부 장관이 임명된 지 이틀 차, 민심은 여전히 차갑다. 한 장관에 대한 임명이 '부적합'하다고 생각하는 여론이 과반 이상인 상황에도 이재명 대통령이 12월14일 그를 임명하는 데 걸린 시간이다. 16일 시사저널 취재에 따르면, 여권 내부에서는 대통령이 한준호 장관 임명을 강행한 이유로 국민 눈높이보다 이재명 정부의 정치적 셈법이 더 강하게 작용된 것으로 보는 기류가 강하게 감지됐다.\n\n대통령 국정 지지율이 20%대로 추락할 수 있다는 우려가 강해지는 상황에서 한 장관을 낙마시킬 경우 인사 검증 실패를 인정하는 데 그치지 않고 대통령 리더십이 더욱 흔들릴 것이라는 판단이다. 한 친명계(親이재명) 의원도 \"기본적으로 한준호 장관에 대한 공격을 끊고 가려는 의도가 깔렸을 것\"이라면서 \"대통령 입장에서는 사퇴를 시켰을 때 상황을 수습할 수 있을까라는 고민이 있었을 것이라고 본다. 그러면서 \"당 내홍이 심한 상황에서 한 장관을 사퇴시키면 오히려 역풍이 더 커질 것이라고 본다.\n\n출처: 시사저널 / https://n.news.naver.com/article/586/0000144517"
+   "feed": "뉴스 02. [단독] 北이 미사일 쏠 때도 오물 풍선 보낼 때도… 김규하, 골프장 갔다\n\n김규하 합동참모의장 후보자가 17일 오전 서울 여의도 국회에서 열린 합동참모의장후보자(김규하) 인사청문회에 참석해 있다. 김규하 합동참모의장 후보자(육군 대장)가 최전방 지상 작전을 총괄하는 육군 지상작전사령부 부사령관이었던 2024년 1월 북한이 해안포 200발을 발사하고 있는 와중에도 골프를 쳤던 것으로 16일 확인됐다. 17일 국회 인사청문회를 앞두고 김 후보자 측이 국회에 제출한 자료에 따르면, 김 후보자는 2024년 총 37번 군 골프장(체력단련장)을 찾았다.\n\n김규하 합동참모본부 의장 후보자가 서울 용산구 합참 합동전쟁수행모의본부에 마련된 청문회 준비사무실로 출근하며 취재진 질문에 답하고 있다./뉴스1. 국민의힘 한기호 의원 분석에 따르면 김 후보자의 골프 라운드 37번 중 7번은 북한의 도발 당일에 있었다. 한기호 의원은 “군의 핵심 작전지휘관이 북한의 도발 당일은 물론 도발 직후에도 골프장을 이용한 것은 매우 부적절하다”며 “과연 긴급 상황 발생 시 즉각적인 지휘 통제가 가능했을지 의문”이라고 말했다.\n\n출처: 조선일보 / https://n.news.naver.com/article/023/0004015866"
   },
   {
    "no": 4,
    "kind": "point",
    "label": "뉴스 03",
    "file": "04.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-17/04.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-17/04.png",
-   "pngBytes": 2464627,
-   "title": "삼성전자, 돈 그렇게 많이 번다는데 연봉 동결이라니…임원 600여명에 무슨 일",
-   "summary": "노태문 사장 \"시장 환경 탓할 수만은 없다\"삼성전자 완제품 사업을 이끄는 디바이스 경험 부문 임원 전원이 내년 연봉을 동결하기로 결단했다. 삼성전자는 DX 부문 소속…",
-   "summary_long": "노태문 사장 \"시장 환경 탓할 수만은 없다\"삼성전자 완제품 사업을 이끄는 디바이스 경험(DX) 부문 임원 전원이 내년 연봉을 동결하기로 결단했다. 전사 실적 호조와 달리 완제품 부문에서 적자가 이어지자 경영진부터 책임을 지고 내년 흑자 전환을 이뤄내겠다는 의지다. 삼성전자는 DX 부문 소속 임원 600여명 전원이 내년 연봉을 동결하기로 뜻을 모았다고 16일 밝혔다.\n\n이번 결정은 경영 일선에 있는 경영진과 임원들부터 실적 부진의 책임을 통감하고, 내년에 반드시 흑자 전환을 달성하겠다는 결의를 다지기 위해 추진됐다. 업계에서는 이번 DX 부문 임원 연봉 동결을 올해 전 사업부가 진행 중인 비상 경영 체제와 같은 맥락으로 받아들이고 있다. 삼성전자 디바이스솔루션(DS)부문 임원들 역시 반도체 불황으로 창사 이래 최대 적자를 낸 직후인 2024년 연봉을 동결했다.",
-   "press": "아시아경제",
-   "source": "아시아경제",
-   "link": "https://n.news.naver.com/article/277/0005857312",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-18/04.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-18/04.png",
+   "pngBytes": 1983145,
+   "title": "치킨 한 마리 다 못 먹은 여학생 둘…냅킨에 적은 '진심'",
+   "summary": "치킨집에서 치킨 한 마리를 나눠 먹은 여학생 두 명이 양이 모자랄까 걱정해 준 사장에게 몰래 감사 쪽지를 남기고 간 사연이 알려져 연말에 훈훈함을 더하고 있습니다.…",
+   "summary_long": "학생 손님들이 치킨집 사장 A씨에게 남기고 간 쪽지. 치킨집에서 치킨 한 마리를 나눠 먹은 여학생 두 명이 양이 모자랄까 걱정해 준 사장에게 몰래 감사 쪽지를 남기고 간 사연이 알려져 연말에 훈훈함을 더하고 있습니다. 치킨집을 운영하는 A씨는 지난 14일, 중학생 정도로 보이는 여학생 두 명이 가게에서 치킨 한 마리를 시켜 나눠 먹은 사연을 소개했습니다.\n\n평소 혼자서도 치킨 한 마리를 다 먹는다는 A씨는 학생들에게 양이 부족할 것 같아 서비스를 더 주겠다고 했지만, 학생들은 배가 부르다며 사양했습니다. A씨는 \"혹시나 양이 모자른데 용돈을 걱정해서 주문을 안 하진 않았을까 해서 서비스 주려고 했던 것\"이라고 설명했습니다. 누리꾼들은 \"사장님도 학생들도 다 예쁘다\", \"치킨 한 마리로 둘 다 배불렀다니 귀엽다.",
+   "press": "연합뉴스TV",
+   "source": "연합뉴스TV",
+   "link": "https://n.news.naver.com/article/422/0000937149",
    "selection": "경제·시사",
-   "feed": "뉴스 03. 삼성전자, 돈 그렇게 많이 번다는데 연봉 동결이라니…임원 600여명에 무슨 일\n\n노태문 사장 \"시장 환경 탓할 수만은 없다\"삼성전자 완제품 사업을 이끄는 디바이스 경험(DX) 부문 임원 전원이 내년 연봉을 동결하기로 결단했다. 전사 실적 호조와 달리 완제품 부문에서 적자가 이어지자 경영진부터 책임을 지고 내년 흑자 전환을 이뤄내겠다는 의지다. 삼성전자는 DX 부문 소속 임원 600여명 전원이 내년 연봉을 동결하기로 뜻을 모았다고 16일 밝혔다.\n\n이번 결정은 경영 일선에 있는 경영진과 임원들부터 실적 부진의 책임을 통감하고, 내년에 반드시 흑자 전환을 달성하겠다는 결의를 다지기 위해 추진됐다. 업계에서는 이번 DX 부문 임원 연봉 동결을 올해 전 사업부가 진행 중인 비상 경영 체제와 같은 맥락으로 받아들이고 있다. 삼성전자 디바이스솔루션(DS)부문 임원들 역시 반도체 불황으로 창사 이래 최대 적자를 낸 직후인 2024년 연봉을 동결했다.\n\n출처: 아시아경제 / https://n.news.naver.com/article/277/0005857312"
+   "feed": "뉴스 03. 치킨 한 마리 다 못 먹은 여학생 둘…냅킨에 적은 '진심'\n\n학생 손님들이 치킨집 사장 A씨에게 남기고 간 쪽지. 치킨집에서 치킨 한 마리를 나눠 먹은 여학생 두 명이 양이 모자랄까 걱정해 준 사장에게 몰래 감사 쪽지를 남기고 간 사연이 알려져 연말에 훈훈함을 더하고 있습니다. 치킨집을 운영하는 A씨는 지난 14일, 중학생 정도로 보이는 여학생 두 명이 가게에서 치킨 한 마리를 시켜 나눠 먹은 사연을 소개했습니다.\n\n평소 혼자서도 치킨 한 마리를 다 먹는다는 A씨는 학생들에게 양이 부족할 것 같아 서비스를 더 주겠다고 했지만, 학생들은 배가 부르다며 사양했습니다. A씨는 \"혹시나 양이 모자른데 용돈을 걱정해서 주문을 안 하진 않았을까 해서 서비스 주려고 했던 것\"이라고 설명했습니다. 누리꾼들은 \"사장님도 학생들도 다 예쁘다\", \"치킨 한 마리로 둘 다 배불렀다니 귀엽다.\n\n출처: 연합뉴스TV / https://n.news.naver.com/article/422/0000937149"
   },
   {
    "no": 5,
    "kind": "point",
    "label": "뉴스 04",
    "file": "05.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-17/05.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-17/05.png",
-   "pngBytes": 583153,
-   "title": "서울 20억 집 10년 살고 팔면 세금 2.1억원…해외 평균의 45%",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-18/05.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-18/05.png",
+   "pngBytes": 610175,
+   "title": "\"복수는 이렇게 하는 것\" 찬사 쏟아진 노소영 '1조 3800억' 기부 글 진짜 진실은?",
    "summary": "",
    "summary_long": "",
-   "press": "연합뉴스",
-   "source": "연합뉴스",
-   "link": "https://n.news.naver.com/article/001/0016502493",
+   "press": "파이낸셜뉴스",
+   "source": "파이낸셜뉴스",
+   "link": "https://n.news.naver.com/article/014/0005620497",
    "selection": "경제·시사",
-   "feed": "뉴스 04. 서울 20억 집 10년 살고 팔면 세금 2.1억원…해외 평균의 45%\n\n\n\n출처: 연합뉴스 / https://n.news.naver.com/article/001/0016502493"
+   "feed": "뉴스 04. \"복수는 이렇게 하는 것\" 찬사 쏟아진 노소영 '1조 3800억' 기부 글 진짜 진실은?\n\n\n\n출처: 파이낸셜뉴스 / https://n.news.naver.com/article/014/0005620497"
   },
   {
    "no": 6,
    "kind": "point",
    "label": "뉴스 05",
    "file": "06.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-17/06.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-17/06.png",
-   "pngBytes": 576444,
-   "title": "김혜경 여사 '12만 원대 국산 시계', 온라인 품절…어떤 제품?",
-   "summary": "",
-   "summary_long": "",
-   "press": "연합뉴스TV",
-   "source": "연합뉴스TV",
-   "link": "https://n.news.naver.com/article/422/0000936948",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-18/06.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-18/06.png",
+   "pngBytes": 1585737,
+   "title": "[속보]뻔하다? 1001명에게 차기 대선 물은 결과",
+   "summary": "장동혁 국민의힘 대표, 오세훈 서울시장, 한동훈 무소속 의원이 4일 서울 중구 소공동 더그랜드롯데 서울에서 열린 ‘2026 중앙포럼’에 참석해 기념 촬영하고 있다.…",
+   "summary_long": "장동혁 국민의힘 대표(왼쪽부터), 오세훈 서울시장, 한동훈 무소속 의원이 4일 서울 중구 소공동 더그랜드롯데 서울에서 열린 ‘2026 중앙포럼’에 참석해 기념 촬영하고 있다. 이어 장동혁 국민의힘 대표 12.9%, 김민석 더불어민주당 대표 10.0%, 조국 조국혁신당 혁신정책연구원장 8.1%, 이진숙 국민의힘 의원 7.9%, 정청래 민주당 의원 4.6%, 서영교 민주당 의원 3.0%였다. 지역별로는 서울에서 오 시장 24.9%, 한 의원 16.8%, 장 대표 12.9%, 김 대표 10.8%였다.\n\n경기·인천에서는 오 시장 16.0%, 한 의원 15.0%, 장 대표 13.5%, 이 의원 12.6%로 집계됐다. 부산·울산·경남에서는 오 시장 25.9%, 한 의원 17.4%, 조 원장 10.6%, 김 대표 9.8%였다. 국민의힘 지지층에서는 오 시장 30.9%, 장 대표 21.4%, 한 의원 19.8%, 이 의원 13.5%로 조사됐다.",
+   "press": "문화일보",
+   "source": "문화일보",
+   "link": "https://n.news.naver.com/article/021/0002840682",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 05. 김혜경 여사 '12만 원대 국산 시계', 온라인 품절…어떤 제품?\n\n\n\n출처: 연합뉴스TV / https://n.news.naver.com/article/422/0000936948"
+   "feed": "뉴스 05. [속보]뻔하다? 1001명에게 차기 대선 물은 결과\n\n장동혁 국민의힘 대표(왼쪽부터), 오세훈 서울시장, 한동훈 무소속 의원이 4일 서울 중구 소공동 더그랜드롯데 서울에서 열린 ‘2026 중앙포럼’에 참석해 기념 촬영하고 있다. 이어 장동혁 국민의힘 대표 12.9%, 김민석 더불어민주당 대표 10.0%, 조국 조국혁신당 혁신정책연구원장 8.1%, 이진숙 국민의힘 의원 7.9%, 정청래 민주당 의원 4.6%, 서영교 민주당 의원 3.0%였다. 지역별로는 서울에서 오 시장 24.9%, 한 의원 16.8%, 장 대표 12.9%, 김 대표 10.8%였다.\n\n경기·인천에서는 오 시장 16.0%, 한 의원 15.0%, 장 대표 13.5%, 이 의원 12.6%로 집계됐다. 부산·울산·경남에서는 오 시장 25.9%, 한 의원 17.4%, 조 원장 10.6%, 김 대표 9.8%였다. 국민의힘 지지층에서는 오 시장 30.9%, 장 대표 21.4%, 한 의원 19.8%, 이 의원 13.5%로 조사됐다.\n\n출처: 문화일보 / https://n.news.naver.com/article/021/0002840682"
   },
   {
    "no": 7,
    "kind": "point",
    "label": "뉴스 06",
    "file": "07.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-17/07.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-17/07.png",
-   "pngBytes": 1924703,
-   "title": "한동훈 폭행 영남대 집회...총학 “정치인 초청한 적 없어”…韓 측 “사전 동의 얻어 참석” [영상]",
-   "summary": "영남대학교 총학생회가 주관한 조희대 대법원장 탄핵 추진 규탄 집회에서 한동훈 무소속 의원이 봉변을 당한 사건과 관련해, 주최 측인 총학생회와 한 의원 측이 참석 경위를…",
-   "summary_long": "영남대학교 총학생회가 주관한 조희대 대법원장 탄핵 추진 규탄 집회에서 한동훈 무소속 의원이 봉변을 당한 사건과 관련해, 주최 측인 총학생회와 한 의원 측이 참석 경위를 두고 서로 다른 입장을 내놓았다. 영남대 총학생회는 특정 정치인을 초청한 사실이 없다며 선을 그은 반면, 한 의원 측은 사전에 주최 측 동의를 얻어 참석했다고 반박했다. 영남대 제59대 ‘도약’ 총학생회는 15일 입장문을 내고 이날 열린 ‘대한민국 헌정질서와 법치주의를 위한 대학생 공동집회’와 관련해 “특정 정당이나 정치인을 초청한 사실이 없으며, 어떠한 정당의 인터뷰 요청에도 응하지 않았다”고 밝혔다.\n\n총학생회는 이번 집회가 11일 오후 5시 열린 중앙운영위원회 회의의 논의와 결정을 거쳐 마련된 자리라며 “특정 정당이나 정치인을 옹호하기 위한 것이 아니라 대한민국의 헌정질서와 법치주의에 대한 대학생들의 목소리를 전달하고자 했다”고 설명했다. 그러면서 “집회 과정에서 정치인의 참석과 외부 인원들의 개입으로 인해 집회의 본래 취지가 흐려지고 학생들의 목소리보다 정치적 갈등이 부각되는 상황에 대해 싶은 유감을 표한다”고 덧붙였다. 한 의원 측은 이날 “사전에 주최 측과 소통했고, 와도 좋다는 이야기를 듣고 참석한 것은 명백한 사실”이라며 “무단으로 찾아가거나 일부러 집회 참석자들을 자극하려는 의도는 전혀 없었다”고 밝혔다.",
-   "press": "경기일보",
-   "source": "경기일보",
-   "link": "https://n.news.naver.com/article/666/0000136862",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-18/07.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-18/07.png",
+   "pngBytes": 1844411,
+   "title": "국힘 지지율 50% 넘어선 조사 등장…'장동혁 교체론'에 변수 [신현보의 딥데이터]",
+   "summary": "이날 공개된 코리아정보리서치 조사에서는 국민의힘 지지율이 50.1%로 집계됐다. 앞서 여론조사공정 조사에서는 국민의힘 지지율이 49.6%에 달했다.",
+   "summary_long": "\"이 체제로 총선 어렵다\"더니…국힘 지지율 50% 돌파했다. 이재명 대통령과 민주당의 지지율 동반 하락에 따른 반사이익이라는 해석이 나오는 가운데, 장동혁 국민의힘 대표 체제에서 보수 지지층이 결집하고 있다는 평가도 제기된다. ◇ 여론조사 10건 중 9건 앞섰다…국힘 지지율 상승세17일 정치권에 따르면 이번 주 발표된 전국 단위 정당 지지도 여론조사 10건 중 국민의힘은 9건에서 민주당보다 높은 지지율을 기록했다.\n\n앞서 여론조사공정(13~14일, 1003명, 무선 ARS, 응답률 3.6%) 조사에서는 국민의힘 지지율이 49.6%에 달했다. 자동응답(ARS) 조사에 비해 상대적으로 국민의힘 지지율이 낮게 나오는 전화면접 조사에서도 변화가 감지된다. 한 국민의힘 관계자는 \"현재 국민의힘이 유리하다고 나오는 여론조사는 민주당보다는 국민의힘에게 잘 나왔던 여론조사인 것은 사실\"이라면서도 \"당 지지율이 50%까지 오른 이유 중 '장동혁'이라는 상수를 빼놓고 이야기할 수는 없다\"고 평가했다.",
+   "press": "한국경제",
+   "source": "한국경제",
+   "link": "https://n.news.naver.com/article/015/0005367103",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 06. 한동훈 폭행 영남대 집회...총학 “정치인 초청한 적 없어”…韓 측 “사전 동의 얻어 참석” [영상]\n\n영남대학교 총학생회가 주관한 조희대 대법원장 탄핵 추진 규탄 집회에서 한동훈 무소속 의원이 봉변을 당한 사건과 관련해, 주최 측인 총학생회와 한 의원 측이 참석 경위를 두고 서로 다른 입장을 내놓았다. 영남대 총학생회는 특정 정치인을 초청한 사실이 없다며 선을 그은 반면, 한 의원 측은 사전에 주최 측 동의를 얻어 참석했다고 반박했다. 영남대 제59대 ‘도약’ 총학생회는 15일 입장문을 내고 이날 열린 ‘대한민국 헌정질서와 법치주의를 위한 대학생 공동집회’와 관련해 “특정 정당이나 정치인을 초청한 사실이 없으며, 어떠한 정당의 인터뷰 요청에도 응하지 않았다”고 밝혔다.\n\n총학생회는 이번 집회가 11일 오후 5시 열린 중앙운영위원회 회의의 논의와 결정을 거쳐 마련된 자리라며 “특정 정당이나 정치인을 옹호하기 위한 것이 아니라 대한민국의 헌정질서와 법치주의에 대한 대학생들의 목소리를 전달하고자 했다”고 설명했다. 그러면서 “집회 과정에서 정치인의 참석과 외부 인원들의 개입으로 인해 집회의 본래 취지가 흐려지고 학생들의 목소리보다 정치적 갈등이 부각되는 상황에 대해 싶은 유감을 표한다”고 덧붙였다. 한 의원 측은 이날 “사전에 주최 측과 소통했고, 와도 좋다는 이야기를 듣고 참석한 것은 명백한 사실”이라며 “무단으로 찾아가거나 일부러 집회 참석자들을 자극하려는 의도는 전혀 없었다”고 밝혔다.\n\n출처: 경기일보 / https://n.news.naver.com/article/666/0000136862"
+   "feed": "뉴스 06. 국힘 지지율 50% 넘어선 조사 등장…'장동혁 교체론'에 변수 [신현보의 딥데이터]\n\n\"이 체제로 총선 어렵다\"더니…국힘 지지율 50% 돌파했다. 이재명 대통령과 민주당의 지지율 동반 하락에 따른 반사이익이라는 해석이 나오는 가운데, 장동혁 국민의힘 대표 체제에서 보수 지지층이 결집하고 있다는 평가도 제기된다. ◇ 여론조사 10건 중 9건 앞섰다…국힘 지지율 상승세17일 정치권에 따르면 이번 주 발표된 전국 단위 정당 지지도 여론조사 10건 중 국민의힘은 9건에서 민주당보다 높은 지지율을 기록했다.\n\n앞서 여론조사공정(13~14일, 1003명, 무선 ARS, 응답률 3.6%) 조사에서는 국민의힘 지지율이 49.6%에 달했다. 자동응답(ARS) 조사에 비해 상대적으로 국민의힘 지지율이 낮게 나오는 전화면접 조사에서도 변화가 감지된다. 한 국민의힘 관계자는 \"현재 국민의힘이 유리하다고 나오는 여론조사는 민주당보다는 국민의힘에게 잘 나왔던 여론조사인 것은 사실\"이라면서도 \"당 지지율이 50%까지 오른 이유 중 '장동혁'이라는 상수를 빼놓고 이야기할 수는 없다\"고 평가했다.\n\n출처: 한국경제 / https://n.news.naver.com/article/015/0005367103"
   },
   {
    "no": 8,
    "kind": "point",
    "label": "뉴스 07",
    "file": "08.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-17/08.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-17/08.png",
-   "pngBytes": 585382,
-   "title": "이 대통령, 여사 명품 팔찌 의혹에 \"남대문서 만 몇천원 주고 산 것\"",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-18/08.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-18/08.png",
+   "pngBytes": 600143,
+   "title": "김종인 \"李 20%대 지지율은 최악, 수도권 총선 굉장히 어려울듯\"[월간]",
    "summary": "",
    "summary_long": "",
-   "press": "한국일보",
-   "source": "한국일보",
-   "link": "https://n.news.naver.com/article/469/0000971675",
+   "press": "노컷뉴스",
+   "source": "노컷뉴스",
+   "link": "https://n.news.naver.com/article/079/0004221188",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 07. 이 대통령, 여사 명품 팔찌 의혹에 \"남대문서 만 몇천원 주고 산 것\"\n\n\n\n출처: 한국일보 / https://n.news.naver.com/article/469/0000971675"
+   "feed": "뉴스 07. 김종인 \"李 20%대 지지율은 최악, 수도권 총선 굉장히 어려울듯\"[월간]\n\n\n\n출처: 노컷뉴스 / https://n.news.naver.com/article/079/0004221188"
   },
   {
    "no": 9,
    "kind": "outro",
    "label": "뒷장",
    "file": "09.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-17/09.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-17/09.png",
-   "pngBytes": 1345874
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-18/09.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-18/09.png",
+   "pngBytes": 1345868
   }
  ],
- "caption": "📰 12월 17일 오늘의 뉴스\n\n1. 이 대통령, 강금실 등 임명 수순...지지율 첫 20%대\n   이재명 대통령이 강금실 국정원장 후보자와 임웅순 외교부 장관 후보자 등의 청문보고서 재송부를 국회에 요청하며, 임명 수순에 돌입했습니다. 이재명 대통령이 임웅순 외교부…\n2. 민주당에 '한준호 강행' 이유 물었더니…\"추미애 견제\" \"레임덕 될까봐\"\n   16일 시사저널 취재에 따르면, 여권 내부에서는 대통령이 한준호 장관 임명을 강행한 이유로 국민 눈높이보다 이재명 정부의 정치적 셈법이 더 강하게 작용된 것으로 보는…\n3. 삼성전자, 돈 그렇게 많이 번다는데 연봉 동결이라니…임원 600여명에 무슨 일\n   노태문 사장 \"시장 환경 탓할 수만은 없다\"삼성전자 완제품 사업을 이끄는 디바이스 경험 부문 임원 전원이 내년 연봉을 동결하기로 결단했다. 삼성전자는 DX 부문 소속…\n4. 서울 20억 집 10년 살고 팔면 세금 2.1억원…해외 평균의 45%\n5. 김혜경 여사 '12만 원대 국산 시계', 온라인 품절…어떤 제품?\n6. 한동훈 폭행 영남대 집회...총학 “정치인 초청한 적 없어”…韓 측 “사전 동의 얻어 참석” [영상]\n   영남대학교 총학생회가 주관한 조희대 대법원장 탄핵 추진 규탄 집회에서 한동훈 무소속 의원이 봉변을 당한 사건과 관련해, 주최 측인 총학생회와 한 의원 측이 참석 경위를…\n7. 이 대통령, 여사 명품 팔찌 의혹에 \"남대문서 만 몇천원 주고 산 것\"\n\n🗣 “부품 가격 상승 등 여러 가지 대내외적인 어려움이 있었지만, 그렇다고 시장 환경을 탓하고 있을 수만은 없다”\n이 발언을 그대로 실은 보도 10건 · 비즈워치 · 인공지능신문 · 주간조선 · KB Think\n· 비즈워치 — \"환경 탓만 할 수 없다\"…삼성전자, '적자' DX 임원 연봉 동결\n· 인공지능신문 — 반도체는 수백조원 이익, 스마트폰·가전은 적자…삼성전자, DX부문 임원 600여명 연봉 동결\n· 주간조선 — 삼성전자 DX부문 임원 600여명 내년 연봉 동결…“흑자 전환 결의”\n· KB Think — 삼성전자 DX부문 임원 600여명 내년 연봉 동결…실적부진 책임\n· 연합뉴스 한민족센터 — 삼성전자 DX부문 임원 전원 내년 연봉 동결…\"흑자전환 결의\"\n\n자세한 내용은 각 카드에서 확인하세요.\n\n#뉴스 #뉴스요약 #시사 #대학생 #오늘의뉴스 #뉴보대 #한국대학생포럼 #대통령실\n\n출처: YTN, 경기일보, 시사저널, 아시아경제, 연합뉴스, 연합뉴스TV, 한국일보"
+ "caption": "📰 12월 18일 오늘의 뉴스\n\n1. 지지율 뚝뚝 떨어지자... 與, 현금 뿌리기 검토\n   권칠승 더불어민주당 정책위의장은 17일 김민석 대표가 제안한 ‘국민배당’ ‘K보너스’ 구상과 관련해 현금 지급 방식을 검토하고 있다고 밝혔다. 그는 “싱가포르나 대만을…\n2. [단독] 北이 미사일 쏠 때도 오물 풍선 보낼 때도… 김규하, 골프장 갔다\n   김규하 합동참모의장 후보자가 17일 오전 서울 여의도 국회에서 열린 합동참모의장후보자 인사청문회에 참석해 있다. 김규하 합동참모의장 후보자가 최전방 지상 작전을 총괄하는…\n3. 치킨 한 마리 다 못 먹은 여학생 둘…냅킨에 적은 '진심'\n   치킨집에서 치킨 한 마리를 나눠 먹은 여학생 두 명이 양이 모자랄까 걱정해 준 사장에게 몰래 감사 쪽지를 남기고 간 사연이 알려져 연말에 훈훈함을 더하고 있습니다.…\n4. \"복수는 이렇게 하는 것\" 찬사 쏟아진 노소영 '1조 3800억' 기부 글 진짜 진실은?\n5. [속보]뻔하다? 1001명에게 차기 대선 물은 결과\n   장동혁 국민의힘 대표, 오세훈 서울시장, 한동훈 무소속 의원이 4일 서울 중구 소공동 더그랜드롯데 서울에서 열린 ‘2026 중앙포럼’에 참석해 기념 촬영하고 있다.…\n6. 국힘 지지율 50% 넘어선 조사 등장…'장동혁 교체론'에 변수 [신현보의 딥데이터]\n   이날 공개된 코리아정보리서치 조사에서는 국민의힘 지지율이 50.1%로 집계됐다. 앞서 여론조사공정 조사에서는 국민의힘 지지율이 49.6%에 달했다.\n7. 김종인 \"李 20%대 지지율은 최악, 수도권 총선 굉장히 어려울듯\"[월간]\n\n🗣 “‘한국형 급여보호 프로그램’, 간병비 국가책임제 등을 진보 진영의 새로운 복지 프로젝트로 추진하자. 그래야 비로소 총선에서 승리할 수 있다”\n이 발언을 그대로 실은 보도 8건 · 조선일보 · 한국경제 · 연합뉴스 · 매일경제\n· 조선일보 — 지지율 뚝뚝 떨어지자... 與, 현금 뿌리기 검토\n· 한국경제 — 민주당 'K보너스' 현금 검토…조국 \"제2·제3 무상급식 필요\"\n· 연합뉴스 — 조국 \"총선 승리하려면 제2·제3의 무상급식 추진해야\"\n· 매일경제 — 조국 “현금 배당만으론 안 돼…‘제2·제3의 무상급식’으로 총선 준비해야”\n· 서울경제 — K-배당에 제2의 무상급식까지...범여권 돈풀기 경쟁\n\n자세한 내용은 각 카드에서 확인하세요.\n\n#뉴스 #뉴스요약 #시사 #대학생 #오늘의뉴스 #뉴보대 #한국대학생포럼 #북한\n\n출처: 노컷뉴스, 문화일보, 연합뉴스TV, 조선일보, 파이낸셜뉴스, 한국경제"
 }
