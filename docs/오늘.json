@@ -1,156 +1,284 @@
 {
- "date": "2026-12-20",
- "generated_at": "2026-12-20T10:35:24+09:00",
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T10:44:50+09:00",
  "mode": "daily",
- "window_start": "2026-12-19T00:00:00+09:00",
- "window_end": "2026-12-19T23:59:59+09:00",
+ "window_start": "2026-12-20T00:00:00+09:00",
+ "window_end": "2026-12-20T23:59:59+09:00",
  "outro": true,
  "items": [
   {
-   "title": "트럼프 날린 면전 폭탄 웃으며 받아친 李 \"모든 국가는\" [현장영상]",
-   "source": "MBC",
-   "url": "https://n.news.naver.com/article/214/0001543200",
-   "published_at": "2026-12-19T10:46:33+09:00",
+   "title": "\"김혜경 여사 골프 잘 친다\"…주진우 “트럼프가 내 골프 영상 본듯…뿌듯”",
+   "source": "부산일보",
+   "url": "https://n.news.naver.com/article/082/0001412585",
+   "published_at": "2026-12-20T16:14:16+09:00",
    "section_id": "100",
    "view_rank": 1,
    "selection": "정치",
-   "summary": "\"대한민국의 이재명 대통령과 저는 좋은 관계를 가지고 있습니다. 대한민국도 이제 경제력도 많이 향상됐기 때문에 충분한 국방비를 지출하고 우리 트럼프 대통령께서 저희한테…",
-   "summary_long": "\"대한민국의 이재명 대통령과 저는 좋은 관계를 가지고 있습니다. 이제까지 우리 둘은 교역에 대해서도 얘기를 나눴고 또 무역 적자에 대해서도 얘기를 나눴습니다. 트럼프 대통령님 방금 무역 적자에 대해 합의하지 못하면 한국에서 철수하겠다고 말씀하셨습니다.\n\n그들은 돈을 아주 많이 법니다. 그 무역 적자를 없애기 위해 그들이 할 수 있는 일은 많습니다.\" 대한민국도 이제 경제력도 많이 향상됐기 때문에 충분한 국방비를 지출하고 우리 트럼프 대통령께서 저희한테 요청하신 것처럼 장기적으로 국방비는 GDP의 3.5% 지출을 목표로 계속 국방비를 증액해 가고 있습니다.",
-   "press": "MBC",
-   "photo": "01.jpg"
-  },
-  {
-   "title": "“다음 총선 지지” 與 31% 野 54%... 與, ‘李대통령 책임론’까지 나와",
-   "source": "조선일보",
-   "url": "https://n.news.naver.com/article/023/0004016320",
-   "published_at": "2026-12-19T00:40:11+09:00",
-   "section_id": "100",
-   "view_rank": 1,
-   "selection": "정치",
-   "prep_error": "The read operation timed out"
-  },
-  {
-   "title": "[단독] 연세대 편입시험서 부정행위 잇따라…20대 남녀 경찰 조사",
-   "source": "국민일보",
-   "url": "https://n.news.naver.com/article/005/0001892235",
-   "published_at": "2026-12-19T13:48:10+09:00",
-   "section_id": "102",
-   "view_rank": 1,
-   "selection": "경제·시사",
-   "prep_error": "The read operation timed out"
-  },
-  {
-   "title": "“형, 나한테 재산 주기로 한 거 맞지?”…숨지기 직전 수천만원 챙긴 동생 [어쩌다 세상이]",
-   "source": "매일경제",
-   "url": "https://n.news.naver.com/article/009/0005780054",
-   "published_at": "2026-12-19T09:59:06+09:00",
-   "section_id": "101",
-   "view_rank": 1,
-   "selection": "경제·시사",
-   "summary": "말기 암으로 투병 중인 형에게 재산을 받기로 했다며 형이 숨지기 직전 계좌에서 수천만원을 자신의 계좌로 옮긴 동생에게 돈을 원래 상속자들에게 돌려주라고 법원이…",
-   "summary_long": "가족이 세상을 떠나기 직전 자신의 재산을 물려주겠다고 한 말을 녹음해 뒀다면 그 재산을 받을 권리가 생길까요. 재산을 주겠다는 취지의 답변이 녹음에 담겨 있더라도 당시 상황과 대화 내용 등에 따라 법적으로 증여를 인정받지 못할 수 있습니다. 말기 암으로 투병 중인 형에게 재산을 받기로 했다며 형이 숨지기 직전 계좌에서 수천만원을 자신의 계좌로 옮긴 동생에게 돈을 원래 상속자들에게 돌려주라고 법원이 판결했습니다.\n\nA씨가 숨지기 이틀 전 동생 C씨는 형과 사후 재산 문제에 관해 나눈 대화를 녹음했습니다. 동생 C씨가 형이 숨지던 날 낮부터 저녁까지 형 명의의 은행 계좌 2곳에서 총 10여차례에 걸쳐 수천만원을 자신의 계좌로 옮긴 것입니다. 한 변호사는 “특히 건강 상태가 좋지 않은 환자에게 재산을 받을 사람이 일방적으로 질문하고 환자가 짧게 대답하는 방식으로 녹음을 남겼다면 증여 의사를 입증하는 데 한계가 있을 수 있다는 점에 유의할 필요가 있다”고 조언했습니다.",
+   "summary": "이재명 대통령과 도널드 트럼프 미국 대통령이 18일 미국 플로리다 팜비치에 위치한 마러라고 리조트에서 열린 한·미 정상회담에 앞서 골프 회동 성사 관련 질문에 답하고…",
+   "summary_long": "이재명 대통령(왼쪽)과 도널드 트럼프 미국 대통령이 18일(현지시간) 미국 플로리다 팜비치에 위치한 마러라고 리조트에서 열린 한·미 정상회담에 앞서 골프 회동 성사 관련 질문에 답하고 있다. 도널드 트럼프 미국 대통령이 한미 정상회담에 앞서 이재명 대통령의 배우자 김혜경 여사의 골프 실력을 언급한 가운데, 주진우 국민의힘 의원이 자신이 과거 공개한 김 여사의 골프 영상을 트럼프 대통령이 본 것 같다고 주장했다. 다만 트럼프 대통령이 해당 영상을 실제로 시청했는지는 확인되지 않았다.\n\n이 자리에서 트럼프 대통령은 '이 대통령과 골프를 칠 생각이 있느냐'는 질문에 \"글쎄, 모르겠다\"고 답했다. 이 발언이 공개되자 주 의원은 19일 자신의 소셜미디어 스레드에 글을 올려 \"트럼프 대통령이 내가 공개한 김 여사 골프 영상을 본 듯하다. 특히 트럼프 대통령과 이 대통령 부부는 주 의원이 영상을 공개하기 전인 지난 6월 주요 7개국(G7) 정상회의 당시에도 이미 골프와 관련한 대화를 나눈 바 있다.",
    "quotes": [
-    "특히 건강 상태가 좋지 않은 환자에게 재산을 받을 사람이 일방적으로 질문하고 환자가 짧게 대답하는 방식으로 녹음을 남겼다면 증여 의사를 입증하는 데 한계가 있을 수 있다는 점에 유의할 필요가 있다",
-    "상속 분쟁에서 고인이 숨지기 직전에 고인의 계좌에서 돈이 빠져나가는 사례를 간혹 볼 수 있다"
+    "어제 만찬 때 골프 이야기를 하며 우리 부부와 골프를 함께하겠다고 하여 아내가 손가락 걸고 약속을 받았는데, 오늘 오찬 후 헤어지면서 다시 골프를 꼭 함께 하자고 하셨다",
+    "사석에서 만나면 사과할 수 있다. 그런데 내가 왜 (사과를) 안 하느냐. 그건 좌파들 프레임이기 때문",
+    "최소한의 사실 확인조차 거치지 않은 무책임한 흑색선전이자 악의적인 가짜뉴스"
    ],
-   "press": "매일경제",
-   "photo": "04.png"
-  },
-  {
-   "title": "\"어두운 새벽 깨운 학생들 경의\"...기세 오른 국힘, 장외투쟁 총력전",
-   "source": "YTN",
-   "url": "https://n.news.naver.com/article/052/0002448982",
-   "published_at": "2026-12-19T01:30:57+09:00",
-   "section_id": "100",
-   "view_rank": 1,
-   "comment_count": 259,
-   "comment_agree": 205,
-   "comment_disagree": 35,
-   "division_balance": 0.291667,
-   "division_score": 1.599732,
-   "selection": "찬반 쟁점",
-   "summary": "고려대 학생들의 밤샘 총회까지 이어지자, 여론을 등에 업었다고 판단한 국민의힘은 장외투쟁 총력전을 다짐했습니다. 제1야당으로서 탄핵소추를 막지 못한 데 책임을…",
-   "summary_long": "고려대 학생들의 밤샘 총회까지 이어지자, 여론을 등에 업었다고 판단한 국민의힘은 장외투쟁 총력전을 다짐했습니다. 서울역을 시작으로 종횡무진 전국을 누비며 대법원장 탄핵에 분노하는 민심을 들불처럼 일으키겠다고 각오를 다졌습니다. 새벽 3시 고려대 학생총회가 대법원장 탄핵소추 규탄 결의안을 채택하자, 국민의힘에선 자성과 찬사가 교차했습니다.\n\n제1야당으로서 탄핵소추를 막지 못한 데 책임을 통감하면서도 어두운 새벽을 깨운 학생들의 분노를 똑바로 읽지 않으면 결말은 정권 종말밖에 없다, 민주당에 분명한 경고를 날렸습니다. [장동혁 / 국민의힘 대표(매일신문 유튜브 '이동재의 뉴스캐비닛') : 학생들이 거리로 나왔을 때 그것을 이긴 정권은 없었습니다. 고려대가 새벽 3시 쓴 역사는 4·19, 6월 항쟁과 다르지 않다, 민주당 의원 169명이 찢은 헌법을 고려대생 2,166명이 막아 세웠다며, 경의를 표시했습니다.",
-   "press": "YTN",
-   "photo": "05.jpg"
-  },
-  {
-   "title": "트럼프 '미군철수 엄포'에…李대통령 \"대한민국 스스로 방어할 것\"",
-   "source": "노컷뉴스",
-   "url": "https://n.news.naver.com/article/079/0004221981",
-   "published_at": "2026-12-19T08:14:15+09:00",
-   "section_id": "100",
-   "view_rank": 4,
-   "comment_count": 148,
-   "comment_agree": 201,
-   "comment_disagree": 32,
-   "division_balance": 0.274678,
-   "division_score": 1.498457,
-   "selection": "찬반 쟁점",
-   "summary": "도널드 트럼프 미국 대통령이 대한 무역적자를 빌미로 주한미군 철수 가능성까지 거론한 가운데, 이재명 대통령은 \"우리 스스로 대한민국을 방어하겠다\"며 자주국방 의지를…",
-   "summary_long": "이재명 대통령(왼쪽)이 18일(현지시간) 미국 플로리다 팜비치에 위치한 마러라고 리조트에서 열린 한·미 정상회담에서 도널드 트럼프 대통령에게 발언하고 있다. 도널드 트럼프 미국 대통령이 대한 무역적자를 빌미로 주한미군 철수 가능성까지 거론한 가운데, 이재명 대통령은 \"우리 스스로 대한민국을 방어하겠다\"며 자주국방 의지를 강조했다. 이 대통령은 18일(현지시간) 미국 플로리다주 마러라고에서 열린 한미정상회담에서 전작권 전환에 대한 취재진의 질문을 받고 \"모든 국가는 자기 국가의 방어를 스스로 책임져야 한다\"며 이같이 말했다.\n\n이어 \"트럼프 대통령이 요청하신 것처럼 장기적으로 국방비를 국내총생산(GDP)의 3.5% 지출을 목표로 계속 국방비를 증액해가고 있다\"고 강조했다. 트럼프 대통령이 무역적자를 거론하며 주한미군 철수 가능성까지 언급한 상황에서 자주국방 역량 강화와 국방비 증액을 강조하며 한국의 방위 책임 확대 의지를 내비친 것으로 풀이된다. 이 대통령은 \"미국의 협조 덕에 대한민국의 안보나 경제 상황도 매우 안정되고 있다\"며 \"오늘 대한민국과 미국이 어떤 분야에서 협력할 수 있는지, 특히 경제·안보 분야에서 우리가 할 수 있는 역할을 함께 논의해 보겠다\"고 말했다.",
-   "quotes": [
-    "오늘 대한민국과 미국이 어떤 분야에서 협력할 수 있는지, 특히 경제·안보 분야에서 우리가 할 수 있는 역할을 함께 논의해 보겠다",
-    "트럼프 대통령이 요청하신 것처럼 장기적으로 국방비를 국내총생산(GDP)의 3.5% 지출을 목표로 계속 국방비를 증액해가고 있다",
-    "이런 측면에서 우리 스스로 대한민국을 방어하겠다는 말씀을 드리고, 오늘도 그 얘기를 하게 될 것"
-   ],
-   "press": "노컷뉴스",
-   "photo": "06.jpg",
+   "press": "부산일보",
+   "photo": "01.jpg",
    "quoted": {
-    "quote": "트럼프 대통령이 요청하신 것처럼 장기적으로 국방비를 국내총생산(GDP)의 3.5% 지출을 목표로 계속 국방비를 증액해가고 있다",
-    "n": 3,
+    "quote": "사석에서 만나면 사과할 수 있다. 그런데 내가 왜 (사과를) 안 하느냐. 그건 좌파들 프레임이기 때문",
+    "n": 7,
     "verified": 0,
     "items": [
      {
-      "press": "노컷뉴스",
-      "title": "트럼프 '미군철수 엄포'에…李대통령 \"대한민국 스스로 방어할 것\"",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5uclg2UThIUExjSWpleVpscmpDMVU5SGNMWmFnbDNRRlFJalI1SlRNMjZjZ1FSa09GNEtRV3ZtQmRKVDd0TVd3OHVPcUJRY1Vjcmc?oc=5"
+      "press": "부산일보",
+      "title": "\"김혜경 여사 골프 잘 친다\"…주진우 “트럼프가 내 골프 영상 본듯…뿌듯”",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5NMFhEV1g5TzkyMTJ1YURXa2FiMFdsZVoxTTlleG9uVzVfc1M5Z1g2ejNQRmVscXdwNER4QzVXOHdua01yY0ZrTWpEclpGMHB3eGp4eXcyaXpJLS13SUtFRm1IbnI2UjZlR1BsTkIzTC1rODdj?oc=5"
+     },
+     {
+      "press": "한겨레",
+      "title": "‘리디아 고에 사과 X’ 주진우 “트럼프가 내 골프 영상 본듯…뿌듯” 자찬",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96cDJIOVVGOHdzUngzeGk3MDBMYnVDa3NaR21zR0tleXZ4UUtuQWE0WF93M2lGMWltR21XUC1pODZFTVVSTnNxQVpFYzlEQ0RXN2hITlNmMU1UUUE4T0FLZGlvdUppRVk2enotMGJIOEEtcUY5?oc=5"
      },
      {
       "press": "경기일보",
-      "title": "트럼프, 한국에 ‘공짜 군사 지원’ 압박…주한미군 철수 가능성까지 언급 [영상]",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ibE9OTHFpeUZRWXZTZEFGY0JfeVpfSjY3UEQ3aWFVbFVKOUkwb1ZDLVZIQkxlb2N1TmdIU3F4b200ME5WRHBKcUhVNXBieXFhMTAwbWhmTDJWemM?oc=5"
+      "title": "주진우, 트럼프 ‘김혜경 골프’ 언급에 “내 영상 본 듯” 주장...“트럼프도 부러웠을 것”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FbHUtN1M1c1oxUFp2UjViUHZLZ0VENjMzaGpjZUtHekF5SzlJaWd5RFlaaDhHZ1c0MjJmSllMdzA5QWg2Q3IydU4yUkxha3pNZC1XU2RJUG9wRk0?oc=5"
      },
      {
-      "press": "동아일보",
-      "title": "트럼프 “무역적자 계속 땐 미군 철수”…李 “우리 스스로 방어”",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBlb0YzRGlwSXRHQ29TMG9iUkZKSnJHMEhrRWFZQUNPcVFraXVVdE1TT1JJLWVRWDAwNksxV3J2dVpIQnlaNzFCdXh5emZDR3ZIU0VBRWpTelFyTVFVRlA5d0VvZUxRdmZsVzdHZ2JDM0Z0UDZUQm9r0gFmQVVfeXFMUDlvREIxN3RubmczdEdxcl8xR0E2NGVRUHdFcW5HampZbzFFa3FocXNVdTBBLVVRNVBMM0k3ZTJiUl9teVVGN2RyZ2FDRjJYeHYzWDhnUmxqeEt4XzY2T0wyeWdFVVhB?oc=5"
+      "press": "매일신문",
+      "title": "\"김혜경 여사 골프 잘 친다\" 트럼프 한마디에…주진우 \"뿌듯하다\" 왜?",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1TN3VMZkFnbGdCOEdZU1RSMzh5WlEycDMzSDlZRExPcFR3bG1qMHFRQmJwQU1WbjU4NWxEaGlpUTRNaGh3djlTeG9oS1NVWUVMSmtkemdpbEtabzU2Umlja29n?oc=5"
+     },
+     {
+      "press": "JTBC",
+      "title": "트럼프 \"김혜경 여사 골프 잘 친다\"…주진우 \"내 공개 영상 본 듯\"",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE54RExqcXNYLUhOdUg1dHVTcC1VS2ZDSzFjWlloYnpYaFRSRFJTZW1sZlFxN0g1Z1hrczFSN0tZb001Z2pZMWRBWGRjZnVzc1BPTEFCUQ?oc=5"
+     },
+     {
+      "press": "wikitree.co.kr",
+      "title": "주진우 “사석에선 얼마든지 사과”…그런데 공개 사과는 안 하는 이유",
+      "link": "https://www.wikitree.co.kr/articles/1169849"
      }
     ]
    }
   },
   {
-   "title": "트럼프 \"무역적자 해결 안 되면 주한미군 철수\"",
-   "source": "SBS",
-   "url": "https://n.news.naver.com/article/055/0001411727",
-   "published_at": "2026-12-19T20:04:02+09:00",
+   "title": "이하늘 폭발 “김민석·한준호·강유정 어질어질, 이재명 변했다”…유시민엔 ‘애착’",
+   "source": "디지털타임스",
+   "url": "https://n.news.naver.com/article/029/0003065388",
+   "published_at": "2026-12-20T15:13:08+09:00",
    "section_id": "100",
-   "view_rank": 4,
-   "comment_count": 464,
-   "comment_agree": 229,
-   "comment_disagree": 32,
-   "division_balance": 0.245211,
-   "division_score": 1.365418,
-   "selection": "찬반 쟁점",
-   "summary": "오늘 8시 뉴스는 이재명 대통령과 트럼프 대통령의 네 번째 한미정상회담 소식부터 전하겠습니다. 트럼프 대통령이 \"미국이 한국에 막대한 무역적자를 보고 있다\"며 불공정한…",
-   "summary_long": "오늘(19일) 8시 뉴스는 이재명 대통령과 트럼프 대통령의 네 번째 한미정상회담 소식부터 전하겠습니다. 트럼프 대통령이 \"미국이 한국에 막대한 무역적자를 보고 있다\"며 불공정한 관계라고 주장했습니다. 트럼프 미국 대통령의 개인 별장이자 '겨울 백악관'으로 불리는 마러라고 리조트에서 열렸습니다.\n\n[도널드 트럼프/미국 대통령 : 미국은 한국과 아주 좋은 관계이고 저와 이재명 대통령은 아주 절친한 관계입니다.]. [도널드 트럼프/미국 대통령 : 좋은 관계를 유지하고 있지만 지금은 불공평한 관계라고 생각합니다. 청와대는 트럼프 대통령의 '주한미군 철수' 언급은 무역적자와 관련해 나온 말로 과도한 해석은 삼가야 할 것 같다고 밝혔습니다.",
+   "view_rank": 1,
+   "selection": "정치",
+   "summary": "김민석 맹폭 “똥 뿌렸다”…柳와는 ‘낚시 여행’DJ DOC 출신 가수 이하늘이 최근 이재명 대통령이 임명 강행한 한준호 행정안전부 장관 학력·경력 부풀리기 논란을 두고…",
+   "summary_long": "김민석 맹폭 “똥 뿌렸다”…柳와는 ‘낚시 여행’DJ DOC 출신 가수 이하늘이 최근 이재명 대통령이 임명 강행한 한준호 행정안전부 장관 학력·경력 부풀리기 논란을 두고 “한준호같은 사람이 장관이 되는 건 태어나서 처음 봤다”며 혹평한 가운데, 더불어민주당 김민석 지도부 체제도 맹비판했다. 그는 “굳이 한준호를 꼭 임명해야 되는 이유가 있는 것처럼, 마치 꼭 꼭 한준호가 임명이 무조건 돼야 된다는 특별한 이유가 있는 것처럼, 저도 민주당(지지자)이지만 한준호는 아닌데. 그는 “한준호를 장관으로 임명한 이 대통령의 큰 뜻, 모르겠어요”라며 다른 시청자에게도 “알려주세요.\n\n지인들과 토론 후에도 이하늘은 “지금 이번에 한준호 임명 사태를 보면서 어질어질한 거다. 지난 11월초 가수 이하늘의 유튜브 ‘이하늘의 별의별 말’ 채널에 게재된 유시민 전 의원과 낚시 여행 관련 쇼츠 일부. 그는 지난달 15일 ‘극우와 극좌가 보는 이재명?’ 영상에서 “이 대통령을 지금 정말로 아낀다면 유시민 작가님이나 이런 사람들에게 뭐라고 할 게 아니라 옆에서 똥볼 차고 있는 김민석한테 뭐라고 해야지”라고 했다.",
    "quotes": [
-    "미국이 한국에 막대한 무역적자를 보고 있다"
+    "굳이 한준호를 꼭 임명해야 되는 이유가 있는 것처럼, 마치 꼭 꼭 한준호가 임명이 무조건 돼야 된다는 특별한 이유가 있는 것처럼, 저도 민주당(지지자)이지만 한준호는 아닌데. ‘상식적이지 않죠’, ‘같은 진영이라도 커버할 수 없죠’ 같은 생각이다",
+    "한준호 강유정 최악의 임명이라고 봐요 최악. 그런 XXX같은 애들이 장관이 되는 세상, 그리고 걔네들이 괜찮다고 옹호해주는 민주당은 졌어. 요즘 민주당은 내가 알던 민주당이 아니란 얘기를 몇달 전부터 했더니 반명(反이재명) 취급받는다",
+    "저는 이렇다. 한준호같은 사람이 내 주위에 있다면 되게 그 사람 멀리할 거고, 경계할 거고, 같이 비즈니스적으로도 엮이고 싶지 않다. 부풀려서 말하고, 갑자기 헌혈 한번을 ‘골수 이식’이라고 말하는 사람이면"
    ],
-   "press": "SBS",
-   "photo": "07.jpg",
+   "press": "디지털타임스",
+   "photo": "02.png",
    "quoted": {
-    "quote": "미국이 한국에 막대한 무역적자를 보고 있다",
+    "quote": "저는 이렇다. 한준호같은 사람이 내 주위에 있다면 되게 그 사람 멀리할 거고, 경계할 거고, 같이 비즈니스적으로도 엮이고 싶지 않다. 부풀려서 말하고, 갑자기 헌혈 한번을 ‘골수 이식’이라고 말하는 사람이면",
     "n": 1,
     "verified": 0,
     "items": [
      {
-      "press": "SBS 뉴스",
-      "title": "트럼프 \"무역적자 해결 안 되면 주한미군 철수\"",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd2VJc1FYa0QxclptaTNNLVFsNzBZazY2el9hVWUtcTRpdHdodHVIU0k5NDBVNlY3SWNXSGNjejdES21VZ0RmTVVpVGZ0VkpiZ3ZkS2txTFplWmV3SGp0MHlxb3ZnQ3FXWmRtWkdsWkxnZXo2bEtGNl9GVlpOaU1LU3JsSGdyRUhUbjNWZHZJMNIBZkFVX3lxTFBkbms4ZFBoYjA5bzNKT1k2UkpFSEFwR09WN192bzAzbVNGY25yRmxjNHp4Z0xaNlJsSXVpWGQtbVo0b1E0eG9kTk9ueURVYzI0MjVPOER0ckJ4ZjAwbGNiSUpCdXFTZw?oc=5"
+      "press": "www.dt.co.kr",
+      "title": "이하늘 폭발 “김민석·한준호·강유정 어질어질, 이재명 변했다”…유시민엔 ‘애착’",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYREpWT1ZoR1ZnNVZTc0daSWFFSWJVX09yd2RtMjEyYmx0VHJNN3JBWkJIU0lxeF84Y2ltQk9GdGo3MGxpUnNYQ2NVanEzUQ?oc=5"
      }
     ]
    }
+  },
+  {
+   "title": "이재명 대통령 \"한은 지방이전, 이제 와서 '나만 빼고'?\" 연일 압박",
+   "source": "비즈워치",
+   "url": "https://n.news.naver.com/article/648/0000053664",
+   "published_at": "2026-12-20T12:34:20+09:00",
+   "section_id": "101",
+   "view_rank": 1,
+   "selection": "경제·시사",
+   "summary": "노조는 여론전 \"신현송 총재와도 한 마음 확인\"이재명 대통령이 한국은행의 지방이전 반대 움직임을 정면 비판하며 공공기관 지방이전 방침을 재확인했다. 이어 한은이 그간…",
+   "summary_long": "노조는 여론전 \"신현송 총재와도 한 마음 확인\"이재명 대통령이 한국은행의 지방이전 반대 움직임을 정면 비판하며 공공기관 지방이전 방침을 재확인했다. 그간 공공·행정기관 지방이전 필요성을 주장해온 한은이 정작 자체 이전에는 반대한다고 꼬집었다. 그간 집회와 1인 시위로 지방이전에 반발해온 한은 노조는 총리공관 앞 시위를 취소하고 대국민 여론전에 집중하기로 했다.\n\n20일 금융권에 따르면 이 대통령은 이날 사회관계망서비스(SNS) 엑스(X)에 \"한국은행이 대구나 세종에서는 독립적 업무수행이 안 되는 건 아닐 것\"이라며 한은의 지방이전 반대 논리를 반박했다. 이어 한은이 그간 공공·행정기관 지방이전의 필요성을 주장해 왔다며 \"이제 와서 '나만 빼고'라 하면 국민들께서 이상하게 생각하실 것 같다\"고 지적했다. 국민의힘을 향해서도 \"집권까지 했던 정당인데 국가나 국민에 대한 생각을 조금 해주시면 어떨까 싶다\"며 \"국토균형발전을 위한 공공기관과 행정기관 지방이전은 국민의힘도 동의하는 정책이었던 것으로 안다\"고 했다.",
+   "quotes": [
+    "금리 결정 등 정책의 독립성은 철저히 보장하겠지만, 그것이 공공기관 지방이전이라는 국가적 정책의 예외 근거가 될 수는 없다",
+    "국토균형발전을 위한 공공기관과 행정기관 지방이전은 국민의힘도 동의하는 정책이었던 것으로 안다",
+    "행정기관 및 공공기관의 지방이전은 국토균형발전 등 국가의 백년지대계를 위해 불가피한 것"
+   ],
+   "press": "비즈워치",
+   "photo": "03.jpg",
+   "quoted": {
+    "quote": "금리 결정 등 정책의 독립성은 철저히 보장하겠지만, 그것이 공공기관 지방이전이라는 국가적 정책의 예외 근거가 될 수는 없다",
+    "n": 10,
+    "verified": 0,
+    "items": [
+     {
+      "press": "연합뉴스",
+      "title": "李대통령,한은에 \"지방이전 협조해야…정책독립, 예외근거 아냐\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JbnVGb0tKUWY5cGlweTIxbzdDeU5CVGJnanVMQVZFX0FYNUowazRCMjROaDA4aVhuZWlIamhXdWZTTEFMVzdDWThzNHB5RFhiQ2hrdDNpUzNrVkJFZ2RReNIBYEFVX3lxTE5JbnVGb0tKUWY5cGlweTIxbzdDeU5CVGJnanVMQVZFX0FYNUowazRCMjROaDA4aVhuZWlIamhXdWZTTEFMVzdDWThzNHB5RFhiQ2hrdDNpUzNrVkJFZ2RReA?oc=5"
+     },
+     {
+      "press": "전남일보|진일보",
+      "title": "[사설]한국은행도 지방 이전 예외 없다",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VbU1lQXlHYkJzTlAtN3JmZE1WWHJudlFGVlBxeURzOHY1cEZuVmlfVDVQdl9VNHBYMjhKWFNmc3RZbkhvZlE3NHJhbXByVHpFTnhsQzZUR1lXUXRHYXA0bHo2ZGZYVjlpTTN5UU9FOA?oc=5"
+     },
+     {
+      "press": "연합뉴스TV",
+      "title": "이 대통령 \"지방이전, 국가의 백년지대계를 위해 불가피\"",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOLUhZRUFSSUZaQkRoMXZqVHBIaFJQV3hUSVJfLW5rUkRvTkNBSkt2akJEU01peVlnVGlLRU51dFo2OTBMNGNWZThnZ3VSUDM0R2ZoUlJzRG5GclJraDRvXzAyMmNvbDg?oc=5"
+     },
+     {
+      "press": "경향신문",
+      "title": "“한은의 독립적 업무수행, 세종·대구에선 안 되나”",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KaGVDdzBpQ0RpQ3FBX2NWVHZfMC1WLThYVmRCRllkSkZnOFpGSlZFZVdwWEpxWTNnaE53RmZmNXRMZkZiNE1yRnVSdnZxcHhRdlZ3TU1tWHM1d9IBX0FVX3lxTFBkaEFfQWdabW5DTFl4a29QcEN4ck9tMmcyOExBMm5yQ3lNclAxRVgyODZmY29iNmR6bE9VRDBGanREazZOY09Cc2thSFJMRnVSdkxRcGwxRG1Ga0ZCQTNN?oc=5"
+     },
+     {
+      "press": "연합인포맥스",
+      "title": "李대통령, 한은 지방이전 논란에 \"정책 독립성이 예외 근거 될 수 없어\"",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xdkQ3eXlTUzRES21JclJZanBXbWYxeUVjRjE5aHh1NkFraE9KMHZXVDd4VTZFRTh3QUxxTXZ3cFpiREtLUW51TXNUeXFjWWJ6LVpQSEV3TmJUbWFCVVRPQ1d4Q181dEJiQllub0pHS2c?oc=5"
+     },
+     {
+      "press": "경기일보",
+      "title": "李대통령, 한은 이전 반발에 “정책 독립성 보장하되 지방 이전 예외 인정 못 해”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIQUxzX253LUNPMVY2TENkc3Z5cmZSNlRmWmx6UUxoaTdpNVNYdU5mSkJzVG5udWtmUlc4UnQtdHhCT2ZuQTFyY1NKNm95ay1ZY3hYNTNuTk04bGc?oc=5"
+     }
+    ]
+   }
+  },
+  {
+   "title": "장나라, 일산 10억 아파트에 25년째 거주…수백억 수입의 행방은",
+   "source": "뉴시스",
+   "url": "https://n.news.naver.com/article/003/0014394232",
+   "published_at": "2026-12-20T00:00:00+09:00",
+   "section_id": "101",
+   "view_rank": 1,
+   "selection": "경제·시사",
+   "summary": "방송국·공항 가까웠던 일산, 25년째 지켜온 삶의 터전장나라의 보금자리는 일산신도시의 상징인 일산호수공원과 가까운 아파트다. 장나라는 2022년 드라마 'VIP'…",
+   "summary_long": "방송국·공항 가까웠던 일산, 25년째 지켜온 삶의 터전장나라의 보금자리는 일산신도시의 상징인 일산호수공원과 가까운 아파트다. 1994년 준공된 8개 동, 472세대 규모의 이 단지에서 장나라는 가장 넓은 187㎡(56평형, 침실 5개·욕실 2개)에 거주하고 있다. 1997년 열여섯의 나이로 SBS 드라마 '미스 & 미스터'를 통해 데뷔한 장나라는 2001년 '뉴 논스톱'과 가수 활동을 병행하며 단숨에 정상에 올랐고, 2002년 '명랑소녀 성공기'로 전국 시청률 40%를 돌파했다.\n\n이후 분당 집값이 일산의 3배 이상으로 벌어지고 엔터테인먼트·방송 산업의 중심축이 강남과 상암으로 이동했지만, 장나라는 일산을 떠나지 않았다. 장나라는 2022년 드라마 'VIP' 촬영감독과 결혼한 뒤, 새집을 구하는 대신 20년간 살던 일산 아파트에 신혼살림을 차렸다. 스스로를 \"대중이 준 돈을 전달하는 심부름꾼\"이라 낮춰 부른 장나라는 이러한 공로를 인정받아 2025년 대통령 표창을 받았다.",
+   "quotes": [
+    "대중이 준 돈을 전달하는 심부름꾼",
+    "대중이 준 돈 전달하는 심부름꾼"
+   ],
+   "press": "뉴시스",
+   "photo": "04.jpg",
+   "quoted": {
+    "quote": "대중이 준 돈을 전달하는 심부름꾼",
+    "n": 6,
+    "verified": 0,
+    "items": [
+     {
+      "press": "매일경제",
+      "title": "200억 기부한 장나라, 23년 만에 집 대출 상환 “대중의 돈 전달하는 심부름꾼”",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yYS1OY3lRM3o5VHF6RWdVU1l5MVV4Q0x5UDlXMlNUdlVTdHAyVThDYklrWGFjWVB5MmlqM0VWYTh4dDFiX3NoQnh0WHotZl9yUWtNdg?oc=5"
+     },
+     {
+      "press": "파이낸셜뉴스",
+      "title": "200억 기부한 장나라, 25년째 일산 아파트 거주…\"대중이 준 돈을 전달하는 심부름꾼\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oZVIxVHpPR1g0NUdfWV8zQkFpekVCTHlUZnBIeWl1OFcyS3lfR2phMGpWUDJ4enlvNTk5UHpkVm5vcWE3VnI3ZmE4NUplODh4Z2NDZXQxY3J1dw?oc=5"
+     },
+     {
+      "press": "한국경제",
+      "title": "200억 기부했는데 대출은 23년간?…장나라의 남다른 선택",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55NE1wM2ZmamdtOWZZY0hiczhUZ0FWcmoyaUpBNG9QLVhybFg4dmMyeFlsbS16d2F1TEh1YkxsbC1mLTg1TXk0UjluM3FUQllqWUZWZ1hrVUhDQQ?oc=5"
+     },
+     {
+      "press": "뉴스1",
+      "title": "200억 기부 장나라, 주담대로 산 10억 일산 아파트 거주…\"대중의 돈 전하는 심부름꾼\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14NkROY3NZbjRXWklhQXBDMjBnajI2bmxacVVFeEk1WFhwM1J5d25wbHpFYVZIY0lTaGxoLVdfVnZQTkFOTHM0UVEtRWVLTDEtcnZkT1RUbTJLUUk?oc=5"
+     },
+     {
+      "press": "Chosunbiz",
+      "title": "25년째 같은 집 사는 장나라… 대출 갚는 데 23년, 기부는 200억 넘어",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS3NnM3RoNnBldEg4aHdDTlRWLS04VEdZaTZrNl9JWkZUWFBNYWpqNHNKX0daQnJGMWhKMF9wRWx4ZHZjSnhZYmZZNEJ3VzhEWHU3Unhfb1dRbE5zSGxPMGdLYzdzNUJXcWFITXl6QXlWOE5JMFEweHBQbGdqdE1pQVZYaUk1N0hRbmhGb1VUbVpkRTVCbmVPMC1CaGZrN0dFUVR0RlB5S2pzTE0?oc=5"
+     },
+     {
+      "press": "스페셜타임스",
+      "title": "200억 기부 장나라, 25년째 같은 아파트 거주…검소한 생활 재조명",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmR2x0Y0RockdlazFnOFRvM1RhalUxb3lEVFkweFh4b0F6bVdoMjZuSlhEX3dITm1aQkpXVWNSaERtMEFlSkd6V1Rnc3BkVWhWUmFha3djR09JeHhXSDZzOVhFcDkycWxEWUN4eG5QYlUwWkU?oc=5"
+     }
+    ]
+   }
+  },
+  {
+   "title": "정점식 “李-트럼프 회담, ‘마러라고 참사’...전형적인 호구외교”",
+   "source": "조선비즈",
+   "url": "https://n.news.naver.com/article/366/0001212803",
+   "published_at": "2026-12-20T10:56:16+09:00",
+   "section_id": "100",
+   "view_rank": 3,
+   "comment_count": 138,
+   "comment_agree": 123,
+   "comment_disagree": 39,
+   "division_balance": 0.481481,
+   "division_score": 2.452546,
+   "selection": "찬반 쟁점",
+   "summary": "정점식 국민의힘 원내대표가 20일 페이스북에 “이재명 대통령과 트럼프 대통령의 한미정상회담은 그야말로 ‘마러라고 참사’였다”며 “전형적인 호구외교”라고 썼다. 정…",
+   "summary_long": "정점식 국민의힘 원내대표가 20일 페이스북에 “이재명 대통령과 트럼프 대통령의 한미정상회담은 그야말로 ‘마러라고 참사’였다”며 “전형적인 호구외교”라고 썼다. 정 원내대표는 “이재명 대통령이 사상 초유의 대법원장 탄핵과 장관급 인사 참사로 인한 정국의 혼란에 철저히 침묵하며 해외 순방을 떠났지만, 외교는 내치보다 더 심각한 참사의 연속”이라고 했다. 그는 “우선 마이애미에서 페루로 갔다가 다시 부랴부랴 마이애미로 와서 정상회담을 가진 것부터 정상적인 외교 일정의 모습이 아니었다”고 했다.\n\n그러면서 “이번 정상회담은 대미 투자 1호 사업 텍사스 가스복합화력발전소에 대한 76억 달러 추가 송금에 이어, 삼성전자가 텍사스 반도체 투자 규모를 최대1330억 달러로 확대한다는 결정 뒤에 어렵사리 성사된 것”이라며 “이처럼 값비싼 마러라고 리조트 입장료를 지불하고 받아온 것은 미국의 대한 무역적자… 이어 “트럼프 대통령은 ‘한국이 상응하는 대가를 지불해야’ 한다고 압박하면서, 주한미군 철수 가능성까지 언급했다”며 “회담이 끝나고 한미 정상 간에 어떤 구체적인 합의가 있었다는 발표도 없이 청구서만 받고 온 것, 말 그대로 혹 떼러 갔다가 혹 붙이고 온 격이다”고 했다. 정 원내대표는 “미국에 하나씩, 하나씩 계속 퍼주면서, 얻는 것은 하나도 없는 전형적인 호구외교”라며 “정부는 치지도 못할 골프를 준비할 것이 아니라, 실질적인 정상회담을 준비했어야 했다”고 했다.",
+   "quotes": [
+    "이번 정상회담은 대미 투자 1호 사업 텍사스 가스복합화력발전소에 대한 76억 달러 추가 송금에 이어, 삼성전자가 텍사스 반도체 투자 규모를 최대1330억 달러로 확대한다는 결정 뒤에 어렵사리 성사된 것",
+    "이재명 대통령이 사상 초유의 대법원장 탄핵과 장관급 인사 참사로 인한 정국의 혼란에 철저히 침묵하며 해외 순방을 떠났지만, 외교는 내치보다 더 심각한 참사의 연속",
+    "회담이 끝나고 한미 정상 간에 어떤 구체적인 합의가 있었다는 발표도 없이 청구서만 받고 온 것, 말 그대로 혹 떼러 갔다가 혹 붙이고 온 격이다"
+   ],
+   "press": "조선비즈",
+   "photo": "05.jpg",
+   "quoted": {
+    "quote": "이재명 대통령이 사상 초유의 대법원장 탄핵과 장관급 인사 참사로 인한 정국의 혼란에 철저히 침묵하며 해외 순방을 떠났지만, 외교는 내치보다 더 심각한 참사의 연속",
+    "n": 4,
+    "verified": 0,
+    "items": [
+     {
+      "press": "뉴시스",
+      "title": "국힘 \"한미정상외담, '마러라고 참사'…얻는 것 없는 전형적 호구외교\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Hb0twNUtsemFsN0U2X2VtWXF0Ql9qUF90Q25OTEw0ZU42WHBUdDhBUldJYlFfeWFMdTJLejY1Z1pBQ2FlV1JvODZFaHhCckRHSVA2b3BsRExyb0NzOXlkVdIBeEFVX3lxTE1SaHFCd1ZJLUZSdmhHd0ZpMFF1ay1BSVlqWDZ1aWxER3JYV0RxaFNzQzd1SkpPUFdqRDVBYnRTMTJUS3VTZmhqcHdudEFDNFpKLXFHNDI5LWRXRFozZE5fOXYxSG54ekhBYWNrcTF3ckdKWHA2SktFUA?oc=5"
+     },
+     {
+      "press": "Chosunbiz",
+      "title": "정점식 “李-트럼프 회담, ‘마러라고 참사’...전형적인 호구외교”",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMmxnTVc0R21Gd3lSNzloM3l4LXBZb2MtSkFUOWRnaXY4OW9sYll3MXdlUXN3WXBKZUdEaXlFeFM5TFotZGFqYjFXejljbXFEUEljWTI2TTVJOTVsYUNHcEZqZ2kwbnYtbVF0NktnOHduM2R3am9DUi1jMDNHakl1VXFEZ0t1Yk1fR0R5YzFITdIBowFBVV95cUxNdXhKUGhOMlQyRnNsSkRTdzNoc2FDblB0R29ZMTZzWWdubTRkU1BKb2tJQjVMRUFjRVN2Wk83X2MzYkh6dGtkYTJGdlU5QVp5VlFZQkZ5YUhrVEhuSDBsaHNvTXd2Rkc2bmh5YXZ4MDdxdDllODNaRVRPc1AycTdmTUxDNDVOcmc0T1R4em0xRElhNGxtclM4UlpLY1YxeTM3ZzJR?oc=5"
+     },
+     {
+      "press": "중앙일보",
+      "title": "정점식 “李대통령, 골프가 아니라 회담 준비했어야…호구 외교”",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qVE85cFVQZzE4OElINGNLSmkwbmVRR0VMQlFLWi05MlA0dHBnMDZFMG5nQi1ReE05a1YzX0dBbXBTSnVvTnJ0Qm9SaW80Q3hUa0lBQzV3?oc=5"
+     },
+     {
+      "press": "천지일보",
+      "title": "정점식 “한미 정상회담은 ‘마러라고 참사’… 혹 떼러 갔다 혹 붙이고 온 격”",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tOTFtMnY1MWJ2TW96dFItUWRYQlRGSUJoR0VYZGVfX3A5cWNpRDRtZVFpblJWWEZlU1lmN0MtY3RYOVR4VE5oVWUyNUtfY1pHVUEwcjJFbnQ4TXBITzU0cmxjbVVFc29XREE?oc=5"
+     }
+    ]
+   }
+  },
+  {
+   "title": "국힘 “한미정상회담, 안보 불안만 키운 ‘호구 외교’…값비싼 마러라고 리조트 입장료 지불하고 받아온 건 美무역적자 해소 요구라는 더 비싼 청구서뿐”",
+   "source": "강원일보",
+   "url": "https://n.news.naver.com/article/087/0001239201",
+   "published_at": "2026-12-20T15:55:13+09:00",
+   "section_id": "100",
+   "view_rank": 4,
+   "comment_count": 226,
+   "comment_agree": 132,
+   "comment_disagree": 31,
+   "division_balance": 0.380368,
+   "division_score": 1.939826,
+   "selection": "찬반 쟁점",
+   "prep_error": "The read operation timed out"
+  },
+  {
+   "title": "오세훈 “사법부마저 무너지면 대한민국은 ‘일권 국가’로 전락\"…李 대통령에 대법원장 탄핵 반대·공소취소 불가 약속·국정혼란 사과 요구",
+   "source": "강원일보",
+   "url": "https://n.news.naver.com/article/087/0001239164",
+   "published_at": "2026-12-20T13:18:06+09:00",
+   "section_id": "100",
+   "view_rank": 2,
+   "comment_count": 348,
+   "comment_agree": 121,
+   "comment_disagree": 19,
+   "division_balance": 0.271429,
+   "division_score": 1.343235,
+   "selection": "찬반 쟁점",
+   "prep_error": "The read operation timed out"
   }
  ],
  "cards": [
@@ -159,139 +287,139 @@
    "kind": "cover",
    "label": "표지",
    "file": "01.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-20/01.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-20/01.png",
-   "pngBytes": 1823105,
-   "feed": "오늘의 뉴스 2026-12-20\n\n· 트럼프 날린 면전 폭탄 웃으며 받아친 李 \"모든 국가는\" [현장영상]\n· “다음 총선 지지” 與 31% 野 54%... 與, ‘李대통령 책임론’까지 나와\n· [단독] 연세대 편입시험서 부정행위 잇따라…20대 남녀 경찰 조사\n· “형, 나한테 재산 주기로 한 거 맞지?”…숨지기 직전 수천만원 챙긴 동생 [어쩌다 세상이]\n· \"어두운 새벽 깨운 학생들 경의\"...기세 오른 국힘, 장외투쟁 총력전\n· 트럼프 '미군철수 엄포'에…李대통령 \"대한민국 스스로 방어할 것\"\n· 트럼프 \"무역적자 해결 안 되면 주한미군 철수\""
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-21/01.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-21/01.png",
+   "pngBytes": 1780890,
+   "feed": "오늘의 뉴스 2026-12-21\n\n· \"김혜경 여사 골프 잘 친다\"…주진우 “트럼프가 내 골프 영상 본듯…뿌듯”\n· 이하늘 폭발 “김민석·한준호·강유정 어질어질, 이재명 변했다”…유시민엔 ‘애착’\n· 이재명 대통령 \"한은 지방이전, 이제 와서 '나만 빼고'?\" 연일 압박\n· 장나라, 일산 10억 아파트에 25년째 거주…수백억 수입의 행방은\n· 정점식 “李-트럼프 회담, ‘마러라고 참사’...전형적인 호구외교”\n· 국힘 “한미정상회담, 안보 불안만 키운 ‘호구 외교’…값비싼 마러라고 리조트 입장료 지불하고 받아온 건 美무역적자 해소 요구라는 더 비싼 청구서뿐”\n· 오세훈 “사법부마저 무너지면 대한민국은 ‘일권 국가’로 전락\"…李 대통령에 대법원장 탄핵 반대·공소취소 불가 약속·국정혼란 사과 요구"
   },
   {
    "no": 2,
    "kind": "point",
    "label": "뉴스 01",
    "file": "02.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-20/02.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-20/02.png",
-   "pngBytes": 1835648,
-   "title": "트럼프 날린 면전 폭탄 웃으며 받아친 李 \"모든 국가는\" [현장영상]",
-   "summary": "\"대한민국의 이재명 대통령과 저는 좋은 관계를 가지고 있습니다. 대한민국도 이제 경제력도 많이 향상됐기 때문에 충분한 국방비를 지출하고 우리 트럼프 대통령께서 저희한테…",
-   "summary_long": "\"대한민국의 이재명 대통령과 저는 좋은 관계를 가지고 있습니다. 이제까지 우리 둘은 교역에 대해서도 얘기를 나눴고 또 무역 적자에 대해서도 얘기를 나눴습니다. 트럼프 대통령님 방금 무역 적자에 대해 합의하지 못하면 한국에서 철수하겠다고 말씀하셨습니다.\n\n그들은 돈을 아주 많이 법니다. 그 무역 적자를 없애기 위해 그들이 할 수 있는 일은 많습니다.\" 대한민국도 이제 경제력도 많이 향상됐기 때문에 충분한 국방비를 지출하고 우리 트럼프 대통령께서 저희한테 요청하신 것처럼 장기적으로 국방비는 GDP의 3.5% 지출을 목표로 계속 국방비를 증액해 가고 있습니다.",
-   "press": "MBC",
-   "source": "MBC",
-   "link": "https://n.news.naver.com/article/214/0001543200",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-21/02.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-21/02.png",
+   "pngBytes": 1778267,
+   "title": "\"김혜경 여사 골프 잘 친다\"…주진우 “트럼프가 내 골프 영상 본듯…뿌듯”",
+   "summary": "이재명 대통령과 도널드 트럼프 미국 대통령이 18일 미국 플로리다 팜비치에 위치한 마러라고 리조트에서 열린 한·미 정상회담에 앞서 골프 회동 성사 관련 질문에 답하고…",
+   "summary_long": "이재명 대통령(왼쪽)과 도널드 트럼프 미국 대통령이 18일(현지시간) 미국 플로리다 팜비치에 위치한 마러라고 리조트에서 열린 한·미 정상회담에 앞서 골프 회동 성사 관련 질문에 답하고 있다. 도널드 트럼프 미국 대통령이 한미 정상회담에 앞서 이재명 대통령의 배우자 김혜경 여사의 골프 실력을 언급한 가운데, 주진우 국민의힘 의원이 자신이 과거 공개한 김 여사의 골프 영상을 트럼프 대통령이 본 것 같다고 주장했다. 다만 트럼프 대통령이 해당 영상을 실제로 시청했는지는 확인되지 않았다.\n\n이 자리에서 트럼프 대통령은 '이 대통령과 골프를 칠 생각이 있느냐'는 질문에 \"글쎄, 모르겠다\"고 답했다. 이 발언이 공개되자 주 의원은 19일 자신의 소셜미디어 스레드에 글을 올려 \"트럼프 대통령이 내가 공개한 김 여사 골프 영상을 본 듯하다. 특히 트럼프 대통령과 이 대통령 부부는 주 의원이 영상을 공개하기 전인 지난 6월 주요 7개국(G7) 정상회의 당시에도 이미 골프와 관련한 대화를 나눈 바 있다.",
+   "press": "부산일보",
+   "source": "부산일보",
+   "link": "https://n.news.naver.com/article/082/0001412585",
    "selection": "정치",
-   "feed": "뉴스 01. 트럼프 날린 면전 폭탄 웃으며 받아친 李 \"모든 국가는\" [현장영상]\n\n\"대한민국의 이재명 대통령과 저는 좋은 관계를 가지고 있습니다. 이제까지 우리 둘은 교역에 대해서도 얘기를 나눴고 또 무역 적자에 대해서도 얘기를 나눴습니다. 트럼프 대통령님 방금 무역 적자에 대해 합의하지 못하면 한국에서 철수하겠다고 말씀하셨습니다.\n\n그들은 돈을 아주 많이 법니다. 그 무역 적자를 없애기 위해 그들이 할 수 있는 일은 많습니다.\" 대한민국도 이제 경제력도 많이 향상됐기 때문에 충분한 국방비를 지출하고 우리 트럼프 대통령께서 저희한테 요청하신 것처럼 장기적으로 국방비는 GDP의 3.5% 지출을 목표로 계속 국방비를 증액해 가고 있습니다.\n\n출처: MBC / https://n.news.naver.com/article/214/0001543200"
+   "feed": "뉴스 01. \"김혜경 여사 골프 잘 친다\"…주진우 “트럼프가 내 골프 영상 본듯…뿌듯”\n\n이재명 대통령(왼쪽)과 도널드 트럼프 미국 대통령이 18일(현지시간) 미국 플로리다 팜비치에 위치한 마러라고 리조트에서 열린 한·미 정상회담에 앞서 골프 회동 성사 관련 질문에 답하고 있다. 도널드 트럼프 미국 대통령이 한미 정상회담에 앞서 이재명 대통령의 배우자 김혜경 여사의 골프 실력을 언급한 가운데, 주진우 국민의힘 의원이 자신이 과거 공개한 김 여사의 골프 영상을 트럼프 대통령이 본 것 같다고 주장했다. 다만 트럼프 대통령이 해당 영상을 실제로 시청했는지는 확인되지 않았다.\n\n이 자리에서 트럼프 대통령은 '이 대통령과 골프를 칠 생각이 있느냐'는 질문에 \"글쎄, 모르겠다\"고 답했다. 이 발언이 공개되자 주 의원은 19일 자신의 소셜미디어 스레드에 글을 올려 \"트럼프 대통령이 내가 공개한 김 여사 골프 영상을 본 듯하다. 특히 트럼프 대통령과 이 대통령 부부는 주 의원이 영상을 공개하기 전인 지난 6월 주요 7개국(G7) 정상회의 당시에도 이미 골프와 관련한 대화를 나눈 바 있다.\n\n출처: 부산일보 / https://n.news.naver.com/article/082/0001412585"
   },
   {
    "no": 3,
    "kind": "point",
    "label": "뉴스 02",
    "file": "03.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-20/03.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-20/03.png",
-   "pngBytes": 588512,
-   "title": "“다음 총선 지지” 與 31% 野 54%... 與, ‘李대통령 책임론’까지 나와",
-   "summary": "",
-   "summary_long": "",
-   "press": "조선일보",
-   "source": "조선일보",
-   "link": "https://n.news.naver.com/article/023/0004016320",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-21/03.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-21/03.png",
+   "pngBytes": 1634134,
+   "title": "이하늘 폭발 “김민석·한준호·강유정 어질어질, 이재명 변했다”…유시민엔 ‘애착’",
+   "summary": "김민석 맹폭 “똥 뿌렸다”…柳와는 ‘낚시 여행’DJ DOC 출신 가수 이하늘이 최근 이재명 대통령이 임명 강행한 한준호 행정안전부 장관 학력·경력 부풀리기 논란을 두고…",
+   "summary_long": "김민석 맹폭 “똥 뿌렸다”…柳와는 ‘낚시 여행’DJ DOC 출신 가수 이하늘이 최근 이재명 대통령이 임명 강행한 한준호 행정안전부 장관 학력·경력 부풀리기 논란을 두고 “한준호같은 사람이 장관이 되는 건 태어나서 처음 봤다”며 혹평한 가운데, 더불어민주당 김민석 지도부 체제도 맹비판했다. 그는 “굳이 한준호를 꼭 임명해야 되는 이유가 있는 것처럼, 마치 꼭 꼭 한준호가 임명이 무조건 돼야 된다는 특별한 이유가 있는 것처럼, 저도 민주당(지지자)이지만 한준호는 아닌데. 그는 “한준호를 장관으로 임명한 이 대통령의 큰 뜻, 모르겠어요”라며 다른 시청자에게도 “알려주세요.\n\n지인들과 토론 후에도 이하늘은 “지금 이번에 한준호 임명 사태를 보면서 어질어질한 거다. 지난 11월초 가수 이하늘의 유튜브 ‘이하늘의 별의별 말’ 채널에 게재된 유시민 전 의원과 낚시 여행 관련 쇼츠 일부. 그는 지난달 15일 ‘극우와 극좌가 보는 이재명?’ 영상에서 “이 대통령을 지금 정말로 아낀다면 유시민 작가님이나 이런 사람들에게 뭐라고 할 게 아니라 옆에서 똥볼 차고 있는 김민석한테 뭐라고 해야지”라고 했다.",
+   "press": "디지털타임스",
+   "source": "디지털타임스",
+   "link": "https://n.news.naver.com/article/029/0003065388",
    "selection": "정치",
-   "feed": "뉴스 02. “다음 총선 지지” 與 31% 野 54%... 與, ‘李대통령 책임론’까지 나와\n\n\n\n출처: 조선일보 / https://n.news.naver.com/article/023/0004016320"
+   "feed": "뉴스 02. 이하늘 폭발 “김민석·한준호·강유정 어질어질, 이재명 변했다”…유시민엔 ‘애착’\n\n김민석 맹폭 “똥 뿌렸다”…柳와는 ‘낚시 여행’DJ DOC 출신 가수 이하늘이 최근 이재명 대통령이 임명 강행한 한준호 행정안전부 장관 학력·경력 부풀리기 논란을 두고 “한준호같은 사람이 장관이 되는 건 태어나서 처음 봤다”며 혹평한 가운데, 더불어민주당 김민석 지도부 체제도 맹비판했다. 그는 “굳이 한준호를 꼭 임명해야 되는 이유가 있는 것처럼, 마치 꼭 꼭 한준호가 임명이 무조건 돼야 된다는 특별한 이유가 있는 것처럼, 저도 민주당(지지자)이지만 한준호는 아닌데. 그는 “한준호를 장관으로 임명한 이 대통령의 큰 뜻, 모르겠어요”라며 다른 시청자에게도 “알려주세요.\n\n지인들과 토론 후에도 이하늘은 “지금 이번에 한준호 임명 사태를 보면서 어질어질한 거다. 지난 11월초 가수 이하늘의 유튜브 ‘이하늘의 별의별 말’ 채널에 게재된 유시민 전 의원과 낚시 여행 관련 쇼츠 일부. 그는 지난달 15일 ‘극우와 극좌가 보는 이재명?’ 영상에서 “이 대통령을 지금 정말로 아낀다면 유시민 작가님이나 이런 사람들에게 뭐라고 할 게 아니라 옆에서 똥볼 차고 있는 김민석한테 뭐라고 해야지”라고 했다.\n\n출처: 디지털타임스 / https://n.news.naver.com/article/029/0003065388"
   },
   {
    "no": 4,
    "kind": "point",
    "label": "뉴스 03",
    "file": "04.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-20/04.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-20/04.png",
-   "pngBytes": 582203,
-   "title": "[단독] 연세대 편입시험서 부정행위 잇따라…20대 남녀 경찰 조사",
-   "summary": "",
-   "summary_long": "",
-   "press": "국민일보",
-   "source": "국민일보",
-   "link": "https://n.news.naver.com/article/005/0001892235",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-21/04.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-21/04.png",
+   "pngBytes": 2437742,
+   "title": "이재명 대통령 \"한은 지방이전, 이제 와서 '나만 빼고'?\" 연일 압박",
+   "summary": "노조는 여론전 \"신현송 총재와도 한 마음 확인\"이재명 대통령이 한국은행의 지방이전 반대 움직임을 정면 비판하며 공공기관 지방이전 방침을 재확인했다. 이어 한은이 그간…",
+   "summary_long": "노조는 여론전 \"신현송 총재와도 한 마음 확인\"이재명 대통령이 한국은행의 지방이전 반대 움직임을 정면 비판하며 공공기관 지방이전 방침을 재확인했다. 그간 공공·행정기관 지방이전 필요성을 주장해온 한은이 정작 자체 이전에는 반대한다고 꼬집었다. 그간 집회와 1인 시위로 지방이전에 반발해온 한은 노조는 총리공관 앞 시위를 취소하고 대국민 여론전에 집중하기로 했다.\n\n20일 금융권에 따르면 이 대통령은 이날 사회관계망서비스(SNS) 엑스(X)에 \"한국은행이 대구나 세종에서는 독립적 업무수행이 안 되는 건 아닐 것\"이라며 한은의 지방이전 반대 논리를 반박했다. 이어 한은이 그간 공공·행정기관 지방이전의 필요성을 주장해 왔다며 \"이제 와서 '나만 빼고'라 하면 국민들께서 이상하게 생각하실 것 같다\"고 지적했다. 국민의힘을 향해서도 \"집권까지 했던 정당인데 국가나 국민에 대한 생각을 조금 해주시면 어떨까 싶다\"며 \"국토균형발전을 위한 공공기관과 행정기관 지방이전은 국민의힘도 동의하는 정책이었던 것으로 안다\"고 했다.",
+   "press": "비즈워치",
+   "source": "비즈워치",
+   "link": "https://n.news.naver.com/article/648/0000053664",
    "selection": "경제·시사",
-   "feed": "뉴스 03. [단독] 연세대 편입시험서 부정행위 잇따라…20대 남녀 경찰 조사\n\n\n\n출처: 국민일보 / https://n.news.naver.com/article/005/0001892235"
+   "feed": "뉴스 03. 이재명 대통령 \"한은 지방이전, 이제 와서 '나만 빼고'?\" 연일 압박\n\n노조는 여론전 \"신현송 총재와도 한 마음 확인\"이재명 대통령이 한국은행의 지방이전 반대 움직임을 정면 비판하며 공공기관 지방이전 방침을 재확인했다. 그간 공공·행정기관 지방이전 필요성을 주장해온 한은이 정작 자체 이전에는 반대한다고 꼬집었다. 그간 집회와 1인 시위로 지방이전에 반발해온 한은 노조는 총리공관 앞 시위를 취소하고 대국민 여론전에 집중하기로 했다.\n\n20일 금융권에 따르면 이 대통령은 이날 사회관계망서비스(SNS) 엑스(X)에 \"한국은행이 대구나 세종에서는 독립적 업무수행이 안 되는 건 아닐 것\"이라며 한은의 지방이전 반대 논리를 반박했다. 이어 한은이 그간 공공·행정기관 지방이전의 필요성을 주장해 왔다며 \"이제 와서 '나만 빼고'라 하면 국민들께서 이상하게 생각하실 것 같다\"고 지적했다. 국민의힘을 향해서도 \"집권까지 했던 정당인데 국가나 국민에 대한 생각을 조금 해주시면 어떨까 싶다\"며 \"국토균형발전을 위한 공공기관과 행정기관 지방이전은 국민의힘도 동의하는 정책이었던 것으로 안다\"고 했다.\n\n출처: 비즈워치 / https://n.news.naver.com/article/648/0000053664"
   },
   {
    "no": 5,
    "kind": "point",
    "label": "뉴스 04",
    "file": "05.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-20/05.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-20/05.png",
-   "pngBytes": 1725901,
-   "title": "“형, 나한테 재산 주기로 한 거 맞지?”…숨지기 직전 수천만원 챙긴 동생 [어쩌다 세상이]",
-   "summary": "말기 암으로 투병 중인 형에게 재산을 받기로 했다며 형이 숨지기 직전 계좌에서 수천만원을 자신의 계좌로 옮긴 동생에게 돈을 원래 상속자들에게 돌려주라고 법원이…",
-   "summary_long": "가족이 세상을 떠나기 직전 자신의 재산을 물려주겠다고 한 말을 녹음해 뒀다면 그 재산을 받을 권리가 생길까요. 재산을 주겠다는 취지의 답변이 녹음에 담겨 있더라도 당시 상황과 대화 내용 등에 따라 법적으로 증여를 인정받지 못할 수 있습니다. 말기 암으로 투병 중인 형에게 재산을 받기로 했다며 형이 숨지기 직전 계좌에서 수천만원을 자신의 계좌로 옮긴 동생에게 돈을 원래 상속자들에게 돌려주라고 법원이 판결했습니다.\n\nA씨가 숨지기 이틀 전 동생 C씨는 형과 사후 재산 문제에 관해 나눈 대화를 녹음했습니다. 동생 C씨가 형이 숨지던 날 낮부터 저녁까지 형 명의의 은행 계좌 2곳에서 총 10여차례에 걸쳐 수천만원을 자신의 계좌로 옮긴 것입니다. 한 변호사는 “특히 건강 상태가 좋지 않은 환자에게 재산을 받을 사람이 일방적으로 질문하고 환자가 짧게 대답하는 방식으로 녹음을 남겼다면 증여 의사를 입증하는 데 한계가 있을 수 있다는 점에 유의할 필요가 있다”고 조언했습니다.",
-   "press": "매일경제",
-   "source": "매일경제",
-   "link": "https://n.news.naver.com/article/009/0005780054",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-21/05.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-21/05.png",
+   "pngBytes": 1220497,
+   "title": "장나라, 일산 10억 아파트에 25년째 거주…수백억 수입의 행방은",
+   "summary": "방송국·공항 가까웠던 일산, 25년째 지켜온 삶의 터전장나라의 보금자리는 일산신도시의 상징인 일산호수공원과 가까운 아파트다. 장나라는 2022년 드라마 'VIP'…",
+   "summary_long": "방송국·공항 가까웠던 일산, 25년째 지켜온 삶의 터전장나라의 보금자리는 일산신도시의 상징인 일산호수공원과 가까운 아파트다. 1994년 준공된 8개 동, 472세대 규모의 이 단지에서 장나라는 가장 넓은 187㎡(56평형, 침실 5개·욕실 2개)에 거주하고 있다. 1997년 열여섯의 나이로 SBS 드라마 '미스 & 미스터'를 통해 데뷔한 장나라는 2001년 '뉴 논스톱'과 가수 활동을 병행하며 단숨에 정상에 올랐고, 2002년 '명랑소녀 성공기'로 전국 시청률 40%를 돌파했다.\n\n이후 분당 집값이 일산의 3배 이상으로 벌어지고 엔터테인먼트·방송 산업의 중심축이 강남과 상암으로 이동했지만, 장나라는 일산을 떠나지 않았다. 장나라는 2022년 드라마 'VIP' 촬영감독과 결혼한 뒤, 새집을 구하는 대신 20년간 살던 일산 아파트에 신혼살림을 차렸다. 스스로를 \"대중이 준 돈을 전달하는 심부름꾼\"이라 낮춰 부른 장나라는 이러한 공로를 인정받아 2025년 대통령 표창을 받았다.",
+   "press": "뉴시스",
+   "source": "뉴시스",
+   "link": "https://n.news.naver.com/article/003/0014394232",
    "selection": "경제·시사",
-   "feed": "뉴스 04. “형, 나한테 재산 주기로 한 거 맞지?”…숨지기 직전 수천만원 챙긴 동생 [어쩌다 세상이]\n\n가족이 세상을 떠나기 직전 자신의 재산을 물려주겠다고 한 말을 녹음해 뒀다면 그 재산을 받을 권리가 생길까요. 재산을 주겠다는 취지의 답변이 녹음에 담겨 있더라도 당시 상황과 대화 내용 등에 따라 법적으로 증여를 인정받지 못할 수 있습니다. 말기 암으로 투병 중인 형에게 재산을 받기로 했다며 형이 숨지기 직전 계좌에서 수천만원을 자신의 계좌로 옮긴 동생에게 돈을 원래 상속자들에게 돌려주라고 법원이 판결했습니다.\n\nA씨가 숨지기 이틀 전 동생 C씨는 형과 사후 재산 문제에 관해 나눈 대화를 녹음했습니다. 동생 C씨가 형이 숨지던 날 낮부터 저녁까지 형 명의의 은행 계좌 2곳에서 총 10여차례에 걸쳐 수천만원을 자신의 계좌로 옮긴 것입니다. 한 변호사는 “특히 건강 상태가 좋지 않은 환자에게 재산을 받을 사람이 일방적으로 질문하고 환자가 짧게 대답하는 방식으로 녹음을 남겼다면 증여 의사를 입증하는 데 한계가 있을 수 있다는 점에 유의할 필요가 있다”고 조언했습니다.\n\n출처: 매일경제 / https://n.news.naver.com/article/009/0005780054"
+   "feed": "뉴스 04. 장나라, 일산 10억 아파트에 25년째 거주…수백억 수입의 행방은\n\n방송국·공항 가까웠던 일산, 25년째 지켜온 삶의 터전장나라의 보금자리는 일산신도시의 상징인 일산호수공원과 가까운 아파트다. 1994년 준공된 8개 동, 472세대 규모의 이 단지에서 장나라는 가장 넓은 187㎡(56평형, 침실 5개·욕실 2개)에 거주하고 있다. 1997년 열여섯의 나이로 SBS 드라마 '미스 & 미스터'를 통해 데뷔한 장나라는 2001년 '뉴 논스톱'과 가수 활동을 병행하며 단숨에 정상에 올랐고, 2002년 '명랑소녀 성공기'로 전국 시청률 40%를 돌파했다.\n\n이후 분당 집값이 일산의 3배 이상으로 벌어지고 엔터테인먼트·방송 산업의 중심축이 강남과 상암으로 이동했지만, 장나라는 일산을 떠나지 않았다. 장나라는 2022년 드라마 'VIP' 촬영감독과 결혼한 뒤, 새집을 구하는 대신 20년간 살던 일산 아파트에 신혼살림을 차렸다. 스스로를 \"대중이 준 돈을 전달하는 심부름꾼\"이라 낮춰 부른 장나라는 이러한 공로를 인정받아 2025년 대통령 표창을 받았다.\n\n출처: 뉴시스 / https://n.news.naver.com/article/003/0014394232"
   },
   {
    "no": 6,
    "kind": "point",
    "label": "뉴스 05",
    "file": "06.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-20/06.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-20/06.png",
-   "pngBytes": 1823937,
-   "title": "\"어두운 새벽 깨운 학생들 경의\"...기세 오른 국힘, 장외투쟁 총력전",
-   "summary": "고려대 학생들의 밤샘 총회까지 이어지자, 여론을 등에 업었다고 판단한 국민의힘은 장외투쟁 총력전을 다짐했습니다. 제1야당으로서 탄핵소추를 막지 못한 데 책임을…",
-   "summary_long": "고려대 학생들의 밤샘 총회까지 이어지자, 여론을 등에 업었다고 판단한 국민의힘은 장외투쟁 총력전을 다짐했습니다. 서울역을 시작으로 종횡무진 전국을 누비며 대법원장 탄핵에 분노하는 민심을 들불처럼 일으키겠다고 각오를 다졌습니다. 새벽 3시 고려대 학생총회가 대법원장 탄핵소추 규탄 결의안을 채택하자, 국민의힘에선 자성과 찬사가 교차했습니다.\n\n제1야당으로서 탄핵소추를 막지 못한 데 책임을 통감하면서도 어두운 새벽을 깨운 학생들의 분노를 똑바로 읽지 않으면 결말은 정권 종말밖에 없다, 민주당에 분명한 경고를 날렸습니다. [장동혁 / 국민의힘 대표(매일신문 유튜브 '이동재의 뉴스캐비닛') : 학생들이 거리로 나왔을 때 그것을 이긴 정권은 없었습니다. 고려대가 새벽 3시 쓴 역사는 4·19, 6월 항쟁과 다르지 않다, 민주당 의원 169명이 찢은 헌법을 고려대생 2,166명이 막아 세웠다며, 경의를 표시했습니다.",
-   "press": "YTN",
-   "source": "YTN",
-   "link": "https://n.news.naver.com/article/052/0002448982",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-21/06.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-21/06.png",
+   "pngBytes": 1032399,
+   "title": "정점식 “李-트럼프 회담, ‘마러라고 참사’...전형적인 호구외교”",
+   "summary": "정점식 국민의힘 원내대표가 20일 페이스북에 “이재명 대통령과 트럼프 대통령의 한미정상회담은 그야말로 ‘마러라고 참사’였다”며 “전형적인 호구외교”라고 썼다. 정…",
+   "summary_long": "정점식 국민의힘 원내대표가 20일 페이스북에 “이재명 대통령과 트럼프 대통령의 한미정상회담은 그야말로 ‘마러라고 참사’였다”며 “전형적인 호구외교”라고 썼다. 정 원내대표는 “이재명 대통령이 사상 초유의 대법원장 탄핵과 장관급 인사 참사로 인한 정국의 혼란에 철저히 침묵하며 해외 순방을 떠났지만, 외교는 내치보다 더 심각한 참사의 연속”이라고 했다. 그는 “우선 마이애미에서 페루로 갔다가 다시 부랴부랴 마이애미로 와서 정상회담을 가진 것부터 정상적인 외교 일정의 모습이 아니었다”고 했다.\n\n그러면서 “이번 정상회담은 대미 투자 1호 사업 텍사스 가스복합화력발전소에 대한 76억 달러 추가 송금에 이어, 삼성전자가 텍사스 반도체 투자 규모를 최대1330억 달러로 확대한다는 결정 뒤에 어렵사리 성사된 것”이라며 “이처럼 값비싼 마러라고 리조트 입장료를 지불하고 받아온 것은 미국의 대한 무역적자… 이어 “트럼프 대통령은 ‘한국이 상응하는 대가를 지불해야’ 한다고 압박하면서, 주한미군 철수 가능성까지 언급했다”며 “회담이 끝나고 한미 정상 간에 어떤 구체적인 합의가 있었다는 발표도 없이 청구서만 받고 온 것, 말 그대로 혹 떼러 갔다가 혹 붙이고 온 격이다”고 했다. 정 원내대표는 “미국에 하나씩, 하나씩 계속 퍼주면서, 얻는 것은 하나도 없는 전형적인 호구외교”라며 “정부는 치지도 못할 골프를 준비할 것이 아니라, 실질적인 정상회담을 준비했어야 했다”고 했다.",
+   "press": "조선비즈",
+   "source": "조선비즈",
+   "link": "https://n.news.naver.com/article/366/0001212803",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 05. \"어두운 새벽 깨운 학생들 경의\"...기세 오른 국힘, 장외투쟁 총력전\n\n고려대 학생들의 밤샘 총회까지 이어지자, 여론을 등에 업었다고 판단한 국민의힘은 장외투쟁 총력전을 다짐했습니다. 서울역을 시작으로 종횡무진 전국을 누비며 대법원장 탄핵에 분노하는 민심을 들불처럼 일으키겠다고 각오를 다졌습니다. 새벽 3시 고려대 학생총회가 대법원장 탄핵소추 규탄 결의안을 채택하자, 국민의힘에선 자성과 찬사가 교차했습니다.\n\n제1야당으로서 탄핵소추를 막지 못한 데 책임을 통감하면서도 어두운 새벽을 깨운 학생들의 분노를 똑바로 읽지 않으면 결말은 정권 종말밖에 없다, 민주당에 분명한 경고를 날렸습니다. [장동혁 / 국민의힘 대표(매일신문 유튜브 '이동재의 뉴스캐비닛') : 학생들이 거리로 나왔을 때 그것을 이긴 정권은 없었습니다. 고려대가 새벽 3시 쓴 역사는 4·19, 6월 항쟁과 다르지 않다, 민주당 의원 169명이 찢은 헌법을 고려대생 2,166명이 막아 세웠다며, 경의를 표시했습니다.\n\n출처: YTN / https://n.news.naver.com/article/052/0002448982"
+   "feed": "뉴스 05. 정점식 “李-트럼프 회담, ‘마러라고 참사’...전형적인 호구외교”\n\n정점식 국민의힘 원내대표가 20일 페이스북에 “이재명 대통령과 트럼프 대통령의 한미정상회담은 그야말로 ‘마러라고 참사’였다”며 “전형적인 호구외교”라고 썼다. 정 원내대표는 “이재명 대통령이 사상 초유의 대법원장 탄핵과 장관급 인사 참사로 인한 정국의 혼란에 철저히 침묵하며 해외 순방을 떠났지만, 외교는 내치보다 더 심각한 참사의 연속”이라고 했다. 그는 “우선 마이애미에서 페루로 갔다가 다시 부랴부랴 마이애미로 와서 정상회담을 가진 것부터 정상적인 외교 일정의 모습이 아니었다”고 했다.\n\n그러면서 “이번 정상회담은 대미 투자 1호 사업 텍사스 가스복합화력발전소에 대한 76억 달러 추가 송금에 이어, 삼성전자가 텍사스 반도체 투자 규모를 최대1330억 달러로 확대한다는 결정 뒤에 어렵사리 성사된 것”이라며 “이처럼 값비싼 마러라고 리조트 입장료를 지불하고 받아온 것은 미국의 대한 무역적자… 이어 “트럼프 대통령은 ‘한국이 상응하는 대가를 지불해야’ 한다고 압박하면서, 주한미군 철수 가능성까지 언급했다”며 “회담이 끝나고 한미 정상 간에 어떤 구체적인 합의가 있었다는 발표도 없이 청구서만 받고 온 것, 말 그대로 혹 떼러 갔다가 혹 붙이고 온 격이다”고 했다. 정 원내대표는 “미국에 하나씩, 하나씩 계속 퍼주면서, 얻는 것은 하나도 없는 전형적인 호구외교”라며 “정부는 치지도 못할 골프를 준비할 것이 아니라, 실질적인 정상회담을 준비했어야 했다”고 했다.\n\n출처: 조선비즈 / https://n.news.naver.com/article/366/0001212803"
   },
   {
    "no": 7,
    "kind": "point",
    "label": "뉴스 06",
    "file": "07.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-20/07.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-20/07.png",
-   "pngBytes": 1946014,
-   "title": "트럼프 '미군철수 엄포'에…李대통령 \"대한민국 스스로 방어할 것\"",
-   "summary": "도널드 트럼프 미국 대통령이 대한 무역적자를 빌미로 주한미군 철수 가능성까지 거론한 가운데, 이재명 대통령은 \"우리 스스로 대한민국을 방어하겠다\"며 자주국방 의지를…",
-   "summary_long": "이재명 대통령(왼쪽)이 18일(현지시간) 미국 플로리다 팜비치에 위치한 마러라고 리조트에서 열린 한·미 정상회담에서 도널드 트럼프 대통령에게 발언하고 있다. 도널드 트럼프 미국 대통령이 대한 무역적자를 빌미로 주한미군 철수 가능성까지 거론한 가운데, 이재명 대통령은 \"우리 스스로 대한민국을 방어하겠다\"며 자주국방 의지를 강조했다. 이 대통령은 18일(현지시간) 미국 플로리다주 마러라고에서 열린 한미정상회담에서 전작권 전환에 대한 취재진의 질문을 받고 \"모든 국가는 자기 국가의 방어를 스스로 책임져야 한다\"며 이같이 말했다.\n\n이어 \"트럼프 대통령이 요청하신 것처럼 장기적으로 국방비를 국내총생산(GDP)의 3.5% 지출을 목표로 계속 국방비를 증액해가고 있다\"고 강조했다. 트럼프 대통령이 무역적자를 거론하며 주한미군 철수 가능성까지 언급한 상황에서 자주국방 역량 강화와 국방비 증액을 강조하며 한국의 방위 책임 확대 의지를 내비친 것으로 풀이된다. 이 대통령은 \"미국의 협조 덕에 대한민국의 안보나 경제 상황도 매우 안정되고 있다\"며 \"오늘 대한민국과 미국이 어떤 분야에서 협력할 수 있는지, 특히 경제·안보 분야에서 우리가 할 수 있는 역할을 함께 논의해 보겠다\"고 말했다.",
-   "press": "노컷뉴스",
-   "source": "노컷뉴스",
-   "link": "https://n.news.naver.com/article/079/0004221981",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-21/07.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-21/07.png",
+   "pngBytes": 681787,
+   "title": "국힘 “한미정상회담, 안보 불안만 키운 ‘호구 외교’…값비싼 마러라고 리조트 입장료 지불하고 받아온 건 美무역적자 해소 요구라는 더 비싼 청구서뿐”",
+   "summary": "",
+   "summary_long": "",
+   "press": "강원일보",
+   "source": "강원일보",
+   "link": "https://n.news.naver.com/article/087/0001239201",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 06. 트럼프 '미군철수 엄포'에…李대통령 \"대한민국 스스로 방어할 것\"\n\n이재명 대통령(왼쪽)이 18일(현지시간) 미국 플로리다 팜비치에 위치한 마러라고 리조트에서 열린 한·미 정상회담에서 도널드 트럼프 대통령에게 발언하고 있다. 도널드 트럼프 미국 대통령이 대한 무역적자를 빌미로 주한미군 철수 가능성까지 거론한 가운데, 이재명 대통령은 \"우리 스스로 대한민국을 방어하겠다\"며 자주국방 의지를 강조했다. 이 대통령은 18일(현지시간) 미국 플로리다주 마러라고에서 열린 한미정상회담에서 전작권 전환에 대한 취재진의 질문을 받고 \"모든 국가는 자기 국가의 방어를 스스로 책임져야 한다\"며 이같이 말했다.\n\n이어 \"트럼프 대통령이 요청하신 것처럼 장기적으로 국방비를 국내총생산(GDP)의 3.5% 지출을 목표로 계속 국방비를 증액해가고 있다\"고 강조했다. 트럼프 대통령이 무역적자를 거론하며 주한미군 철수 가능성까지 언급한 상황에서 자주국방 역량 강화와 국방비 증액을 강조하며 한국의 방위 책임 확대 의지를 내비친 것으로 풀이된다. 이 대통령은 \"미국의 협조 덕에 대한민국의 안보나 경제 상황도 매우 안정되고 있다\"며 \"오늘 대한민국과 미국이 어떤 분야에서 협력할 수 있는지, 특히 경제·안보 분야에서 우리가 할 수 있는 역할을 함께 논의해 보겠다\"고 말했다.\n\n출처: 노컷뉴스 / https://n.news.naver.com/article/079/0004221981"
+   "feed": "뉴스 06. 국힘 “한미정상회담, 안보 불안만 키운 ‘호구 외교’…값비싼 마러라고 리조트 입장료 지불하고 받아온 건 美무역적자 해소 요구라는 더 비싼 청구서뿐”\n\n\n\n출처: 강원일보 / https://n.news.naver.com/article/087/0001239201"
   },
   {
    "no": 8,
    "kind": "point",
    "label": "뉴스 07",
    "file": "08.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-20/08.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-20/08.png",
-   "pngBytes": 1891525,
-   "title": "트럼프 \"무역적자 해결 안 되면 주한미군 철수\"",
-   "summary": "오늘 8시 뉴스는 이재명 대통령과 트럼프 대통령의 네 번째 한미정상회담 소식부터 전하겠습니다. 트럼프 대통령이 \"미국이 한국에 막대한 무역적자를 보고 있다\"며 불공정한…",
-   "summary_long": "오늘(19일) 8시 뉴스는 이재명 대통령과 트럼프 대통령의 네 번째 한미정상회담 소식부터 전하겠습니다. 트럼프 대통령이 \"미국이 한국에 막대한 무역적자를 보고 있다\"며 불공정한 관계라고 주장했습니다. 트럼프 미국 대통령의 개인 별장이자 '겨울 백악관'으로 불리는 마러라고 리조트에서 열렸습니다.\n\n[도널드 트럼프/미국 대통령 : 미국은 한국과 아주 좋은 관계이고 저와 이재명 대통령은 아주 절친한 관계입니다.]. [도널드 트럼프/미국 대통령 : 좋은 관계를 유지하고 있지만 지금은 불공평한 관계라고 생각합니다. 청와대는 트럼프 대통령의 '주한미군 철수' 언급은 무역적자와 관련해 나온 말로 과도한 해석은 삼가야 할 것 같다고 밝혔습니다.",
-   "press": "SBS",
-   "source": "SBS",
-   "link": "https://n.news.naver.com/article/055/0001411727",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-21/08.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-21/08.png",
+   "pngBytes": 668440,
+   "title": "오세훈 “사법부마저 무너지면 대한민국은 ‘일권 국가’로 전락\"…李 대통령에 대법원장 탄핵 반대·공소취소 불가 약속·국정혼란 사과 요구",
+   "summary": "",
+   "summary_long": "",
+   "press": "강원일보",
+   "source": "강원일보",
+   "link": "https://n.news.naver.com/article/087/0001239164",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 07. 트럼프 \"무역적자 해결 안 되면 주한미군 철수\"\n\n오늘(19일) 8시 뉴스는 이재명 대통령과 트럼프 대통령의 네 번째 한미정상회담 소식부터 전하겠습니다. 트럼프 대통령이 \"미국이 한국에 막대한 무역적자를 보고 있다\"며 불공정한 관계라고 주장했습니다. 트럼프 미국 대통령의 개인 별장이자 '겨울 백악관'으로 불리는 마러라고 리조트에서 열렸습니다.\n\n[도널드 트럼프/미국 대통령 : 미국은 한국과 아주 좋은 관계이고 저와 이재명 대통령은 아주 절친한 관계입니다.]. [도널드 트럼프/미국 대통령 : 좋은 관계를 유지하고 있지만 지금은 불공평한 관계라고 생각합니다. 청와대는 트럼프 대통령의 '주한미군 철수' 언급은 무역적자와 관련해 나온 말로 과도한 해석은 삼가야 할 것 같다고 밝혔습니다.\n\n출처: SBS / https://n.news.naver.com/article/055/0001411727"
+   "feed": "뉴스 07. 오세훈 “사법부마저 무너지면 대한민국은 ‘일권 국가’로 전락\"…李 대통령에 대법원장 탄핵 반대·공소취소 불가 약속·국정혼란 사과 요구\n\n\n\n출처: 강원일보 / https://n.news.naver.com/article/087/0001239164"
   },
   {
    "no": 9,
    "kind": "outro",
    "label": "뒷장",
    "file": "09.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-20/09.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-20/09.png",
-   "pngBytes": 1345938
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-21/09.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-21/09.png",
+   "pngBytes": 1345977
   }
  ],
- "caption": "📰 12월 20일 오늘의 뉴스\n\n1. 트럼프 날린 면전 폭탄 웃으며 받아친 李 \"모든 국가는\" [현장영상]\n   \"대한민국의 이재명 대통령과 저는 좋은 관계를 가지고 있습니다. 대한민국도 이제 경제력도 많이 향상됐기 때문에 충분한 국방비를 지출하고 우리 트럼프 대통령께서 저희한테…\n2. “다음 총선 지지” 與 31% 野 54%... 與, ‘李대통령 책임론’까지 나와\n3. [단독] 연세대 편입시험서 부정행위 잇따라…20대 남녀 경찰 조사\n4. “형, 나한테 재산 주기로 한 거 맞지?”…숨지기 직전 수천만원 챙긴 동생 [어쩌다 세상이]\n   말기 암으로 투병 중인 형에게 재산을 받기로 했다며 형이 숨지기 직전 계좌에서 수천만원을 자신의 계좌로 옮긴 동생에게 돈을 원래 상속자들에게 돌려주라고 법원이…\n5. \"어두운 새벽 깨운 학생들 경의\"...기세 오른 국힘, 장외투쟁 총력전\n   고려대 학생들의 밤샘 총회까지 이어지자, 여론을 등에 업었다고 판단한 국민의힘은 장외투쟁 총력전을 다짐했습니다. 제1야당으로서 탄핵소추를 막지 못한 데 책임을…\n6. 트럼프 '미군철수 엄포'에…李대통령 \"대한민국 스스로 방어할 것\"\n   도널드 트럼프 미국 대통령이 대한 무역적자를 빌미로 주한미군 철수 가능성까지 거론한 가운데, 이재명 대통령은 \"우리 스스로 대한민국을 방어하겠다\"며 자주국방 의지를…\n7. 트럼프 \"무역적자 해결 안 되면 주한미군 철수\"\n   오늘 8시 뉴스는 이재명 대통령과 트럼프 대통령의 네 번째 한미정상회담 소식부터 전하겠습니다. 트럼프 대통령이 \"미국이 한국에 막대한 무역적자를 보고 있다\"며 불공정한…\n\n🗣 “트럼프 대통령이 요청하신 것처럼 장기적으로 국방비를 국내총생산(GDP)의 3.5% 지출을 목표로 계속 국방비를 증액해가고 있다”\n이 발언을 그대로 실은 보도 3건 · 노컷뉴스 · 경기일보 · 동아일보\n· 노컷뉴스 — 트럼프 '미군철수 엄포'에…李대통령 \"대한민국 스스로 방어할 것\"\n· 경기일보 — 트럼프, 한국에 ‘공짜 군사 지원’ 압박…주한미군 철수 가능성까지 언급 [영상]\n· 동아일보 — 트럼프 “무역적자 계속 땐 미군 철수”…李 “우리 스스로 방어”\n\n자세한 내용은 각 카드에서 확인하세요.\n\n#뉴스 #뉴스요약 #시사 #대학생 #오늘의뉴스 #뉴보대 #한국대학생포럼 #대통령실\n\n출처: MBC, SBS, YTN, 국민일보, 노컷뉴스, 매일경제, 조선일보"
+ "caption": "📰 12월 21일 오늘의 뉴스\n\n1. \"김혜경 여사 골프 잘 친다\"…주진우 “트럼프가 내 골프 영상 본듯…뿌듯”\n   이재명 대통령과 도널드 트럼프 미국 대통령이 18일 미국 플로리다 팜비치에 위치한 마러라고 리조트에서 열린 한·미 정상회담에 앞서 골프 회동 성사 관련 질문에 답하고…\n2. 이하늘 폭발 “김민석·한준호·강유정 어질어질, 이재명 변했다”…유시민엔 ‘애착’\n   김민석 맹폭 “똥 뿌렸다”…柳와는 ‘낚시 여행’DJ DOC 출신 가수 이하늘이 최근 이재명 대통령이 임명 강행한 한준호 행정안전부 장관 학력·경력 부풀리기 논란을 두고…\n3. 이재명 대통령 \"한은 지방이전, 이제 와서 '나만 빼고'?\" 연일 압박\n   노조는 여론전 \"신현송 총재와도 한 마음 확인\"이재명 대통령이 한국은행의 지방이전 반대 움직임을 정면 비판하며 공공기관 지방이전 방침을 재확인했다. 이어 한은이 그간…\n4. 장나라, 일산 10억 아파트에 25년째 거주…수백억 수입의 행방은\n   방송국·공항 가까웠던 일산, 25년째 지켜온 삶의 터전장나라의 보금자리는 일산신도시의 상징인 일산호수공원과 가까운 아파트다. 장나라는 2022년 드라마 'VIP'…\n5. 정점식 “李-트럼프 회담, ‘마러라고 참사’...전형적인 호구외교”\n   정점식 국민의힘 원내대표가 20일 페이스북에 “이재명 대통령과 트럼프 대통령의 한미정상회담은 그야말로 ‘마러라고 참사’였다”며 “전형적인 호구외교”라고 썼다. 정…\n6. 국힘 “한미정상회담, 안보 불안만 키운 ‘호구 외교’…값비싼 마러라고 리조트 입장료 지불하고 받아온 건 美무역적자 해소 요구라는 더 비싼 청구서뿐”\n7. 오세훈 “사법부마저 무너지면 대한민국은 ‘일권 국가’로 전락\"…李 대통령에 대법원장 탄핵 반대·공소취소 불가 약속·국정혼란 사과 요구\n\n🗣 “금리 결정 등 정책의 독립성은 철저히 보장하겠지만, 그것이 공공기관 지방이전이라는 국가적 정책의 예외 근거가 될 수는 없다”\n이 발언을 그대로 실은 보도 10건 · 연합뉴스 · 전남일보|진일보 · 연합뉴스TV · 경향신문\n· 연합뉴스 — 李대통령,한은에 \"지방이전 협조해야…정책독립, 예외근거 아냐\"\n· 전남일보|진일보 — [사설]한국은행도 지방 이전 예외 없다\n· 연합뉴스TV — 이 대통령 \"지방이전, 국가의 백년지대계를 위해 불가피\"\n· 경향신문 — “한은의 독립적 업무수행, 세종·대구에선 안 되나”\n· 연합인포맥스 — 李대통령, 한은 지방이전 논란에 \"정책 독립성이 예외 근거 될 수 없어\"\n\n자세한 내용은 각 카드에서 확인하세요.\n\n#뉴스 #뉴스요약 #시사 #대학생 #오늘의뉴스 #뉴보대 #한국대학생포럼 #대통령실 #법원\n\n출처: 강원일보, 뉴시스, 디지털타임스, 부산일보, 비즈워치, 조선비즈"
 }
