@@ -1,284 +1,230 @@
 {
- "date": "2026-12-21",
- "generated_at": "2026-12-21T10:44:50+09:00",
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T12:38:14+09:00",
  "mode": "daily",
- "window_start": "2026-12-20T00:00:00+09:00",
- "window_end": "2026-12-20T23:59:59+09:00",
+ "window_start": "2026-12-21T00:00:00+09:00",
+ "window_end": "2026-12-21T23:59:59+09:00",
  "outro": true,
  "items": [
   {
-   "title": "\"김혜경 여사 골프 잘 친다\"…주진우 “트럼프가 내 골프 영상 본듯…뿌듯”",
-   "source": "부산일보",
-   "url": "https://n.news.naver.com/article/082/0001412585",
-   "published_at": "2026-12-20T16:14:16+09:00",
+   "title": "고대생 임영웅 \"학생총회를 질 낮은 싸움으로 끌어내리지 말라\"",
+   "source": "노컷뉴스",
+   "url": "https://n.news.naver.com/article/079/0004222207",
+   "published_at": "2026-12-21T09:37:08+09:00",
    "section_id": "100",
    "view_rank": 1,
    "selection": "정치",
-   "summary": "이재명 대통령과 도널드 트럼프 미국 대통령이 18일 미국 플로리다 팜비치에 위치한 마러라고 리조트에서 열린 한·미 정상회담에 앞서 골프 회동 성사 관련 질문에 답하고…",
-   "summary_long": "이재명 대통령(왼쪽)과 도널드 트럼프 미국 대통령이 18일(현지시간) 미국 플로리다 팜비치에 위치한 마러라고 리조트에서 열린 한·미 정상회담에 앞서 골프 회동 성사 관련 질문에 답하고 있다. 도널드 트럼프 미국 대통령이 한미 정상회담에 앞서 이재명 대통령의 배우자 김혜경 여사의 골프 실력을 언급한 가운데, 주진우 국민의힘 의원이 자신이 과거 공개한 김 여사의 골프 영상을 트럼프 대통령이 본 것 같다고 주장했다. 다만 트럼프 대통령이 해당 영상을 실제로 시청했는지는 확인되지 않았다.\n\n이 자리에서 트럼프 대통령은 '이 대통령과 골프를 칠 생각이 있느냐'는 질문에 \"글쎄, 모르겠다\"고 답했다. 이 발언이 공개되자 주 의원은 19일 자신의 소셜미디어 스레드에 글을 올려 \"트럼프 대통령이 내가 공개한 김 여사 골프 영상을 본 듯하다. 특히 트럼프 대통령과 이 대통령 부부는 주 의원이 영상을 공개하기 전인 지난 6월 주요 7개국(G7) 정상회의 당시에도 이미 골프와 관련한 대화를 나눈 바 있다.",
-   "quotes": [
-    "어제 만찬 때 골프 이야기를 하며 우리 부부와 골프를 함께하겠다고 하여 아내가 손가락 걸고 약속을 받았는데, 오늘 오찬 후 헤어지면서 다시 골프를 꼭 함께 하자고 하셨다",
-    "사석에서 만나면 사과할 수 있다. 그런데 내가 왜 (사과를) 안 하느냐. 그건 좌파들 프레임이기 때문",
-    "최소한의 사실 확인조차 거치지 않은 무책임한 흑색선전이자 악의적인 가짜뉴스"
-   ],
-   "press": "부산일보",
-   "photo": "01.jpg",
-   "quoted": {
-    "quote": "사석에서 만나면 사과할 수 있다. 그런데 내가 왜 (사과를) 안 하느냐. 그건 좌파들 프레임이기 때문",
-    "n": 7,
-    "verified": 0,
-    "items": [
-     {
-      "press": "부산일보",
-      "title": "\"김혜경 여사 골프 잘 친다\"…주진우 “트럼프가 내 골프 영상 본듯…뿌듯”",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5NMFhEV1g5TzkyMTJ1YURXa2FiMFdsZVoxTTlleG9uVzVfc1M5Z1g2ejNQRmVscXdwNER4QzVXOHdua01yY0ZrTWpEclpGMHB3eGp4eXcyaXpJLS13SUtFRm1IbnI2UjZlR1BsTkIzTC1rODdj?oc=5"
-     },
-     {
-      "press": "한겨레",
-      "title": "‘리디아 고에 사과 X’ 주진우 “트럼프가 내 골프 영상 본듯…뿌듯” 자찬",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96cDJIOVVGOHdzUngzeGk3MDBMYnVDa3NaR21zR0tleXZ4UUtuQWE0WF93M2lGMWltR21XUC1pODZFTVVSTnNxQVpFYzlEQ0RXN2hITlNmMU1UUUE4T0FLZGlvdUppRVk2enotMGJIOEEtcUY5?oc=5"
-     },
-     {
-      "press": "경기일보",
-      "title": "주진우, 트럼프 ‘김혜경 골프’ 언급에 “내 영상 본 듯” 주장...“트럼프도 부러웠을 것”",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FbHUtN1M1c1oxUFp2UjViUHZLZ0VENjMzaGpjZUtHekF5SzlJaWd5RFlaaDhHZ1c0MjJmSllMdzA5QWg2Q3IydU4yUkxha3pNZC1XU2RJUG9wRk0?oc=5"
-     },
-     {
-      "press": "매일신문",
-      "title": "\"김혜경 여사 골프 잘 친다\" 트럼프 한마디에…주진우 \"뿌듯하다\" 왜?",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1TN3VMZkFnbGdCOEdZU1RSMzh5WlEycDMzSDlZRExPcFR3bG1qMHFRQmJwQU1WbjU4NWxEaGlpUTRNaGh3djlTeG9oS1NVWUVMSmtkemdpbEtabzU2Umlja29n?oc=5"
-     },
-     {
-      "press": "JTBC",
-      "title": "트럼프 \"김혜경 여사 골프 잘 친다\"…주진우 \"내 공개 영상 본 듯\"",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE54RExqcXNYLUhOdUg1dHVTcC1VS2ZDSzFjWlloYnpYaFRSRFJTZW1sZlFxN0g1Z1hrczFSN0tZb001Z2pZMWRBWGRjZnVzc1BPTEFCUQ?oc=5"
-     },
-     {
-      "press": "wikitree.co.kr",
-      "title": "주진우 “사석에선 얼마든지 사과”…그런데 공개 사과는 안 하는 이유",
-      "link": "https://www.wikitree.co.kr/articles/1169849"
-     }
-    ]
-   }
+   "summary": "지금은 제가 이제 직접 연서명을 모아서 총회를 열도록 했던 사람으로서 이제 사람이 달라졌냐라고 했을 때 사람이 같은 사람이 이제 참석한 것이 아니다라고 했을 때 사람이…",
+   "summary_long": "■ 대담 : 임영웅 (고려대 국어교육과 학생 (총회 대표 소집 요구인)). ◆ 임영웅> 지금 정말로 더 많은 대학으로 학생총회가 확산이 되고 있거나 아니면 이제 점점 많은 대학의 연대를 통해 공동 행동에 참여하고 있는 모습을 보고 있고, 고려대학교가 이제 소위 말하는 퍼스트 펭귄이 되었다고 주변에서 이야기하기도 합니다. 그래서 제가 학생총회를 열 수 있도록 소집 요구를 받는 것이 제가 할 수 있는 일이라고 생각을 했고, 또 그것이 최선이라고 생각했습니다.\n\n◆ 임영웅> 총회라는 자리가 기본적으로 특히 학생총회라는 자리는 고려대학교의 최고 의사결정 기구입니다. 지금은 제가 이제 직접 연서명을 모아서 총회를 열도록 했던 사람으로서 이제 사람이 달라졌냐라고 했을 때 사람이 같은 사람이 이제 참석한 것이 아니다라고 했을 때 사람이 달라질 수는 있습니다만 그 사건 자체, 그러니까 총회에 참석하는 이유나 본질 자체는 잘못된 상황에 대해서 목소리를 내야 한다는 그 의식… ◆ 임영웅> 어떤 정치적 사안이나 정치적 문제에 대해서 이제 특정 세대나 아니면 특정 계층의 반발 혹은 규탄 이런 일이 있을 때 정치권들은 늘 우리는 이런 집단의 목소리를 아주 무겁게 지켜보고 경청하겠습니다라는 발언을 종종 하곤 합니다.",
+   "press": "노컷뉴스",
+   "photo": "01.jpg"
   },
   {
-   "title": "이하늘 폭발 “김민석·한준호·강유정 어질어질, 이재명 변했다”…유시민엔 ‘애착’",
-   "source": "디지털타임스",
-   "url": "https://n.news.naver.com/article/029/0003065388",
-   "published_at": "2026-12-20T15:13:08+09:00",
+   "title": "최민희 \"민주당에 민주가 없다…김민석·송영길 직접 징계 청원\"",
+   "source": "시사저널",
+   "url": "https://n.news.naver.com/article/586/0000144802",
+   "published_at": "2026-12-21T15:21:07+09:00",
    "section_id": "100",
    "view_rank": 1,
    "selection": "정치",
-   "summary": "김민석 맹폭 “똥 뿌렸다”…柳와는 ‘낚시 여행’DJ DOC 출신 가수 이하늘이 최근 이재명 대통령이 임명 강행한 한준호 행정안전부 장관 학력·경력 부풀리기 논란을 두고…",
-   "summary_long": "김민석 맹폭 “똥 뿌렸다”…柳와는 ‘낚시 여행’DJ DOC 출신 가수 이하늘이 최근 이재명 대통령이 임명 강행한 한준호 행정안전부 장관 학력·경력 부풀리기 논란을 두고 “한준호같은 사람이 장관이 되는 건 태어나서 처음 봤다”며 혹평한 가운데, 더불어민주당 김민석 지도부 체제도 맹비판했다. 그는 “굳이 한준호를 꼭 임명해야 되는 이유가 있는 것처럼, 마치 꼭 꼭 한준호가 임명이 무조건 돼야 된다는 특별한 이유가 있는 것처럼, 저도 민주당(지지자)이지만 한준호는 아닌데. 그는 “한준호를 장관으로 임명한 이 대통령의 큰 뜻, 모르겠어요”라며 다른 시청자에게도 “알려주세요.\n\n지인들과 토론 후에도 이하늘은 “지금 이번에 한준호 임명 사태를 보면서 어질어질한 거다. 지난 11월초 가수 이하늘의 유튜브 ‘이하늘의 별의별 말’ 채널에 게재된 유시민 전 의원과 낚시 여행 관련 쇼츠 일부. 그는 지난달 15일 ‘극우와 극좌가 보는 이재명?’ 영상에서 “이 대통령을 지금 정말로 아낀다면 유시민 작가님이나 이런 사람들에게 뭐라고 할 게 아니라 옆에서 똥볼 차고 있는 김민석한테 뭐라고 해야지”라고 했다.",
+   "summary": "최민희 더불어민주당 수석최고위원이 당 윤리심판원의 중징계 재심 심의를 앞두고 \"민주당에 민주가 없다\" \"민주당은 길을 잃었다\"고 작심 비판했다. 이어 김민석호 민주당이…",
+   "summary_long": "최민희 더불어민주당 수석최고위원이 당 윤리심판원의 중징계 재심 심의를 앞두고 \"민주당에 민주가 없다\" \"민주당은 길을 잃었다\"고 작심 비판했다. 이어 김민석호 민주당이 당면한 위기 요인을 짚으며 친명(親이재명)계 핵심 인사들로 꼽히는 김민석 대표, 한준호 행정안전부 장관, 송영길 의원 등을 차례로 저격했다. 최 최고위원은 21일 국회 소통관 기자회견에서 \"지난 몇 개월 동안 당원들은 제게 민주당의 민주주의가 안녕한지 물어왔다.\n\n지금의 민주당은 위기고 그 본질은 신뢰 붕괴\"라며 \"당 지도부부터 장관 후보자의 청문회 태도까지 왜 민주당은 그토록 솔직담백하지 못한 것이냐\"고 비판했다. 제게 내려진 당원권 정지 2년은 민주당 정치인으로서 정치적 사형선고나 다름없다\"며 \"그런데 중앙당 윤리심판원은 원심과 재심의 심판 단위가 동일하다. 한편 최 최고위원은 이날 당 윤리심판원의 재심 심의에서 당원권 정지 2년 징계가 확정될 경우 최고위원직을 상실하고 2028년 총선에서 민주당 후보로 출마할 수 없게 된다.",
    "quotes": [
-    "굳이 한준호를 꼭 임명해야 되는 이유가 있는 것처럼, 마치 꼭 꼭 한준호가 임명이 무조건 돼야 된다는 특별한 이유가 있는 것처럼, 저도 민주당(지지자)이지만 한준호는 아닌데. ‘상식적이지 않죠’, ‘같은 진영이라도 커버할 수 없죠’ 같은 생각이다",
-    "한준호 강유정 최악의 임명이라고 봐요 최악. 그런 XXX같은 애들이 장관이 되는 세상, 그리고 걔네들이 괜찮다고 옹호해주는 민주당은 졌어. 요즘 민주당은 내가 알던 민주당이 아니란 얘기를 몇달 전부터 했더니 반명(反이재명) 취급받는다",
-    "저는 이렇다. 한준호같은 사람이 내 주위에 있다면 되게 그 사람 멀리할 거고, 경계할 거고, 같이 비즈니스적으로도 엮이고 싶지 않다. 부풀려서 말하고, 갑자기 헌혈 한번을 ‘골수 이식’이라고 말하는 사람이면"
+    "김 대표는 3자 비밀연합 허위사실 유포로 당 대표 선거를 혼탁하게 했고 다른 후보를 지지하고 전당대회 과정에서 '붕어 아이큐' 등 다른 후보를 모욕한 송 의원도 저와 같은 잣대로 평가받아야 한다",
+    "민생은 개혁 없이 회복되지 못한다. 당장 민주당이 할 일은 거대기업과 사법카르텔에 희생되는 쿠팡 노동자를 위해 사법개혁에 나서는 등 구조적이며 구체적인 민생개혁이어야 한다",
+    "민주적 절차가 살아 있고 옳고 그름의 기준이 분명하며 국민 앞에 정직하고 누구에게나 공정한 민주당이어야 한다. 그것이 총선승리와 정권 재창출의 선결 조건"
    ],
-   "press": "디지털타임스",
-   "photo": "02.png",
+   "press": "시사저널",
+   "photo": "02.jpg",
    "quoted": {
-    "quote": "저는 이렇다. 한준호같은 사람이 내 주위에 있다면 되게 그 사람 멀리할 거고, 경계할 거고, 같이 비즈니스적으로도 엮이고 싶지 않다. 부풀려서 말하고, 갑자기 헌혈 한번을 ‘골수 이식’이라고 말하는 사람이면",
-    "n": 1,
-    "verified": 0,
-    "items": [
-     {
-      "press": "www.dt.co.kr",
-      "title": "이하늘 폭발 “김민석·한준호·강유정 어질어질, 이재명 변했다”…유시민엔 ‘애착’",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYREpWT1ZoR1ZnNVZTc0daSWFFSWJVX09yd2RtMjEyYmx0VHJNN3JBWkJIU0lxeF84Y2ltQk9GdGo3MGxpUnNYQ2NVanEzUQ?oc=5"
-     }
-    ]
-   }
-  },
-  {
-   "title": "이재명 대통령 \"한은 지방이전, 이제 와서 '나만 빼고'?\" 연일 압박",
-   "source": "비즈워치",
-   "url": "https://n.news.naver.com/article/648/0000053664",
-   "published_at": "2026-12-20T12:34:20+09:00",
-   "section_id": "101",
-   "view_rank": 1,
-   "selection": "경제·시사",
-   "summary": "노조는 여론전 \"신현송 총재와도 한 마음 확인\"이재명 대통령이 한국은행의 지방이전 반대 움직임을 정면 비판하며 공공기관 지방이전 방침을 재확인했다. 이어 한은이 그간…",
-   "summary_long": "노조는 여론전 \"신현송 총재와도 한 마음 확인\"이재명 대통령이 한국은행의 지방이전 반대 움직임을 정면 비판하며 공공기관 지방이전 방침을 재확인했다. 그간 공공·행정기관 지방이전 필요성을 주장해온 한은이 정작 자체 이전에는 반대한다고 꼬집었다. 그간 집회와 1인 시위로 지방이전에 반발해온 한은 노조는 총리공관 앞 시위를 취소하고 대국민 여론전에 집중하기로 했다.\n\n20일 금융권에 따르면 이 대통령은 이날 사회관계망서비스(SNS) 엑스(X)에 \"한국은행이 대구나 세종에서는 독립적 업무수행이 안 되는 건 아닐 것\"이라며 한은의 지방이전 반대 논리를 반박했다. 이어 한은이 그간 공공·행정기관 지방이전의 필요성을 주장해 왔다며 \"이제 와서 '나만 빼고'라 하면 국민들께서 이상하게 생각하실 것 같다\"고 지적했다. 국민의힘을 향해서도 \"집권까지 했던 정당인데 국가나 국민에 대한 생각을 조금 해주시면 어떨까 싶다\"며 \"국토균형발전을 위한 공공기관과 행정기관 지방이전은 국민의힘도 동의하는 정책이었던 것으로 안다\"고 했다.",
-   "quotes": [
-    "금리 결정 등 정책의 독립성은 철저히 보장하겠지만, 그것이 공공기관 지방이전이라는 국가적 정책의 예외 근거가 될 수는 없다",
-    "국토균형발전을 위한 공공기관과 행정기관 지방이전은 국민의힘도 동의하는 정책이었던 것으로 안다",
-    "행정기관 및 공공기관의 지방이전은 국토균형발전 등 국가의 백년지대계를 위해 불가피한 것"
-   ],
-   "press": "비즈워치",
-   "photo": "03.jpg",
-   "quoted": {
-    "quote": "금리 결정 등 정책의 독립성은 철저히 보장하겠지만, 그것이 공공기관 지방이전이라는 국가적 정책의 예외 근거가 될 수는 없다",
+    "quote": "민주적 절차가 살아 있고 옳고 그름의 기준이 분명하며 국민 앞에 정직하고 누구에게나 공정한 민주당이어야 한다. 그것이 총선승리와 정권 재창출의 선결 조건",
     "n": 10,
     "verified": 0,
     "items": [
      {
-      "press": "연합뉴스",
-      "title": "李대통령,한은에 \"지방이전 협조해야…정책독립, 예외근거 아냐\"",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JbnVGb0tKUWY5cGlweTIxbzdDeU5CVGJnanVMQVZFX0FYNUowazRCMjROaDA4aVhuZWlIamhXdWZTTEFMVzdDWThzNHB5RFhiQ2hrdDNpUzNrVkJFZ2RReNIBYEFVX3lxTE5JbnVGb0tKUWY5cGlweTIxbzdDeU5CVGJnanVMQVZFX0FYNUowazRCMjROaDA4aVhuZWlIamhXdWZTTEFMVzdDWThzNHB5RFhiQ2hrdDNpUzNrVkJFZ2RReA?oc=5"
+      "press": "시사저널",
+      "title": "최민희 “민주당에 민주가 없다…김민석·송영길 직접 징계 청원”",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04aVZWbjI5SnFCQ05VSGtJc2FUc2o5UldBdzdHR1FOMjQ0TjM1QmFnQW1yT2N6SDl6UWFLeHdLRUZBTERpV2lNV0lJRmZIYm9UcVJIZmI1WXBCdVJhSnc2dHUwazJjaWIyYjlUTkFRZ9IBc0FVX3lxTE12WDRneVBzcTBiaG9STHVLSTh3X0JpcllUU2hmS1BWdktIdWVtUG9VTjdtRUgzeEhUTXhNVVBXbWxqUE5vWjNJc1FCVE9yaFA3YWJrMlFJTktLZkxMV095YzFYYllaNUJZZTVCWWVaOUZiRzg?oc=5"
      },
      {
-      "press": "전남일보|진일보",
-      "title": "[사설]한국은행도 지방 이전 예외 없다",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VbU1lQXlHYkJzTlAtN3JmZE1WWHJudlFGVlBxeURzOHY1cEZuVmlfVDVQdl9VNHBYMjhKWFNmc3RZbkhvZlE3NHJhbXByVHpFTnhsQzZUR1lXUXRHYXA0bHo2ZGZYVjlpTTN5UU9FOA?oc=5"
+      "press": "머니투데이",
+      "title": "최민희, 김민석·한준호·송영길 저격 \"민주당 솔직·공정하지 않아\"",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ldnlxd2QwTEU3NU1ZMmxmM0pCa05fSGM3U0tGbVB1aXRoTk9pWTUwVUJwNGNfQTU3b093Q0pWNkRYNWh4X1ZlSXVXOTNHcHZpMU1UWHlnbUpqMlJRTG1nS2l0bTFPcGQ5a0JwUdIBckFVX3lxTE5DXzVzMkV3YjFPN190QVp1aml4V3ExaHBMUXUwSlFvcUR6NTJ5UjNxdlNISHRzTHA5d0tOUXpQUUtHLXM5S0lxUW95ckxWV2I5eXJoS0lTQ2dqWGp1SjNKUkZ6TWtsNGdUT3ltOGw4Uzhvdw?oc=5"
      },
      {
-      "press": "연합뉴스TV",
-      "title": "이 대통령 \"지방이전, 국가의 백년지대계를 위해 불가피\"",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOLUhZRUFSSUZaQkRoMXZqVHBIaFJQV3hUSVJfLW5rUkRvTkNBSkt2akJEU01peVlnVGlLRU51dFo2OTBMNGNWZThnZ3VSUDM0R2ZoUlJzRG5GclJraDRvXzAyMmNvbDg?oc=5"
+      "press": "굿모닝충청",
+      "title": "윤리위 재심 앞둔 최민희의 '작심 비판'",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE50aU1QMjVUR0N3XzhFdTdjS2hGMG9iS1U3NXBJSmJFQ1ZEYVJPUzQtbm9BaE1TVUJkQkRnX3gzWXU2REZncFpCb3ZxYkRESnFwMlhKWjA5MGJJRXI3WTdSb2ZuanJGZS10dlVEc01OODJzQQ?oc=5"
      },
      {
-      "press": "경향신문",
-      "title": "“한은의 독립적 업무수행, 세종·대구에선 안 되나”",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KaGVDdzBpQ0RpQ3FBX2NWVHZfMC1WLThYVmRCRllkSkZnOFpGSlZFZVdwWEpxWTNnaE53RmZmNXRMZkZiNE1yRnVSdnZxcHhRdlZ3TU1tWHM1d9IBX0FVX3lxTFBkaEFfQWdabW5DTFl4a29QcEN4ck9tMmcyOExBMm5yQ3lNclAxRVgyODZmY29iNmR6bE9VRDBGanREazZOY09Cc2thSFJMRnVSdkxRcGwxRG1Ga0ZCQTNN?oc=5"
+      "press": "뉴시스",
+      "title": "재심 앞둔 최민희 \"민주당에 '민주' 없어…윤심원, 이해관계 따라 정치생명 좌우 안 돼\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rVHlXZUU3RTExeHJUUVhjTHcwXzEwcmd4cm91d2FUblZ4bHNkWjhsZ3dmMkhSRVNQQno2YkMwdllpRElDQVQ3VjlZcDJodDFCVTJxMHlJTEQyeS0wY0MwedIBeEFVX3lxTE5xdXFKdXd5eW9sMWF0a0lSR0Npbm1WZkdvS3pkeVFBOXNHeVdPb3ZCa1BGSkY0bDQ5clpyZFdNT1dScmgwLWtxVHRCemNiSHdUazh1aXE3YU9DS0NHcjVJdGJJR2RBUmFzdTZEcm0wdTZLdmNra2N0Sw?oc=5"
      },
      {
-      "press": "연합인포맥스",
-      "title": "李대통령, 한은 지방이전 논란에 \"정책 독립성이 예외 근거 될 수 없어\"",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xdkQ3eXlTUzRES21JclJZanBXbWYxeUVjRjE5aHh1NkFraE9KMHZXVDd4VTZFRTh3QUxxTXZ3cFpiREtLUW51TXNUeXFjWWJ6LVpQSEV3TmJUbWFCVVRPQ1d4Q181dEJiQllub0pHS2c?oc=5"
+      "press": "OhmyNews",
+      "title": "재심 앞둔 최민희 \"민주당의 민주주의 안녕 못해\"",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MaHEwd1dCQkl6NnpmVUFMZUNULS12LW9xLXZsVVFVOVY2anFXbUpXcl9RaGMzUFlOZU9UMXYzZEhZNlYxMTF6TFNxQnZPcVBmRXptZkFCUUZEa1o3R0pkbG9JRzZqbTBNa3pwRFNRMkpPV21Od0g40gF0QVVfeXFMUFMzV0p3cTJXVW4xN2VNNTQ2b05XaGVQWHRRZDRiNlhNWDJkTkJleXBhcDB2MjlWbHBSdl9DV054cDhVX3BLLVBtWVNuYXhJR0RzZ0lBeV9SLWhCa0JnUWk2QkJKdDNoTGlkeC1jRHVIS0R2bHQ?oc=5"
      },
      {
-      "press": "경기일보",
-      "title": "李대통령, 한은 이전 반발에 “정책 독립성 보장하되 지방 이전 예외 인정 못 해”",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIQUxzX253LUNPMVY2TENkc3Z5cmZSNlRmWmx6UUxoaTdpNVNYdU5mSkJzVG5udWtmUlc4UnQtdHhCT2ZuQTFyY1NKNm95ay1ZY3hYNTNuTk04bGc?oc=5"
+      "press": "국제뉴스",
+      "title": "최민희, 민주당 윤리심판원 재심 기각에 반발…\"민주·정의·정직·공정 회복해야",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qZkV4VWcwVmt1SEh4MTg3bFlQY3JYeHB2ajA1WUpCN0kwaFI2UG5HdFkybUhQeU9jSGd1M0l1UzY1RnRxczhaRFpQOS1NUUlSMjJyMEJDMEFTbV95bENWbUNwaXBJMEFadFl0UmxR?oc=5"
      }
     ]
    }
   },
   {
-   "title": "장나라, 일산 10억 아파트에 25년째 거주…수백억 수입의 행방은",
-   "source": "뉴시스",
-   "url": "https://n.news.naver.com/article/003/0014394232",
-   "published_at": "2026-12-20T00:00:00+09:00",
-   "section_id": "101",
+   "title": "[제보는Y] 입주 2주 앞두고 '날벼락'...신축 아파트에 무슨 일?",
+   "source": "YTN",
+   "url": "https://n.news.naver.com/article/052/0002449581",
+   "published_at": "2026-12-21T03:49:32+09:00",
+   "section_id": "102",
    "view_rank": 1,
    "selection": "경제·시사",
-   "summary": "방송국·공항 가까웠던 일산, 25년째 지켜온 삶의 터전장나라의 보금자리는 일산신도시의 상징인 일산호수공원과 가까운 아파트다. 장나라는 2022년 드라마 'VIP'…",
-   "summary_long": "방송국·공항 가까웠던 일산, 25년째 지켜온 삶의 터전장나라의 보금자리는 일산신도시의 상징인 일산호수공원과 가까운 아파트다. 1994년 준공된 8개 동, 472세대 규모의 이 단지에서 장나라는 가장 넓은 187㎡(56평형, 침실 5개·욕실 2개)에 거주하고 있다. 1997년 열여섯의 나이로 SBS 드라마 '미스 & 미스터'를 통해 데뷔한 장나라는 2001년 '뉴 논스톱'과 가수 활동을 병행하며 단숨에 정상에 올랐고, 2002년 '명랑소녀 성공기'로 전국 시청률 40%를 돌파했다.\n\n이후 분당 집값이 일산의 3배 이상으로 벌어지고 엔터테인먼트·방송 산업의 중심축이 강남과 상암으로 이동했지만, 장나라는 일산을 떠나지 않았다. 장나라는 2022년 드라마 'VIP' 촬영감독과 결혼한 뒤, 새집을 구하는 대신 20년간 살던 일산 아파트에 신혼살림을 차렸다. 스스로를 \"대중이 준 돈을 전달하는 심부름꾼\"이라 낮춰 부른 장나라는 이러한 공로를 인정받아 2025년 대통령 표창을 받았다.",
+   "summary": "전북 군산의 한 신축 아파트가 입주를 불과 보름 앞두고 입주 일정을 미뤘습니다. 단지로 들어가는 진입도로에 문제가 생겼기 때문인데, 입주 예정자들은 갑작스러운 통보에…",
+   "summary_long": "전북 군산의 한 신축 아파트가 입주를 불과 보름 앞두고 입주 일정을 미뤘습니다. 단지로 들어가는 진입도로에 문제가 생겼기 때문인데, 입주 예정자들은 갑작스러운 통보에 혼란에 빠졌습니다. 입주가 코앞인데 철거 작업이 한창입니다.\n\n또 지반 침하 등의 원인이 정확히 파악되지 않은 데다, 옹벽을 철거해 다시 지어야 하는 만큼 입주가 더 늦어질 가능성도 배제하지 않고 있습니다. [아파트 입주 예정자 : 그러면 입주민들은 새로운 거주지도 알아봐야 하고 지금 대출했던 실행했던 부분은 어떻게 해야 할지 그것도 막막한 상황이고요.]. 입주 예정자들은 간담회에서 피해 보상과 위약금 없는 계약 해제 등을 요구하고 나섰습니다.",
+   "press": "YTN",
+   "photo": "03.jpg"
+  },
+  {
+   "title": "[속보]횡단보도 건너던 고3 여학생, 우회전 레미콘 트럭에 치여 숨져",
+   "source": "문화일보",
+   "url": "https://n.news.naver.com/article/021/0002841599",
+   "published_at": "2026-12-21T18:08:10+09:00",
+   "section_id": "102",
+   "view_rank": 1,
+   "selection": "경제·시사",
+   "summary": "횡단보도를 건너던 고3 여학생이 우회전하던 레미콘 트럭에 치여 숨지는 사고가 발생했다. 경찰 등에 따르면 21일 오후 1시 16분쯤 대구 동구 동대구IC 인근에서…",
+   "summary_long": "횡단보도를 건너던 고3 여학생이 우회전하던 레미콘 트럭에 치여 숨지는 사고가 발생했다. 경찰 등에 따르면 21일 오후 1시 16분쯤 대구 동구 동대구IC 인근에서 동촌유원지 방면으로 향하던 레미콘 트럭이 망우당네거리에서 우회전하던 중 횡단보도를 건너던 A 양을 들이받았다. 사고 피해를 본 A 양은 현장에서 사망한 것으로 나타났다.\n\n조사 결과 사고 현장에 설치된 신호등은 모두 정상 작동했으며, A 양은 보행자 신호가 들어온 뒤 횡단보도를 건너다가 변을 당했다. 레미콘 트럭 운전자 B(60대) 씨에게서 음주나 약물복용 등 정황은 없었던 것으로 확인됐다. 경찰 관계자는 “B 씨는 ‘우회전 과정에서 미처 A 양을 보지 못했다’고 진술했다”며 “자세한 사고 경위를 조사하고 있다”고 밝혔다.",
    "quotes": [
-    "대중이 준 돈을 전달하는 심부름꾼",
-    "대중이 준 돈 전달하는 심부름꾼"
+    "B 씨는 ‘우회전 과정에서 미처 A 양을 보지 못했다’고 진술했다",
+    "자세한 사고 경위를 조사하고 있다"
    ],
-   "press": "뉴시스",
+   "press": "문화일보",
    "photo": "04.jpg",
    "quoted": {
-    "quote": "대중이 준 돈을 전달하는 심부름꾼",
-    "n": 6,
+    "quote": "B 씨는 ‘우회전 과정에서 미처 A 양을 보지 못했다’고 진술했다",
+    "n": 7,
     "verified": 0,
     "items": [
      {
-      "press": "매일경제",
-      "title": "200억 기부한 장나라, 23년 만에 집 대출 상환 “대중의 돈 전달하는 심부름꾼”",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yYS1OY3lRM3o5VHF6RWdVU1l5MVV4Q0x5UDlXMlNUdlVTdHAyVThDYklrWGFjWVB5MmlqM0VWYTh4dDFiX3NoQnh0WHotZl9yUWtNdg?oc=5"
+      "press": "연합뉴스",
+      "title": "횡단보도 건너던 고3 여학생 우회전 레미콘 트럭에 치여 사망(종합)",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZNHdLNXBEMHFpc2R1c0NOTTQ4akxQU01yVjFnNDc2Tlk4eFZwUE1LRXZhNFZzWnUzdGNVVjBTMF9SUE83ZWU0OVFsOE50V2U4YU04aU5iRHk0UkhKbXpiUNIBYEFVX3lxTE1ZNHdLNXBEMHFpc2R1c0NOTTQ4akxQU01yVjFnNDc2Tlk4eFZwUE1LRXZhNFZzWnUzdGNVVjBTMF9SUE83ZWU0OVFsOE50V2U4YU04aU5iRHk0UkhKbXpiUA?oc=5"
      },
      {
-      "press": "파이낸셜뉴스",
-      "title": "200억 기부한 장나라, 25년째 일산 아파트 거주…\"대중이 준 돈을 전달하는 심부름꾼\"",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oZVIxVHpPR1g0NUdfWV8zQkFpekVCTHlUZnBIeWl1OFcyS3lfR2phMGpWUDJ4enlvNTk5UHpkVm5vcWE3VnI3ZmE4NUplODh4Z2NDZXQxY3J1dw?oc=5"
+      "press": "강원일보",
+      "title": "10대 여학생 횡단보도 건너다 우회전 하던 레미콘 트럭에 치여 사망",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ySGMxNnE0eWM2d0hCZlVsYXh2bjBUZTAxRmVyTG5abzlOWXFUbWplQjF1bldkOHRfTjR4dXE5NnY5YUNWeGo0YjJFS0xwcWx3WExoVUhjM2NjR1k?oc=5"
      },
      {
-      "press": "한국경제",
-      "title": "200억 기부했는데 대출은 23년간?…장나라의 남다른 선택",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55NE1wM2ZmamdtOWZZY0hiczhUZ0FWcmoyaUpBNG9QLVhybFg4dmMyeFlsbS16d2F1TEh1YkxsbC1mLTg1TXk0UjluM3FUQllqWUZWZ1hrVUhDQQ?oc=5"
+      "press": "경기일보",
+      "title": "보행 신호에 횡단보도 건너던 고3, 우회전 레미콘에 치여 숨져",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtWURFMDFudzlxXzV3WXJPd3hhYjdZWktobmlFa0YzX0pHV0xkUmdWaVAwNlFYVDNRUy1UTnJHRVhxUmlOVmNPaFJ6aENyOEpsY0RfaXhWUGRZbmc?oc=5"
      },
      {
-      "press": "뉴스1",
-      "title": "200억 기부 장나라, 주담대로 산 10억 일산 아파트 거주…\"대중의 돈 전하는 심부름꾼\"",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14NkROY3NZbjRXWklhQXBDMjBnajI2bmxacVVFeEk1WFhwM1J5d25wbHpFYVZIY0lTaGxoLVdfVnZQTkFOTHM0UVEtRWVLTDEtcnZkT1RUbTJLUUk?oc=5"
+      "press": "KBC광주방송",
+      "title": "횡단보도 건너던 고3 여학생, 우회전 레미콘에 치여 숨져...\"못봤다\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0MVpVb0JaWTIydHh0NElINnFwTXA5bVVDTjI1Sm15ekljWXp3Zm9ZbVc2UVgwZTcwZjFTY3Bka3kyYmZGaWFoZEhjZ1J4YWhRczhwY0JFWUdxS1h2RGFvMA?oc=5"
      },
      {
-      "press": "Chosunbiz",
-      "title": "25년째 같은 집 사는 장나라… 대출 갚는 데 23년, 기부는 200억 넘어",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS3NnM3RoNnBldEg4aHdDTlRWLS04VEdZaTZrNl9JWkZUWFBNYWpqNHNKX0daQnJGMWhKMF9wRWx4ZHZjSnhZYmZZNEJ3VzhEWHU3Unhfb1dRbE5zSGxPMGdLYzdzNUJXcWFITXl6QXlWOE5JMFEweHBQbGdqdE1pQVZYaUk1N0hRbmhGb1VUbVpkRTVCbmVPMC1CaGZrN0dFUVR0RlB5S2pzTE0?oc=5"
+      "press": "미주중앙일보",
+      "title": "파란불에 건넜는데…고3 여학생, 우회전 레미콘에 치여 사망",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9CWXZwVHdBSmpCY2VYdGNmcjBrMTlLWDFLZGxqNmxFYjNNdkdMZ25NYWxzY2JSaFh6OGpPVEFTYUNJOW1fZjNaUzF1WnhmSVN4M1k2RmZYdFVyQV9IakczNTdB?oc=5"
      },
      {
-      "press": "스페셜타임스",
-      "title": "200억 기부 장나라, 25년째 같은 아파트 거주…검소한 생활 재조명",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmR2x0Y0RockdlazFnOFRvM1RhalUxb3lEVFkweFh4b0F6bVdoMjZuSlhEX3dITm1aQkpXVWNSaERtMEFlSkd6V1Rnc3BkVWhWUmFha3djR09JeHhXSDZzOVhFcDkycWxEWUN4eG5QYlUwWkU?oc=5"
+      "press": "아이뉴스24",
+      "title": "또 우회전에 참변…횡단보도 건너던 고3, 레미콘에 치여 사망",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE40cC1zMlh6T1lTZTJ6RmFBcE1vX2xJYVN1QzUyWE9jWTVWT19oWEUtUHBlYkVKYmZVbXplZFlBNWpDVWgyVVRPLS15bw?oc=5"
      }
     ]
    }
   },
   {
-   "title": "정점식 “李-트럼프 회담, ‘마러라고 참사’...전형적인 호구외교”",
-   "source": "조선비즈",
-   "url": "https://n.news.naver.com/article/366/0001212803",
-   "published_at": "2026-12-20T10:56:16+09:00",
+   "title": "오세훈 “한미정상회담 보고 등골 서늘…마지막 골든타임 놓쳤다”",
+   "source": "매일경제",
+   "url": "https://n.news.naver.com/article/009/0005780558",
+   "published_at": "2026-12-21T11:01:08+09:00",
    "section_id": "100",
-   "view_rank": 3,
-   "comment_count": 138,
-   "comment_agree": 123,
-   "comment_disagree": 39,
-   "division_balance": 0.481481,
-   "division_score": 2.452546,
+   "view_rank": 5,
+   "comment_count": 251,
+   "comment_agree": 167,
+   "comment_disagree": 27,
+   "division_balance": 0.278351,
+   "division_score": 1.467742,
    "selection": "찬반 쟁점",
-   "summary": "정점식 국민의힘 원내대표가 20일 페이스북에 “이재명 대통령과 트럼프 대통령의 한미정상회담은 그야말로 ‘마러라고 참사’였다”며 “전형적인 호구외교”라고 썼다. 정…",
-   "summary_long": "정점식 국민의힘 원내대표가 20일 페이스북에 “이재명 대통령과 트럼프 대통령의 한미정상회담은 그야말로 ‘마러라고 참사’였다”며 “전형적인 호구외교”라고 썼다. 정 원내대표는 “이재명 대통령이 사상 초유의 대법원장 탄핵과 장관급 인사 참사로 인한 정국의 혼란에 철저히 침묵하며 해외 순방을 떠났지만, 외교는 내치보다 더 심각한 참사의 연속”이라고 했다. 그는 “우선 마이애미에서 페루로 갔다가 다시 부랴부랴 마이애미로 와서 정상회담을 가진 것부터 정상적인 외교 일정의 모습이 아니었다”고 했다.\n\n그러면서 “이번 정상회담은 대미 투자 1호 사업 텍사스 가스복합화력발전소에 대한 76억 달러 추가 송금에 이어, 삼성전자가 텍사스 반도체 투자 규모를 최대1330억 달러로 확대한다는 결정 뒤에 어렵사리 성사된 것”이라며 “이처럼 값비싼 마러라고 리조트 입장료를 지불하고 받아온 것은 미국의 대한 무역적자… 이어 “트럼프 대통령은 ‘한국이 상응하는 대가를 지불해야’ 한다고 압박하면서, 주한미군 철수 가능성까지 언급했다”며 “회담이 끝나고 한미 정상 간에 어떤 구체적인 합의가 있었다는 발표도 없이 청구서만 받고 온 것, 말 그대로 혹 떼러 갔다가 혹 붙이고 온 격이다”고 했다. 정 원내대표는 “미국에 하나씩, 하나씩 계속 퍼주면서, 얻는 것은 하나도 없는 전형적인 호구외교”라며 “정부는 치지도 못할 골프를 준비할 것이 아니라, 실질적인 정상회담을 준비했어야 했다”고 했다.",
+   "prep_error": "The read operation timed out"
+  },
+  {
+   "title": "\"고대생 다수 강남 부유층\" 교수가 이런 말…진중권 \"너희는 지방대냐?\"",
+   "source": "JTBC",
+   "url": "https://n.news.naver.com/article/437/0000526547",
+   "published_at": "2026-12-21T10:23:51+09:00",
+   "section_id": "100",
+   "view_rank": 2,
+   "comment_count": 821,
+   "comment_agree": 267,
+   "comment_disagree": 35,
+   "division_balance": 0.231788,
+   "division_score": 1.324375,
+   "selection": "찬반 쟁점",
+   "prep_error": "The read operation timed out"
+  },
+  {
+   "title": "홍준표 \"보수 대통령 세사람 잡아먹은 한동훈, 보수재건 운운…역겹다\"",
+   "source": "뉴시스",
+   "url": "https://n.news.naver.com/article/003/0014395777",
+   "published_at": "2026-12-21T10:00:00+09:00",
+   "section_id": "100",
+   "view_rank": 5,
+   "comment_count": 214,
+   "comment_agree": 168,
+   "comment_disagree": 23,
+   "division_balance": 0.240838,
+   "division_score": 1.266203,
+   "selection": "찬반 쟁점",
+   "summary": "20일 홍 전 시장은 자신의 사회관계망서비스에 글을 올려 \"장동혁 대표의 비유가 적절하게 다가오는 건 그 흙탕물이 보수 출신 대통령 박근혜, 이명박, 윤석열 세 사람이나…",
+   "summary_long": "이준형 = 홍준표 전 대구시장이 한동훈 무소속 의원을 겨냥해 \"생수에 흙탕물을 섞으면 모두 흙탕물이 된다\"고 비판했다. 20일 홍 전 시장은 자신의 사회관계망서비스(SNS)에 글을 올려 \"장동혁 대표의 비유가 적절하게 다가오는 건 그 흙탕물이 보수 출신 대통령 박근혜, 이명박, 윤석열 세 사람이나 잡아 먹은 者(사람 자)라는 거다\"며 이같이 밝혔다. 이어 \"그런 者가 보수 재건 운운하는 것은 참으로 역겹다\"며 \"그냥 '관종'일 뿐인 者를 그럴듯하게 포장해 본들 그 者는 배신자 프레임에서 벗어나지 못한다\"고 지적했다.\n\n끝으로 홍 전 시장은 \"단테는 신곡에서 지옥의 마지막 단계인 9단계 얼음 지옥 코키투스에 배신을 배치할 정도로 배신죄는 씻을 수 없는 거다\"고 덧붙였다. 한편 장동혁 국민의힘 대표는 같은 날 오후 서울 신촌 대학가에서 열린 사법독립 수호 캠페인 현장에서 친한동훈계와의 연대 가능성을 묻는 질문에 \"10리터(L) 생수통에 0.5L 생수가 부족하다고 해서 거기에 흙탕물을 넣을 수 없지 않겠는가\"라고 비유한 바 있다.",
    "quotes": [
-    "이번 정상회담은 대미 투자 1호 사업 텍사스 가스복합화력발전소에 대한 76억 달러 추가 송금에 이어, 삼성전자가 텍사스 반도체 투자 규모를 최대1330억 달러로 확대한다는 결정 뒤에 어렵사리 성사된 것",
-    "이재명 대통령이 사상 초유의 대법원장 탄핵과 장관급 인사 참사로 인한 정국의 혼란에 철저히 침묵하며 해외 순방을 떠났지만, 외교는 내치보다 더 심각한 참사의 연속",
-    "회담이 끝나고 한미 정상 간에 어떤 구체적인 합의가 있었다는 발표도 없이 청구서만 받고 온 것, 말 그대로 혹 떼러 갔다가 혹 붙이고 온 격이다"
+    "장동혁 대표의 비유가 적절하게 다가오는 건 그 흙탕물이 보수 출신 대통령 박근혜, 이명박, 윤석열 세 사람이나 잡아 먹은 者(사람 자)라는 거다",
+    "단테는 신곡에서 지옥의 마지막 단계인 9단계 얼음 지옥 코키투스에 배신을 배치할 정도로 배신죄는 씻을 수 없는 거다",
+    "10리터(L) 생수통에 0.5L 생수가 부족하다고 해서 거기에 흙탕물을 넣을 수 없지 않겠는가"
    ],
-   "press": "조선비즈",
-   "photo": "05.jpg",
+   "press": "뉴시스",
+   "photo": "07.jpg",
    "quoted": {
-    "quote": "이재명 대통령이 사상 초유의 대법원장 탄핵과 장관급 인사 참사로 인한 정국의 혼란에 철저히 침묵하며 해외 순방을 떠났지만, 외교는 내치보다 더 심각한 참사의 연속",
-    "n": 4,
+    "quote": "단테는 신곡에서 지옥의 마지막 단계인 9단계 얼음 지옥 코키투스에 배신을 배치할 정도로 배신죄는 씻을 수 없는 거다",
+    "n": 5,
     "verified": 0,
     "items": [
      {
       "press": "뉴시스",
-      "title": "국힘 \"한미정상외담, '마러라고 참사'…얻는 것 없는 전형적 호구외교\"",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Hb0twNUtsemFsN0U2X2VtWXF0Ql9qUF90Q25OTEw0ZU42WHBUdDhBUldJYlFfeWFMdTJLejY1Z1pBQ2FlV1JvODZFaHhCckRHSVA2b3BsRExyb0NzOXlkVdIBeEFVX3lxTE1SaHFCd1ZJLUZSdmhHd0ZpMFF1ay1BSVlqWDZ1aWxER3JYV0RxaFNzQzd1SkpPUFdqRDVBYnRTMTJUS3VTZmhqcHdudEFDNFpKLXFHNDI5LWRXRFozZE5fOXYxSG54ekhBYWNrcTF3ckdKWHA2SktFUA?oc=5"
+      "title": "홍준표 \"보수 대통령 세사람 잡아먹은 한동훈, 보수재건 운운…역겹다\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBOFNwYWw0T29UOEhNS3ZqaVk1MGpuQ2doNDlYVmFaRnpNbElsU3dGWW5GMEtRd2RWZzNJODVXcl9qWlZMVzBhT202aThZTmZyT2Q0ZFphNmFONjlHczZUd9IBeEFVX3lxTFA1TEpmTmFZcDNXalZUT1lxU1lDYUk2cWRYcjBUTzRIbVYyaWdvZUF4SnRHVTg0XzJaQUMtWnZ2ZnhWQmtuWklINDhZbUJjTndlMlA5TUdMT1h4WG5RZmpNX3MyYUhncDN3RDJIZTliMngtSGxzT3g5ZA?oc=5"
      },
      {
-      "press": "Chosunbiz",
-      "title": "정점식 “李-트럼프 회담, ‘마러라고 참사’...전형적인 호구외교”",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMmxnTVc0R21Gd3lSNzloM3l4LXBZb2MtSkFUOWRnaXY4OW9sYll3MXdlUXN3WXBKZUdEaXlFeFM5TFotZGFqYjFXejljbXFEUEljWTI2TTVJOTVsYUNHcEZqZ2kwbnYtbVF0NktnOHduM2R3am9DUi1jMDNHakl1VXFEZ0t1Yk1fR0R5YzFITdIBowFBVV95cUxNdXhKUGhOMlQyRnNsSkRTdzNoc2FDblB0R29ZMTZzWWdubTRkU1BKb2tJQjVMRUFjRVN2Wk83X2MzYkh6dGtkYTJGdlU5QVp5VlFZQkZ5YUhrVEhuSDBsaHNvTXd2Rkc2bmh5YXZ4MDdxdDllODNaRVRPc1AycTdmTUxDNDVOcmc0T1R4em0xRElhNGxtclM4UlpLY1YxeTM3ZzJR?oc=5"
+      "press": "파이낸셜뉴스",
+      "title": "\"배신자 한동훈 역겹다\"는 홍준표, 與 향해선 \"대학생 봉기 못 막을 것\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtQWM1ak0tcVFDWF9JVXhfMkJCOWFtcDg4dkIzVW5vZ1RWNHdrSmJMd0VhSHRJZ05pYkNvNVF2c0F6TVlvNVY2MmxXV0UyQ0hDWVBEbFVnaFFpUQ?oc=5"
      },
      {
-      "press": "중앙일보",
-      "title": "정점식 “李대통령, 골프가 아니라 회담 준비했어야…호구 외교”",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qVE85cFVQZzE4OElINGNLSmkwbmVRR0VMQlFLWi05MlA0dHBnMDZFMG5nQi1ReE05a1YzX0dBbXBTSnVvTnJ0Qm9SaW80Q3hUa0lBQzV3?oc=5"
+      "press": "주간경향",
+      "title": "홍준표, 한동훈에 “박근혜·이명박·윤석열 잡아먹은 흙탕물, 보수재건 운운 역겹다”",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRbWNxb1dRaHQ5RFIzUnlFVWJYT1ZIRVRwUW81UXFOaTBYVmZFNDROQjVzeEQ4dzhjeHV2WVNaNVFnWTBQeTdTcmkzWVg1Qm1oVTkxVE5LV2NZS2w5a1E?oc=5"
      },
      {
-      "press": "천지일보",
-      "title": "정점식 “한미 정상회담은 ‘마러라고 참사’… 혹 떼러 갔다 혹 붙이고 온 격”",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tOTFtMnY1MWJ2TW96dFItUWRYQlRGSUJoR0VYZGVfX3A5cWNpRDRtZVFpblJWWEZlU1lmN0MtY3RYOVR4VE5oVWUyNUtfY1pHVUEwcjJFbnQ4TXBITzU0cmxjbVVFc29XREE?oc=5"
+      "press": "매일신문",
+      "title": "한동훈 또 `者`로 겨냥 홍준표 `보수 대통령 박근혜·이명박·윤석열 3명이나 잡아먹어`",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9vc3NWblNjUXZ3M1Q3dy1pQzh1bDRXUUdhSFhQZVRjbmFEZHpDb2xEbHpQSnJVV1BiT1ljLU9xTk9pYXpBQUxqVTNqRGxaeFA2MXhDWGV1dGhLbDUzQnFOWDN3?oc=5"
+     },
+     {
+      "press": "프레시안",
+      "title": "홍준표, 한동훈 겨냥 \"생수에 흙탕물 섞으면 모두 흙탕물…그런 자가 보수재건? 역겹다\"",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zM3RVdEd4dGdVMndqZnJaaG4wRUczUElrOUNXZUIwdS03WDFXOXBHbFRZSmhuQkFmcXdELUNEZkZjQTB5aGhGeDZQcFJEVHlYLTBxMWZLOG5MWDF4cEpxYllubDJ4REhnSUl6aE9KT1pVM2JBSEU3NVln?oc=5"
      }
     ]
    }
-  },
-  {
-   "title": "국힘 “한미정상회담, 안보 불안만 키운 ‘호구 외교’…값비싼 마러라고 리조트 입장료 지불하고 받아온 건 美무역적자 해소 요구라는 더 비싼 청구서뿐”",
-   "source": "강원일보",
-   "url": "https://n.news.naver.com/article/087/0001239201",
-   "published_at": "2026-12-20T15:55:13+09:00",
-   "section_id": "100",
-   "view_rank": 4,
-   "comment_count": 226,
-   "comment_agree": 132,
-   "comment_disagree": 31,
-   "division_balance": 0.380368,
-   "division_score": 1.939826,
-   "selection": "찬반 쟁점",
-   "prep_error": "The read operation timed out"
-  },
-  {
-   "title": "오세훈 “사법부마저 무너지면 대한민국은 ‘일권 국가’로 전락\"…李 대통령에 대법원장 탄핵 반대·공소취소 불가 약속·국정혼란 사과 요구",
-   "source": "강원일보",
-   "url": "https://n.news.naver.com/article/087/0001239164",
-   "published_at": "2026-12-20T13:18:06+09:00",
-   "section_id": "100",
-   "view_rank": 2,
-   "comment_count": 348,
-   "comment_agree": 121,
-   "comment_disagree": 19,
-   "division_balance": 0.271429,
-   "division_score": 1.343235,
-   "selection": "찬반 쟁점",
-   "prep_error": "The read operation timed out"
   }
  ],
  "cards": [
@@ -287,139 +233,139 @@
    "kind": "cover",
    "label": "표지",
    "file": "01.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-21/01.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-21/01.png",
-   "pngBytes": 1780890,
-   "feed": "오늘의 뉴스 2026-12-21\n\n· \"김혜경 여사 골프 잘 친다\"…주진우 “트럼프가 내 골프 영상 본듯…뿌듯”\n· 이하늘 폭발 “김민석·한준호·강유정 어질어질, 이재명 변했다”…유시민엔 ‘애착’\n· 이재명 대통령 \"한은 지방이전, 이제 와서 '나만 빼고'?\" 연일 압박\n· 장나라, 일산 10억 아파트에 25년째 거주…수백억 수입의 행방은\n· 정점식 “李-트럼프 회담, ‘마러라고 참사’...전형적인 호구외교”\n· 국힘 “한미정상회담, 안보 불안만 키운 ‘호구 외교’…값비싼 마러라고 리조트 입장료 지불하고 받아온 건 美무역적자 해소 요구라는 더 비싼 청구서뿐”\n· 오세훈 “사법부마저 무너지면 대한민국은 ‘일권 국가’로 전락\"…李 대통령에 대법원장 탄핵 반대·공소취소 불가 약속·국정혼란 사과 요구"
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-22/01.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-22/01.png",
+   "pngBytes": 1174017,
+   "feed": "오늘의 뉴스 2026-12-22\n\n· 고대생 임영웅 \"학생총회를 질 낮은 싸움으로 끌어내리지 말라\"\n· 최민희 \"민주당에 민주가 없다…김민석·송영길 직접 징계 청원\"\n· [제보는Y] 입주 2주 앞두고 '날벼락'...신축 아파트에 무슨 일?\n· [속보]횡단보도 건너던 고3 여학생, 우회전 레미콘 트럭에 치여 숨져\n· 오세훈 “한미정상회담 보고 등골 서늘…마지막 골든타임 놓쳤다”\n· \"고대생 다수 강남 부유층\" 교수가 이런 말…진중권 \"너희는 지방대냐?\"\n· 홍준표 \"보수 대통령 세사람 잡아먹은 한동훈, 보수재건 운운…역겹다\""
   },
   {
    "no": 2,
    "kind": "point",
    "label": "뉴스 01",
    "file": "02.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-21/02.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-21/02.png",
-   "pngBytes": 1778267,
-   "title": "\"김혜경 여사 골프 잘 친다\"…주진우 “트럼프가 내 골프 영상 본듯…뿌듯”",
-   "summary": "이재명 대통령과 도널드 트럼프 미국 대통령이 18일 미국 플로리다 팜비치에 위치한 마러라고 리조트에서 열린 한·미 정상회담에 앞서 골프 회동 성사 관련 질문에 답하고…",
-   "summary_long": "이재명 대통령(왼쪽)과 도널드 트럼프 미국 대통령이 18일(현지시간) 미국 플로리다 팜비치에 위치한 마러라고 리조트에서 열린 한·미 정상회담에 앞서 골프 회동 성사 관련 질문에 답하고 있다. 도널드 트럼프 미국 대통령이 한미 정상회담에 앞서 이재명 대통령의 배우자 김혜경 여사의 골프 실력을 언급한 가운데, 주진우 국민의힘 의원이 자신이 과거 공개한 김 여사의 골프 영상을 트럼프 대통령이 본 것 같다고 주장했다. 다만 트럼프 대통령이 해당 영상을 실제로 시청했는지는 확인되지 않았다.\n\n이 자리에서 트럼프 대통령은 '이 대통령과 골프를 칠 생각이 있느냐'는 질문에 \"글쎄, 모르겠다\"고 답했다. 이 발언이 공개되자 주 의원은 19일 자신의 소셜미디어 스레드에 글을 올려 \"트럼프 대통령이 내가 공개한 김 여사 골프 영상을 본 듯하다. 특히 트럼프 대통령과 이 대통령 부부는 주 의원이 영상을 공개하기 전인 지난 6월 주요 7개국(G7) 정상회의 당시에도 이미 골프와 관련한 대화를 나눈 바 있다.",
-   "press": "부산일보",
-   "source": "부산일보",
-   "link": "https://n.news.naver.com/article/082/0001412585",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-22/02.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-22/02.png",
+   "pngBytes": 1188349,
+   "title": "고대생 임영웅 \"학생총회를 질 낮은 싸움으로 끌어내리지 말라\"",
+   "summary": "지금은 제가 이제 직접 연서명을 모아서 총회를 열도록 했던 사람으로서 이제 사람이 달라졌냐라고 했을 때 사람이 같은 사람이 이제 참석한 것이 아니다라고 했을 때 사람이…",
+   "summary_long": "■ 대담 : 임영웅 (고려대 국어교육과 학생 (총회 대표 소집 요구인)). ◆ 임영웅> 지금 정말로 더 많은 대학으로 학생총회가 확산이 되고 있거나 아니면 이제 점점 많은 대학의 연대를 통해 공동 행동에 참여하고 있는 모습을 보고 있고, 고려대학교가 이제 소위 말하는 퍼스트 펭귄이 되었다고 주변에서 이야기하기도 합니다. 그래서 제가 학생총회를 열 수 있도록 소집 요구를 받는 것이 제가 할 수 있는 일이라고 생각을 했고, 또 그것이 최선이라고 생각했습니다.\n\n◆ 임영웅> 총회라는 자리가 기본적으로 특히 학생총회라는 자리는 고려대학교의 최고 의사결정 기구입니다. 지금은 제가 이제 직접 연서명을 모아서 총회를 열도록 했던 사람으로서 이제 사람이 달라졌냐라고 했을 때 사람이 같은 사람이 이제 참석한 것이 아니다라고 했을 때 사람이 달라질 수는 있습니다만 그 사건 자체, 그러니까 총회에 참석하는 이유나 본질 자체는 잘못된 상황에 대해서 목소리를 내야 한다는 그 의식… ◆ 임영웅> 어떤 정치적 사안이나 정치적 문제에 대해서 이제 특정 세대나 아니면 특정 계층의 반발 혹은 규탄 이런 일이 있을 때 정치권들은 늘 우리는 이런 집단의 목소리를 아주 무겁게 지켜보고 경청하겠습니다라는 발언을 종종 하곤 합니다.",
+   "press": "노컷뉴스",
+   "source": "노컷뉴스",
+   "link": "https://n.news.naver.com/article/079/0004222207",
    "selection": "정치",
-   "feed": "뉴스 01. \"김혜경 여사 골프 잘 친다\"…주진우 “트럼프가 내 골프 영상 본듯…뿌듯”\n\n이재명 대통령(왼쪽)과 도널드 트럼프 미국 대통령이 18일(현지시간) 미국 플로리다 팜비치에 위치한 마러라고 리조트에서 열린 한·미 정상회담에 앞서 골프 회동 성사 관련 질문에 답하고 있다. 도널드 트럼프 미국 대통령이 한미 정상회담에 앞서 이재명 대통령의 배우자 김혜경 여사의 골프 실력을 언급한 가운데, 주진우 국민의힘 의원이 자신이 과거 공개한 김 여사의 골프 영상을 트럼프 대통령이 본 것 같다고 주장했다. 다만 트럼프 대통령이 해당 영상을 실제로 시청했는지는 확인되지 않았다.\n\n이 자리에서 트럼프 대통령은 '이 대통령과 골프를 칠 생각이 있느냐'는 질문에 \"글쎄, 모르겠다\"고 답했다. 이 발언이 공개되자 주 의원은 19일 자신의 소셜미디어 스레드에 글을 올려 \"트럼프 대통령이 내가 공개한 김 여사 골프 영상을 본 듯하다. 특히 트럼프 대통령과 이 대통령 부부는 주 의원이 영상을 공개하기 전인 지난 6월 주요 7개국(G7) 정상회의 당시에도 이미 골프와 관련한 대화를 나눈 바 있다.\n\n출처: 부산일보 / https://n.news.naver.com/article/082/0001412585"
+   "feed": "뉴스 01. 고대생 임영웅 \"학생총회를 질 낮은 싸움으로 끌어내리지 말라\"\n\n■ 대담 : 임영웅 (고려대 국어교육과 학생 (총회 대표 소집 요구인)). ◆ 임영웅> 지금 정말로 더 많은 대학으로 학생총회가 확산이 되고 있거나 아니면 이제 점점 많은 대학의 연대를 통해 공동 행동에 참여하고 있는 모습을 보고 있고, 고려대학교가 이제 소위 말하는 퍼스트 펭귄이 되었다고 주변에서 이야기하기도 합니다. 그래서 제가 학생총회를 열 수 있도록 소집 요구를 받는 것이 제가 할 수 있는 일이라고 생각을 했고, 또 그것이 최선이라고 생각했습니다.\n\n◆ 임영웅> 총회라는 자리가 기본적으로 특히 학생총회라는 자리는 고려대학교의 최고 의사결정 기구입니다. 지금은 제가 이제 직접 연서명을 모아서 총회를 열도록 했던 사람으로서 이제 사람이 달라졌냐라고 했을 때 사람이 같은 사람이 이제 참석한 것이 아니다라고 했을 때 사람이 달라질 수는 있습니다만 그 사건 자체, 그러니까 총회에 참석하는 이유나 본질 자체는 잘못된 상황에 대해서 목소리를 내야 한다는 그 의식… ◆ 임영웅> 어떤 정치적 사안이나 정치적 문제에 대해서 이제 특정 세대나 아니면 특정 계층의 반발 혹은 규탄 이런 일이 있을 때 정치권들은 늘 우리는 이런 집단의 목소리를 아주 무겁게 지켜보고 경청하겠습니다라는 발언을 종종 하곤 합니다.\n\n출처: 노컷뉴스 / https://n.news.naver.com/article/079/0004222207"
   },
   {
    "no": 3,
    "kind": "point",
    "label": "뉴스 02",
    "file": "03.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-21/03.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-21/03.png",
-   "pngBytes": 1634134,
-   "title": "이하늘 폭발 “김민석·한준호·강유정 어질어질, 이재명 변했다”…유시민엔 ‘애착’",
-   "summary": "김민석 맹폭 “똥 뿌렸다”…柳와는 ‘낚시 여행’DJ DOC 출신 가수 이하늘이 최근 이재명 대통령이 임명 강행한 한준호 행정안전부 장관 학력·경력 부풀리기 논란을 두고…",
-   "summary_long": "김민석 맹폭 “똥 뿌렸다”…柳와는 ‘낚시 여행’DJ DOC 출신 가수 이하늘이 최근 이재명 대통령이 임명 강행한 한준호 행정안전부 장관 학력·경력 부풀리기 논란을 두고 “한준호같은 사람이 장관이 되는 건 태어나서 처음 봤다”며 혹평한 가운데, 더불어민주당 김민석 지도부 체제도 맹비판했다. 그는 “굳이 한준호를 꼭 임명해야 되는 이유가 있는 것처럼, 마치 꼭 꼭 한준호가 임명이 무조건 돼야 된다는 특별한 이유가 있는 것처럼, 저도 민주당(지지자)이지만 한준호는 아닌데. 그는 “한준호를 장관으로 임명한 이 대통령의 큰 뜻, 모르겠어요”라며 다른 시청자에게도 “알려주세요.\n\n지인들과 토론 후에도 이하늘은 “지금 이번에 한준호 임명 사태를 보면서 어질어질한 거다. 지난 11월초 가수 이하늘의 유튜브 ‘이하늘의 별의별 말’ 채널에 게재된 유시민 전 의원과 낚시 여행 관련 쇼츠 일부. 그는 지난달 15일 ‘극우와 극좌가 보는 이재명?’ 영상에서 “이 대통령을 지금 정말로 아낀다면 유시민 작가님이나 이런 사람들에게 뭐라고 할 게 아니라 옆에서 똥볼 차고 있는 김민석한테 뭐라고 해야지”라고 했다.",
-   "press": "디지털타임스",
-   "source": "디지털타임스",
-   "link": "https://n.news.naver.com/article/029/0003065388",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-22/03.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-22/03.png",
+   "pngBytes": 1726566,
+   "title": "최민희 \"민주당에 민주가 없다…김민석·송영길 직접 징계 청원\"",
+   "summary": "최민희 더불어민주당 수석최고위원이 당 윤리심판원의 중징계 재심 심의를 앞두고 \"민주당에 민주가 없다\" \"민주당은 길을 잃었다\"고 작심 비판했다. 이어 김민석호 민주당이…",
+   "summary_long": "최민희 더불어민주당 수석최고위원이 당 윤리심판원의 중징계 재심 심의를 앞두고 \"민주당에 민주가 없다\" \"민주당은 길을 잃었다\"고 작심 비판했다. 이어 김민석호 민주당이 당면한 위기 요인을 짚으며 친명(親이재명)계 핵심 인사들로 꼽히는 김민석 대표, 한준호 행정안전부 장관, 송영길 의원 등을 차례로 저격했다. 최 최고위원은 21일 국회 소통관 기자회견에서 \"지난 몇 개월 동안 당원들은 제게 민주당의 민주주의가 안녕한지 물어왔다.\n\n지금의 민주당은 위기고 그 본질은 신뢰 붕괴\"라며 \"당 지도부부터 장관 후보자의 청문회 태도까지 왜 민주당은 그토록 솔직담백하지 못한 것이냐\"고 비판했다. 제게 내려진 당원권 정지 2년은 민주당 정치인으로서 정치적 사형선고나 다름없다\"며 \"그런데 중앙당 윤리심판원은 원심과 재심의 심판 단위가 동일하다. 한편 최 최고위원은 이날 당 윤리심판원의 재심 심의에서 당원권 정지 2년 징계가 확정될 경우 최고위원직을 상실하고 2028년 총선에서 민주당 후보로 출마할 수 없게 된다.",
+   "press": "시사저널",
+   "source": "시사저널",
+   "link": "https://n.news.naver.com/article/586/0000144802",
    "selection": "정치",
-   "feed": "뉴스 02. 이하늘 폭발 “김민석·한준호·강유정 어질어질, 이재명 변했다”…유시민엔 ‘애착’\n\n김민석 맹폭 “똥 뿌렸다”…柳와는 ‘낚시 여행’DJ DOC 출신 가수 이하늘이 최근 이재명 대통령이 임명 강행한 한준호 행정안전부 장관 학력·경력 부풀리기 논란을 두고 “한준호같은 사람이 장관이 되는 건 태어나서 처음 봤다”며 혹평한 가운데, 더불어민주당 김민석 지도부 체제도 맹비판했다. 그는 “굳이 한준호를 꼭 임명해야 되는 이유가 있는 것처럼, 마치 꼭 꼭 한준호가 임명이 무조건 돼야 된다는 특별한 이유가 있는 것처럼, 저도 민주당(지지자)이지만 한준호는 아닌데. 그는 “한준호를 장관으로 임명한 이 대통령의 큰 뜻, 모르겠어요”라며 다른 시청자에게도 “알려주세요.\n\n지인들과 토론 후에도 이하늘은 “지금 이번에 한준호 임명 사태를 보면서 어질어질한 거다. 지난 11월초 가수 이하늘의 유튜브 ‘이하늘의 별의별 말’ 채널에 게재된 유시민 전 의원과 낚시 여행 관련 쇼츠 일부. 그는 지난달 15일 ‘극우와 극좌가 보는 이재명?’ 영상에서 “이 대통령을 지금 정말로 아낀다면 유시민 작가님이나 이런 사람들에게 뭐라고 할 게 아니라 옆에서 똥볼 차고 있는 김민석한테 뭐라고 해야지”라고 했다.\n\n출처: 디지털타임스 / https://n.news.naver.com/article/029/0003065388"
+   "feed": "뉴스 02. 최민희 \"민주당에 민주가 없다…김민석·송영길 직접 징계 청원\"\n\n최민희 더불어민주당 수석최고위원이 당 윤리심판원의 중징계 재심 심의를 앞두고 \"민주당에 민주가 없다\" \"민주당은 길을 잃었다\"고 작심 비판했다. 이어 김민석호 민주당이 당면한 위기 요인을 짚으며 친명(親이재명)계 핵심 인사들로 꼽히는 김민석 대표, 한준호 행정안전부 장관, 송영길 의원 등을 차례로 저격했다. 최 최고위원은 21일 국회 소통관 기자회견에서 \"지난 몇 개월 동안 당원들은 제게 민주당의 민주주의가 안녕한지 물어왔다.\n\n지금의 민주당은 위기고 그 본질은 신뢰 붕괴\"라며 \"당 지도부부터 장관 후보자의 청문회 태도까지 왜 민주당은 그토록 솔직담백하지 못한 것이냐\"고 비판했다. 제게 내려진 당원권 정지 2년은 민주당 정치인으로서 정치적 사형선고나 다름없다\"며 \"그런데 중앙당 윤리심판원은 원심과 재심의 심판 단위가 동일하다. 한편 최 최고위원은 이날 당 윤리심판원의 재심 심의에서 당원권 정지 2년 징계가 확정될 경우 최고위원직을 상실하고 2028년 총선에서 민주당 후보로 출마할 수 없게 된다.\n\n출처: 시사저널 / https://n.news.naver.com/article/586/0000144802"
   },
   {
    "no": 4,
    "kind": "point",
    "label": "뉴스 03",
    "file": "04.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-21/04.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-21/04.png",
-   "pngBytes": 2437742,
-   "title": "이재명 대통령 \"한은 지방이전, 이제 와서 '나만 빼고'?\" 연일 압박",
-   "summary": "노조는 여론전 \"신현송 총재와도 한 마음 확인\"이재명 대통령이 한국은행의 지방이전 반대 움직임을 정면 비판하며 공공기관 지방이전 방침을 재확인했다. 이어 한은이 그간…",
-   "summary_long": "노조는 여론전 \"신현송 총재와도 한 마음 확인\"이재명 대통령이 한국은행의 지방이전 반대 움직임을 정면 비판하며 공공기관 지방이전 방침을 재확인했다. 그간 공공·행정기관 지방이전 필요성을 주장해온 한은이 정작 자체 이전에는 반대한다고 꼬집었다. 그간 집회와 1인 시위로 지방이전에 반발해온 한은 노조는 총리공관 앞 시위를 취소하고 대국민 여론전에 집중하기로 했다.\n\n20일 금융권에 따르면 이 대통령은 이날 사회관계망서비스(SNS) 엑스(X)에 \"한국은행이 대구나 세종에서는 독립적 업무수행이 안 되는 건 아닐 것\"이라며 한은의 지방이전 반대 논리를 반박했다. 이어 한은이 그간 공공·행정기관 지방이전의 필요성을 주장해 왔다며 \"이제 와서 '나만 빼고'라 하면 국민들께서 이상하게 생각하실 것 같다\"고 지적했다. 국민의힘을 향해서도 \"집권까지 했던 정당인데 국가나 국민에 대한 생각을 조금 해주시면 어떨까 싶다\"며 \"국토균형발전을 위한 공공기관과 행정기관 지방이전은 국민의힘도 동의하는 정책이었던 것으로 안다\"고 했다.",
-   "press": "비즈워치",
-   "source": "비즈워치",
-   "link": "https://n.news.naver.com/article/648/0000053664",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-22/04.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-22/04.png",
+   "pngBytes": 1590119,
+   "title": "[제보는Y] 입주 2주 앞두고 '날벼락'...신축 아파트에 무슨 일?",
+   "summary": "전북 군산의 한 신축 아파트가 입주를 불과 보름 앞두고 입주 일정을 미뤘습니다. 단지로 들어가는 진입도로에 문제가 생겼기 때문인데, 입주 예정자들은 갑작스러운 통보에…",
+   "summary_long": "전북 군산의 한 신축 아파트가 입주를 불과 보름 앞두고 입주 일정을 미뤘습니다. 단지로 들어가는 진입도로에 문제가 생겼기 때문인데, 입주 예정자들은 갑작스러운 통보에 혼란에 빠졌습니다. 입주가 코앞인데 철거 작업이 한창입니다.\n\n또 지반 침하 등의 원인이 정확히 파악되지 않은 데다, 옹벽을 철거해 다시 지어야 하는 만큼 입주가 더 늦어질 가능성도 배제하지 않고 있습니다. [아파트 입주 예정자 : 그러면 입주민들은 새로운 거주지도 알아봐야 하고 지금 대출했던 실행했던 부분은 어떻게 해야 할지 그것도 막막한 상황이고요.]. 입주 예정자들은 간담회에서 피해 보상과 위약금 없는 계약 해제 등을 요구하고 나섰습니다.",
+   "press": "YTN",
+   "source": "YTN",
+   "link": "https://n.news.naver.com/article/052/0002449581",
    "selection": "경제·시사",
-   "feed": "뉴스 03. 이재명 대통령 \"한은 지방이전, 이제 와서 '나만 빼고'?\" 연일 압박\n\n노조는 여론전 \"신현송 총재와도 한 마음 확인\"이재명 대통령이 한국은행의 지방이전 반대 움직임을 정면 비판하며 공공기관 지방이전 방침을 재확인했다. 그간 공공·행정기관 지방이전 필요성을 주장해온 한은이 정작 자체 이전에는 반대한다고 꼬집었다. 그간 집회와 1인 시위로 지방이전에 반발해온 한은 노조는 총리공관 앞 시위를 취소하고 대국민 여론전에 집중하기로 했다.\n\n20일 금융권에 따르면 이 대통령은 이날 사회관계망서비스(SNS) 엑스(X)에 \"한국은행이 대구나 세종에서는 독립적 업무수행이 안 되는 건 아닐 것\"이라며 한은의 지방이전 반대 논리를 반박했다. 이어 한은이 그간 공공·행정기관 지방이전의 필요성을 주장해 왔다며 \"이제 와서 '나만 빼고'라 하면 국민들께서 이상하게 생각하실 것 같다\"고 지적했다. 국민의힘을 향해서도 \"집권까지 했던 정당인데 국가나 국민에 대한 생각을 조금 해주시면 어떨까 싶다\"며 \"국토균형발전을 위한 공공기관과 행정기관 지방이전은 국민의힘도 동의하는 정책이었던 것으로 안다\"고 했다.\n\n출처: 비즈워치 / https://n.news.naver.com/article/648/0000053664"
+   "feed": "뉴스 03. [제보는Y] 입주 2주 앞두고 '날벼락'...신축 아파트에 무슨 일?\n\n전북 군산의 한 신축 아파트가 입주를 불과 보름 앞두고 입주 일정을 미뤘습니다. 단지로 들어가는 진입도로에 문제가 생겼기 때문인데, 입주 예정자들은 갑작스러운 통보에 혼란에 빠졌습니다. 입주가 코앞인데 철거 작업이 한창입니다.\n\n또 지반 침하 등의 원인이 정확히 파악되지 않은 데다, 옹벽을 철거해 다시 지어야 하는 만큼 입주가 더 늦어질 가능성도 배제하지 않고 있습니다. [아파트 입주 예정자 : 그러면 입주민들은 새로운 거주지도 알아봐야 하고 지금 대출했던 실행했던 부분은 어떻게 해야 할지 그것도 막막한 상황이고요.]. 입주 예정자들은 간담회에서 피해 보상과 위약금 없는 계약 해제 등을 요구하고 나섰습니다.\n\n출처: YTN / https://n.news.naver.com/article/052/0002449581"
   },
   {
    "no": 5,
    "kind": "point",
    "label": "뉴스 04",
    "file": "05.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-21/05.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-21/05.png",
-   "pngBytes": 1220497,
-   "title": "장나라, 일산 10억 아파트에 25년째 거주…수백억 수입의 행방은",
-   "summary": "방송국·공항 가까웠던 일산, 25년째 지켜온 삶의 터전장나라의 보금자리는 일산신도시의 상징인 일산호수공원과 가까운 아파트다. 장나라는 2022년 드라마 'VIP'…",
-   "summary_long": "방송국·공항 가까웠던 일산, 25년째 지켜온 삶의 터전장나라의 보금자리는 일산신도시의 상징인 일산호수공원과 가까운 아파트다. 1994년 준공된 8개 동, 472세대 규모의 이 단지에서 장나라는 가장 넓은 187㎡(56평형, 침실 5개·욕실 2개)에 거주하고 있다. 1997년 열여섯의 나이로 SBS 드라마 '미스 & 미스터'를 통해 데뷔한 장나라는 2001년 '뉴 논스톱'과 가수 활동을 병행하며 단숨에 정상에 올랐고, 2002년 '명랑소녀 성공기'로 전국 시청률 40%를 돌파했다.\n\n이후 분당 집값이 일산의 3배 이상으로 벌어지고 엔터테인먼트·방송 산업의 중심축이 강남과 상암으로 이동했지만, 장나라는 일산을 떠나지 않았다. 장나라는 2022년 드라마 'VIP' 촬영감독과 결혼한 뒤, 새집을 구하는 대신 20년간 살던 일산 아파트에 신혼살림을 차렸다. 스스로를 \"대중이 준 돈을 전달하는 심부름꾼\"이라 낮춰 부른 장나라는 이러한 공로를 인정받아 2025년 대통령 표창을 받았다.",
-   "press": "뉴시스",
-   "source": "뉴시스",
-   "link": "https://n.news.naver.com/article/003/0014394232",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-22/05.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-22/05.png",
+   "pngBytes": 1067976,
+   "title": "[속보]횡단보도 건너던 고3 여학생, 우회전 레미콘 트럭에 치여 숨져",
+   "summary": "횡단보도를 건너던 고3 여학생이 우회전하던 레미콘 트럭에 치여 숨지는 사고가 발생했다. 경찰 등에 따르면 21일 오후 1시 16분쯤 대구 동구 동대구IC 인근에서…",
+   "summary_long": "횡단보도를 건너던 고3 여학생이 우회전하던 레미콘 트럭에 치여 숨지는 사고가 발생했다. 경찰 등에 따르면 21일 오후 1시 16분쯤 대구 동구 동대구IC 인근에서 동촌유원지 방면으로 향하던 레미콘 트럭이 망우당네거리에서 우회전하던 중 횡단보도를 건너던 A 양을 들이받았다. 사고 피해를 본 A 양은 현장에서 사망한 것으로 나타났다.\n\n조사 결과 사고 현장에 설치된 신호등은 모두 정상 작동했으며, A 양은 보행자 신호가 들어온 뒤 횡단보도를 건너다가 변을 당했다. 레미콘 트럭 운전자 B(60대) 씨에게서 음주나 약물복용 등 정황은 없었던 것으로 확인됐다. 경찰 관계자는 “B 씨는 ‘우회전 과정에서 미처 A 양을 보지 못했다’고 진술했다”며 “자세한 사고 경위를 조사하고 있다”고 밝혔다.",
+   "press": "문화일보",
+   "source": "문화일보",
+   "link": "https://n.news.naver.com/article/021/0002841599",
    "selection": "경제·시사",
-   "feed": "뉴스 04. 장나라, 일산 10억 아파트에 25년째 거주…수백억 수입의 행방은\n\n방송국·공항 가까웠던 일산, 25년째 지켜온 삶의 터전장나라의 보금자리는 일산신도시의 상징인 일산호수공원과 가까운 아파트다. 1994년 준공된 8개 동, 472세대 규모의 이 단지에서 장나라는 가장 넓은 187㎡(56평형, 침실 5개·욕실 2개)에 거주하고 있다. 1997년 열여섯의 나이로 SBS 드라마 '미스 & 미스터'를 통해 데뷔한 장나라는 2001년 '뉴 논스톱'과 가수 활동을 병행하며 단숨에 정상에 올랐고, 2002년 '명랑소녀 성공기'로 전국 시청률 40%를 돌파했다.\n\n이후 분당 집값이 일산의 3배 이상으로 벌어지고 엔터테인먼트·방송 산업의 중심축이 강남과 상암으로 이동했지만, 장나라는 일산을 떠나지 않았다. 장나라는 2022년 드라마 'VIP' 촬영감독과 결혼한 뒤, 새집을 구하는 대신 20년간 살던 일산 아파트에 신혼살림을 차렸다. 스스로를 \"대중이 준 돈을 전달하는 심부름꾼\"이라 낮춰 부른 장나라는 이러한 공로를 인정받아 2025년 대통령 표창을 받았다.\n\n출처: 뉴시스 / https://n.news.naver.com/article/003/0014394232"
+   "feed": "뉴스 04. [속보]횡단보도 건너던 고3 여학생, 우회전 레미콘 트럭에 치여 숨져\n\n횡단보도를 건너던 고3 여학생이 우회전하던 레미콘 트럭에 치여 숨지는 사고가 발생했다. 경찰 등에 따르면 21일 오후 1시 16분쯤 대구 동구 동대구IC 인근에서 동촌유원지 방면으로 향하던 레미콘 트럭이 망우당네거리에서 우회전하던 중 횡단보도를 건너던 A 양을 들이받았다. 사고 피해를 본 A 양은 현장에서 사망한 것으로 나타났다.\n\n조사 결과 사고 현장에 설치된 신호등은 모두 정상 작동했으며, A 양은 보행자 신호가 들어온 뒤 횡단보도를 건너다가 변을 당했다. 레미콘 트럭 운전자 B(60대) 씨에게서 음주나 약물복용 등 정황은 없었던 것으로 확인됐다. 경찰 관계자는 “B 씨는 ‘우회전 과정에서 미처 A 양을 보지 못했다’고 진술했다”며 “자세한 사고 경위를 조사하고 있다”고 밝혔다.\n\n출처: 문화일보 / https://n.news.naver.com/article/021/0002841599"
   },
   {
    "no": 6,
    "kind": "point",
    "label": "뉴스 05",
    "file": "06.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-21/06.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-21/06.png",
-   "pngBytes": 1032399,
-   "title": "정점식 “李-트럼프 회담, ‘마러라고 참사’...전형적인 호구외교”",
-   "summary": "정점식 국민의힘 원내대표가 20일 페이스북에 “이재명 대통령과 트럼프 대통령의 한미정상회담은 그야말로 ‘마러라고 참사’였다”며 “전형적인 호구외교”라고 썼다. 정…",
-   "summary_long": "정점식 국민의힘 원내대표가 20일 페이스북에 “이재명 대통령과 트럼프 대통령의 한미정상회담은 그야말로 ‘마러라고 참사’였다”며 “전형적인 호구외교”라고 썼다. 정 원내대표는 “이재명 대통령이 사상 초유의 대법원장 탄핵과 장관급 인사 참사로 인한 정국의 혼란에 철저히 침묵하며 해외 순방을 떠났지만, 외교는 내치보다 더 심각한 참사의 연속”이라고 했다. 그는 “우선 마이애미에서 페루로 갔다가 다시 부랴부랴 마이애미로 와서 정상회담을 가진 것부터 정상적인 외교 일정의 모습이 아니었다”고 했다.\n\n그러면서 “이번 정상회담은 대미 투자 1호 사업 텍사스 가스복합화력발전소에 대한 76억 달러 추가 송금에 이어, 삼성전자가 텍사스 반도체 투자 규모를 최대1330억 달러로 확대한다는 결정 뒤에 어렵사리 성사된 것”이라며 “이처럼 값비싼 마러라고 리조트 입장료를 지불하고 받아온 것은 미국의 대한 무역적자… 이어 “트럼프 대통령은 ‘한국이 상응하는 대가를 지불해야’ 한다고 압박하면서, 주한미군 철수 가능성까지 언급했다”며 “회담이 끝나고 한미 정상 간에 어떤 구체적인 합의가 있었다는 발표도 없이 청구서만 받고 온 것, 말 그대로 혹 떼러 갔다가 혹 붙이고 온 격이다”고 했다. 정 원내대표는 “미국에 하나씩, 하나씩 계속 퍼주면서, 얻는 것은 하나도 없는 전형적인 호구외교”라며 “정부는 치지도 못할 골프를 준비할 것이 아니라, 실질적인 정상회담을 준비했어야 했다”고 했다.",
-   "press": "조선비즈",
-   "source": "조선비즈",
-   "link": "https://n.news.naver.com/article/366/0001212803",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-22/06.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-22/06.png",
+   "pngBytes": 580984,
+   "title": "오세훈 “한미정상회담 보고 등골 서늘…마지막 골든타임 놓쳤다”",
+   "summary": "",
+   "summary_long": "",
+   "press": "매일경제",
+   "source": "매일경제",
+   "link": "https://n.news.naver.com/article/009/0005780558",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 05. 정점식 “李-트럼프 회담, ‘마러라고 참사’...전형적인 호구외교”\n\n정점식 국민의힘 원내대표가 20일 페이스북에 “이재명 대통령과 트럼프 대통령의 한미정상회담은 그야말로 ‘마러라고 참사’였다”며 “전형적인 호구외교”라고 썼다. 정 원내대표는 “이재명 대통령이 사상 초유의 대법원장 탄핵과 장관급 인사 참사로 인한 정국의 혼란에 철저히 침묵하며 해외 순방을 떠났지만, 외교는 내치보다 더 심각한 참사의 연속”이라고 했다. 그는 “우선 마이애미에서 페루로 갔다가 다시 부랴부랴 마이애미로 와서 정상회담을 가진 것부터 정상적인 외교 일정의 모습이 아니었다”고 했다.\n\n그러면서 “이번 정상회담은 대미 투자 1호 사업 텍사스 가스복합화력발전소에 대한 76억 달러 추가 송금에 이어, 삼성전자가 텍사스 반도체 투자 규모를 최대1330억 달러로 확대한다는 결정 뒤에 어렵사리 성사된 것”이라며 “이처럼 값비싼 마러라고 리조트 입장료를 지불하고 받아온 것은 미국의 대한 무역적자… 이어 “트럼프 대통령은 ‘한국이 상응하는 대가를 지불해야’ 한다고 압박하면서, 주한미군 철수 가능성까지 언급했다”며 “회담이 끝나고 한미 정상 간에 어떤 구체적인 합의가 있었다는 발표도 없이 청구서만 받고 온 것, 말 그대로 혹 떼러 갔다가 혹 붙이고 온 격이다”고 했다. 정 원내대표는 “미국에 하나씩, 하나씩 계속 퍼주면서, 얻는 것은 하나도 없는 전형적인 호구외교”라며 “정부는 치지도 못할 골프를 준비할 것이 아니라, 실질적인 정상회담을 준비했어야 했다”고 했다.\n\n출처: 조선비즈 / https://n.news.naver.com/article/366/0001212803"
+   "feed": "뉴스 05. 오세훈 “한미정상회담 보고 등골 서늘…마지막 골든타임 놓쳤다”\n\n\n\n출처: 매일경제 / https://n.news.naver.com/article/009/0005780558"
   },
   {
    "no": 7,
    "kind": "point",
    "label": "뉴스 06",
    "file": "07.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-21/07.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-21/07.png",
-   "pngBytes": 681787,
-   "title": "국힘 “한미정상회담, 안보 불안만 키운 ‘호구 외교’…값비싼 마러라고 리조트 입장료 지불하고 받아온 건 美무역적자 해소 요구라는 더 비싼 청구서뿐”",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-22/07.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-22/07.png",
+   "pngBytes": 588861,
+   "title": "\"고대생 다수 강남 부유층\" 교수가 이런 말…진중권 \"너희는 지방대냐?\"",
    "summary": "",
    "summary_long": "",
-   "press": "강원일보",
-   "source": "강원일보",
-   "link": "https://n.news.naver.com/article/087/0001239201",
+   "press": "JTBC",
+   "source": "JTBC",
+   "link": "https://n.news.naver.com/article/437/0000526547",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 06. 국힘 “한미정상회담, 안보 불안만 키운 ‘호구 외교’…값비싼 마러라고 리조트 입장료 지불하고 받아온 건 美무역적자 해소 요구라는 더 비싼 청구서뿐”\n\n\n\n출처: 강원일보 / https://n.news.naver.com/article/087/0001239201"
+   "feed": "뉴스 06. \"고대생 다수 강남 부유층\" 교수가 이런 말…진중권 \"너희는 지방대냐?\"\n\n\n\n출처: JTBC / https://n.news.naver.com/article/437/0000526547"
   },
   {
    "no": 8,
    "kind": "point",
    "label": "뉴스 07",
    "file": "08.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-21/08.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-21/08.png",
-   "pngBytes": 668440,
-   "title": "오세훈 “사법부마저 무너지면 대한민국은 ‘일권 국가’로 전락\"…李 대통령에 대법원장 탄핵 반대·공소취소 불가 약속·국정혼란 사과 요구",
-   "summary": "",
-   "summary_long": "",
-   "press": "강원일보",
-   "source": "강원일보",
-   "link": "https://n.news.naver.com/article/087/0001239164",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-22/08.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-22/08.png",
+   "pngBytes": 2605734,
+   "title": "홍준표 \"보수 대통령 세사람 잡아먹은 한동훈, 보수재건 운운…역겹다\"",
+   "summary": "20일 홍 전 시장은 자신의 사회관계망서비스에 글을 올려 \"장동혁 대표의 비유가 적절하게 다가오는 건 그 흙탕물이 보수 출신 대통령 박근혜, 이명박, 윤석열 세 사람이나…",
+   "summary_long": "이준형 = 홍준표 전 대구시장이 한동훈 무소속 의원을 겨냥해 \"생수에 흙탕물을 섞으면 모두 흙탕물이 된다\"고 비판했다. 20일 홍 전 시장은 자신의 사회관계망서비스(SNS)에 글을 올려 \"장동혁 대표의 비유가 적절하게 다가오는 건 그 흙탕물이 보수 출신 대통령 박근혜, 이명박, 윤석열 세 사람이나 잡아 먹은 者(사람 자)라는 거다\"며 이같이 밝혔다. 이어 \"그런 者가 보수 재건 운운하는 것은 참으로 역겹다\"며 \"그냥 '관종'일 뿐인 者를 그럴듯하게 포장해 본들 그 者는 배신자 프레임에서 벗어나지 못한다\"고 지적했다.\n\n끝으로 홍 전 시장은 \"단테는 신곡에서 지옥의 마지막 단계인 9단계 얼음 지옥 코키투스에 배신을 배치할 정도로 배신죄는 씻을 수 없는 거다\"고 덧붙였다. 한편 장동혁 국민의힘 대표는 같은 날 오후 서울 신촌 대학가에서 열린 사법독립 수호 캠페인 현장에서 친한동훈계와의 연대 가능성을 묻는 질문에 \"10리터(L) 생수통에 0.5L 생수가 부족하다고 해서 거기에 흙탕물을 넣을 수 없지 않겠는가\"라고 비유한 바 있다.",
+   "press": "뉴시스",
+   "source": "뉴시스",
+   "link": "https://n.news.naver.com/article/003/0014395777",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 07. 오세훈 “사법부마저 무너지면 대한민국은 ‘일권 국가’로 전락\"…李 대통령에 대법원장 탄핵 반대·공소취소 불가 약속·국정혼란 사과 요구\n\n\n\n출처: 강원일보 / https://n.news.naver.com/article/087/0001239164"
+   "feed": "뉴스 07. 홍준표 \"보수 대통령 세사람 잡아먹은 한동훈, 보수재건 운운…역겹다\"\n\n이준형 = 홍준표 전 대구시장이 한동훈 무소속 의원을 겨냥해 \"생수에 흙탕물을 섞으면 모두 흙탕물이 된다\"고 비판했다. 20일 홍 전 시장은 자신의 사회관계망서비스(SNS)에 글을 올려 \"장동혁 대표의 비유가 적절하게 다가오는 건 그 흙탕물이 보수 출신 대통령 박근혜, 이명박, 윤석열 세 사람이나 잡아 먹은 者(사람 자)라는 거다\"며 이같이 밝혔다. 이어 \"그런 者가 보수 재건 운운하는 것은 참으로 역겹다\"며 \"그냥 '관종'일 뿐인 者를 그럴듯하게 포장해 본들 그 者는 배신자 프레임에서 벗어나지 못한다\"고 지적했다.\n\n끝으로 홍 전 시장은 \"단테는 신곡에서 지옥의 마지막 단계인 9단계 얼음 지옥 코키투스에 배신을 배치할 정도로 배신죄는 씻을 수 없는 거다\"고 덧붙였다. 한편 장동혁 국민의힘 대표는 같은 날 오후 서울 신촌 대학가에서 열린 사법독립 수호 캠페인 현장에서 친한동훈계와의 연대 가능성을 묻는 질문에 \"10리터(L) 생수통에 0.5L 생수가 부족하다고 해서 거기에 흙탕물을 넣을 수 없지 않겠는가\"라고 비유한 바 있다.\n\n출처: 뉴시스 / https://n.news.naver.com/article/003/0014395777"
   },
   {
    "no": 9,
    "kind": "outro",
    "label": "뒷장",
    "file": "09.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-21/09.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-21/09.png",
-   "pngBytes": 1345977
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-22/09.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-22/09.png",
+   "pngBytes": 1345875
   }
  ],
- "caption": "📰 12월 21일 오늘의 뉴스\n\n1. \"김혜경 여사 골프 잘 친다\"…주진우 “트럼프가 내 골프 영상 본듯…뿌듯”\n   이재명 대통령과 도널드 트럼프 미국 대통령이 18일 미국 플로리다 팜비치에 위치한 마러라고 리조트에서 열린 한·미 정상회담에 앞서 골프 회동 성사 관련 질문에 답하고…\n2. 이하늘 폭발 “김민석·한준호·강유정 어질어질, 이재명 변했다”…유시민엔 ‘애착’\n   김민석 맹폭 “똥 뿌렸다”…柳와는 ‘낚시 여행’DJ DOC 출신 가수 이하늘이 최근 이재명 대통령이 임명 강행한 한준호 행정안전부 장관 학력·경력 부풀리기 논란을 두고…\n3. 이재명 대통령 \"한은 지방이전, 이제 와서 '나만 빼고'?\" 연일 압박\n   노조는 여론전 \"신현송 총재와도 한 마음 확인\"이재명 대통령이 한국은행의 지방이전 반대 움직임을 정면 비판하며 공공기관 지방이전 방침을 재확인했다. 이어 한은이 그간…\n4. 장나라, 일산 10억 아파트에 25년째 거주…수백억 수입의 행방은\n   방송국·공항 가까웠던 일산, 25년째 지켜온 삶의 터전장나라의 보금자리는 일산신도시의 상징인 일산호수공원과 가까운 아파트다. 장나라는 2022년 드라마 'VIP'…\n5. 정점식 “李-트럼프 회담, ‘마러라고 참사’...전형적인 호구외교”\n   정점식 국민의힘 원내대표가 20일 페이스북에 “이재명 대통령과 트럼프 대통령의 한미정상회담은 그야말로 ‘마러라고 참사’였다”며 “전형적인 호구외교”라고 썼다. 정…\n6. 국힘 “한미정상회담, 안보 불안만 키운 ‘호구 외교’…값비싼 마러라고 리조트 입장료 지불하고 받아온 건 美무역적자 해소 요구라는 더 비싼 청구서뿐”\n7. 오세훈 “사법부마저 무너지면 대한민국은 ‘일권 국가’로 전락\"…李 대통령에 대법원장 탄핵 반대·공소취소 불가 약속·국정혼란 사과 요구\n\n🗣 “금리 결정 등 정책의 독립성은 철저히 보장하겠지만, 그것이 공공기관 지방이전이라는 국가적 정책의 예외 근거가 될 수는 없다”\n이 발언을 그대로 실은 보도 10건 · 연합뉴스 · 전남일보|진일보 · 연합뉴스TV · 경향신문\n· 연합뉴스 — 李대통령,한은에 \"지방이전 협조해야…정책독립, 예외근거 아냐\"\n· 전남일보|진일보 — [사설]한국은행도 지방 이전 예외 없다\n· 연합뉴스TV — 이 대통령 \"지방이전, 국가의 백년지대계를 위해 불가피\"\n· 경향신문 — “한은의 독립적 업무수행, 세종·대구에선 안 되나”\n· 연합인포맥스 — 李대통령, 한은 지방이전 논란에 \"정책 독립성이 예외 근거 될 수 없어\"\n\n자세한 내용은 각 카드에서 확인하세요.\n\n#뉴스 #뉴스요약 #시사 #대학생 #오늘의뉴스 #뉴보대 #한국대학생포럼 #대통령실 #법원\n\n출처: 강원일보, 뉴시스, 디지털타임스, 부산일보, 비즈워치, 조선비즈"
+ "caption": "📰 12월 22일 오늘의 뉴스\n\n1. 고대생 임영웅 \"학생총회를 질 낮은 싸움으로 끌어내리지 말라\"\n   지금은 제가 이제 직접 연서명을 모아서 총회를 열도록 했던 사람으로서 이제 사람이 달라졌냐라고 했을 때 사람이 같은 사람이 이제 참석한 것이 아니다라고 했을 때 사람이…\n2. 최민희 \"민주당에 민주가 없다…김민석·송영길 직접 징계 청원\"\n   최민희 더불어민주당 수석최고위원이 당 윤리심판원의 중징계 재심 심의를 앞두고 \"민주당에 민주가 없다\" \"민주당은 길을 잃었다\"고 작심 비판했다. 이어 김민석호 민주당이…\n3. [제보는Y] 입주 2주 앞두고 '날벼락'...신축 아파트에 무슨 일?\n   전북 군산의 한 신축 아파트가 입주를 불과 보름 앞두고 입주 일정을 미뤘습니다. 단지로 들어가는 진입도로에 문제가 생겼기 때문인데, 입주 예정자들은 갑작스러운 통보에…\n4. [속보]횡단보도 건너던 고3 여학생, 우회전 레미콘 트럭에 치여 숨져\n   횡단보도를 건너던 고3 여학생이 우회전하던 레미콘 트럭에 치여 숨지는 사고가 발생했다. 경찰 등에 따르면 21일 오후 1시 16분쯤 대구 동구 동대구IC 인근에서…\n5. 오세훈 “한미정상회담 보고 등골 서늘…마지막 골든타임 놓쳤다”\n6. \"고대생 다수 강남 부유층\" 교수가 이런 말…진중권 \"너희는 지방대냐?\"\n7. 홍준표 \"보수 대통령 세사람 잡아먹은 한동훈, 보수재건 운운…역겹다\"\n   20일 홍 전 시장은 자신의 사회관계망서비스에 글을 올려 \"장동혁 대표의 비유가 적절하게 다가오는 건 그 흙탕물이 보수 출신 대통령 박근혜, 이명박, 윤석열 세 사람이나…\n\n🗣 “민주적 절차가 살아 있고 옳고 그름의 기준이 분명하며 국민 앞에 정직하고 누구에게나 공정한 민주당이어야 한다. 그것이 총선승리와 정권 재창출의 선결 조건”\n이 발언을 그대로 실은 보도 10건 · 시사저널 · 머니투데이 · 굿모닝충청 · 뉴시스\n· 시사저널 — 최민희 “민주당에 민주가 없다…김민석·송영길 직접 징계 청원”\n· 머니투데이 — 최민희, 김민석·한준호·송영길 저격 \"민주당 솔직·공정하지 않아\"\n· 굿모닝충청 — 윤리위 재심 앞둔 최민희의 '작심 비판'\n· 뉴시스 — 재심 앞둔 최민희 \"민주당에 '민주' 없어…윤심원, 이해관계 따라 정치생명 좌우 안 돼\"\n· OhmyNews — 재심 앞둔 최민희 \"민주당의 민주주의 안녕 못해\"\n\n자세한 내용은 각 카드에서 확인하세요.\n\n#뉴스 #뉴스요약 #시사 #대학생 #오늘의뉴스 #뉴보대 #한국대학생포럼 #대통령실\n\n출처: JTBC, YTN, 노컷뉴스, 뉴시스, 매일경제, 문화일보, 시사저널"
 }
