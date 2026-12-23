@@ -1,227 +1,210 @@
 {
- "date": "2026-12-22",
- "generated_at": "2026-12-22T12:38:14+09:00",
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T12:00:34+09:00",
  "mode": "daily",
- "window_start": "2026-12-21T00:00:00+09:00",
- "window_end": "2026-12-21T23:59:59+09:00",
+ "window_start": "2026-12-22T00:00:00+09:00",
+ "window_end": "2026-12-22T23:59:59+09:00",
  "outro": true,
  "items": [
   {
-   "title": "고대생 임영웅 \"학생총회를 질 낮은 싸움으로 끌어내리지 말라\"",
-   "source": "노컷뉴스",
-   "url": "https://n.news.naver.com/article/079/0004222207",
-   "published_at": "2026-12-21T09:37:08+09:00",
+   "title": "前 국힘 의원 110명 \"탄핵 철회·한준호 파면…당은 대통합해야\"",
+   "source": "뉴스1",
+   "url": "https://n.news.naver.com/article/421/0009358652",
+   "published_at": "2026-12-22T10:46:26+09:00",
    "section_id": "100",
    "view_rank": 1,
    "selection": "정치",
-   "summary": "지금은 제가 이제 직접 연서명을 모아서 총회를 열도록 했던 사람으로서 이제 사람이 달라졌냐라고 했을 때 사람이 같은 사람이 이제 참석한 것이 아니다라고 했을 때 사람이…",
-   "summary_long": "■ 대담 : 임영웅 (고려대 국어교육과 학생 (총회 대표 소집 요구인)). ◆ 임영웅> 지금 정말로 더 많은 대학으로 학생총회가 확산이 되고 있거나 아니면 이제 점점 많은 대학의 연대를 통해 공동 행동에 참여하고 있는 모습을 보고 있고, 고려대학교가 이제 소위 말하는 퍼스트 펭귄이 되었다고 주변에서 이야기하기도 합니다. 그래서 제가 학생총회를 열 수 있도록 소집 요구를 받는 것이 제가 할 수 있는 일이라고 생각을 했고, 또 그것이 최선이라고 생각했습니다.\n\n◆ 임영웅> 총회라는 자리가 기본적으로 특히 학생총회라는 자리는 고려대학교의 최고 의사결정 기구입니다. 지금은 제가 이제 직접 연서명을 모아서 총회를 열도록 했던 사람으로서 이제 사람이 달라졌냐라고 했을 때 사람이 같은 사람이 이제 참석한 것이 아니다라고 했을 때 사람이 달라질 수는 있습니다만 그 사건 자체, 그러니까 총회에 참석하는 이유나 본질 자체는 잘못된 상황에 대해서 목소리를 내야 한다는 그 의식… ◆ 임영웅> 어떤 정치적 사안이나 정치적 문제에 대해서 이제 특정 세대나 아니면 특정 계층의 반발 혹은 규탄 이런 일이 있을 때 정치권들은 늘 우리는 이런 집단의 목소리를 아주 무겁게 지켜보고 경청하겠습니다라는 발언을 종종 하곤 합니다.",
-   "press": "노컷뉴스",
-   "photo": "01.jpg"
+   "summary": "김무성·이재오·유승민·정병국·하태경·이인제 등 전 국민의힘 의원 110명은 22일 조희대 대법원장 탄핵소추 즉각 철회와 한준호 행정안전부 장관 파면을 이재명 정권에…",
+   "summary_long": "김무성·이재오·유승민·정병국·하태경·이인제 등 전 국민의힘 의원 110명은 22일 조희대 대법원장 탄핵소추 즉각 철회와 한준호 행정안전부 장관 파면을 이재명 정권에 촉구했다. 이들은 먼저 현 국정 상황에 대해 \"이재명 정권의 폭주로 대한민국이 백척간두의 위기\"라고 진단했다. 이들은 \"대법원장을 탄핵하면서 헌법을 유린하고 '조작기소 특검법'이란 위헌 악법을 만들어 법이 '권력의 시녀'가 됐다\"며 \"헌정의 근간인 '삼권분립'이 무너졌다\"고 지적했다.\n\n이어 \"국민은 집값과 전월세 폭등, 물가 걱정, 청년들의 일자리 실종, 주가 폭락, 소상공인과 자영업자들의 심각한 불경기에 희망을 잃었다\"며 \"이재명 정부 들어서 안보가 엉망이 되고 반미주의 정치인들에 의한 무리한 전시작전통제권(전작권) 전환의 추진으로 한미동맹이 심각한 위기\"라고 비판했다. 이들은 △대법원장 탄핵 소추 즉각 철회 △한 장관 즉각 파면 △이재명 대통령의 공소취소하지 않겠다는 대국민 약속 △성급한 전작권 전환 추진 즉각 중단을 정권에 촉구했다. 이들은 \"국민의힘이 2028년 총선에서 승리해야 대한민국을 위기에서 구할 수 있다\"며 \"지금은 자신을 위한 소리(小利)를 버리고 나라와 국민을 위한 대의(大義)를 생각해야 한다\"고 말했다.",
+   "quotes": [
+    "이재명 정부 들어서 안보가 엉망이 되고 반미주의 정치인들에 의한 무리한 전시작전통제권(전작권) 전환의 추진으로 한미동맹이 심각한 위기",
+    "국민은 집값과 전월세 폭등, 물가 걱정, 청년들의 일자리 실종, 주가 폭락, 소상공인과 자영업자들의 심각한 불경기에 희망을 잃었다",
+    "대법원장을 탄핵하면서 헌법을 유린하고 '조작기소 특검법'이란 위헌 악법을 만들어 법이 '권력의 시녀'가 됐다"
+   ],
+   "press": "뉴스1",
+   "photo": "01.jpg",
+   "quoted": {
+    "quote": "대법원장을 탄핵하면서 헌법을 유린하고 '조작기소 특검법'이란 위헌 악법을 만들어 법이 '권력의 시녀'가 됐다",
+    "n": 1,
+    "verified": 0,
+    "items": [
+     {
+      "press": "MSN(재배포)",
+      "title": "보수진영 전 의원 110명 \"탄핵 철회·한준호 파면…국민의힘은 대통합해야\"",
+      "link": "https://www.msn.com/ko-kr/video/news/%EB%B3%B4%EC%88%98%EC%A7%84%EC%98%81-%EC%A0%84-%EC%9D%98%EC%9B%90-110%EB%AA%85-%ED%83%84%ED%95%B5-%EC%B2%A0%ED%9A%8C%C2%B7%ED%95%9C%EC%A4%80%ED%98%B8-%ED%8C%8C%EB%A9%B4%E2%80%A6%EA%B5%AD%EB%AF%BC%EC%9D%98%ED%9E%98%EC%9D%80-%EB%8C%80%ED%86%B5%ED%95%A9%ED%95%B4%EC%95%BC/vi-AA2k64PS"
+     }
+    ]
+   }
   },
   {
-   "title": "최민희 \"민주당에 민주가 없다…김민석·송영길 직접 징계 청원\"",
-   "source": "시사저널",
-   "url": "https://n.news.naver.com/article/586/0000144802",
-   "published_at": "2026-12-21T15:21:07+09:00",
+   "title": "'선배들의 충고?' 김무성·이재오 등 전직 의원 110명 성명 내고 \"여당에 더 강하게 맞서라\"",
+   "source": "대구MBC",
+   "url": "https://n.news.naver.com/article/657/0000058888",
+   "published_at": "2026-12-22T14:47:10+09:00",
    "section_id": "100",
-   "view_rank": 1,
+   "view_rank": 2,
    "selection": "정치",
-   "summary": "최민희 더불어민주당 수석최고위원이 당 윤리심판원의 중징계 재심 심의를 앞두고 \"민주당에 민주가 없다\" \"민주당은 길을 잃었다\"고 작심 비판했다. 이어 김민석호 민주당이…",
-   "summary_long": "최민희 더불어민주당 수석최고위원이 당 윤리심판원의 중징계 재심 심의를 앞두고 \"민주당에 민주가 없다\" \"민주당은 길을 잃었다\"고 작심 비판했다. 이어 김민석호 민주당이 당면한 위기 요인을 짚으며 친명(親이재명)계 핵심 인사들로 꼽히는 김민석 대표, 한준호 행정안전부 장관, 송영길 의원 등을 차례로 저격했다. 최 최고위원은 21일 국회 소통관 기자회견에서 \"지난 몇 개월 동안 당원들은 제게 민주당의 민주주의가 안녕한지 물어왔다.\n\n지금의 민주당은 위기고 그 본질은 신뢰 붕괴\"라며 \"당 지도부부터 장관 후보자의 청문회 태도까지 왜 민주당은 그토록 솔직담백하지 못한 것이냐\"고 비판했다. 제게 내려진 당원권 정지 2년은 민주당 정치인으로서 정치적 사형선고나 다름없다\"며 \"그런데 중앙당 윤리심판원은 원심과 재심의 심판 단위가 동일하다. 한편 최 최고위원은 이날 당 윤리심판원의 재심 심의에서 당원권 정지 2년 징계가 확정될 경우 최고위원직을 상실하고 2028년 총선에서 민주당 후보로 출마할 수 없게 된다.",
+   "summary": "국민의힘 전직 의원 110명이 함께 성명을 내고, 보수 진영이 하나로 뭉쳐 여당에 더 강하게 맞서 싸워야 한다고 목소리를 높였습니다. 김무성·이재오 상임고문 등 국민의힘…",
+   "summary_long": "국민의힘 전직 의원 110명이 함께 성명을 내고, 보수 진영이 하나로 뭉쳐 여당에 더 강하게 맞서 싸워야 한다고 목소리를 높였습니다. 김무성·이재오 상임고문 등 국민의힘 전직 의원들은 12월 22일 국회 소통관에서 기자회견을 열고, 갈라져 싸우다가는 다 함께 무너진다며 당 안의 화합을 호소했습니다. 회견 직후 기자들과 만난 김무성 상임고문은, 친한동훈계 등과의 통합 요구를 '흙탕물'에 빗댄 장동혁 대표의 발언을 두고 \"그런 철없는 발언에는 대응하지 않겠다\"며 강하게 비판했습니다.\n\n앞서 장동혁 대표는 무소속 한동훈 의원 등 친한계와 힘을 합칠 수 있느냐는 질문에 \"10리터 생수통에 0.5리터가 모자란다고 흙탕물을 넣을 수는 없지 않느냐\"며 선을 그었습니다. 이 자리에서 김 상임고문이 \"제발 하나로 뭉쳐 힘껏 싸워 이겨달라는 이야기가 굉장히 많다\"고 말했고, 장 대표는 \"회견과 브리핑 내용을 다 봤다\"고 답하며 메모를 하며 두 원로의 말을 귀 기울여 들었습니다. 이재오 상임고문도 \"야당 의석 100명은 적은 숫자가 아니며, 100명이 하나가 되면 정국을 바꾼다\"며 당이 하나로 뭉쳐 싸워야 한다고 조언했습니다.",
    "quotes": [
-    "김 대표는 3자 비밀연합 허위사실 유포로 당 대표 선거를 혼탁하게 했고 다른 후보를 지지하고 전당대회 과정에서 '붕어 아이큐' 등 다른 후보를 모욕한 송 의원도 저와 같은 잣대로 평가받아야 한다",
-    "민생은 개혁 없이 회복되지 못한다. 당장 민주당이 할 일은 거대기업과 사법카르텔에 희생되는 쿠팡 노동자를 위해 사법개혁에 나서는 등 구조적이며 구체적인 민생개혁이어야 한다",
-    "민주적 절차가 살아 있고 옳고 그름의 기준이 분명하며 국민 앞에 정직하고 누구에게나 공정한 민주당이어야 한다. 그것이 총선승리와 정권 재창출의 선결 조건"
+    "야당 의석 100명은 적은 숫자가 아니며, 100명이 하나가 되면 정국을 바꾼다",
+    "10리터 생수통에 0.5리터가 모자란다고 흙탕물을 넣을 수는 없지 않느냐",
+    "제발 하나로 뭉쳐 힘껏 싸워 이겨달라는 이야기가 굉장히 많다"
    ],
-   "press": "시사저널",
-   "photo": "02.jpg",
+   "press": "대구MBC",
+   "photo": "02.jpg"
+  },
+  {
+   "title": "\"월 100만원 줄게\"…'골프 와이프' 제안한 남자의 최후 [판결문 속의 세상]",
+   "source": "한국경제",
+   "url": "https://n.news.naver.com/article/015/0005368308",
+   "published_at": "2026-12-22T06:01:12+09:00",
+   "section_id": "102",
+   "view_rank": 1,
+   "selection": "경제·시사",
+   "prep_error": "The read operation timed out"
+  },
+  {
+   "title": "[단독] \"바지·속옷 벗기고 추행도\"...가해 병사들 경찰 수사",
+   "source": "YTN",
+   "url": "https://n.news.naver.com/article/052/0002450106",
+   "published_at": "2026-12-22T05:12:09+09:00",
+   "section_id": "102",
+   "view_rank": 1,
+   "selection": "경제·시사",
+   "prep_error": "The read operation timed out"
+  },
+  {
+   "title": "국힘 원로들 “대통합하라” 쓴소리에도… 장동혁은 “대체 어디까지”",
+   "source": "세계일보",
+   "url": "https://n.news.naver.com/article/022/0004185080",
+   "published_at": "2026-12-22T18:11:06+09:00",
+   "section_id": "100",
+   "view_rank": 4,
+   "comment_count": 318,
+   "comment_agree": 231,
+   "comment_disagree": 41,
+   "division_balance": 0.301471,
+   "division_score": 1.691091,
+   "selection": "찬반 쟁점",
+   "prep_error": "The read operation timed out"
+  },
+  {
+   "title": "김민석, 대학생 행진 앞두고 긴급회견‥\"주제·방식 상관없이 대화\"",
+   "source": "MBC",
+   "url": "https://n.news.naver.com/article/214/0001543663",
+   "published_at": "2026-12-22T10:36:58+09:00",
+   "section_id": "100",
+   "view_rank": 3,
+   "comment_count": 1196,
+   "comment_agree": 208,
+   "comment_disagree": 35,
+   "division_balance": 0.288066,
+   "division_score": 1.583546,
+   "selection": "찬반 쟁점",
+   "summary": "내일 조희대 대법원장 탄핵소추를 규탄하는 전국 대학총학생회 공동행동의 국회 행진이 예정된 가운데 김민석 더불어민주당 대표가 \"방식과 주제에 상관없이 학생들과 만나…",
+   "summary_long": "내일 조희대 대법원장 탄핵소추를 규탄하는 전국 대학총학생회 공동행동의 국회 행진이 예정된 가운데 김민석 더불어민주당 대표가 \"방식과 주제에 상관없이 학생들과 만나 소통하기를 희망한다\"고 밝혔습니다. 김 대표는 오늘 국회에서 긴급 기자회견을 열고 \"이번 청년들의 움직임을 민주당에 대한 포괄적인 주문과 질책으로 이해하고 해석하겠다\"며 \"청년과의 대화를 한층 확대하는 계기로 삼겠다\"고 말했습니다. 김 대표는 \"민주당은 오랜 인내와 숙고 끝에 조 대법원장 탄핵을 결정했지만 그 과정에서 국민과 더 많은 소통 노력과 공감대 형성이 필요했다는 지적을 겸허히 받아들인다\"며 자세를 낮췄습니다.\n\n이어 \"헌법재판소의 판단을 구하는 것과 동시에 국민과의 소통, 특히 대학가를 중심으로 하는 청년과의 대화에 더 많은 노력을 기울이겠다\"고 약속했습니다. 그러면서 \"어떤 주제든 제약 없이 터놓고 학생들과 논의하겠다\"며 \"모든 방식을 열어 두고 학생들의 목소리를 주의 깊게 경청하며 진지한 자세로 대화와 토론에 임하겠다\"고 덧붙였습니다. 또, 당내에서 학생들 주장에 '이해되지 않는다'는 반응이 나오는 것을 두고는 \"탄핵 찬성도 있고 반대도 있는 것처럼 학생들 의견에 이해 못 하는 경우도 있는 게 우리의 현실\"이라면서도 \"대화가 지속될 수 있게 상대를 존중하는 건 중요하다\"고 답했습니다.",
+   "quotes": [
+    "민주당은 오랜 인내와 숙고 끝에 조 대법원장 탄핵을 결정했지만 그 과정에서 국민과 더 많은 소통 노력과 공감대 형성이 필요했다는 지적을 겸허히 받아들인다",
+    "헌법재판소의 판단을 구하는 것과 동시에 국민과의 소통, 특히 대학가를 중심으로 하는 청년과의 대화에 더 많은 노력을 기울이겠다",
+    "모든 방식을 열어 두고 학생들의 목소리를 주의 깊게 경청하며 진지한 자세로 대화와 토론에 임하겠다"
+   ],
+   "press": "MBC",
+   "photo": "06.jpg",
    "quoted": {
-    "quote": "민주적 절차가 살아 있고 옳고 그름의 기준이 분명하며 국민 앞에 정직하고 누구에게나 공정한 민주당이어야 한다. 그것이 총선승리와 정권 재창출의 선결 조건",
+    "quote": "헌법재판소의 판단을 구하는 것과 동시에 국민과의 소통, 특히 대학가를 중심으로 하는 청년과의 대화에 더 많은 노력을 기울이겠다",
     "n": 10,
     "verified": 0,
     "items": [
      {
-      "press": "시사저널",
-      "title": "최민희 “민주당에 민주가 없다…김민석·송영길 직접 징계 청원”",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04aVZWbjI5SnFCQ05VSGtJc2FUc2o5UldBdzdHR1FOMjQ0TjM1QmFnQW1yT2N6SDl6UWFLeHdLRUZBTERpV2lNV0lJRmZIYm9UcVJIZmI1WXBCdVJhSnc2dHUwazJjaWIyYjlUTkFRZ9IBc0FVX3lxTE12WDRneVBzcTBiaG9STHVLSTh3X0JpcllUU2hmS1BWdktIdWVtUG9VTjdtRUgzeEhUTXhNVVBXbWxqUE5vWjNJc1FCVE9yaFA3YWJrMlFJTktLZkxMV095YzFYYllaNUJZZTVCWWVaOUZiRzg?oc=5"
+      "press": "이데일리",
+      "title": "대학가 공동행동 움직임에...김민석 \"청년 대화에 더 노력 기울이겠다\"",
+      "link": "https://www.edaily.co.kr/News/Read?newsId=03050406645681144"
      },
-     {
-      "press": "머니투데이",
-      "title": "최민희, 김민석·한준호·송영길 저격 \"민주당 솔직·공정하지 않아\"",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ldnlxd2QwTEU3NU1ZMmxmM0pCa05fSGM3U0tGbVB1aXRoTk9pWTUwVUJwNGNfQTU3b093Q0pWNkRYNWh4X1ZlSXVXOTNHcHZpMU1UWHlnbUpqMlJRTG1nS2l0bTFPcGQ5a0JwUdIBckFVX3lxTE5DXzVzMkV3YjFPN190QVp1aml4V3ExaHBMUXUwSlFvcUR6NTJ5UjNxdlNISHRzTHA5d0tOUXpQUUtHLXM5S0lxUW95ckxWV2I5eXJoS0lTQ2dqWGp1SjNKUkZ6TWtsNGdUT3ltOGw4Uzhvdw?oc=5"
-     },
-     {
-      "press": "굿모닝충청",
-      "title": "윤리위 재심 앞둔 최민희의 '작심 비판'",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE50aU1QMjVUR0N3XzhFdTdjS2hGMG9iS1U3NXBJSmJFQ1ZEYVJPUzQtbm9BaE1TVUJkQkRnX3gzWXU2REZncFpCb3ZxYkRESnFwMlhKWjA5MGJJRXI3WTdSb2ZuanJGZS10dlVEc01OODJzQQ?oc=5"
-     },
-     {
-      "press": "뉴시스",
-      "title": "재심 앞둔 최민희 \"민주당에 '민주' 없어…윤심원, 이해관계 따라 정치생명 좌우 안 돼\"",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rVHlXZUU3RTExeHJUUVhjTHcwXzEwcmd4cm91d2FUblZ4bHNkWjhsZ3dmMkhSRVNQQno2YkMwdllpRElDQVQ3VjlZcDJodDFCVTJxMHlJTEQyeS0wY0MwedIBeEFVX3lxTE5xdXFKdXd5eW9sMWF0a0lSR0Npbm1WZkdvS3pkeVFBOXNHeVdPb3ZCa1BGSkY0bDQ5clpyZFdNT1dScmgwLWtxVHRCemNiSHdUazh1aXE3YU9DS0NHcjVJdGJJR2RBUmFzdTZEcm0wdTZLdmNra2N0Sw?oc=5"
-     },
-     {
-      "press": "OhmyNews",
-      "title": "재심 앞둔 최민희 \"민주당의 민주주의 안녕 못해\"",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MaHEwd1dCQkl6NnpmVUFMZUNULS12LW9xLXZsVVFVOVY2anFXbUpXcl9RaGMzUFlOZU9UMXYzZEhZNlYxMTF6TFNxQnZPcVBmRXptZkFCUUZEa1o3R0pkbG9JRzZqbTBNa3pwRFNRMkpPV21Od0g40gF0QVVfeXFMUFMzV0p3cTJXVW4xN2VNNTQ2b05XaGVQWHRRZDRiNlhNWDJkTkJleXBhcDB2MjlWbHBSdl9DV054cDhVX3BLLVBtWVNuYXhJR0RzZ0lBeV9SLWhCa0JnUWk2QkJKdDNoTGlkeC1jRHVIS0R2bHQ?oc=5"
-     },
-     {
-      "press": "국제뉴스",
-      "title": "최민희, 민주당 윤리심판원 재심 기각에 반발…\"민주·정의·정직·공정 회복해야",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qZkV4VWcwVmt1SEh4MTg3bFlQY3JYeHB2ajA1WUpCN0kwaFI2UG5HdFkybUhQeU9jSGd1M0l1UzY1RnRxczhaRFpQOS1NUUlSMjJyMEJDMEFTbV95bENWbUNwaXBJMEFadFl0UmxR?oc=5"
-     }
-    ]
-   }
-  },
-  {
-   "title": "[제보는Y] 입주 2주 앞두고 '날벼락'...신축 아파트에 무슨 일?",
-   "source": "YTN",
-   "url": "https://n.news.naver.com/article/052/0002449581",
-   "published_at": "2026-12-21T03:49:32+09:00",
-   "section_id": "102",
-   "view_rank": 1,
-   "selection": "경제·시사",
-   "summary": "전북 군산의 한 신축 아파트가 입주를 불과 보름 앞두고 입주 일정을 미뤘습니다. 단지로 들어가는 진입도로에 문제가 생겼기 때문인데, 입주 예정자들은 갑작스러운 통보에…",
-   "summary_long": "전북 군산의 한 신축 아파트가 입주를 불과 보름 앞두고 입주 일정을 미뤘습니다. 단지로 들어가는 진입도로에 문제가 생겼기 때문인데, 입주 예정자들은 갑작스러운 통보에 혼란에 빠졌습니다. 입주가 코앞인데 철거 작업이 한창입니다.\n\n또 지반 침하 등의 원인이 정확히 파악되지 않은 데다, 옹벽을 철거해 다시 지어야 하는 만큼 입주가 더 늦어질 가능성도 배제하지 않고 있습니다. [아파트 입주 예정자 : 그러면 입주민들은 새로운 거주지도 알아봐야 하고 지금 대출했던 실행했던 부분은 어떻게 해야 할지 그것도 막막한 상황이고요.]. 입주 예정자들은 간담회에서 피해 보상과 위약금 없는 계약 해제 등을 요구하고 나섰습니다.",
-   "press": "YTN",
-   "photo": "03.jpg"
-  },
-  {
-   "title": "[속보]횡단보도 건너던 고3 여학생, 우회전 레미콘 트럭에 치여 숨져",
-   "source": "문화일보",
-   "url": "https://n.news.naver.com/article/021/0002841599",
-   "published_at": "2026-12-21T18:08:10+09:00",
-   "section_id": "102",
-   "view_rank": 1,
-   "selection": "경제·시사",
-   "summary": "횡단보도를 건너던 고3 여학생이 우회전하던 레미콘 트럭에 치여 숨지는 사고가 발생했다. 경찰 등에 따르면 21일 오후 1시 16분쯤 대구 동구 동대구IC 인근에서…",
-   "summary_long": "횡단보도를 건너던 고3 여학생이 우회전하던 레미콘 트럭에 치여 숨지는 사고가 발생했다. 경찰 등에 따르면 21일 오후 1시 16분쯤 대구 동구 동대구IC 인근에서 동촌유원지 방면으로 향하던 레미콘 트럭이 망우당네거리에서 우회전하던 중 횡단보도를 건너던 A 양을 들이받았다. 사고 피해를 본 A 양은 현장에서 사망한 것으로 나타났다.\n\n조사 결과 사고 현장에 설치된 신호등은 모두 정상 작동했으며, A 양은 보행자 신호가 들어온 뒤 횡단보도를 건너다가 변을 당했다. 레미콘 트럭 운전자 B(60대) 씨에게서 음주나 약물복용 등 정황은 없었던 것으로 확인됐다. 경찰 관계자는 “B 씨는 ‘우회전 과정에서 미처 A 양을 보지 못했다’고 진술했다”며 “자세한 사고 경위를 조사하고 있다”고 밝혔다.",
-   "quotes": [
-    "B 씨는 ‘우회전 과정에서 미처 A 양을 보지 못했다’고 진술했다",
-    "자세한 사고 경위를 조사하고 있다"
-   ],
-   "press": "문화일보",
-   "photo": "04.jpg",
-   "quoted": {
-    "quote": "B 씨는 ‘우회전 과정에서 미처 A 양을 보지 못했다’고 진술했다",
-    "n": 7,
-    "verified": 0,
-    "items": [
      {
       "press": "연합뉴스",
-      "title": "횡단보도 건너던 고3 여학생 우회전 레미콘 트럭에 치여 사망(종합)",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZNHdLNXBEMHFpc2R1c0NOTTQ4akxQU01yVjFnNDc2Tlk4eFZwUE1LRXZhNFZzWnUzdGNVVjBTMF9SUE83ZWU0OVFsOE50V2U4YU04aU5iRHk0UkhKbXpiUNIBYEFVX3lxTE1ZNHdLNXBEMHFpc2R1c0NOTTQ4akxQU01yVjFnNDc2Tlk4eFZwUE1LRXZhNFZzWnUzdGNVVjBTMF9SUE83ZWU0OVFsOE50V2U4YU04aU5iRHk0UkhKbXpiUA?oc=5"
+      "title": "김민석, 曺탄핵철회에 선 그으며 \"학생들과 어떤 주제든 대화\"(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261222045151001"
      },
      {
-      "press": "강원일보",
-      "title": "10대 여학생 횡단보도 건너다 우회전 하던 레미콘 트럭에 치여 사망",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ySGMxNnE0eWM2d0hCZlVsYXh2bjBUZTAxRmVyTG5abzlOWXFUbWplQjF1bldkOHRfTjR4dXE5NnY5YUNWeGo0YjJFS0xwcWx3WExoVUhjM2NjR1k?oc=5"
+      "press": "gukjenews.com",
+      "title": "김민석 \"국민 소통 필요 겸허히 받들 것\"",
+      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3789374"
      },
      {
-      "press": "경기일보",
-      "title": "보행 신호에 횡단보도 건너던 고3, 우회전 레미콘에 치여 숨져",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtWURFMDFudzlxXzV3WXJPd3hhYjdZWktobmlFa0YzX0pHV0xkUmdWaVAwNlFYVDNRUy1UTnJHRVhxUmlOVmNPaFJ6aENyOEpsY0RfaXhWUGRZbmc?oc=5"
+      "press": "디지털타임스",
+      "title": "국힘, 김민석 ‘대학생과의 대화’ 제안에 “오만하기 짝이 없어”",
+      "link": "https://www.dt.co.kr/article/12102051"
      },
      {
-      "press": "KBC광주방송",
-      "title": "횡단보도 건너던 고3 여학생, 우회전 레미콘에 치여 숨져...\"못봤다\"",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0MVpVb0JaWTIydHh0NElINnFwTXA5bVVDTjI1Sm15ekljWXp3Zm9ZbVc2UVgwZTcwZjFTY3Bka3kyYmZGaWFoZEhjZ1J4YWhRczhwY0JFWUdxS1h2RGFvMA?oc=5"
+      "press": "news.tf.co.kr",
+      "title": "'성난 대학가' 달래기 나선 김민석…\"언제 어디서든 만나겠다\"",
+      "link": "https://news.tf.co.kr/read/ptoday/2404084.htm"
      },
      {
-      "press": "미주중앙일보",
-      "title": "파란불에 건넜는데…고3 여학생, 우회전 레미콘에 치여 사망",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9CWXZwVHdBSmpCY2VYdGNmcjBrMTlLWDFLZGxqNmxFYjNNdkdMZ25NYWxzY2JSaFh6OGpPVEFTYUNJOW1fZjNaUzF1WnhmSVN4M1k2RmZYdFVyQV9IakczNTdB?oc=5"
-     },
-     {
-      "press": "아이뉴스24",
-      "title": "또 우회전에 참변…횡단보도 건너던 고3, 레미콘에 치여 사망",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE40cC1zMlh6T1lTZTJ6RmFBcE1vX2xJYVN1QzUyWE9jWTVWT19oWEUtUHBlYkVKYmZVbXplZFlBNWpDVWgyVVRPLS15bw?oc=5"
+      "press": "오마이뉴스",
+      "title": "김민석 \"대학생들 원하는 방식으로 소통 희망\"",
+      "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296349"
      }
     ]
    }
   },
   {
-   "title": "오세훈 “한미정상회담 보고 등골 서늘…마지막 골든타임 놓쳤다”",
-   "source": "매일경제",
-   "url": "https://n.news.naver.com/article/009/0005780558",
-   "published_at": "2026-12-21T11:01:08+09:00",
+   "title": "139개 대학 법학교수회 “대학생 용기, 우릴 부끄럽게 해…‘조 탄핵소추’ 헌법위반”",
+   "source": "디지털타임스",
+   "url": "https://n.news.naver.com/article/029/0003065740",
+   "published_at": "2026-12-22T11:05:18+09:00",
    "section_id": "100",
-   "view_rank": 5,
-   "comment_count": 251,
-   "comment_agree": 167,
-   "comment_disagree": 27,
-   "division_balance": 0.278351,
-   "division_score": 1.467742,
+   "view_rank": 3,
+   "comment_count": 415,
+   "comment_agree": 275,
+   "comment_disagree": 18,
+   "division_balance": 0.122867,
+   "division_score": 0.698324,
    "selection": "찬반 쟁점",
-   "prep_error": "The read operation timed out"
-  },
-  {
-   "title": "\"고대생 다수 강남 부유층\" 교수가 이런 말…진중권 \"너희는 지방대냐?\"",
-   "source": "JTBC",
-   "url": "https://n.news.naver.com/article/437/0000526547",
-   "published_at": "2026-12-21T10:23:51+09:00",
-   "section_id": "100",
-   "view_rank": 2,
-   "comment_count": 821,
-   "comment_agree": 267,
-   "comment_disagree": 35,
-   "division_balance": 0.231788,
-   "division_score": 1.324375,
-   "selection": "찬반 쟁점",
-   "prep_error": "The read operation timed out"
-  },
-  {
-   "title": "홍준표 \"보수 대통령 세사람 잡아먹은 한동훈, 보수재건 운운…역겹다\"",
-   "source": "뉴시스",
-   "url": "https://n.news.naver.com/article/003/0014395777",
-   "published_at": "2026-12-21T10:00:00+09:00",
-   "section_id": "100",
-   "view_rank": 5,
-   "comment_count": 214,
-   "comment_agree": 168,
-   "comment_disagree": 23,
-   "division_balance": 0.240838,
-   "division_score": 1.266203,
-   "selection": "찬반 쟁점",
-   "summary": "20일 홍 전 시장은 자신의 사회관계망서비스에 글을 올려 \"장동혁 대표의 비유가 적절하게 다가오는 건 그 흙탕물이 보수 출신 대통령 박근혜, 이명박, 윤석열 세 사람이나…",
-   "summary_long": "이준형 = 홍준표 전 대구시장이 한동훈 무소속 의원을 겨냥해 \"생수에 흙탕물을 섞으면 모두 흙탕물이 된다\"고 비판했다. 20일 홍 전 시장은 자신의 사회관계망서비스(SNS)에 글을 올려 \"장동혁 대표의 비유가 적절하게 다가오는 건 그 흙탕물이 보수 출신 대통령 박근혜, 이명박, 윤석열 세 사람이나 잡아 먹은 者(사람 자)라는 거다\"며 이같이 밝혔다. 이어 \"그런 者가 보수 재건 운운하는 것은 참으로 역겹다\"며 \"그냥 '관종'일 뿐인 者를 그럴듯하게 포장해 본들 그 者는 배신자 프레임에서 벗어나지 못한다\"고 지적했다.\n\n끝으로 홍 전 시장은 \"단테는 신곡에서 지옥의 마지막 단계인 9단계 얼음 지옥 코키투스에 배신을 배치할 정도로 배신죄는 씻을 수 없는 거다\"고 덧붙였다. 한편 장동혁 국민의힘 대표는 같은 날 오후 서울 신촌 대학가에서 열린 사법독립 수호 캠페인 현장에서 친한동훈계와의 연대 가능성을 묻는 질문에 \"10리터(L) 생수통에 0.5L 생수가 부족하다고 해서 거기에 흙탕물을 넣을 수 없지 않겠는가\"라고 비유한 바 있다.",
+   "summary": "대한법학교수회는 22일 백원기 회장 명의 성명을 통해 “다수당의 입법권 남용에 의한 사법권의 중대한 침해는 헌법을 정면으로 위반하는 것”이라며 “탄핵소추권을 ‘기각을…",
+   "summary_long": "조희대 대법원장이 자신의 탄핵 소추안이 가결된 지난 10일 서울 서초구 대법원에서 대국민 담화를 발표하고 있다. 법조계와 대학가에서 더불어민주당이 주도한 범여권의 ‘조희대 대법원장 탄핵소추’를 규탄하는 목소리 갈수록 높아가는 가운데 법학교수 단체도 “국회가 탄핵소추권을 남용했다”며 비판하고 나섰다. 대한법학교수회는 22일 백원기 회장 명의 성명을 통해 “다수당의 입법권 남용에 의한 사법권의 중대한 침해는 헌법을 정면으로 위반하는 것”이라며 “탄핵소추권을 ‘기각을 감수한 직무 정지 수단’이나 정파적 결속의 도구로 삼는 것은 명백한 헌법 위반이자 권한 남용”이라고 일갈했다.\n\n그러면서 “사법부 수장에 대한 직무 정지 상태가 장기화하고 사법 행정이 정치적 공방의 대상으로 전락하는 상황은 사법 신뢰를 약화하고 결국 법치주의의 근간을 훼손한다”고 지적했다. 여권 일각에서 당내 계파 갈등 와중에 조 대법원장의 파면 여부와 관계없이 직무를 정지시키거나 당내 단합을 도모하기 위해 탄핵을 추진한다는 취지의 발언이 나온 상황을 심각하게 짚은 것이다. 교수회는 최근 대학생들의 잇단 ‘대법원장 탄핵소추 규탄’ 움직임에 “기성세대가 주저하는 동안 맑은 양심으로 헌법적 가치를 지키겠다고 나선 젊은 세대의 용기가 오히려 강단의 우리를 깊이 부끄럽게 하고 일깨운다”고 반성했다.",
    "quotes": [
-    "장동혁 대표의 비유가 적절하게 다가오는 건 그 흙탕물이 보수 출신 대통령 박근혜, 이명박, 윤석열 세 사람이나 잡아 먹은 者(사람 자)라는 거다",
-    "단테는 신곡에서 지옥의 마지막 단계인 9단계 얼음 지옥 코키투스에 배신을 배치할 정도로 배신죄는 씻을 수 없는 거다",
-    "10리터(L) 생수통에 0.5L 생수가 부족하다고 해서 거기에 흙탕물을 넣을 수 없지 않겠는가"
+    "사법부 수장에 대한 직무 정지 상태가 장기화하고 사법 행정이 정치적 공방의 대상으로 전락하는 상황은 사법 신뢰를 약화하고 결국 법치주의의 근간을 훼손한다",
+    "기성세대가 주저하는 동안 맑은 양심으로 헌법적 가치를 지키겠다고 나선 젊은 세대의 용기가 오히려 강단의 우리를 깊이 부끄럽게 하고 일깨운다",
+    "탄핵소추권을 ‘기각을 감수한 직무 정지 수단’이나 정파적 결속의 도구로 삼는 것은 명백한 헌법 위반이자 권한 남용"
    ],
-   "press": "뉴시스",
-   "photo": "07.jpg",
+   "press": "디지털타임스",
+   "photo": "07.png",
    "quoted": {
-    "quote": "단테는 신곡에서 지옥의 마지막 단계인 9단계 얼음 지옥 코키투스에 배신을 배치할 정도로 배신죄는 씻을 수 없는 거다",
-    "n": 5,
+    "quote": "탄핵소추권을 ‘기각을 감수한 직무 정지 수단’이나 정파적 결속의 도구로 삼는 것은 명백한 헌법 위반이자 권한 남용",
+    "n": 10,
     "verified": 0,
     "items": [
      {
-      "press": "뉴시스",
-      "title": "홍준표 \"보수 대통령 세사람 잡아먹은 한동훈, 보수재건 운운…역겹다\"",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBOFNwYWw0T29UOEhNS3ZqaVk1MGpuQ2doNDlYVmFaRnpNbElsU3dGWW5GMEtRd2RWZzNJODVXcl9qWlZMVzBhT202aThZTmZyT2Q0ZFphNmFONjlHczZUd9IBeEFVX3lxTFA1TEpmTmFZcDNXalZUT1lxU1lDYUk2cWRYcjBUTzRIbVYyaWdvZUF4SnRHVTg0XzJaQUMtWnZ2ZnhWQmtuWklINDhZbUJjTndlMlA5TUdMT1h4WG5RZmpNX3MyYUhncDN3RDJIZTliMngtSGxzT3g5ZA?oc=5"
+      "press": "news.tf.co.kr",
+      "title": "법학교수회 \"조희대 탄핵, 직무정지 노린 권한 남용…삼권분립 파괴\"",
+      "link": "https://news.tf.co.kr/read/life/2404121.htm"
      },
      {
-      "press": "파이낸셜뉴스",
-      "title": "\"배신자 한동훈 역겹다\"는 홍준표, 與 향해선 \"대학생 봉기 못 막을 것\"",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtQWM1ak0tcVFDWF9JVXhfMkJCOWFtcDg4dkIzVW5vZ1RWNHdrSmJMd0VhSHRJZ05pYkNvNVF2c0F6TVlvNVY2MmxXV0UyQ0hDWVBEbFVnaFFpUQ?oc=5"
+      "press": "디지털타임스",
+      "title": "139개 대학 법학교수회 “대학생 용기, 우릴 부끄럽게 해…‘조 탄핵소추’ 헌법위반”",
+      "link": "https://www.dt.co.kr/article/12101876"
      },
      {
-      "press": "주간경향",
-      "title": "홍준표, 한동훈에 “박근혜·이명박·윤석열 잡아먹은 흙탕물, 보수재건 운운 역겹다”",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRbWNxb1dRaHQ5RFIzUnlFVWJYT1ZIRVRwUW81UXFOaTBYVmZFNDROQjVzeEQ4dzhjeHV2WVNaNVFnWTBQeTdTcmkzWVg1Qm1oVTkxVE5LV2NZS2w5a1E?oc=5"
+      "press": "연합뉴스",
+      "title": "법학교수회도 '曺탄핵소추' 규탄…\"대학생 용기, 기성세대 일깨워\"",
+      "link": "https://www.yna.co.kr/view/AKR20261222070200004"
      },
      {
-      "press": "매일신문",
-      "title": "한동훈 또 `者`로 겨냥 홍준표 `보수 대통령 박근혜·이명박·윤석열 3명이나 잡아먹어`",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9vc3NWblNjUXZ3M1Q3dy1pQzh1bDRXUUdhSFhQZVRjbmFEZHpDb2xEbHpQSnJVV1BiT1ljLU9xTk9pYXpBQUxqVTNqRGxaeFA2MXhDWGV1dGhLbDUzQnFOWDN3?oc=5"
+      "press": "MSN(재배포)",
+      "title": "대한법학교수회 “제자들과 함께 더 이상 침묵하지 않아”…조희대 탄핵 규탄",
+      "link": "https://www.msn.com/ko-kr/news/other/%EB%8C%80%ED%95%9C%EB%B2%95%ED%95%99%EA%B5%90%EC%88%98%ED%9A%8C-%EC%A0%9C%EC%9E%90%EB%93%A4%EA%B3%BC-%ED%95%A8%EA%BB%98-%EB%8D%94-%EC%9D%B4%EC%83%81-%EC%B9%A8%EB%AC%B5%ED%95%98%EC%A7%80-%EC%95%8A%EC%95%84-%EC%A1%B0%ED%9D%AC%EB%8C%80-%ED%83%84%ED%95%B5-%EA%B7%9C%ED%83%84/ar-AA2k5lqi"
      },
      {
-      "press": "프레시안",
-      "title": "홍준표, 한동훈 겨냥 \"생수에 흙탕물 섞으면 모두 흙탕물…그런 자가 보수재건? 역겹다\"",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zM3RVdEd4dGdVMndqZnJaaG4wRUczUElrOUNXZUIwdS03WDFXOXBHbFRZSmhuQkFmcXdELUNEZkZjQTB5aGhGeDZQcFJEVHlYLTBxMWZLOG5MWDF4cEpxYllubDJ4REhnSUl6aE9KT1pVM2JBSEU3NVln?oc=5"
+      "press": "조선일보",
+      "title": "대한법학교수회도 '조희대 탄핵' 비판…\"젊은 세대 용기가 우리를 일깨워\"",
+      "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/22/2026122290125.html"
+     },
+     {
+      "press": "MSN(재배포)",
+      "title": "법학교수들도 ‘조희대 탄핵’ 비판 성명...“제자들과 함께 침묵 않겠다”",
+      "link": "https://www.msn.com/ko-kr/news/other/%EB%B2%95%ED%95%99%EA%B5%90%EC%88%98%EB%93%A4%EB%8F%84-%EC%A1%B0%ED%9D%AC%EB%8C%80-%ED%83%84%ED%95%B5-%EB%B9%84%ED%8C%90-%EC%84%B1%EB%AA%85-%EC%A0%9C%EC%9E%90%EB%93%A4%EA%B3%BC-%ED%95%A8%EA%BB%98-%EC%B9%A8%EB%AC%B5-%EC%95%8A%EA%B2%A0%EB%8B%A4/ar-AA2k69VI"
      }
     ]
    }
@@ -233,139 +216,139 @@
    "kind": "cover",
    "label": "표지",
    "file": "01.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-22/01.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-22/01.png",
-   "pngBytes": 1174017,
-   "feed": "오늘의 뉴스 2026-12-22\n\n· 고대생 임영웅 \"학생총회를 질 낮은 싸움으로 끌어내리지 말라\"\n· 최민희 \"민주당에 민주가 없다…김민석·송영길 직접 징계 청원\"\n· [제보는Y] 입주 2주 앞두고 '날벼락'...신축 아파트에 무슨 일?\n· [속보]횡단보도 건너던 고3 여학생, 우회전 레미콘 트럭에 치여 숨져\n· 오세훈 “한미정상회담 보고 등골 서늘…마지막 골든타임 놓쳤다”\n· \"고대생 다수 강남 부유층\" 교수가 이런 말…진중권 \"너희는 지방대냐?\"\n· 홍준표 \"보수 대통령 세사람 잡아먹은 한동훈, 보수재건 운운…역겹다\""
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-23/01.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-23/01.png",
+   "pngBytes": 1920627,
+   "feed": "오늘의 뉴스 2026-12-23\n\n· 前 국힘 의원 110명 \"탄핵 철회·한준호 파면…당은 대통합해야\"\n· '선배들의 충고?' 김무성·이재오 등 전직 의원 110명 성명 내고 \"여당에 더 강하게 맞서라\"\n· \"월 100만원 줄게\"…'골프 와이프' 제안한 남자의 최후 [판결문 속의 세상]\n· [단독] \"바지·속옷 벗기고 추행도\"...가해 병사들 경찰 수사\n· 국힘 원로들 “대통합하라” 쓴소리에도… 장동혁은 “대체 어디까지”\n· 김민석, 대학생 행진 앞두고 긴급회견‥\"주제·방식 상관없이 대화\"\n· 139개 대학 법학교수회 “대학생 용기, 우릴 부끄럽게 해…‘조 탄핵소추’ 헌법위반”"
   },
   {
    "no": 2,
    "kind": "point",
    "label": "뉴스 01",
    "file": "02.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-22/02.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-22/02.png",
-   "pngBytes": 1188349,
-   "title": "고대생 임영웅 \"학생총회를 질 낮은 싸움으로 끌어내리지 말라\"",
-   "summary": "지금은 제가 이제 직접 연서명을 모아서 총회를 열도록 했던 사람으로서 이제 사람이 달라졌냐라고 했을 때 사람이 같은 사람이 이제 참석한 것이 아니다라고 했을 때 사람이…",
-   "summary_long": "■ 대담 : 임영웅 (고려대 국어교육과 학생 (총회 대표 소집 요구인)). ◆ 임영웅> 지금 정말로 더 많은 대학으로 학생총회가 확산이 되고 있거나 아니면 이제 점점 많은 대학의 연대를 통해 공동 행동에 참여하고 있는 모습을 보고 있고, 고려대학교가 이제 소위 말하는 퍼스트 펭귄이 되었다고 주변에서 이야기하기도 합니다. 그래서 제가 학생총회를 열 수 있도록 소집 요구를 받는 것이 제가 할 수 있는 일이라고 생각을 했고, 또 그것이 최선이라고 생각했습니다.\n\n◆ 임영웅> 총회라는 자리가 기본적으로 특히 학생총회라는 자리는 고려대학교의 최고 의사결정 기구입니다. 지금은 제가 이제 직접 연서명을 모아서 총회를 열도록 했던 사람으로서 이제 사람이 달라졌냐라고 했을 때 사람이 같은 사람이 이제 참석한 것이 아니다라고 했을 때 사람이 달라질 수는 있습니다만 그 사건 자체, 그러니까 총회에 참석하는 이유나 본질 자체는 잘못된 상황에 대해서 목소리를 내야 한다는 그 의식… ◆ 임영웅> 어떤 정치적 사안이나 정치적 문제에 대해서 이제 특정 세대나 아니면 특정 계층의 반발 혹은 규탄 이런 일이 있을 때 정치권들은 늘 우리는 이런 집단의 목소리를 아주 무겁게 지켜보고 경청하겠습니다라는 발언을 종종 하곤 합니다.",
-   "press": "노컷뉴스",
-   "source": "노컷뉴스",
-   "link": "https://n.news.naver.com/article/079/0004222207",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-23/02.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-23/02.png",
+   "pngBytes": 1919655,
+   "title": "前 국힘 의원 110명 \"탄핵 철회·한준호 파면…당은 대통합해야\"",
+   "summary": "김무성·이재오·유승민·정병국·하태경·이인제 등 전 국민의힘 의원 110명은 22일 조희대 대법원장 탄핵소추 즉각 철회와 한준호 행정안전부 장관 파면을 이재명 정권에…",
+   "summary_long": "김무성·이재오·유승민·정병국·하태경·이인제 등 전 국민의힘 의원 110명은 22일 조희대 대법원장 탄핵소추 즉각 철회와 한준호 행정안전부 장관 파면을 이재명 정권에 촉구했다. 이들은 먼저 현 국정 상황에 대해 \"이재명 정권의 폭주로 대한민국이 백척간두의 위기\"라고 진단했다. 이들은 \"대법원장을 탄핵하면서 헌법을 유린하고 '조작기소 특검법'이란 위헌 악법을 만들어 법이 '권력의 시녀'가 됐다\"며 \"헌정의 근간인 '삼권분립'이 무너졌다\"고 지적했다.\n\n이어 \"국민은 집값과 전월세 폭등, 물가 걱정, 청년들의 일자리 실종, 주가 폭락, 소상공인과 자영업자들의 심각한 불경기에 희망을 잃었다\"며 \"이재명 정부 들어서 안보가 엉망이 되고 반미주의 정치인들에 의한 무리한 전시작전통제권(전작권) 전환의 추진으로 한미동맹이 심각한 위기\"라고 비판했다. 이들은 △대법원장 탄핵 소추 즉각 철회 △한 장관 즉각 파면 △이재명 대통령의 공소취소하지 않겠다는 대국민 약속 △성급한 전작권 전환 추진 즉각 중단을 정권에 촉구했다. 이들은 \"국민의힘이 2028년 총선에서 승리해야 대한민국을 위기에서 구할 수 있다\"며 \"지금은 자신을 위한 소리(小利)를 버리고 나라와 국민을 위한 대의(大義)를 생각해야 한다\"고 말했다.",
+   "press": "뉴스1",
+   "source": "뉴스1",
+   "link": "https://n.news.naver.com/article/421/0009358652",
    "selection": "정치",
-   "feed": "뉴스 01. 고대생 임영웅 \"학생총회를 질 낮은 싸움으로 끌어내리지 말라\"\n\n■ 대담 : 임영웅 (고려대 국어교육과 학생 (총회 대표 소집 요구인)). ◆ 임영웅> 지금 정말로 더 많은 대학으로 학생총회가 확산이 되고 있거나 아니면 이제 점점 많은 대학의 연대를 통해 공동 행동에 참여하고 있는 모습을 보고 있고, 고려대학교가 이제 소위 말하는 퍼스트 펭귄이 되었다고 주변에서 이야기하기도 합니다. 그래서 제가 학생총회를 열 수 있도록 소집 요구를 받는 것이 제가 할 수 있는 일이라고 생각을 했고, 또 그것이 최선이라고 생각했습니다.\n\n◆ 임영웅> 총회라는 자리가 기본적으로 특히 학생총회라는 자리는 고려대학교의 최고 의사결정 기구입니다. 지금은 제가 이제 직접 연서명을 모아서 총회를 열도록 했던 사람으로서 이제 사람이 달라졌냐라고 했을 때 사람이 같은 사람이 이제 참석한 것이 아니다라고 했을 때 사람이 달라질 수는 있습니다만 그 사건 자체, 그러니까 총회에 참석하는 이유나 본질 자체는 잘못된 상황에 대해서 목소리를 내야 한다는 그 의식… ◆ 임영웅> 어떤 정치적 사안이나 정치적 문제에 대해서 이제 특정 세대나 아니면 특정 계층의 반발 혹은 규탄 이런 일이 있을 때 정치권들은 늘 우리는 이런 집단의 목소리를 아주 무겁게 지켜보고 경청하겠습니다라는 발언을 종종 하곤 합니다.\n\n출처: 노컷뉴스 / https://n.news.naver.com/article/079/0004222207"
+   "feed": "뉴스 01. 前 국힘 의원 110명 \"탄핵 철회·한준호 파면…당은 대통합해야\"\n\n김무성·이재오·유승민·정병국·하태경·이인제 등 전 국민의힘 의원 110명은 22일 조희대 대법원장 탄핵소추 즉각 철회와 한준호 행정안전부 장관 파면을 이재명 정권에 촉구했다. 이들은 먼저 현 국정 상황에 대해 \"이재명 정권의 폭주로 대한민국이 백척간두의 위기\"라고 진단했다. 이들은 \"대법원장을 탄핵하면서 헌법을 유린하고 '조작기소 특검법'이란 위헌 악법을 만들어 법이 '권력의 시녀'가 됐다\"며 \"헌정의 근간인 '삼권분립'이 무너졌다\"고 지적했다.\n\n이어 \"국민은 집값과 전월세 폭등, 물가 걱정, 청년들의 일자리 실종, 주가 폭락, 소상공인과 자영업자들의 심각한 불경기에 희망을 잃었다\"며 \"이재명 정부 들어서 안보가 엉망이 되고 반미주의 정치인들에 의한 무리한 전시작전통제권(전작권) 전환의 추진으로 한미동맹이 심각한 위기\"라고 비판했다. 이들은 △대법원장 탄핵 소추 즉각 철회 △한 장관 즉각 파면 △이재명 대통령의 공소취소하지 않겠다는 대국민 약속 △성급한 전작권 전환 추진 즉각 중단을 정권에 촉구했다. 이들은 \"국민의힘이 2028년 총선에서 승리해야 대한민국을 위기에서 구할 수 있다\"며 \"지금은 자신을 위한 소리(小利)를 버리고 나라와 국민을 위한 대의(大義)를 생각해야 한다\"고 말했다.\n\n출처: 뉴스1 / https://n.news.naver.com/article/421/0009358652"
   },
   {
    "no": 3,
    "kind": "point",
    "label": "뉴스 02",
    "file": "03.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-22/03.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-22/03.png",
-   "pngBytes": 1726566,
-   "title": "최민희 \"민주당에 민주가 없다…김민석·송영길 직접 징계 청원\"",
-   "summary": "최민희 더불어민주당 수석최고위원이 당 윤리심판원의 중징계 재심 심의를 앞두고 \"민주당에 민주가 없다\" \"민주당은 길을 잃었다\"고 작심 비판했다. 이어 김민석호 민주당이…",
-   "summary_long": "최민희 더불어민주당 수석최고위원이 당 윤리심판원의 중징계 재심 심의를 앞두고 \"민주당에 민주가 없다\" \"민주당은 길을 잃었다\"고 작심 비판했다. 이어 김민석호 민주당이 당면한 위기 요인을 짚으며 친명(親이재명)계 핵심 인사들로 꼽히는 김민석 대표, 한준호 행정안전부 장관, 송영길 의원 등을 차례로 저격했다. 최 최고위원은 21일 국회 소통관 기자회견에서 \"지난 몇 개월 동안 당원들은 제게 민주당의 민주주의가 안녕한지 물어왔다.\n\n지금의 민주당은 위기고 그 본질은 신뢰 붕괴\"라며 \"당 지도부부터 장관 후보자의 청문회 태도까지 왜 민주당은 그토록 솔직담백하지 못한 것이냐\"고 비판했다. 제게 내려진 당원권 정지 2년은 민주당 정치인으로서 정치적 사형선고나 다름없다\"며 \"그런데 중앙당 윤리심판원은 원심과 재심의 심판 단위가 동일하다. 한편 최 최고위원은 이날 당 윤리심판원의 재심 심의에서 당원권 정지 2년 징계가 확정될 경우 최고위원직을 상실하고 2028년 총선에서 민주당 후보로 출마할 수 없게 된다.",
-   "press": "시사저널",
-   "source": "시사저널",
-   "link": "https://n.news.naver.com/article/586/0000144802",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-23/03.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-23/03.png",
+   "pngBytes": 1770176,
+   "title": "'선배들의 충고?' 김무성·이재오 등 전직 의원 110명 성명 내고 \"여당에 더 강하게 맞서라\"",
+   "summary": "국민의힘 전직 의원 110명이 함께 성명을 내고, 보수 진영이 하나로 뭉쳐 여당에 더 강하게 맞서 싸워야 한다고 목소리를 높였습니다. 김무성·이재오 상임고문 등 국민의힘…",
+   "summary_long": "국민의힘 전직 의원 110명이 함께 성명을 내고, 보수 진영이 하나로 뭉쳐 여당에 더 강하게 맞서 싸워야 한다고 목소리를 높였습니다. 김무성·이재오 상임고문 등 국민의힘 전직 의원들은 12월 22일 국회 소통관에서 기자회견을 열고, 갈라져 싸우다가는 다 함께 무너진다며 당 안의 화합을 호소했습니다. 회견 직후 기자들과 만난 김무성 상임고문은, 친한동훈계 등과의 통합 요구를 '흙탕물'에 빗댄 장동혁 대표의 발언을 두고 \"그런 철없는 발언에는 대응하지 않겠다\"며 강하게 비판했습니다.\n\n앞서 장동혁 대표는 무소속 한동훈 의원 등 친한계와 힘을 합칠 수 있느냐는 질문에 \"10리터 생수통에 0.5리터가 모자란다고 흙탕물을 넣을 수는 없지 않느냐\"며 선을 그었습니다. 이 자리에서 김 상임고문이 \"제발 하나로 뭉쳐 힘껏 싸워 이겨달라는 이야기가 굉장히 많다\"고 말했고, 장 대표는 \"회견과 브리핑 내용을 다 봤다\"고 답하며 메모를 하며 두 원로의 말을 귀 기울여 들었습니다. 이재오 상임고문도 \"야당 의석 100명은 적은 숫자가 아니며, 100명이 하나가 되면 정국을 바꾼다\"며 당이 하나로 뭉쳐 싸워야 한다고 조언했습니다.",
+   "press": "대구MBC",
+   "source": "대구MBC",
+   "link": "https://n.news.naver.com/article/657/0000058888",
    "selection": "정치",
-   "feed": "뉴스 02. 최민희 \"민주당에 민주가 없다…김민석·송영길 직접 징계 청원\"\n\n최민희 더불어민주당 수석최고위원이 당 윤리심판원의 중징계 재심 심의를 앞두고 \"민주당에 민주가 없다\" \"민주당은 길을 잃었다\"고 작심 비판했다. 이어 김민석호 민주당이 당면한 위기 요인을 짚으며 친명(親이재명)계 핵심 인사들로 꼽히는 김민석 대표, 한준호 행정안전부 장관, 송영길 의원 등을 차례로 저격했다. 최 최고위원은 21일 국회 소통관 기자회견에서 \"지난 몇 개월 동안 당원들은 제게 민주당의 민주주의가 안녕한지 물어왔다.\n\n지금의 민주당은 위기고 그 본질은 신뢰 붕괴\"라며 \"당 지도부부터 장관 후보자의 청문회 태도까지 왜 민주당은 그토록 솔직담백하지 못한 것이냐\"고 비판했다. 제게 내려진 당원권 정지 2년은 민주당 정치인으로서 정치적 사형선고나 다름없다\"며 \"그런데 중앙당 윤리심판원은 원심과 재심의 심판 단위가 동일하다. 한편 최 최고위원은 이날 당 윤리심판원의 재심 심의에서 당원권 정지 2년 징계가 확정될 경우 최고위원직을 상실하고 2028년 총선에서 민주당 후보로 출마할 수 없게 된다.\n\n출처: 시사저널 / https://n.news.naver.com/article/586/0000144802"
+   "feed": "뉴스 02. '선배들의 충고?' 김무성·이재오 등 전직 의원 110명 성명 내고 \"여당에 더 강하게 맞서라\"\n\n국민의힘 전직 의원 110명이 함께 성명을 내고, 보수 진영이 하나로 뭉쳐 여당에 더 강하게 맞서 싸워야 한다고 목소리를 높였습니다. 김무성·이재오 상임고문 등 국민의힘 전직 의원들은 12월 22일 국회 소통관에서 기자회견을 열고, 갈라져 싸우다가는 다 함께 무너진다며 당 안의 화합을 호소했습니다. 회견 직후 기자들과 만난 김무성 상임고문은, 친한동훈계 등과의 통합 요구를 '흙탕물'에 빗댄 장동혁 대표의 발언을 두고 \"그런 철없는 발언에는 대응하지 않겠다\"며 강하게 비판했습니다.\n\n앞서 장동혁 대표는 무소속 한동훈 의원 등 친한계와 힘을 합칠 수 있느냐는 질문에 \"10리터 생수통에 0.5리터가 모자란다고 흙탕물을 넣을 수는 없지 않느냐\"며 선을 그었습니다. 이 자리에서 김 상임고문이 \"제발 하나로 뭉쳐 힘껏 싸워 이겨달라는 이야기가 굉장히 많다\"고 말했고, 장 대표는 \"회견과 브리핑 내용을 다 봤다\"고 답하며 메모를 하며 두 원로의 말을 귀 기울여 들었습니다. 이재오 상임고문도 \"야당 의석 100명은 적은 숫자가 아니며, 100명이 하나가 되면 정국을 바꾼다\"며 당이 하나로 뭉쳐 싸워야 한다고 조언했습니다.\n\n출처: 대구MBC / https://n.news.naver.com/article/657/0000058888"
   },
   {
    "no": 4,
    "kind": "point",
    "label": "뉴스 03",
    "file": "04.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-22/04.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-22/04.png",
-   "pngBytes": 1590119,
-   "title": "[제보는Y] 입주 2주 앞두고 '날벼락'...신축 아파트에 무슨 일?",
-   "summary": "전북 군산의 한 신축 아파트가 입주를 불과 보름 앞두고 입주 일정을 미뤘습니다. 단지로 들어가는 진입도로에 문제가 생겼기 때문인데, 입주 예정자들은 갑작스러운 통보에…",
-   "summary_long": "전북 군산의 한 신축 아파트가 입주를 불과 보름 앞두고 입주 일정을 미뤘습니다. 단지로 들어가는 진입도로에 문제가 생겼기 때문인데, 입주 예정자들은 갑작스러운 통보에 혼란에 빠졌습니다. 입주가 코앞인데 철거 작업이 한창입니다.\n\n또 지반 침하 등의 원인이 정확히 파악되지 않은 데다, 옹벽을 철거해 다시 지어야 하는 만큼 입주가 더 늦어질 가능성도 배제하지 않고 있습니다. [아파트 입주 예정자 : 그러면 입주민들은 새로운 거주지도 알아봐야 하고 지금 대출했던 실행했던 부분은 어떻게 해야 할지 그것도 막막한 상황이고요.]. 입주 예정자들은 간담회에서 피해 보상과 위약금 없는 계약 해제 등을 요구하고 나섰습니다.",
-   "press": "YTN",
-   "source": "YTN",
-   "link": "https://n.news.naver.com/article/052/0002449581",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-23/04.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-23/04.png",
+   "pngBytes": 595891,
+   "title": "\"월 100만원 줄게\"…'골프 와이프' 제안한 남자의 최후 [판결문 속의 세상]",
+   "summary": "",
+   "summary_long": "",
+   "press": "한국경제",
+   "source": "한국경제",
+   "link": "https://n.news.naver.com/article/015/0005368308",
    "selection": "경제·시사",
-   "feed": "뉴스 03. [제보는Y] 입주 2주 앞두고 '날벼락'...신축 아파트에 무슨 일?\n\n전북 군산의 한 신축 아파트가 입주를 불과 보름 앞두고 입주 일정을 미뤘습니다. 단지로 들어가는 진입도로에 문제가 생겼기 때문인데, 입주 예정자들은 갑작스러운 통보에 혼란에 빠졌습니다. 입주가 코앞인데 철거 작업이 한창입니다.\n\n또 지반 침하 등의 원인이 정확히 파악되지 않은 데다, 옹벽을 철거해 다시 지어야 하는 만큼 입주가 더 늦어질 가능성도 배제하지 않고 있습니다. [아파트 입주 예정자 : 그러면 입주민들은 새로운 거주지도 알아봐야 하고 지금 대출했던 실행했던 부분은 어떻게 해야 할지 그것도 막막한 상황이고요.]. 입주 예정자들은 간담회에서 피해 보상과 위약금 없는 계약 해제 등을 요구하고 나섰습니다.\n\n출처: YTN / https://n.news.naver.com/article/052/0002449581"
+   "feed": "뉴스 03. \"월 100만원 줄게\"…'골프 와이프' 제안한 남자의 최후 [판결문 속의 세상]\n\n\n\n출처: 한국경제 / https://n.news.naver.com/article/015/0005368308"
   },
   {
    "no": 5,
    "kind": "point",
    "label": "뉴스 04",
    "file": "05.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-22/05.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-22/05.png",
-   "pngBytes": 1067976,
-   "title": "[속보]횡단보도 건너던 고3 여학생, 우회전 레미콘 트럭에 치여 숨져",
-   "summary": "횡단보도를 건너던 고3 여학생이 우회전하던 레미콘 트럭에 치여 숨지는 사고가 발생했다. 경찰 등에 따르면 21일 오후 1시 16분쯤 대구 동구 동대구IC 인근에서…",
-   "summary_long": "횡단보도를 건너던 고3 여학생이 우회전하던 레미콘 트럭에 치여 숨지는 사고가 발생했다. 경찰 등에 따르면 21일 오후 1시 16분쯤 대구 동구 동대구IC 인근에서 동촌유원지 방면으로 향하던 레미콘 트럭이 망우당네거리에서 우회전하던 중 횡단보도를 건너던 A 양을 들이받았다. 사고 피해를 본 A 양은 현장에서 사망한 것으로 나타났다.\n\n조사 결과 사고 현장에 설치된 신호등은 모두 정상 작동했으며, A 양은 보행자 신호가 들어온 뒤 횡단보도를 건너다가 변을 당했다. 레미콘 트럭 운전자 B(60대) 씨에게서 음주나 약물복용 등 정황은 없었던 것으로 확인됐다. 경찰 관계자는 “B 씨는 ‘우회전 과정에서 미처 A 양을 보지 못했다’고 진술했다”며 “자세한 사고 경위를 조사하고 있다”고 밝혔다.",
-   "press": "문화일보",
-   "source": "문화일보",
-   "link": "https://n.news.naver.com/article/021/0002841599",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-23/05.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-23/05.png",
+   "pngBytes": 571194,
+   "title": "[단독] \"바지·속옷 벗기고 추행도\"...가해 병사들 경찰 수사",
+   "summary": "",
+   "summary_long": "",
+   "press": "YTN",
+   "source": "YTN",
+   "link": "https://n.news.naver.com/article/052/0002450106",
    "selection": "경제·시사",
-   "feed": "뉴스 04. [속보]횡단보도 건너던 고3 여학생, 우회전 레미콘 트럭에 치여 숨져\n\n횡단보도를 건너던 고3 여학생이 우회전하던 레미콘 트럭에 치여 숨지는 사고가 발생했다. 경찰 등에 따르면 21일 오후 1시 16분쯤 대구 동구 동대구IC 인근에서 동촌유원지 방면으로 향하던 레미콘 트럭이 망우당네거리에서 우회전하던 중 횡단보도를 건너던 A 양을 들이받았다. 사고 피해를 본 A 양은 현장에서 사망한 것으로 나타났다.\n\n조사 결과 사고 현장에 설치된 신호등은 모두 정상 작동했으며, A 양은 보행자 신호가 들어온 뒤 횡단보도를 건너다가 변을 당했다. 레미콘 트럭 운전자 B(60대) 씨에게서 음주나 약물복용 등 정황은 없었던 것으로 확인됐다. 경찰 관계자는 “B 씨는 ‘우회전 과정에서 미처 A 양을 보지 못했다’고 진술했다”며 “자세한 사고 경위를 조사하고 있다”고 밝혔다.\n\n출처: 문화일보 / https://n.news.naver.com/article/021/0002841599"
+   "feed": "뉴스 04. [단독] \"바지·속옷 벗기고 추행도\"...가해 병사들 경찰 수사\n\n\n\n출처: YTN / https://n.news.naver.com/article/052/0002450106"
   },
   {
    "no": 6,
    "kind": "point",
    "label": "뉴스 05",
    "file": "06.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-22/06.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-22/06.png",
-   "pngBytes": 580984,
-   "title": "오세훈 “한미정상회담 보고 등골 서늘…마지막 골든타임 놓쳤다”",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-23/06.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-23/06.png",
+   "pngBytes": 583198,
+   "title": "국힘 원로들 “대통합하라” 쓴소리에도… 장동혁은 “대체 어디까지”",
    "summary": "",
    "summary_long": "",
-   "press": "매일경제",
-   "source": "매일경제",
-   "link": "https://n.news.naver.com/article/009/0005780558",
+   "press": "세계일보",
+   "source": "세계일보",
+   "link": "https://n.news.naver.com/article/022/0004185080",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 05. 오세훈 “한미정상회담 보고 등골 서늘…마지막 골든타임 놓쳤다”\n\n\n\n출처: 매일경제 / https://n.news.naver.com/article/009/0005780558"
+   "feed": "뉴스 05. 국힘 원로들 “대통합하라” 쓴소리에도… 장동혁은 “대체 어디까지”\n\n\n\n출처: 세계일보 / https://n.news.naver.com/article/022/0004185080"
   },
   {
    "no": 7,
    "kind": "point",
    "label": "뉴스 06",
    "file": "07.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-22/07.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-22/07.png",
-   "pngBytes": 588861,
-   "title": "\"고대생 다수 강남 부유층\" 교수가 이런 말…진중권 \"너희는 지방대냐?\"",
-   "summary": "",
-   "summary_long": "",
-   "press": "JTBC",
-   "source": "JTBC",
-   "link": "https://n.news.naver.com/article/437/0000526547",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-23/07.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-23/07.png",
+   "pngBytes": 1498511,
+   "title": "김민석, 대학생 행진 앞두고 긴급회견‥\"주제·방식 상관없이 대화\"",
+   "summary": "내일 조희대 대법원장 탄핵소추를 규탄하는 전국 대학총학생회 공동행동의 국회 행진이 예정된 가운데 김민석 더불어민주당 대표가 \"방식과 주제에 상관없이 학생들과 만나…",
+   "summary_long": "내일 조희대 대법원장 탄핵소추를 규탄하는 전국 대학총학생회 공동행동의 국회 행진이 예정된 가운데 김민석 더불어민주당 대표가 \"방식과 주제에 상관없이 학생들과 만나 소통하기를 희망한다\"고 밝혔습니다. 김 대표는 오늘 국회에서 긴급 기자회견을 열고 \"이번 청년들의 움직임을 민주당에 대한 포괄적인 주문과 질책으로 이해하고 해석하겠다\"며 \"청년과의 대화를 한층 확대하는 계기로 삼겠다\"고 말했습니다. 김 대표는 \"민주당은 오랜 인내와 숙고 끝에 조 대법원장 탄핵을 결정했지만 그 과정에서 국민과 더 많은 소통 노력과 공감대 형성이 필요했다는 지적을 겸허히 받아들인다\"며 자세를 낮췄습니다.\n\n이어 \"헌법재판소의 판단을 구하는 것과 동시에 국민과의 소통, 특히 대학가를 중심으로 하는 청년과의 대화에 더 많은 노력을 기울이겠다\"고 약속했습니다. 그러면서 \"어떤 주제든 제약 없이 터놓고 학생들과 논의하겠다\"며 \"모든 방식을 열어 두고 학생들의 목소리를 주의 깊게 경청하며 진지한 자세로 대화와 토론에 임하겠다\"고 덧붙였습니다. 또, 당내에서 학생들 주장에 '이해되지 않는다'는 반응이 나오는 것을 두고는 \"탄핵 찬성도 있고 반대도 있는 것처럼 학생들 의견에 이해 못 하는 경우도 있는 게 우리의 현실\"이라면서도 \"대화가 지속될 수 있게 상대를 존중하는 건 중요하다\"고 답했습니다.",
+   "press": "MBC",
+   "source": "MBC",
+   "link": "https://n.news.naver.com/article/214/0001543663",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 06. \"고대생 다수 강남 부유층\" 교수가 이런 말…진중권 \"너희는 지방대냐?\"\n\n\n\n출처: JTBC / https://n.news.naver.com/article/437/0000526547"
+   "feed": "뉴스 06. 김민석, 대학생 행진 앞두고 긴급회견‥\"주제·방식 상관없이 대화\"\n\n내일 조희대 대법원장 탄핵소추를 규탄하는 전국 대학총학생회 공동행동의 국회 행진이 예정된 가운데 김민석 더불어민주당 대표가 \"방식과 주제에 상관없이 학생들과 만나 소통하기를 희망한다\"고 밝혔습니다. 김 대표는 오늘 국회에서 긴급 기자회견을 열고 \"이번 청년들의 움직임을 민주당에 대한 포괄적인 주문과 질책으로 이해하고 해석하겠다\"며 \"청년과의 대화를 한층 확대하는 계기로 삼겠다\"고 말했습니다. 김 대표는 \"민주당은 오랜 인내와 숙고 끝에 조 대법원장 탄핵을 결정했지만 그 과정에서 국민과 더 많은 소통 노력과 공감대 형성이 필요했다는 지적을 겸허히 받아들인다\"며 자세를 낮췄습니다.\n\n이어 \"헌법재판소의 판단을 구하는 것과 동시에 국민과의 소통, 특히 대학가를 중심으로 하는 청년과의 대화에 더 많은 노력을 기울이겠다\"고 약속했습니다. 그러면서 \"어떤 주제든 제약 없이 터놓고 학생들과 논의하겠다\"며 \"모든 방식을 열어 두고 학생들의 목소리를 주의 깊게 경청하며 진지한 자세로 대화와 토론에 임하겠다\"고 덧붙였습니다. 또, 당내에서 학생들 주장에 '이해되지 않는다'는 반응이 나오는 것을 두고는 \"탄핵 찬성도 있고 반대도 있는 것처럼 학생들 의견에 이해 못 하는 경우도 있는 게 우리의 현실\"이라면서도 \"대화가 지속될 수 있게 상대를 존중하는 건 중요하다\"고 답했습니다.\n\n출처: MBC / https://n.news.naver.com/article/214/0001543663"
   },
   {
    "no": 8,
    "kind": "point",
    "label": "뉴스 07",
    "file": "08.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-22/08.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-22/08.png",
-   "pngBytes": 2605734,
-   "title": "홍준표 \"보수 대통령 세사람 잡아먹은 한동훈, 보수재건 운운…역겹다\"",
-   "summary": "20일 홍 전 시장은 자신의 사회관계망서비스에 글을 올려 \"장동혁 대표의 비유가 적절하게 다가오는 건 그 흙탕물이 보수 출신 대통령 박근혜, 이명박, 윤석열 세 사람이나…",
-   "summary_long": "이준형 = 홍준표 전 대구시장이 한동훈 무소속 의원을 겨냥해 \"생수에 흙탕물을 섞으면 모두 흙탕물이 된다\"고 비판했다. 20일 홍 전 시장은 자신의 사회관계망서비스(SNS)에 글을 올려 \"장동혁 대표의 비유가 적절하게 다가오는 건 그 흙탕물이 보수 출신 대통령 박근혜, 이명박, 윤석열 세 사람이나 잡아 먹은 者(사람 자)라는 거다\"며 이같이 밝혔다. 이어 \"그런 者가 보수 재건 운운하는 것은 참으로 역겹다\"며 \"그냥 '관종'일 뿐인 者를 그럴듯하게 포장해 본들 그 者는 배신자 프레임에서 벗어나지 못한다\"고 지적했다.\n\n끝으로 홍 전 시장은 \"단테는 신곡에서 지옥의 마지막 단계인 9단계 얼음 지옥 코키투스에 배신을 배치할 정도로 배신죄는 씻을 수 없는 거다\"고 덧붙였다. 한편 장동혁 국민의힘 대표는 같은 날 오후 서울 신촌 대학가에서 열린 사법독립 수호 캠페인 현장에서 친한동훈계와의 연대 가능성을 묻는 질문에 \"10리터(L) 생수통에 0.5L 생수가 부족하다고 해서 거기에 흙탕물을 넣을 수 없지 않겠는가\"라고 비유한 바 있다.",
-   "press": "뉴시스",
-   "source": "뉴시스",
-   "link": "https://n.news.naver.com/article/003/0014395777",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-23/08.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-23/08.png",
+   "pngBytes": 1346197,
+   "title": "139개 대학 법학교수회 “대학생 용기, 우릴 부끄럽게 해…‘조 탄핵소추’ 헌법위반”",
+   "summary": "대한법학교수회는 22일 백원기 회장 명의 성명을 통해 “다수당의 입법권 남용에 의한 사법권의 중대한 침해는 헌법을 정면으로 위반하는 것”이라며 “탄핵소추권을 ‘기각을…",
+   "summary_long": "조희대 대법원장이 자신의 탄핵 소추안이 가결된 지난 10일 서울 서초구 대법원에서 대국민 담화를 발표하고 있다. 법조계와 대학가에서 더불어민주당이 주도한 범여권의 ‘조희대 대법원장 탄핵소추’를 규탄하는 목소리 갈수록 높아가는 가운데 법학교수 단체도 “국회가 탄핵소추권을 남용했다”며 비판하고 나섰다. 대한법학교수회는 22일 백원기 회장 명의 성명을 통해 “다수당의 입법권 남용에 의한 사법권의 중대한 침해는 헌법을 정면으로 위반하는 것”이라며 “탄핵소추권을 ‘기각을 감수한 직무 정지 수단’이나 정파적 결속의 도구로 삼는 것은 명백한 헌법 위반이자 권한 남용”이라고 일갈했다.\n\n그러면서 “사법부 수장에 대한 직무 정지 상태가 장기화하고 사법 행정이 정치적 공방의 대상으로 전락하는 상황은 사법 신뢰를 약화하고 결국 법치주의의 근간을 훼손한다”고 지적했다. 여권 일각에서 당내 계파 갈등 와중에 조 대법원장의 파면 여부와 관계없이 직무를 정지시키거나 당내 단합을 도모하기 위해 탄핵을 추진한다는 취지의 발언이 나온 상황을 심각하게 짚은 것이다. 교수회는 최근 대학생들의 잇단 ‘대법원장 탄핵소추 규탄’ 움직임에 “기성세대가 주저하는 동안 맑은 양심으로 헌법적 가치를 지키겠다고 나선 젊은 세대의 용기가 오히려 강단의 우리를 깊이 부끄럽게 하고 일깨운다”고 반성했다.",
+   "press": "디지털타임스",
+   "source": "디지털타임스",
+   "link": "https://n.news.naver.com/article/029/0003065740",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 07. 홍준표 \"보수 대통령 세사람 잡아먹은 한동훈, 보수재건 운운…역겹다\"\n\n이준형 = 홍준표 전 대구시장이 한동훈 무소속 의원을 겨냥해 \"생수에 흙탕물을 섞으면 모두 흙탕물이 된다\"고 비판했다. 20일 홍 전 시장은 자신의 사회관계망서비스(SNS)에 글을 올려 \"장동혁 대표의 비유가 적절하게 다가오는 건 그 흙탕물이 보수 출신 대통령 박근혜, 이명박, 윤석열 세 사람이나 잡아 먹은 者(사람 자)라는 거다\"며 이같이 밝혔다. 이어 \"그런 者가 보수 재건 운운하는 것은 참으로 역겹다\"며 \"그냥 '관종'일 뿐인 者를 그럴듯하게 포장해 본들 그 者는 배신자 프레임에서 벗어나지 못한다\"고 지적했다.\n\n끝으로 홍 전 시장은 \"단테는 신곡에서 지옥의 마지막 단계인 9단계 얼음 지옥 코키투스에 배신을 배치할 정도로 배신죄는 씻을 수 없는 거다\"고 덧붙였다. 한편 장동혁 국민의힘 대표는 같은 날 오후 서울 신촌 대학가에서 열린 사법독립 수호 캠페인 현장에서 친한동훈계와의 연대 가능성을 묻는 질문에 \"10리터(L) 생수통에 0.5L 생수가 부족하다고 해서 거기에 흙탕물을 넣을 수 없지 않겠는가\"라고 비유한 바 있다.\n\n출처: 뉴시스 / https://n.news.naver.com/article/003/0014395777"
+   "feed": "뉴스 07. 139개 대학 법학교수회 “대학생 용기, 우릴 부끄럽게 해…‘조 탄핵소추’ 헌법위반”\n\n조희대 대법원장이 자신의 탄핵 소추안이 가결된 지난 10일 서울 서초구 대법원에서 대국민 담화를 발표하고 있다. 법조계와 대학가에서 더불어민주당이 주도한 범여권의 ‘조희대 대법원장 탄핵소추’를 규탄하는 목소리 갈수록 높아가는 가운데 법학교수 단체도 “국회가 탄핵소추권을 남용했다”며 비판하고 나섰다. 대한법학교수회는 22일 백원기 회장 명의 성명을 통해 “다수당의 입법권 남용에 의한 사법권의 중대한 침해는 헌법을 정면으로 위반하는 것”이라며 “탄핵소추권을 ‘기각을 감수한 직무 정지 수단’이나 정파적 결속의 도구로 삼는 것은 명백한 헌법 위반이자 권한 남용”이라고 일갈했다.\n\n그러면서 “사법부 수장에 대한 직무 정지 상태가 장기화하고 사법 행정이 정치적 공방의 대상으로 전락하는 상황은 사법 신뢰를 약화하고 결국 법치주의의 근간을 훼손한다”고 지적했다. 여권 일각에서 당내 계파 갈등 와중에 조 대법원장의 파면 여부와 관계없이 직무를 정지시키거나 당내 단합을 도모하기 위해 탄핵을 추진한다는 취지의 발언이 나온 상황을 심각하게 짚은 것이다. 교수회는 최근 대학생들의 잇단 ‘대법원장 탄핵소추 규탄’ 움직임에 “기성세대가 주저하는 동안 맑은 양심으로 헌법적 가치를 지키겠다고 나선 젊은 세대의 용기가 오히려 강단의 우리를 깊이 부끄럽게 하고 일깨운다”고 반성했다.\n\n출처: 디지털타임스 / https://n.news.naver.com/article/029/0003065740"
   },
   {
    "no": 9,
    "kind": "outro",
    "label": "뒷장",
    "file": "09.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-22/09.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-22/09.png",
-   "pngBytes": 1345875
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-23/09.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-23/09.png",
+   "pngBytes": 1346027
   }
  ],
- "caption": "📰 12월 22일 오늘의 뉴스\n\n1. 고대생 임영웅 \"학생총회를 질 낮은 싸움으로 끌어내리지 말라\"\n   지금은 제가 이제 직접 연서명을 모아서 총회를 열도록 했던 사람으로서 이제 사람이 달라졌냐라고 했을 때 사람이 같은 사람이 이제 참석한 것이 아니다라고 했을 때 사람이…\n2. 최민희 \"민주당에 민주가 없다…김민석·송영길 직접 징계 청원\"\n   최민희 더불어민주당 수석최고위원이 당 윤리심판원의 중징계 재심 심의를 앞두고 \"민주당에 민주가 없다\" \"민주당은 길을 잃었다\"고 작심 비판했다. 이어 김민석호 민주당이…\n3. [제보는Y] 입주 2주 앞두고 '날벼락'...신축 아파트에 무슨 일?\n   전북 군산의 한 신축 아파트가 입주를 불과 보름 앞두고 입주 일정을 미뤘습니다. 단지로 들어가는 진입도로에 문제가 생겼기 때문인데, 입주 예정자들은 갑작스러운 통보에…\n4. [속보]횡단보도 건너던 고3 여학생, 우회전 레미콘 트럭에 치여 숨져\n   횡단보도를 건너던 고3 여학생이 우회전하던 레미콘 트럭에 치여 숨지는 사고가 발생했다. 경찰 등에 따르면 21일 오후 1시 16분쯤 대구 동구 동대구IC 인근에서…\n5. 오세훈 “한미정상회담 보고 등골 서늘…마지막 골든타임 놓쳤다”\n6. \"고대생 다수 강남 부유층\" 교수가 이런 말…진중권 \"너희는 지방대냐?\"\n7. 홍준표 \"보수 대통령 세사람 잡아먹은 한동훈, 보수재건 운운…역겹다\"\n   20일 홍 전 시장은 자신의 사회관계망서비스에 글을 올려 \"장동혁 대표의 비유가 적절하게 다가오는 건 그 흙탕물이 보수 출신 대통령 박근혜, 이명박, 윤석열 세 사람이나…\n\n🗣 “민주적 절차가 살아 있고 옳고 그름의 기준이 분명하며 국민 앞에 정직하고 누구에게나 공정한 민주당이어야 한다. 그것이 총선승리와 정권 재창출의 선결 조건”\n이 발언을 그대로 실은 보도 10건 · 시사저널 · 머니투데이 · 굿모닝충청 · 뉴시스\n· 시사저널 — 최민희 “민주당에 민주가 없다…김민석·송영길 직접 징계 청원”\n· 머니투데이 — 최민희, 김민석·한준호·송영길 저격 \"민주당 솔직·공정하지 않아\"\n· 굿모닝충청 — 윤리위 재심 앞둔 최민희의 '작심 비판'\n· 뉴시스 — 재심 앞둔 최민희 \"민주당에 '민주' 없어…윤심원, 이해관계 따라 정치생명 좌우 안 돼\"\n· OhmyNews — 재심 앞둔 최민희 \"민주당의 민주주의 안녕 못해\"\n\n자세한 내용은 각 카드에서 확인하세요.\n\n#뉴스 #뉴스요약 #시사 #대학생 #오늘의뉴스 #뉴보대 #한국대학생포럼 #대통령실\n\n출처: JTBC, YTN, 노컷뉴스, 뉴시스, 매일경제, 문화일보, 시사저널"
+ "caption": "📰 12월 23일 오늘의 뉴스\n\n1. 前 국힘 의원 110명 \"탄핵 철회·한준호 파면…당은 대통합해야\"\n   김무성·이재오·유승민·정병국·하태경·이인제 등 전 국민의힘 의원 110명은 22일 조희대 대법원장 탄핵소추 즉각 철회와 한준호 행정안전부 장관 파면을 이재명 정권에…\n2. '선배들의 충고?' 김무성·이재오 등 전직 의원 110명 성명 내고 \"여당에 더 강하게 맞서라\"\n   국민의힘 전직 의원 110명이 함께 성명을 내고, 보수 진영이 하나로 뭉쳐 여당에 더 강하게 맞서 싸워야 한다고 목소리를 높였습니다. 김무성·이재오 상임고문 등 국민의힘…\n3. \"월 100만원 줄게\"…'골프 와이프' 제안한 남자의 최후 [판결문 속의 세상]\n4. [단독] \"바지·속옷 벗기고 추행도\"...가해 병사들 경찰 수사\n5. 국힘 원로들 “대통합하라” 쓴소리에도… 장동혁은 “대체 어디까지”\n6. 김민석, 대학생 행진 앞두고 긴급회견‥\"주제·방식 상관없이 대화\"\n   내일 조희대 대법원장 탄핵소추를 규탄하는 전국 대학총학생회 공동행동의 국회 행진이 예정된 가운데 김민석 더불어민주당 대표가 \"방식과 주제에 상관없이 학생들과 만나…\n7. 139개 대학 법학교수회 “대학생 용기, 우릴 부끄럽게 해…‘조 탄핵소추’ 헌법위반”\n   대한법학교수회는 22일 백원기 회장 명의 성명을 통해 “다수당의 입법권 남용에 의한 사법권의 중대한 침해는 헌법을 정면으로 위반하는 것”이라며 “탄핵소추권을 ‘기각을…\n\n🗣 “헌법재판소의 판단을 구하는 것과 동시에 국민과의 소통, 특히 대학가를 중심으로 하는 청년과의 대화에 더 많은 노력을 기울이겠다”\n이 발언을 그대로 실은 보도 10건 · 이데일리 · 연합뉴스 · gukjenews.com · 디지털타임스\n· 이데일리 — 대학가 공동행동 움직임에...김민석 \"청년 대화에 더 노력 기울이겠다\"\n· 연합뉴스 — 김민석, 曺탄핵철회에 선 그으며 \"학생들과 어떤 주제든 대화\"(종합)\n· gukjenews.com — 김민석 \"국민 소통 필요 겸허히 받들 것\"\n· 디지털타임스 — 국힘, 김민석 ‘대학생과의 대화’ 제안에 “오만하기 짝이 없어”\n· news.tf.co.kr — '성난 대학가' 달래기 나선 김민석…\"언제 어디서든 만나겠다\"\n\n자세한 내용은 각 카드에서 확인하세요.\n\n#뉴스 #뉴스요약 #시사 #대학생 #오늘의뉴스 #뉴보대 #한국대학생포럼\n\n출처: MBC, YTN, 뉴스1, 대구MBC, 디지털타임스, 세계일보, 한국경제"
 }
