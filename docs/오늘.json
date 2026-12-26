@@ -1,291 +1,350 @@
 {
- "date": "2026-12-25",
- "generated_at": "2026-12-25T11:51:34+09:00",
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T11:42:44+09:00",
  "mode": "daily",
- "window_start": "2026-12-24T00:00:00+09:00",
- "window_end": "2026-12-24T23:59:59+09:00",
+ "window_start": "2026-12-25T00:00:00+09:00",
+ "window_end": "2026-12-25T23:59:59+09:00",
  "outro": true,
  "items": [
   {
-   "title": "아이유, SNS 댓글창 폐쇄…'대학생 간식 선결제' 요구 쇄도",
-   "source": "연합뉴스TV",
-   "url": "https://n.news.naver.com/article/422/0000939399",
-   "published_at": "2026-12-24T11:06:08+09:00",
+   "title": "김어준 “대학생들, 말도 안 되는 소리에 자기들끼리 박수 쳐”",
+   "source": "국민일보",
+   "url": "https://n.news.naver.com/article/005/0001893464",
+   "published_at": "2026-12-25T13:47:10+09:00",
    "section_id": "100",
    "view_rank": 1,
    "selection": "정치",
-   "prep_error": "The read operation timed out"
-  },
-  {
-   "title": "김의겸, 대학생 집회행렬에 “민주당 싫은 정서 축적돼...조희대는 핑계고 빌미”",
-   "source": "조선일보",
-   "url": "https://n.news.naver.com/article/023/0004017320",
-   "published_at": "2026-12-24T09:01:06+09:00",
-   "section_id": "100",
-   "view_rank": 3,
-   "selection": "정치",
-   "prep_error": "The read operation timed out"
-  },
-  {
-   "title": "[르포]쇼핑몰을 쇼핑 없이 '돌아다니게' 한 부동산업체의 속내",
-   "source": "비즈워치",
-   "url": "https://n.news.naver.com/article/648/0000053764",
-   "published_at": "2026-12-24T06:36:10+09:00",
-   "section_id": "101",
-   "view_rank": 1,
-   "selection": "경제·시사",
-   "summary": "QR코드에 접속해 '게임 시작' 버튼을 누르자 쇼핑몰 전체가 거대한 방탈출 공간으로 변했다.",
-   "summary_long": "KT에스테이트, 개발 뒤 운영까지…AI 차별화지난 23일 오전 찾은 서울 광진구 구의역 인근 NC이스트폴. 문을 연 지 2년가량 된 이 쇼핑몰은 부동산 디벨로퍼(개발업체) KT에스테이트가 운영하고 있다. 1층에서 시작한 게임은 크리스마스 트리 포토존에서 마지막 숨겨진 미션을 수행하는 것으로 끝났다.\n\n게임에 집중했을 뿐이지만 어떤 식당과 옷가게가 있는지, 전시 공간은 어디에 있는지 자연스레 눈에 들어왔다. QR코드에 접속해 '게임 시작' 버튼을 누르자 쇼핑몰 전체가 거대한 방탈출 공간으로 변했다. KT에스테이트 관계자는 \"예전에는 매장 구성만 잘해도 고객들이 오프라인 매장을 찾았지만 요즘은 고객 경험 강화가 중요하다\"며 \"쇼핑몰 안에서 최대한 많은 것을 체험할 수 있도록 하는 게 최근 트렌드\"라고 말했다.",
+   "summary": "친여 성향의 방송인 김어준씨가 25일 자신의 유튜브에서 최근 조희대 대법원장 탄핵소추를 둘러싼 대학가의 반발에 대해 “말도 안되는 소리인데 자기들끼리 박수 치고 한다”고…",
+   "summary_long": "친여 성향의 방송인 김어준씨가 25일 자신의 유튜브에서 최근 조희대 대법원장 탄핵소추를 둘러싼 대학가의 반발에 대해 “말도 안되는 소리인데 자기들끼리 박수 치고 한다”고 비판했다. 김씨 유튜브 캡처 조희대 대법원장 탄핵소추를 규탄하는 대학가의 움직임이 전국으로 확산하는 가운데 범여권 인사들의 대학생 폄하 발언이 잇따라 논란이 일고 있다. 더불어민주당 지도부는 대학생들의 목소리를 경청하겠다며 자세를 낮췄지만, 일부 여당 의원과 친여 성향 인사들은 대학가의 집단행동을 두고 대표성과 진정성에 의문을 제기하거나, 미국 배후설까지 거론했다.\n\n친여 성향 방송인 김어준씨는 25일 유튜브 ‘김어준의 겸손은 힘들다 뉴스공장’에서 “주장의 내용과 별개로 굉장히 긍정적으로 초반에 평가했지만 이제 올라와서 하는 얘기를 듣다가 깜짝깜짝 놀란다”며 “이렇게까지 무지한가. 김씨는 “윤석열 계엄과 조희대 탄핵소추가 같은 것이라고 하면 박수가 막 쏟아진다”며 “권한 남용(이라는 주장)은 헌법재판소가 정리했는데 헌재가 그동안 무엇을 했는지도 전혀 모른다”고 주장했다. 김 대표는 24일 민주당 공식 유튜브 채널 ‘민티 07’에 출연해 “학생들이 이렇게 그 늦은 시간에 와서 집회를 갖게 된 상황이 굉장히 중하다”며 “굉장히 의미 있는 문제 제기”라고 평가했다.",
    "quotes": [
-    "예전에는 매장 구성만 잘해도 고객들이 오프라인 매장을 찾았지만 요즘은 고객 경험 강화가 중요하다",
-    "쇼핑몰 안에서 최대한 많은 것을 체험할 수 있도록 하는 게 최근 트렌드"
+    "듣다가 이 대목은 잘못 생각하고 있다고 알려줘야 하는데 기성 매체들이 다 칭찬하니까 정말로 잘하는 줄 안다. 저는 굉장히 위기감을 갖고 있다",
+    "이걸 인식하려 들지 않고 조희대가 압제의 희생물인 것처럼 떠드는 것은 반지성의 극치이자 자유주의의 옷을 입은 파시즘의 등장을 예고하는 것",
+    "이재명 정부 규탄으로 이 사태가 치환되고 있는 것에는 내란 세력의 준동과 함께 무엇보다도 미국의 뒷배공작을 의심해야 한다"
    ],
-   "press": "비즈워치",
-   "photo": "03.jpg",
+   "press": "국민일보",
+   "photo": "01.png",
    "quoted": {
-    "quote": "쇼핑몰 안에서 최대한 많은 것을 체험할 수 있도록 하는 게 최근 트렌드",
-    "n": 1,
+    "quote": "듣다가 이 대목은 잘못 생각하고 있다고 알려줘야 하는데 기성 매체들이 다 칭찬하니까 정말로 잘하는 줄 안다. 저는 굉장히 위기감을 갖고 있다",
+    "n": 6,
     "verified": 0,
     "items": [
      {
-      "press": "비즈워치",
-      "title": "[르포]쇼핑몰을 쇼핑 없이 '돌아다니게' 한 부동산업체의 속내",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqblFCdlVtUi1GeEp0WFFQaE9fc0x1XzVrU3hhcEtkb0lGWWV1a0NPMFh5aWZLUXZ0ZjRmTmpXM09xOENMQ1FoS3QzT1NhU3V5R3Z6QU9mc291dWNlN2FHUDhpaHg1SDZMa042STdfcEM?oc=5"
+      "press": "주간경향",
+      "title": "김어준 “대학생들, 이렇게까지 무지한가··말도 안되는 소리에 자기들끼리 박수”",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hNVVKanNfVzRzc3Z6eFVRMzd2c3IxM3Y5cWt4YnpMRzZ6Qk1jRUxOLVhROEw3Vm5OdlZNY1o1YjNpdFNlRG9FQWNFOXR3WHBITkpTRWlJR3lRbzNzQnc?oc=5"
+     },
+     {
+      "press": "더시사법률",
+      "title": "김어준, 대학가 탄핵 규탄에 “무지한가”…김민석 친형 ‘미국 배후설’ 제기",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pc2tOdjU3d2lMdFFIVDkxSHBhekpCYTlWbzE2cW1FdDdsZTJ5MVRyYzBZZXpjclJPSVViVlN3VlBaSHNqcDZTdTdETFZxVFN3a2tXYnoyQk00TllyOHc2Ug?oc=5"
+     },
+     {
+      "press": "문화일보",
+      "title": "김어준 “대학생들 이렇게까지 무지한가…말 안되는 소리에 박수쳐” 또 비판",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLMHg2UHVVcV9nVk9OeGRBRXdKSGxqM3hkSjQ2SzZYay15TllBUllEZTlDS3NyWlZWZ0ZsWkJzWGRyNVJVMGhUbktWYmlLZ3Vu?oc=5"
+     },
+     {
+      "press": "뉴스1",
+      "title": "김어준 \"대학생 무지·위험 주장에 깜짝놀라\"…김민석 친형 \"美 공작 의심\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QNzFmcXY2NFhwLWI2Rnk5NUJ5ckducXpnR2xaTk5TMGwxRDEwaDJDRUs3d1RReFNSTzFKdDFCdGc0TnAzWGMzMjJLakVaZFFWTDRaUnRJWm44Zw?oc=5"
+     },
+     {
+      "press": "펜앤마이크",
+      "title": "대학가 함성에 맞서는 386 민주당 \"어려워도 단일대오\"",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kclFIcDRmVmhxUXJVMEwxeF9EbWN3RTQwbVRRblpqWU5VcXFrcnZWVkdZU0hVUERoQTRYaHdITElPdXB4c3FTVnNHVE9nWmswZC16cHliX0NObzVKTnY1RXhQOWJFNmFYeW530gFvQVVfeXFMT3AzY3RoSjNiU2hoQVRHQ3RRZm9UMHBZbjFZeEZXeWdKQ19iZDFveVp3QXNJcTExckdFZGZ5bVVVYWU0bUliRnM1WlhaQmhnSkhQS01PeW1hOEppa2JmUnB6UXFZVG9zeXRkYlE1TllV?oc=5"
+     },
+     {
+      "press": "국민일보",
+      "title": "김어준 “대학생들, 말도 안 되는 소리에 자기들끼리 박수 쳐”",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1sWHZHdW9iRTdPNnhLd09Vdk0xYVNJeE5iX1pHaWdab3hKN1lLVU1hbzlVcElQMTlWVFlyXzg1N1Q4MTNhTkpPbWI0YVdDWms3bjh5VzdtTW4?oc=5"
      }
     ]
    }
   },
   {
-   "title": "\"노무현 대통령 따라가라\" 선 넘은 성대생…신상털이에 \"법적 대응 준비 중\"",
+   "title": "“조희대 비판은 왜 안하나” 대학가에 슬슬 ‘불편한 심기’ 드러내는 민주당",
+   "source": "경향신문",
+   "url": "https://n.news.naver.com/article/032/0003491301",
+   "published_at": "2026-12-25T14:59:00+09:00",
+   "section_id": "100",
+   "view_rank": 2,
+   "selection": "정치",
+   "summary": "대학가에서 조희대 대법원장 탄핵소추 규탄 결의안이 채택된 가운데 전남대에서도 탄핵소추 반대가 공식 입장으로 정해지자 25일 여당 내에선 충격적이라는 분위기가 감지된다.…",
+   "summary_long": "대학가에서 조희대 대법원장 탄핵소추 규탄 결의안이 채택된 가운데 전남대에서도 탄핵소추 반대가 공식 입장으로 정해지자 25일 여당 내에선 충격적이라는 분위기가 감지된다. 전남대 출신인 이개호 더불어민주당 의원이 공개적으로 모교 학생들을 비판하는 입장을 내는 등 여당 의원들 사이에선 대학가를 향한 불편한 심기가 표출되고 있다. 이 의원은 지난 24일 페이스북에 “조희대 탄핵 반대에 전남대까지 나선 건 충격적”이라며 “조희대 따위를 지키기 위해 나선다는 건 전남대 학생답지 못한 일”이라고 적었다.\n\n이 의원은 “민주당 내에서 조희대 탄핵 반대를 주장하는 사람들에 대해서도 도저히 이해할 수 없다”며 “탄핵이 추진됨으로써 조희대는 나쁜 대법원장으로 역사에 규정될 것이기 때문”이라고 했다. 정진욱 의원은 페이스북에 서울대 22학번 학생의 영상을 공유하며 “지난 1년 반 동안 조희대 탄핵을 숙의하고 탄핵소추하는 동안까지 탄핵 반대 학생들이 무엇을 했는지 묻고 있다”고 적었다. 한 호남 지역 의원은 “민주당과 집권 세력에 대한 (탄핵 반대) 학생들의 문제 제기는 깊이 받아들여야 한다”면서도 “조희대 대법원의 내란 전후 행태에 대해선 학생들이 좀더 균형 감각을 갖고 봐야 한다”고 말했다.",
+   "quotes": [
+    "민주당이 숙의하지 않고 조희대 대법원장을 탄핵소추한 것을 비판하면서 조희대 대법원장이 주권자의 선거권을 제한하려 하거나 대법관 제청이란 헌법상 의무를 다하지 않은 것을 비판하지 않는 대학생들의 주장이 이해되지 않는다",
+    "5·18에서 많은 희생을 한 전남대 학생들 의견은 다소 다를 수 있다고 생각했는데 그렇지 않은 걸 보고 놀랐다",
+    "지난 1년 반 동안 조희대 탄핵을 숙의하고 탄핵소추하는 동안까지 탄핵 반대 학생들이 무엇을 했는지 묻고 있다"
+   ],
+   "press": "경향신문",
+   "photo": "02.jpg",
+   "quoted": {
+    "quote": "민주당이 숙의하지 않고 조희대 대법원장을 탄핵소추한 것을 비판하면서 조희대 대법원장이 주권자의 선거권을 제한하려 하거나 대법관 제청이란 헌법상 의무를 다하지 않은 것을 비판하지 않는 대학생들의 주장이 이해되지 않는다",
+    "n": 7,
+    "verified": 0,
+    "items": [
+     {
+      "press": "프레시안",
+      "title": "與윤준병 \"조희대 비판 않는 대학생들 이해 안 돼\"…김민석 '입단속' 머쓱",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XVTAzaEN5ajVIQ1NnWlZ2MzdlZlRtOTlPM2JsX3djUHpkYXhha3dwOHd5NGdkaEY2aWpOb3otdnlpT21YakhhUUdScDV3RXgydFlicjNsTEY2cE4xelZFWmZneXpMNldQOC00?oc=5"
+     },
+     {
+      "press": "중앙일보",
+      "title": "민주 윤준병 “조희대 대법원장 비판않는 대학생들 이해안돼”",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MYU9DY0FIczBuSENYOUVVSkJqdnFneU5paGN4OTBsSHk0NHo1WEp6N1pTTkVTeG1iUGpscTRWVTdieHBWQXhvc2NnRi1YVm1FeGZ0eU1R?oc=5"
+     },
+     {
+      "press": "뉴시스",
+      "title": "與 윤준병 \"조희대, 헌법상 의무 다하지 않아 …비판하지 않는 대학생 이해 안 돼\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KU01qUDZ1QWVld0hwSjVsZThpQkw5NVZ4QWRXU19tZGMxQk5oMV96OFZCUk4zWi1iUHF4c0FsZzFLMndJU01VZjJXMFV6Um5KNVJBZWUzcjZyVHdkYXNUb9IBeEFVX3lxTE5QRnhRVnpiX3d2eUxtN3FwU2dBSW1VVkpwRXc3cTlsbmYwWjlfRUFILThKU0hDbFhya0FiQlRNSktsMHdxWGpGRHRnUkNGanhYaDRaZW9NQWdMNnNtb1BMN0p1T3hzMU9jYWZlWWRrams0Yy0ydTFrZg?oc=5"
+     },
+     {
+      "press": "서울경제",
+      "title": "김민석 ‘공개 대화’ 제안 날 윤준병 “대학생 이해 안 돼”…與, 대응 엇박자",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkaWNfbVFFdXlnNVh1ekRjUGdnSEVTMlZSV0RxTEdxTDMwVjZjbGNuaTREbWNoQlFpbFdNUUZ6RUYwajAxTC1ubGZOOFBuSEFmcEHSAVNBVV95cUxNVFhucHdxcDU2dUJ0ZnVUZE9DNEtnWXVrUVFqMERvUUNmSEVHWW9XWmEzVzhUbktwQk02SG1XdEhMOTVZcU9mS3AtMFdhTl82NVplSQ?oc=5"
+     },
+     {
+      "press": "더팩트",
+      "title": "손수조 \"與 윤준병, 대학생 시국선언 폄훼…사과하라\"",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xaWtzc3lzVlVDUnZqVnYtMkRCcm1KdG1yS181QkVBWEx4SzEzSG5KNkJEQ3ZrSXpxcmdSSWo3R1RWUmRwYmh0R2cwMFhsUmEtZ3ZjUnV4RXfSAVNBVV95cUxOYk1JUzhOb25qeTNOUEs3ay0zMkZ4QXV1bjJ0aExXbnJZbV9QR1FhUXhEOW81al9KVzBzTlh6NV8yZEFlX2p0aDNBNkxjYS1YNm9Xaw?oc=5"
+     },
+     {
+      "press": "펜앤마이크",
+      "title": "김민석 “경청” 이틀 만에 또 터졌다…민주당 윤준병 “대학생들 이해 안 돼”",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BWnA2WEoydE54RnZqZ2VZNVlfRVBjUGRWRUt0SVhXTmFoYWE4a21Da01nVjBVLTNfMk5SUzN6a3J4TFlWY0RvSmFKQ3dkTG9BQzhrME8tZkZMb2tPSG1EdVF5eWwyY0dRR2RN0gFvQVVfeXFMTTh6dU5PRlAya0ZwRkxqeVhybDhtdHZ5RVRPOG5Nbnk5SWlwcDJaalFfYUtVWWU2S1p2OWtVSk9LSDFaVERSR1JiUUpKQzhsVENsSEFXVjNSclRqZGxoVUlRTkVpZ090X2pURU4yODFr?oc=5"
+     }
+    ]
+   }
+  },
+  {
+   "title": "\"수면제 먹여 100여 차례 찔렀다\"…'제천 약사 살인' 유족, 신상 공개 요구",
    "source": "JTBC",
-   "url": "https://n.news.naver.com/article/437/0000527217",
-   "published_at": "2026-12-24T13:33:40+09:00",
+   "url": "https://n.news.naver.com/article/437/0000527324",
+   "published_at": "2026-12-25T06:00:01+09:00",
    "section_id": "102",
    "view_rank": 1,
    "selection": "경제·시사",
-   "summary": "어제 성균관대학교 연석학생총회 자유발언에서 \"노무현 대통령을 따라가라\"며 선 넘는 발언을 한 재학생 A씨가 '신상털이'에 대한 법적 대응을 예고했습니다. A씨는 자신의…",
-   "summary_long": "어제 성균관대학교 연석학생총회 자유발언에서 \"노무현 대통령을 따라가라\"며 선 넘는 발언을 한 재학생 A씨가 '신상털이'에 대한 법적 대응을 예고했습니다. A씨는 자신의 소셜미디어를 통해 \"허위 정보까지 제 신상인 것처럼 만들어내는 것도 확인됐다\"며 \"개인정보 보호법과 정보통신망법 등을 근거로 법적 대응을 준비하고 있다\"고 밝혔습니다. 어제 성균관대학교 연석학생총회에서 자유발언에 나선 재학생 A씨는 '노무현 정신'을 언급했습니다.\n\n당신들이 외치던 노무현 정신은 존중과 화합을 바탕으로 국민의 목소리를 듣는 노무현 정신입니까? 하지만 해당 발언 이후 민주당을 향한 규탄을 이어가던 A씨는 선 넘는 발언을 내놨습니다. 끝으로 A씨는 \"제 경솔한 발언을 욕할 수 있고, 누구든 불쾌할 수 있다\"며 \"다만 문제를 삼은 건 신상을 털고 허위정보를 유포하는 등의 행위\"라고 덧붙였습니다.",
+   "summary": "파혼을 통보한 남성에게 수면제를 먹인 뒤 흉기로 100여 차례 찔러 숨지게 한 여성이 24일 JTBC '사건반장'을 통해 보도됐습니다. 유족은 \"이처럼 극악한 범죄를…",
+   "summary_long": "파혼을 통보한 남성에게 수면제를 먹인 뒤 흉기로 100여 차례 찔러 숨지게 한 여성이 24일 JTBC '사건반장'을 통해 보도됐습니다. 쉬는 날이면 집에서 시간을 보내며 연애에 별 관심이 없어 보였는데, 어느 날 약국 모임에서 만난 여성의 적극적인 표현으로 교제를 시작했다고 하는데요. 그러면서 \"가해자가 본인 약국에서 수면제를 미리 준비했는데, 이는 CCTV에도 담겼다.\n\n가해자는 경찰에 \"나도 죽으려 했다\"고 진술했지만, 유족들은 그 이후 행적들을 보면 전혀 이해가 안 되고 앞뒤 안 맞는 말이라며 분통을 터트렸습니다. 그러면서 \"가해자가 운영하던 약국은 이미 다른 사람에게 팔려 간판이 다 바뀌었더라\"고 전했습니다. 유족은 \"이처럼 극악한 범죄를 저지른 가해자의 신상이 다 공개가 됐으면 좋겠다\"면서 \"24일 검찰에 관련 내용을 제출했다\"고 밝혔습니다.",
    "quotes": [
-    "개인정보 보호법과 정보통신망법 등을 근거로 법적 대응을 준비하고 있다",
-    "다만 문제를 삼은 건 신상을 털고 허위정보를 유포하는 등의 행위",
-    "허위 정보까지 제 신상인 것처럼 만들어내는 것도 확인됐다"
+    "가해자가 본인 약국에서 수면제를 미리 준비했는데, 이는 CCTV에도 담겼다. 약국에서 일하는 사람에겐 '내일 출근하지 말라'는 말도 했다더라",
+    "맨정신에 공격당했다면 당연히 손으로 막았을 텐데 그럴 수 없는 상태였던 것 같다",
+    "가해자가 운영하던 약국은 이미 다른 사람에게 팔려 간판이 다 바뀌었더라"
    ],
    "press": "JTBC",
-   "photo": "04.png",
+   "photo": "03.jpg",
    "quoted": {
-    "quote": "허위 정보까지 제 신상인 것처럼 만들어내는 것도 확인됐다",
+    "quote": "가해자가 운영하던 약국은 이미 다른 사람에게 팔려 간판이 다 바뀌었더라",
+    "n": 5,
+    "verified": 0,
+    "items": [
+     {
+      "press": "JTBC",
+      "title": "\"수면제 먹여 100여 차례 찔렀다\"…‘제천 약사 살인’ 유족, 신상 공개 요구",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhdF9PMUtHOGpOSjFnUkhOUWd6bjhaS29YdUdqek96aXBLajFYbVdLclNTYXRtMDM3T091YXZheDhYTVVRaVNnM0NWM09qX1BoLUhpTQ?oc=5"
+     },
+     {
+      "press": "위키트리",
+      "title": "'약혼남 살해 후 교통사고 내고 차량 훔쳐 도주' 여약사 잔혹 행각에 유족이 요구한 것",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XVXhFaTk5dnZPZHZYNnptbVlxclhVRTE1ZDR5MmFYY3MteVZpcEdMZDA5VjJCV29lY2pjRlVad3V5dlVfOGZ3RHFxTDl1c2FSLThzQ2Z3?oc=5"
+     },
+     {
+      "press": "주간조선",
+      "title": "100차례 찔렸는데 손바닥은 깨끗…약혼자 살해 30대 여성, 유족 \"신상 공개해달라\"",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10OF8yZEtSY1ZJdjJiSURSRFprUzZwLXNhWi14RTVTUXNKdTNDaF9FMzNPYzRwa3Bpd3pNTjR3YUxRVllHMTlnYjNRQnAwbkNTMEN3UEs1ZG5RcExUM3paQUhlNUFBUlhLNGFR?oc=5"
+     },
+     {
+      "press": "부산파이낸셜뉴스",
+      "title": "파혼 통보했다가 살해된 예비 신랑…유족, 여성 신상 공개 요구",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HS0M5WU54ZkpmTU4xd2czZ2NxNk05Z1ZsZV8xYU1vak5kd1QzRmQzQlZubWdYUGt2MmZEWjhaRFpMQVhUNnRXamxmbTVtZUpEMm05WnpJRWRGZng0YWt0Umt3VTdlUQ?oc=5"
+     },
+     {
+      "press": "서울신문",
+      "title": "“100번 이상 찔렸는데 손바닥만 깨끗” 약혼남 살해한 30대女 잔혹 수법…부모는 시신 확인 포기했다",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rZXpRelZHbWNOSDBYbmc5alB2ekt4aVUxM0hKU0VSRnB4YVo2X0dzdWVRTnVFbjJaUWQxMXJOc2s4SlVyeEg0bjR3R3lfb2dkUUlHYThCOHNoS092V3AtYk93NWRLZWp4NmZ1Yjl5dw?oc=5"
+     }
+    ]
+   }
+  },
+  {
+   "title": "'성탄절 비극' 장흥 화재 삼남매, 장애인 가정...\"오래된 목조주택이 화 키워\"",
+   "source": "kbc광주방송",
+   "url": "https://n.news.naver.com/article/660/0000124436",
+   "published_at": "2026-12-25T16:34:10+09:00",
+   "section_id": "102",
+   "view_rank": 1,
+   "selection": "경제·시사",
+   "summary": "성탄절에 어린 삼남매가 주택 화재로 목숨을 잃는 안타까운 비극이 발생한 가운데, 참변을 당한 일가족이 평소 지자체의 지원을 받아오던 장애인 및 기초생활수급 가정이었던…",
+   "summary_long": "아버지와 숨진 첫째·둘째 장애인 등록...기초수급·자활근로로 생계 이어와. 성탄절에 어린 삼남매가 주택 화재로 목숨을 잃는 안타까운 비극이 발생한 가운데, 참변을 당한 일가족이 평소 지자체의 지원을 받아오던 장애인 및 기초생활수급 가정이었던 것으로 확인돼 안타까움을 더하고 있습니다. 또한 100년 가까이 된 노후 목조주택의 구조적 특성이 불길을 삽시간에 키운 것으로 나타났습니다.\n\n25일 장흥군에 따르면 이날 화재가 발생한 주택에 거주하던 일가족 5명 중 60대 아버지와 숨진 첫째(11), 둘째(8) 등 3명이 장애인으로 등록돼 있었습니다. 이로 인해 화재 발생 당시 지붕과 외벽은 심한 손상이 없었음에도, 불길이 내부 목조를 타고 삽시간에 번지면서 집 안은 본래 형태를 알아볼 수 없을 정도로 잿더미가 됐습니다. 소방 당국은 거센 불길이 순식간에 집 내부를 덮치면서 삼남매가 밖으로 대피하지 못하고 집 안에 하나뿐인 화장실로 몸을 피했다가 변을 당한 것으로 추정하고 있습니다.",
+   "press": "kbc광주방송",
+   "photo": "04.jpg"
+  },
+  {
+   "title": "'전남대 77학번' 이개호 \"조희대 따위 지키려 나서다니\" 후배 비판",
+   "source": "JTBC",
+   "url": "https://n.news.naver.com/article/437/0000527336",
+   "published_at": "2026-12-25T10:00:39+09:00",
+   "section_id": "100",
+   "view_rank": 1,
+   "comment_count": 954,
+   "comment_agree": 247,
+   "comment_disagree": 38,
+   "division_balance": 0.266667,
+   "division_score": 1.508264,
+   "selection": "찬반 쟁점",
+   "summary": "이개호 더불어민주당 의원이 모교인 전남대 학생총회에서 조희대 대법원장 탄핵소추 규탄 안건이 통과된 데 대해 \"충격적\"이라며 강한 비판을 쏟아냈습니다. 이 의원은 어제…",
+   "summary_long": "이개호 더불어민주당 의원이 모교인 전남대 학생총회에서 조희대 대법원장 탄핵소추 규탄 안건이 통과된 데 대해 \"충격적\"이라며 강한 비판을 쏟아냈습니다. 이 의원은 어제(24일) 자신의 페이스북을 통해 \"전남대는 민주주의를 지켜낸 자랑스러운 전통을 가진 학교\"라며 \"조희대 따위를 지키기 위해 나선다는 건 전남대 학생답지 못한 일\"이라고 주장했습니다. 이제 전남대도 극우 취급 하실 겁니까?\n\n91%의 찬성으로 조희대 대법원장 탄핵소추 규탄을 공식화한 전남대 학생들. 전남대 77학번인 이개호 민주당 의원은 \"충격적\"이라고 했습니다. 이 의원은 \"조희대 탄핵절차는 반드시 이루어져야 할 일\"이라며 \"역사법정에서 조희대는 나쁜 대법원장으로 판결될 것\"이라고 덧붙였습니다.",
+   "quotes": [
+    "갑자기 조희대가 민주주의자가 돼 있고 국민의힘의 극우 몇몇은 민주주의를 지키는 전사가 돼 있다",
+    "민주당 내에서 조희대 탄핵 반대를 주장하는 사람들에 대해서도 도저히 이해할 수 없다",
+    "이라며 강한 비판을 쏟아냈습니다. 이 의원은 어제(24일) 자신의 페이스북을 통해"
+   ],
+   "press": "JTBC",
+   "photo": "05.png",
+   "quoted": {
+    "quote": "갑자기 조희대가 민주주의자가 돼 있고 국민의힘의 극우 몇몇은 민주주의를 지키는 전사가 돼 있다",
+    "n": 10,
+    "verified": 0,
+    "items": [
+     {
+      "press": "연합뉴스",
+      "title": "與이개호, 모교 향해 \"曺따위 지키기는 전남대 학생답지 못해\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mVEJ1YjdjdllZTWViWkZ0dXFoeEllbF9LVHNiRXRTNWNJS0EwT1BNMms0eUZCRnIyTHhPYTZPcjR6NlV2RTZ4WmtKMjVEbEJfdy00WUZMN0FlM1nSAWBBVV95cUxQT1dJam9aYXZpU2RMQVN5LXBwN2F0NjNEZUFDT3c2a2RQcTA0b1d5c0VVQ1ZQRDhoNmdlajNYeld6alBkNXMtdlhqTnpuTWFodHEyQXRmUUhud3h0SEVfeHc?oc=5"
+     },
+     {
+      "press": "연합뉴스TV",
+      "title": "與이개호, 모교 향해 \"조희대 따위 지키기는 전남대 학생 답지 못해\"",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vMHhSY1J1ZjNVR05WWFprdVl1QklULXdEclJya1Q5OHJZRFpFUE4zYzBZX2lmbk5VVjZWUHo1SGpJcHdISnJDLTlWMHRKQ3VLNkhscTcyaHRZd3hPWlUtVmpnWkJaczg?oc=5"
+     },
+     {
+      "press": "JTBC",
+      "title": "‘전남대 77학번’ 이개호 \"조희대 따위 지키려 나서다니\" 후배 비판",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyNjctandxc2ttZnRQSXc3Q1Vtc1o0MUNqOTd1VlFicjlRSUluV1R1RWw1U2xvdEV4ajBNcHl4VU84dnNCSEtBMzlXRkllaGJjZzVRbQ?oc=5"
+     },
+     {
+      "press": "경기일보",
+      "title": "전남대 77학번 이개호, “조희대 따위를 지키려고”...모교 전남대 ‘탄핵 규탄’ 결의에 “충격”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05ZzZaREhlal93cndwLUQ2MEQzcURmbGZ5enNhdEh6Q2twNkN5Q18wVDJ4NWp1OFI4OTJ5eTFQbElodjhJbjU4Nl9ta1Q3dEdET3dEZ0VQOUtBM0k?oc=5"
+     },
+     {
+      "press": "KBC광주방송",
+      "title": "\"조희대 따위 지키기, 전남대 학생답지 못해\"...이개호 '모교 후배 저격'",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NeXUzSlNtaVZtMGZxc2p3d1lFellhaU5fZFdUcnpsd0tKQnlYenhhVWZEdXVfTk5sZDBjZ2g2UlhZaFUtUGNnanBWTEYySGtzcmFJRmZJSHoyRzN4QjFiXw?oc=5"
+     },
+     {
+      "press": "전남일보|진일보",
+      "title": "이개호, 모교 전남대 향해 “학생답지 못한 일”",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9SVWVyYXRwcGZaMUZIVm5qYXlTVkliQWs4S29YMnZTRmFSbTA5UWtqaVBXSGZkS09kbGNSOXdpcmpVZTVMSEhUbGg2Zy00MzdjY3RXX3dTak80c3Y2QW1KNzM4X2w2c290T0RVQU9wbw?oc=5"
+     }
+    ]
+   }
+  },
+  {
+   "title": "한동훈, '전남대 답지 못하다' 이개호에 \"어쭙잖게 가르치려 들지 말고 학생들에 배우라\"",
+   "source": "JTBC",
+   "url": "https://n.news.naver.com/article/437/0000527349",
+   "published_at": "2026-12-25T11:06:53+09:00",
+   "section_id": "100",
+   "view_rank": 3,
+   "comment_count": 848,
+   "comment_agree": 179,
+   "comment_disagree": 21,
+   "division_balance": 0.21,
+   "division_score": 1.113694,
+   "selection": "찬반 쟁점",
+   "summary": "한동훈 무소속 의원이 24일 조희대 대법원장 탄핵소추 규탄 결의안을 가결한 전남대 학생들을 비판한 이개호 더불어민주당 의원을 향해 \"이제 당신들 시대는 끝났으니…",
+   "summary_long": "한동훈 무소속 의원이 24일 조희대 대법원장 탄핵소추 규탄 결의안을 가결한 전남대 학생들을 비판한 이개호 더불어민주당 의원을 향해 \"이제 당신들 시대는 끝났으니 학생들에게 배우라\"고 말했습니다. 한 의원은 이날 페이스북에 \"이개호 의원이 탄핵 규탄한 전남대 학생들을 비난하고, 헌재가 탄핵 기각해도 조희대 대법원장 '나쁜 대법원장'으로 만드는 게 목표라고 망언했다\"고 비판했습니다. 그러면서 \"민주당은 이개호로 시민과 학생의 용기와 탁견을 막을 수 없다\"며 \"시민과 학생을 어쭙잖게 가르치려들지 말라\"고도 요구했습니다.\n\n전남대 출신인 이 의원은 앞서 페이스북에 \"조희대 탄핵 반대에 전남대까지 나선 건 충격적\"이라고 썼습니다. \"전남대는 민주주의를 지켜낸 자랑스런 전통을 가진 학교\"라며 \"조희대 따위를 지키기 위해 나선다는 건 전남대 학생답지 못한 일\"이라며 후배들을 비판했습니다.",
+   "quotes": [
+    "이개호 의원이 탄핵 규탄한 전남대 학생들을 비난하고, 헌재가 탄핵 기각해도 조희대 대법원장 '나쁜 대법원장'으로 만드는 게 목표라고 망언했다",
+    "조희대 따위를 지키기 위해 나선다는 건 전남대 학생답지 못한 일",
+    "민주당은 이개호로 시민과 학생의 용기와 탁견을 막을 수 없다"
+   ],
+   "press": "JTBC",
+   "photo": "06.jpg",
+   "quoted": {
+    "quote": "이개호 의원이 탄핵 규탄한 전남대 학생들을 비난하고, 헌재가 탄핵 기각해도 조희대 대법원장 '나쁜 대법원장'으로 만드는 게 목표라고 망언했다",
     "n": 6,
     "verified": 0,
     "items": [
      {
       "press": "JTBC",
-      "title": "\"노무현 대통령 따라가라\" 선 넘은 성대생…신상털이에 \"법적 대응 준비 중\"",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zMkJVbE5xN3pmMG9QdHZ4X0d0dHdXQmNKYzB0VjY4WGZVMjNsWFJXODlZZXZsNFhMaHVTSHdVRE1pSTgwWmg1a0VQT2RGa1Y3T1E?oc=5"
+      "title": "한동훈, ‘전남대 답지 못하다’ 이개호에 \"어쭙잖게 가르치려 들지 말고 학생들에 배우라\"",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aWUFQcTlzakl2ZUduWnlxTWR4SzI3MnZYdksxMW5KZTM0VW1nd21Hdkx2YkE4Rlk1aFk5bTA2V1ExQ29XVC1zUFdYRzlXX1NMdXp5WFdzWW5KREFwSmd5eVVhNVZOMnlIQUE?oc=5"
      },
      {
-      "press": "아이뉴스24",
-      "title": "\"노무현 대통령 따라가라\" 성대생 발언 논란…\"신상털이에 법적 대응\"",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAyaHhJbTRGTHllVEZCeE4wNUpsTEZWcGs3Q001RHo4bjgtc29iTUpac1I0SWdlMmZUb0ZLaWlfcFZsLU8zTHNlalpzOA?oc=5"
+      "press": "KBS 뉴스",
+      "title": "한동훈, 이개호 ‘전남대 답지 못해’ 발언에 “당신들 시대 끝나”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mMGQ0MFBhZFhSY1lCNnhNaHVVaDJZaHRjNXZtem42VnJMdHJxV3hTM3V5TndId1FtNUVJUmxLOWNZMkt3QmVaRGdiZnVqcTdlQWFfaTF1cGRwWHc?oc=5"
      },
      {
-      "press": "연합뉴스TV",
-      "title": "“노무현 대통령 따라가길“ 성대생 발언 논란…’신상털이’ 법적 대응 예고",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XVXVVRmNPR2JIaThvOEc4eHhUQnA4Qnc4R2hxaTBlUEtsaEE5R1VPRzdqN3VxYlFTNEVqYnFDMXhka3lrcEQ2Qmg4SnQzU1ZhYWZqekdxZEt6M19weTBGbU1KSHJmMVk?oc=5"
-     },
-     {
-      "press": "한국경제",
-      "title": "\"노무현 따라가길\"…도 넘은 발언 성대 학생, 신상 털리자 \"법적 대응\"",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TZEFiU3lOVlBfSkVPUDdscnpLS1VseFBydXVRU245NXpuYnVHRG1WUDhCS2cybm1uRzkyVlJVajJoLWZoQXM3d29ySUs3OVBzUV9wV1ZRMU5OQQ?oc=5"
-     },
-     {
-      "press": "매일신문",
-      "title": "\"노무현 대통령 따라가길\"…성균관대생, 신상털이 당하자 법적 대응 예고",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iU3VUR3d0eXcxSWxXalZLYW9QVVVtMERVWE5KUGFjVjZxRjhRSy1hTUNkVDlCTHhtbVRXWHFBVHNtNmtHMS1tYkRQQUZPaVlWR21LcFBiMzVPeHBoMUQzRW1B?oc=5"
-     },
-     {
-      "press": "이데일리",
-      "title": "\"신상 털려고?\"....'盧대통령 따라가길' 성대생, 직접 등판하나",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQa0xaTGZQRzlPZmo4Y0Fjb1RNTEgyRjU3cVlVamRodmRhNERZMXlrcDNhamVDenk2aHlnT2lod2tDWDhTLVlsSGRZNUpfRTc4WEJ6LXEtVkxiQll4TzRTaDFUZzk1QjRpaUh3RzZOQVQ2RnBIX1N3LWVMSGpHWmtRaQ?oc=5"
-     }
-    ]
-   }
-  },
-  {
-   "title": "'징계 무효' 승소한 배현진 \"장동혁 지도부 총사퇴해야\"",
-   "source": "한국경제",
-   "url": "https://n.news.naver.com/article/015/0005369445",
-   "published_at": "2026-12-24T14:41:15+09:00",
-   "section_id": "100",
-   "view_rank": 3,
-   "comment_count": 305,
-   "comment_agree": 212,
-   "comment_disagree": 49,
-   "division_balance": 0.375479,
-   "division_score": 2.090796,
-   "selection": "찬반 쟁점",
-   "summary": "법원, 당원권 정지 1년 징계 무효 판단. 배현진 국민의힘 의원이 당원권 정지 1년 처분을 무효로 해달라며 낸 소송 1심에서 24일 승소했다.",
-   "summary_long": "법원, 당원권 정지 1년 징계 무효 판단. 배현진 국민의힘 의원이 당원권 정지 1년 처분을 무효로 해달라며 낸 소송 1심에서 24일 승소했다. 배 의원은 승소 이후 당 지도부 총사퇴와 한동훈 전 대표에 대한 징계 철회를 요구했다.\n\n배 의원은 이날 법원 선고 직후 국회에서 긴급 기자간담회를 열어 \"법원이 장동혁 지도부가 자행한 정치적 숙청에 첫 번째 사법적 사망선고를 내렸다\"고 말했다. 이어 \"장동혁 지도부는 일괄 사퇴하고, 한동훈 전 대표를 비롯한 당내 인사들에게 가한 정적 제거용 징계를 일괄 철회하라\"고 덧붙였다. 한동훈 무소속 의원도 이날 페이스북에 \"장동혁 대표의 조작 징계와 이재명 대통령의 억지 탄핵은 '사적으로 권한을 남용하는 것'이라는 본질이 똑같다\"고 했다.",
-   "quotes": [
-    "장동혁 지도부는 일괄 사퇴하고, 한동훈 전 대표를 비롯한 당내 인사들에게 가한 정적 제거용 징계를 일괄 철회하라",
-    "장동혁 대표의 조작 징계와 이재명 대통령의 억지 탄핵은 '사적으로 권한을 남용하는 것'이라는 본질이 똑같다",
-    "징계 절차라는 우회적인 방법을 통해 박탈한 것은 민주주의 원칙에 반하는 결과를 야기할 수 있다"
-   ],
-   "press": "한국경제",
-   "photo": "05.jpg",
-   "quoted": {
-    "quote": "장동혁 대표의 조작 징계와 이재명 대통령의 억지 탄핵은 '사적으로 권한을 남용하는 것'이라는 본질이 똑같다",
-    "n": 10,
-    "verified": 0,
-    "items": [
-     {
-      "press": "주간경향",
-      "title": "‘당원권 정지 무효’ 1심서 승소한 배현진 “장동혁 사퇴하고, 한동훈 징계 철회해야”",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aX0VGdU11a05WRUh2OUJaSEtocVZXQm1scl9DaXM4aWtNTmg4dHBobExfNHY5Ym1jMnNvQjNsWXNYVGttOWZDYnlmM0R1ZmlYRWVJWTdDdExxSDFITGc?oc=5"
-     },
-     {
-      "press": "한국경제",
-      "title": "'징계 무효' 승소한 배현진 \"장동혁 지도부 총사퇴해야\"",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zVTVHVGtUWFJtdklGLWhvWjlyY3JiOEVBeUd5WkFQYnVtcXVmZXA3WV9uUi0xcXJ6TnI3R0VFSUdpN0ZqTmp0ZlZ5UlUyNHV4OHJMME5wcjZjZw?oc=5"
-     },
-     {
-      "press": "연합뉴스TV",
-      "title": "’징계 무효’ 배현진 “장동혁 지도부, 일괄 사퇴하라“",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hMXgtN2JkZHNsVVVQVVRHMWl1cGxzNjFhUnFiTHdQX0lkbFhlVnRMN2hwWlMweWYxVWpxYUJmRmd1eDkxMFZWNXV6UnVVYWcxMVFNUFE3SEEwdVZhODVyNGRNaFVMNnM?oc=5"
-     },
-     {
-      "press": "JTBC",
-      "title": "'징계 무효' 배현진 \"장동혁 지도부 일괄 사퇴하라\"…한동훈 \"이 대통령 못지 않게 사적 권한 남용\"",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95Z2NHMEk2YVlTeDN0MlRNaVRtNkUtVDVmX3RfUnFIUk1CSmRwN3BCQlFnMzZ5Z29KOG5VZkNSdUtLZk1iMTdYQ096dXpodmxiY0E?oc=5"
-     },
-     {
-      "press": "뉴스핌",
-      "title": "한동훈 \"장동혁 조작 징계·李대통령 억지 탄핵…사적 권한남용 본질 같아\"",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pVGNFZ05nY3VJZkQ4N0N6RXBLSzZ2UW5OQmZHcGhNWS1VZVhPdVplSmkxTGtwWkxxVHRNbVV4RXRlNmNxS3VqZG9nalZJMGlSZHgtOGJyd3FNR2pl?oc=5"
+      "press": "TV조선뉴스",
+      "title": "한동훈, 與 이개호 '전남대답지 못해' 발언에 \"어쭙잖게 가르치려 들지 마라\"",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03VVFVNGNnWnN3dkVxSm14Sm15cmhlSE5QMWQ1S0RhZWQtNV9pX01sbGJiTEU0Q1JYdmRHNE5UOElJSzhvOHkzY19FcndCaWdCaWVrU09HYmMtVk9CTFFJQVRic2VHT3AydXJqei1uZC0wUVFOV2J3U3JKYUNzU2c?oc=5"
      },
      {
       "press": "중앙일보",
-      "title": "한동훈, 배현진 ‘징계무효’에 “장동혁, 李 사적권한남용 똑같아”",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44aUwxZnNqRWd1TTBESnNfZm5VSC0xMU5QcXdveExuWVhfOC00WTRabFkwbXNFajBYSlV5RVZrMTI3LWtIWnktRVpvRGFtM3FRWjhLcXp3?oc=5"
+      "title": "한동훈, 이개호 ‘전남대 답지 못해’ 발언에 “당신들 시대 끝났다”",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DMWUwaktZVmNRbEJCOWtsQlNpcW82WjdxY2ZKZ2JrZ0VWY2oxazVsX1piWEFmNENieWhlRzhCd21tUmg5WGxPUnJKNWxxOGdwY0hFdHpn?oc=5"
+     },
+     {
+      "press": "뉴스1",
+      "title": "한동훈 \"정치 제몫 못해 학생들이 거리에…이개호, 당신들 시대 끝나\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxQ29DbGF6SW1ma3EtMXpEcmgzUGtmMXZuaFMyVDVTRlNicXQ5Vk5PNDBHeXNzMXlPdXJ1ZnpDMklxaUZXM2MzcDJETEJTeng4UkVkR2JmZTI4QQ?oc=5"
+     },
+     {
+      "press": "뉴시스",
+      "title": "野, 曺 탄핵 규탄 대학생 비판한 여권에 \"기득권 권력의 민낯…오만한 선민의식\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XeWxDTzJVY25UWkZVVDV4eVhwMlRPcmZjVGxxcTBBc1JKRFZsQV9KdFFtcWZsUmN0cUhQTGZORTczRlkxR29NaHRrRTQ3MlJtUmRqbFhTaDU3Z1JqZ0JaSdIBeEFVX3lxTFBmbDh6cmtxSkdtWlBMb29Vc3lSM0g2V3N5b2ttT2phWVdsalRhdE40N1ZMYXUwWEp4QnVXYjFMTFMwd3FmaWNxdzltZS1MMzd6N3daZHZ2RVkyaV9nYkFMNnAybTdoY0c5OWxGZXA4ZTdOc3g0Ukp2QQ?oc=5"
      }
     ]
    }
   },
   {
-   "title": "이 대통령 “기득권 저항·부당한 압력에 주저 말고 정책 추진”",
-   "source": "한겨레",
-   "url": "https://n.news.naver.com/article/028/0002838404",
-   "published_at": "2026-12-24T14:30:06+09:00",
+   "title": "민주, 한은 맹비판…\"지키고자 하는 것이 독립성인가, 소재지인가\"",
+   "source": "MBN",
+   "url": "https://n.news.naver.com/article/057/0001984215",
+   "published_at": "2026-12-25T17:13:07+09:00",
    "section_id": "100",
-   "view_rank": 1,
-   "comment_count": 960,
-   "comment_agree": 222,
-   "comment_disagree": 36,
-   "division_balance": 0.27907,
-   "division_score": 1.550743,
+   "view_rank": 4,
+   "comment_count": 167,
+   "comment_agree": 207,
+   "comment_disagree": 18,
+   "division_balance": 0.16,
+   "division_score": 0.867286,
    "selection": "찬반 쟁점",
-   "summary": "이재명 대통령이 24일 내년도 핵심 국정 목표인 민생 개선과 양극화 완화와 관련해 “합리적인 의견은 충분히 수용하되, 기득권의 저항이나 부당한 압력에 주저하지 말고…",
-   "summary_long": "이재명 대통령이 24일 내년도 핵심 국정 목표인 민생 개선과 양극화 완화와 관련해 “합리적인 의견은 충분히 수용하되, 기득권의 저항이나 부당한 압력에 주저하지 말고 다양하고 창의적인 정책 수단들을 과감하게 발굴해 이를 꿋꿋하게 추진해 나가야겠다”고 말했다. 이 대통령은 이날 청와대에서 주재한 수석보좌관회의에서 “내년도 핵심 국정 목표인 체감 민생 개선과 양극화 완화는 여러 구조적 모순이 중첩된 매우 어려운 과제”라며 “기존의 관행과 틀, 접근법에 갇혀서는 근본적인 해법을 찾기 어렵고, 자칫 근시안적이고 대증적인 처방만 되풀이할 가능성이 크다”며 이렇게 말… 이 대통령은 이어 “역대 정부도 이런 한계에서 쉽게 벗어나지 못했다”며 “그러나 어렵다고 해서 적당히 덮어 두고 넘어가면 더 큰 위기에 봉착할 수밖에 없다”고 덧붙였다.\n\n이재명 대통령이 24일 청와대에서 열린 수석보좌관회의에서 발언을 하고 있다. 이 대통령은 “청와대와 정부는 국정 과제 추진 상황을 다시 한번 점검하고 주요 사업의 이행 계획을 최대한 앞당겨주기를 바란다”며 “국민께서 정책 성과를 체감하시는 데 걸리는 시간을 단 하루라도 줄이겠다는 각오로 국정에 임해야 되겠다”고 말했다. 이 대통령은 또 “주권자 국민을 향한 진실한 마음, 작은 일에도 최선을 다하는 성실한 태도, 반드시 성과를 내겠다는 절실한 각오로 국민의 삶의 환경을 변화시키는 데 전심전력을 다해 주시기를 바란다”고 당부했다.",
+   "summary": "더불어민주당은 오늘 한국은행 노사가 본점의 세종 이전을 두고 반발하는 것과 관련해 \"누구를 향해, 무엇을 지키기 위해 죽창을 들겠다는 것인가\"라고 비판했습니다. 그러면서…",
+   "summary_long": "더불어민주당은 오늘(25일) 한국은행 노사가 본점의 세종 이전을 두고 반발하는 것과 관련해 \"누구를 향해, 무엇을 지키기 위해 죽창을 들겠다는 것인가\"라고 비판했습니다. 박성준 수석대변인은 이날 서면 브리핑에서 \"지키고자 하는 것이 중앙은행의 정책적 독립성인가, 소재지인가\"라며 이같이 반문했습니다. 박 수석대변인은 \"한국은행법이 보장하는 독립성은 통화신용정책의 중립적 수립과 자율적 집행이며, 본점 소재지가 그 요건은 아니다\"라며 \"서울을 떠나면 금리 판단이 어떻게 흔들리는지, 아직 설득력 있는 설명은 나오지 않았다\"고 강조했습니다.\n\n한국은행이 대구, 세종과 어울리느냐는 물음은 지방에 대한 천박한 인식을 드러낸다\"며 \"서울과 지방을 갈라 위아래를 나누는 이분법을 조장하는 것에 불과하다\"고 주장했습니다. 그러면서 \"중앙은행의 독립성은 궁극적으로 국민의 물가와 금융안정을 위한 것이지, 특정 지역에 머물 권리가 아니다\"라며 \"선비의 붓은 논리와 근거로 설득하는 도구이니, 한국은행은 국회와 국민 앞에서 공개 토론에 나서야 한다\"고 덧붙였습니다. 전 원내대변인은 \"한국은행에 대한 국민의 신뢰는 말과 행동이 일치할 때 더욱 두터워진다\"며 \"'전면전 선포', '전쟁이다'와 같은 극단적인 언사는 한국은행이 오랜 기간 쌓아 온 공적 신뢰를 스스로 깎아내릴 뿐\"이라고 했습니다.",
    "quotes": [
-    "주권자 국민을 향한 진실한 마음, 작은 일에도 최선을 다하는 성실한 태도, 반드시 성과를 내겠다는 절실한 각오로 국민의 삶의 환경을 변화시키는 데 전심전력을 다해 주시기를 바란다",
-    "합리적인 의견은 충분히 수용하되, 기득권의 저항이나 부당한 압력에 주저하지 말고 다양하고 창의적인 정책 수단들을 과감하게 발굴해 이를 꿋꿋하게 추진해 나가야겠다",
-    "지난 1년 반이 대한민국의 성장 엔진에 다시 시동을 거는 시간이었다면, 다가오는 새해는 국민의 일상을 변화시키는 시간이 되어야 한다"
+    "수도권 집중의 폐해를 누구보다 앞장서서 지적해 온 한국은행 연구진과 노조위원장의 과거 문제의식에 비춰보면 당혹감을 감출 수 없다",
+    "더 우려스러운 것은 지방을 바라보는 시각이다. 한국은행이 대구, 세종과 어울리느냐는 물음은 지방에 대한 천박한 인식을 드러낸다",
+    "'전면전 선포', '전쟁이다'와 같은 극단적인 언사는 한국은행이 오랜 기간 쌓아 온 공적 신뢰를 스스로 깎아내릴 뿐"
    ],
-   "press": "한겨레",
-   "photo": "06.jpg",
-   "quoted": {
-    "quote": "주권자 국민을 향한 진실한 마음, 작은 일에도 최선을 다하는 성실한 태도, 반드시 성과를 내겠다는 절실한 각오로 국민의 삶의 환경을 변화시키는 데 전심전력을 다해 주시기를 바란다",
-    "n": 8,
-    "verified": 0,
-    "items": [
-     {
-      "press": "조세일보",
-      "title": "이 대통령, 국민들 '체감 민생 개선'에 전력 다해 달라",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sMTBYQ3Z0RWtIM210QWlydzc5Mmpoc25HcmE2aVdlZWtWMlVOWFMwV2c0M0tBVWZ6NzlSZHNQemhSTXRON2hhVUNxMW40elBSeUgzVWdRTVRxb1ZhTWl5NHVJbU10UmtCQUFsbXNrTQ?oc=5"
-     },
-     {
-      "press": "YTN",
-      "title": "\"공공기관 이전, 국가 생존 위한 시대적 과제\" [현장영상+]",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DR1J5emVnREhteXBfdGwyWTE1U1Z0WEI1QVhmdk1oSW5MVFlzTFBRenMwdXhLS2NlaGxEM3h1VzhiRmF3OER5N0RkRkVfTXBHaGgzb1UxMVJDQUtEdUE?oc=5"
-     },
-     {
-      "press": "매일신문",
-      "title": "지지율 추락에도 `마이웨이`…李 `기득권 저항에 주저하지 말고 꿋꿋하게`",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBrRjIxRUVYSkJrMnotLVhBWHBwN2FsRkw1SFB6aTNhNHVET0VIMXZIemhoM1BBOHB0dURSaW9Nb0dRVlZrZ3BpMXZFVXFBMjZHWG5US1NEWHBOUjJhLThkalJR?oc=5"
-     },
-     {
-      "press": "데일리브리프",
-      "title": "[스틸컷] \"공공기관 지방이전, 서울에 새로운 도약 기회 제공할 것\"[전문]",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0VXoyNC01enYwTGJVMF9PSU9OTHR5ZGlrSUpjdFJuQllDbXRUSTFWSGZ1MHhrblk2Mmt4bVJ3ellHc3gyVmdZZjc3SXltcFVINWw0VjU4TzkycWpEcm5nZjRJYnprMHFNMEhHV1JB?oc=5"
-     },
-     {
-      "press": "문화일보",
-      "title": "李대통령 “기득권 저항이나 부당한 압력에 주저 말아야”",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1kZE5aak13NmpDOW1JaU83a3laTFVTblRKSGFGMkozNHB1T3NJT0g0bk1ub3ZPR2RTQWZWSWRDd0tPbGphUjYzd2FJbnNNTklX?oc=5"
-     },
-     {
-      "press": "대전일보",
-      "title": "이 대통령 \"기득권 저항·부당한 압력에 주저 말고 정책 꿋꿋이 추진\"",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qY2dPdkNvZ2VPLUo4em9nY05QaDVuU1BFZlVSTnl3Ump0aGdPRlZDRUJKMnc1azMwMFgwVHBuSmN1UE95TDVsdDJDM3liTThOT0Zkdm5mWWFLUDNSTDVWUDF0cEEzakg5NkxiRk1fOA?oc=5"
-     }
-    ]
-   }
-  },
-  {
-   "title": "한동훈 \"장동혁 숙청 징계, 法이 무효화…李 억지 탄핵과 본질 같아\"",
-   "source": "시사저널",
-   "url": "https://n.news.naver.com/article/586/0000145049",
-   "published_at": "2026-12-24T12:28:09+09:00",
-   "section_id": "100",
-   "view_rank": 2,
-   "comment_count": 350,
-   "comment_agree": 190,
-   "comment_disagree": 31,
-   "division_balance": 0.280543,
-   "division_score": 1.515683,
-   "selection": "찬반 쟁점",
-   "summary": "당원권 정지 1년의 징계를 받은 친한계 배현진 국민의힘 의원이 징계 무효 확인 소송 1심에서 승소하자 한동훈 무소속 의원은 \"장동혁 대표가 한 배현진 의원에 대한 숙청…",
-   "summary_long": "당원권 정지 1년의 징계를 받은 친한(親한동훈)계 배현진 국민의힘 의원이 징계 무효 확인 소송 1심에서 승소하자 한동훈 무소속 의원은 \"장동혁 대표가 한 배현진 의원에 대한 숙청 징계를 법원이 무효화했다\"고 화답했다. 그러면서 \"장 대표의 조작 징계와 이재명 대통령의 억지 탄핵은 본질이 같다\"고 목소리를 높였다. 그는 \"배 의원 징계에 대해 법원은 '이 사건 징계는 헌법과 법률에 중대하게 위반될 정도로 하자가 중대하다.\n\n그는 \"장 대표의 조작 징계와 이재명 대통령의 억지 탄핵은 '사적으로 권한을 남용하는 것'이라는 본질이 똑같다\"며 \"이재명 민주당이 아무리 사적으로 권한 남용해도 민심이 국민의힘으로 온전히 오지 않는 이유는 장 대표가 이 대통령 못지않게 심하게 사적 권한 남용을 계속하고 있기 때문\"이라고 지적했다. 이어 판결문 속 '본연의 목적이 아닌 다른 목적으로의 탄핵은 더 이상 정당화할 수 없다'는 문구를 인용해 \"장 대표와 이 대통령 문제의 본질은 사적 권한 남용으로 똑같기 때문에, 헌법재판소의 대법원장 탄핵 기각 결정문은 오늘 배 의원에 대한 징계 무효 판결문과 주어만 빼고 똑같을 것\"이라고 주장했다. 이후 법원은 이날 배 의원이 국민의힘을 상대로 제기한 징계 무효 확인 소송에서 원고 승소 판결을 했다.",
-   "quotes": [
-    "당내 정적을 제거하고 공천 권한을 강탈하기 위해 당의 윤리위원회를 당 대표의 하청기구로 전락시키고, 우리 정당이 오랫동안 지켜온 당내 민주주의를 훼손한 데 대한 대한민국 사법부의 경고",
-    "배 의원 징계에 대해 법원은 '이 사건 징계는 헌법과 법률에 중대하게 위반될 정도로 하자가 중대하다. 본연의 목적이 아닌 다른 목적으로의 징계는 더 이상 정당화할 수 없다'고 했다",
-    "장 대표와 이 대통령 문제의 본질은 사적 권한 남용으로 똑같기 때문에, 헌법재판소의 대법원장 탄핵 기각 결정문은 오늘 배 의원에 대한 징계 무효 판결문과 주어만 빼고 똑같을 것"
-   ],
-   "press": "시사저널",
+   "press": "MBN",
    "photo": "07.jpg",
    "quoted": {
-    "quote": "당내 정적을 제거하고 공천 권한을 강탈하기 위해 당의 윤리위원회를 당 대표의 하청기구로 전락시키고, 우리 정당이 오랫동안 지켜온 당내 민주주의를 훼손한 데 대한 대한민국 사법부의 경고",
-    "n": 10,
+    "quote": "수도권 집중의 폐해를 누구보다 앞장서서 지적해 온 한국은행 연구진과 노조위원장의 과거 문제의식에 비춰보면 당혹감을 감출 수 없다",
+    "n": 4,
     "verified": 0,
     "items": [
      {
-      "press": "연합뉴스TV",
-      "title": "’징계 무효’ 배현진 “장동혁 지도부, 일괄 사퇴하라“",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hMXgtN2JkZHNsVVVQVVRHMWl1cGxzNjFhUnFiTHdQX0lkbFhlVnRMN2hwWlMweWYxVWpxYUJmRmd1eDkxMFZWNXV6UnVVYWcxMVFNUFE3SEEwdVZhODVyNGRNaFVMNnM?oc=5"
-     },
-     {
       "press": "연합뉴스",
-      "title": "배현진, 징계 무효 판결에 \"장동혁 지도부 일괄 사퇴하라\"",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoR2pOVnAxbFVPMUVCVVkwRlB6alo1dDk1cVZlU0hMOF9Qb0ZSWU5oZUNiMUxKRk9sY1M4UWR6LXJSZ1hTNnVEd1luM1p3RVNFTlA5RHRIZlpVUUXSAWBBVV95cUxNMEd6b0xjQUcwTUdxZUcyTDZURktlUVpyTkZkS2JBc1M1cDd3NTdJc1dfV0xVeGpySk5jMzJzbV9CQ0RRN2NGVGhrU2VucDF6Qm1hNHNLQTRYSkVuMTFUc1I?oc=5"
+      "title": "與, '세종 이전 반발' 한은 노사에 \"무엇 지키기 위해 죽창 드나\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4ekxsdFBsZjlyVzQtWk93M3ZsVUhldVBSNkZ1ZHVUeU52MlJBMHJMUjJhdmNRbDk0MTU2aWxXVXFSYVhDRFg5VFI4QmlGX19SMWUzVTZ5cjNjMUlnMXFtTtIBYEFVX3lxTFB4ekxsdFBsZjlyVzQtWk93M3ZsVUhldVBSNkZ1ZHVUeU52MlJBMHJMUjJhdmNRbDk0MTU2aWxXVXFSYVhDRFg5VFI4QmlGX19SMWUzVTZ5cjNjMUlnMXFtTg?oc=5"
      },
      {
-      "press": "주간조선",
-      "title": "‘징계 무효’ 승소한 배현진 “장동혁 지도부 총사퇴하고 한동훈 징계 철회하라”",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JRnYwdG5aUjZHbGs1Qk9MVDQxTlo5MzVjNmdzb2hmZ2hJazF2VmZ4Q3NseDQ2UFQ5RmlCekFUZ2Y0bkstbng2VWpuLWtZdXhjZEd4SnhKX1VHbTRSRkZXSXNHMHVsc2Z1Nmow?oc=5"
+      "press": "SBS Biz",
+      "title": "민주당, '세종 이전 반발' 한은에 무엇 지키기 위해 죽창 드나",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE14eUVLMVV5Z2Q2LURKZEQzQjNvM1p2dFNWM1c1VmpsQ1M5Tzd0bWRHQTktYUF0LWh3ZTNiU1lnY0VFSEJGaXB3YXNsRGtrYzQtNW5R0gFYQVVfeXFMTmF1M0E3S1JNdF81VFF4bU9SeWNSQTh5ZGM4RGphaTBOSzZGanJXWngxdHg1TXcyak5CNFZkRGdyeDZrT3kxTnk1U09DdFFDbnJ5bnBya2FZRQ?oc=5"
      },
      {
-      "press": "채널A",
-      "title": "배현진 “장동혁 지도부 일괄 사퇴하라…한동훈 징계도 철회해야”",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvcTNVSUxndlpOMlFQaFg5NGQ2ZHdXQWF1U1pReGhIQ0hkTVpBNEptR2VLQzg1ZkZoQV9pSDVRSkZqX2kwWEtmRGJLQUhIbFhPWXVZMi1VZWY1RzRtcGfSAWNBVV95cUxObExpVGNQUWNaMWprTzBCdFBjYmNDZWdPd2ZHOGtndzA0bnRrSUVfMVNtYlBoVlBaWTExWlpZTDE3d1daUnpTZ19xaTh5MnRndEpjX2lRZVg2dXU1OXFvZFVJYzg?oc=5"
+      "press": "직썰",
+      "title": "민주당, 한은 본점 세종 이전 반발에 “무엇을 지키려는 것인가”",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tbW1nNTdiT09iT0hET0NSSEJtQW9PV3dTZ1NkRFRKZXhvX0Jna01mTWlDdGpreXRTbEtJaGUzNWVac1VKa0NWVHNjdUY3OVc5Mkl6cW5aMGZsU040NWFwOUloMC1VdjRh0gFsQVVfeXFMTWhzaU9OMjlvb1d0QWlTNk1BVnR6MUpqTzliazJuQ3p6ZFpGM2ZqUUdkcTN5di04bWhsNnRvZ2pIRUtZd1A0eGxsbkEzLUEwbnB5X0RDWmhMX0RSME9VWHo2dUQ4QUJJdmtwYnh1?oc=5"
      },
      {
-      "press": "부산일보",
-      "title": "배현진 \"지도부 일괄 사퇴하고 한동훈 등 정적 제거용 징계 철회하라\"",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HMmFfdDJtdXdQd1lpcUoyb3lhUTRJd2hldWotUzVTRmdOZnpSakwtZVloQ2FLYjhDLU13MjY3V2E3WmZfSHY5bzRXbGs3UnRub1lZbURxN3h6MjhRZW5jTHlkQ2tzVUR2SU9qOHVpVnMta1kw?oc=5"
-     },
-     {
-      "press": "전자신문",
-      "title": "'징계 무효' 판결받은 배현진 “장동혁 지도부 일괄 사퇴하라”",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBPSHRFYzJYX20yNkNGS0t3V0hFMTNQWmt2U1hfZTVFLV9WbU45b1hxSEpEaF9PMFcxM2V4eTNLRlZfMFJsS3BBZXM5Zmc0UQ?oc=5"
+      "press": "Chosunbiz",
+      "title": "민주당, ‘지방 이전 반대’ 한은에 “무엇 위해 죽창을 드나”",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZUNYd2RnODAwaU13eVBWY2dBWjlEOWdCUWxXT1VMaWZCRHRwenVKY2VPMEJVelJzaE1IcExhdWJsTUJEMlYwZ3JqOF81STVlRnpLWHUwcVczdVpZOWZNZFFsN0NVVVc1MXktY3ExQUhuRkhkaTViOWpiOHBSaWdrQ0ZxcU9LLWJ2M1FWcWNjRdIBowFBVV95cUxNQTRnR3lKUFFNZm9LNUlxMnRpekVGWEhkYWFsZlFIQ1FKZFktWE9nZW1OTjh2eWdWUmFPa3FOQWJZSjd1THdpOTBacFhQV2UwSnlsZGFJZzFBVFZXTmN5QjdnZ3FsVG1GMnhRd2dsWUZFdkk4cWVoTXZtcUk0QTBUU0tOcWl4MnZLbUZBOGxnZWlkS3JBWWdEMWtSR0lkMGlpZnZZ?oc=5"
      }
     ]
    }
@@ -297,139 +356,139 @@
    "kind": "cover",
    "label": "표지",
    "file": "01.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-25/01.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-25/01.png",
-   "pngBytes": 2472440,
-   "feed": "오늘의 뉴스 2026-12-25\n\n· 아이유, SNS 댓글창 폐쇄…'대학생 간식 선결제' 요구 쇄도\n· 김의겸, 대학생 집회행렬에 “민주당 싫은 정서 축적돼...조희대는 핑계고 빌미”\n· [르포]쇼핑몰을 쇼핑 없이 '돌아다니게' 한 부동산업체의 속내\n· \"노무현 대통령 따라가라\" 선 넘은 성대생…신상털이에 \"법적 대응 준비 중\"\n· '징계 무효' 승소한 배현진 \"장동혁 지도부 총사퇴해야\"\n· 이 대통령 “기득권 저항·부당한 압력에 주저 말고 정책 추진”\n· 한동훈 \"장동혁 숙청 징계, 法이 무효화…李 억지 탄핵과 본질 같아\""
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-26/01.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-26/01.png",
+   "pngBytes": 1967393,
+   "feed": "오늘의 뉴스 2026-12-26\n\n· 김어준 “대학생들, 말도 안 되는 소리에 자기들끼리 박수 쳐”\n· “조희대 비판은 왜 안하나” 대학가에 슬슬 ‘불편한 심기’ 드러내는 민주당\n· \"수면제 먹여 100여 차례 찔렀다\"…'제천 약사 살인' 유족, 신상 공개 요구\n· '성탄절 비극' 장흥 화재 삼남매, 장애인 가정...\"오래된 목조주택이 화 키워\"\n· '전남대 77학번' 이개호 \"조희대 따위 지키려 나서다니\" 후배 비판\n· 한동훈, '전남대 답지 못하다' 이개호에 \"어쭙잖게 가르치려 들지 말고 학생들에 배우라\"\n· 민주, 한은 맹비판…\"지키고자 하는 것이 독립성인가, 소재지인가\""
   },
   {
    "no": 2,
    "kind": "point",
    "label": "뉴스 01",
    "file": "02.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-25/02.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-25/02.png",
-   "pngBytes": 577042,
-   "title": "아이유, SNS 댓글창 폐쇄…'대학생 간식 선결제' 요구 쇄도",
-   "summary": "",
-   "summary_long": "",
-   "press": "연합뉴스TV",
-   "source": "연합뉴스TV",
-   "link": "https://n.news.naver.com/article/422/0000939399",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-26/02.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-26/02.png",
+   "pngBytes": 1972089,
+   "title": "김어준 “대학생들, 말도 안 되는 소리에 자기들끼리 박수 쳐”",
+   "summary": "친여 성향의 방송인 김어준씨가 25일 자신의 유튜브에서 최근 조희대 대법원장 탄핵소추를 둘러싼 대학가의 반발에 대해 “말도 안되는 소리인데 자기들끼리 박수 치고 한다”고…",
+   "summary_long": "친여 성향의 방송인 김어준씨가 25일 자신의 유튜브에서 최근 조희대 대법원장 탄핵소추를 둘러싼 대학가의 반발에 대해 “말도 안되는 소리인데 자기들끼리 박수 치고 한다”고 비판했다. 김씨 유튜브 캡처 조희대 대법원장 탄핵소추를 규탄하는 대학가의 움직임이 전국으로 확산하는 가운데 범여권 인사들의 대학생 폄하 발언이 잇따라 논란이 일고 있다. 더불어민주당 지도부는 대학생들의 목소리를 경청하겠다며 자세를 낮췄지만, 일부 여당 의원과 친여 성향 인사들은 대학가의 집단행동을 두고 대표성과 진정성에 의문을 제기하거나, 미국 배후설까지 거론했다.\n\n친여 성향 방송인 김어준씨는 25일 유튜브 ‘김어준의 겸손은 힘들다 뉴스공장’에서 “주장의 내용과 별개로 굉장히 긍정적으로 초반에 평가했지만 이제 올라와서 하는 얘기를 듣다가 깜짝깜짝 놀란다”며 “이렇게까지 무지한가. 김씨는 “윤석열 계엄과 조희대 탄핵소추가 같은 것이라고 하면 박수가 막 쏟아진다”며 “권한 남용(이라는 주장)은 헌법재판소가 정리했는데 헌재가 그동안 무엇을 했는지도 전혀 모른다”고 주장했다. 김 대표는 24일 민주당 공식 유튜브 채널 ‘민티 07’에 출연해 “학생들이 이렇게 그 늦은 시간에 와서 집회를 갖게 된 상황이 굉장히 중하다”며 “굉장히 의미 있는 문제 제기”라고 평가했다.",
+   "press": "국민일보",
+   "source": "국민일보",
+   "link": "https://n.news.naver.com/article/005/0001893464",
    "selection": "정치",
-   "feed": "뉴스 01. 아이유, SNS 댓글창 폐쇄…'대학생 간식 선결제' 요구 쇄도\n\n\n\n출처: 연합뉴스TV / https://n.news.naver.com/article/422/0000939399"
+   "feed": "뉴스 01. 김어준 “대학생들, 말도 안 되는 소리에 자기들끼리 박수 쳐”\n\n친여 성향의 방송인 김어준씨가 25일 자신의 유튜브에서 최근 조희대 대법원장 탄핵소추를 둘러싼 대학가의 반발에 대해 “말도 안되는 소리인데 자기들끼리 박수 치고 한다”고 비판했다. 김씨 유튜브 캡처 조희대 대법원장 탄핵소추를 규탄하는 대학가의 움직임이 전국으로 확산하는 가운데 범여권 인사들의 대학생 폄하 발언이 잇따라 논란이 일고 있다. 더불어민주당 지도부는 대학생들의 목소리를 경청하겠다며 자세를 낮췄지만, 일부 여당 의원과 친여 성향 인사들은 대학가의 집단행동을 두고 대표성과 진정성에 의문을 제기하거나, 미국 배후설까지 거론했다.\n\n친여 성향 방송인 김어준씨는 25일 유튜브 ‘김어준의 겸손은 힘들다 뉴스공장’에서 “주장의 내용과 별개로 굉장히 긍정적으로 초반에 평가했지만 이제 올라와서 하는 얘기를 듣다가 깜짝깜짝 놀란다”며 “이렇게까지 무지한가. 김씨는 “윤석열 계엄과 조희대 탄핵소추가 같은 것이라고 하면 박수가 막 쏟아진다”며 “권한 남용(이라는 주장)은 헌법재판소가 정리했는데 헌재가 그동안 무엇을 했는지도 전혀 모른다”고 주장했다. 김 대표는 24일 민주당 공식 유튜브 채널 ‘민티 07’에 출연해 “학생들이 이렇게 그 늦은 시간에 와서 집회를 갖게 된 상황이 굉장히 중하다”며 “굉장히 의미 있는 문제 제기”라고 평가했다.\n\n출처: 국민일보 / https://n.news.naver.com/article/005/0001893464"
   },
   {
    "no": 3,
    "kind": "point",
    "label": "뉴스 02",
    "file": "03.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-25/03.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-25/03.png",
-   "pngBytes": 600798,
-   "title": "김의겸, 대학생 집회행렬에 “민주당 싫은 정서 축적돼...조희대는 핑계고 빌미”",
-   "summary": "",
-   "summary_long": "",
-   "press": "조선일보",
-   "source": "조선일보",
-   "link": "https://n.news.naver.com/article/023/0004017320",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-26/03.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-26/03.png",
+   "pngBytes": 2115039,
+   "title": "“조희대 비판은 왜 안하나” 대학가에 슬슬 ‘불편한 심기’ 드러내는 민주당",
+   "summary": "대학가에서 조희대 대법원장 탄핵소추 규탄 결의안이 채택된 가운데 전남대에서도 탄핵소추 반대가 공식 입장으로 정해지자 25일 여당 내에선 충격적이라는 분위기가 감지된다.…",
+   "summary_long": "대학가에서 조희대 대법원장 탄핵소추 규탄 결의안이 채택된 가운데 전남대에서도 탄핵소추 반대가 공식 입장으로 정해지자 25일 여당 내에선 충격적이라는 분위기가 감지된다. 전남대 출신인 이개호 더불어민주당 의원이 공개적으로 모교 학생들을 비판하는 입장을 내는 등 여당 의원들 사이에선 대학가를 향한 불편한 심기가 표출되고 있다. 이 의원은 지난 24일 페이스북에 “조희대 탄핵 반대에 전남대까지 나선 건 충격적”이라며 “조희대 따위를 지키기 위해 나선다는 건 전남대 학생답지 못한 일”이라고 적었다.\n\n이 의원은 “민주당 내에서 조희대 탄핵 반대를 주장하는 사람들에 대해서도 도저히 이해할 수 없다”며 “탄핵이 추진됨으로써 조희대는 나쁜 대법원장으로 역사에 규정될 것이기 때문”이라고 했다. 정진욱 의원은 페이스북에 서울대 22학번 학생의 영상을 공유하며 “지난 1년 반 동안 조희대 탄핵을 숙의하고 탄핵소추하는 동안까지 탄핵 반대 학생들이 무엇을 했는지 묻고 있다”고 적었다. 한 호남 지역 의원은 “민주당과 집권 세력에 대한 (탄핵 반대) 학생들의 문제 제기는 깊이 받아들여야 한다”면서도 “조희대 대법원의 내란 전후 행태에 대해선 학생들이 좀더 균형 감각을 갖고 봐야 한다”고 말했다.",
+   "press": "경향신문",
+   "source": "경향신문",
+   "link": "https://n.news.naver.com/article/032/0003491301",
    "selection": "정치",
-   "feed": "뉴스 02. 김의겸, 대학생 집회행렬에 “민주당 싫은 정서 축적돼...조희대는 핑계고 빌미”\n\n\n\n출처: 조선일보 / https://n.news.naver.com/article/023/0004017320"
+   "feed": "뉴스 02. “조희대 비판은 왜 안하나” 대학가에 슬슬 ‘불편한 심기’ 드러내는 민주당\n\n대학가에서 조희대 대법원장 탄핵소추 규탄 결의안이 채택된 가운데 전남대에서도 탄핵소추 반대가 공식 입장으로 정해지자 25일 여당 내에선 충격적이라는 분위기가 감지된다. 전남대 출신인 이개호 더불어민주당 의원이 공개적으로 모교 학생들을 비판하는 입장을 내는 등 여당 의원들 사이에선 대학가를 향한 불편한 심기가 표출되고 있다. 이 의원은 지난 24일 페이스북에 “조희대 탄핵 반대에 전남대까지 나선 건 충격적”이라며 “조희대 따위를 지키기 위해 나선다는 건 전남대 학생답지 못한 일”이라고 적었다.\n\n이 의원은 “민주당 내에서 조희대 탄핵 반대를 주장하는 사람들에 대해서도 도저히 이해할 수 없다”며 “탄핵이 추진됨으로써 조희대는 나쁜 대법원장으로 역사에 규정될 것이기 때문”이라고 했다. 정진욱 의원은 페이스북에 서울대 22학번 학생의 영상을 공유하며 “지난 1년 반 동안 조희대 탄핵을 숙의하고 탄핵소추하는 동안까지 탄핵 반대 학생들이 무엇을 했는지 묻고 있다”고 적었다. 한 호남 지역 의원은 “민주당과 집권 세력에 대한 (탄핵 반대) 학생들의 문제 제기는 깊이 받아들여야 한다”면서도 “조희대 대법원의 내란 전후 행태에 대해선 학생들이 좀더 균형 감각을 갖고 봐야 한다”고 말했다.\n\n출처: 경향신문 / https://n.news.naver.com/article/032/0003491301"
   },
   {
    "no": 4,
    "kind": "point",
    "label": "뉴스 03",
    "file": "04.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-25/04.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-25/04.png",
-   "pngBytes": 2428823,
-   "title": "[르포]쇼핑몰을 쇼핑 없이 '돌아다니게' 한 부동산업체의 속내",
-   "summary": "QR코드에 접속해 '게임 시작' 버튼을 누르자 쇼핑몰 전체가 거대한 방탈출 공간으로 변했다.",
-   "summary_long": "KT에스테이트, 개발 뒤 운영까지…AI 차별화지난 23일 오전 찾은 서울 광진구 구의역 인근 NC이스트폴. 문을 연 지 2년가량 된 이 쇼핑몰은 부동산 디벨로퍼(개발업체) KT에스테이트가 운영하고 있다. 1층에서 시작한 게임은 크리스마스 트리 포토존에서 마지막 숨겨진 미션을 수행하는 것으로 끝났다.\n\n게임에 집중했을 뿐이지만 어떤 식당과 옷가게가 있는지, 전시 공간은 어디에 있는지 자연스레 눈에 들어왔다. QR코드에 접속해 '게임 시작' 버튼을 누르자 쇼핑몰 전체가 거대한 방탈출 공간으로 변했다. KT에스테이트 관계자는 \"예전에는 매장 구성만 잘해도 고객들이 오프라인 매장을 찾았지만 요즘은 고객 경험 강화가 중요하다\"며 \"쇼핑몰 안에서 최대한 많은 것을 체험할 수 있도록 하는 게 최근 트렌드\"라고 말했다.",
-   "press": "비즈워치",
-   "source": "비즈워치",
-   "link": "https://n.news.naver.com/article/648/0000053764",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-26/04.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-26/04.png",
+   "pngBytes": 1452886,
+   "title": "\"수면제 먹여 100여 차례 찔렀다\"…'제천 약사 살인' 유족, 신상 공개 요구",
+   "summary": "파혼을 통보한 남성에게 수면제를 먹인 뒤 흉기로 100여 차례 찔러 숨지게 한 여성이 24일 JTBC '사건반장'을 통해 보도됐습니다. 유족은 \"이처럼 극악한 범죄를…",
+   "summary_long": "파혼을 통보한 남성에게 수면제를 먹인 뒤 흉기로 100여 차례 찔러 숨지게 한 여성이 24일 JTBC '사건반장'을 통해 보도됐습니다. 쉬는 날이면 집에서 시간을 보내며 연애에 별 관심이 없어 보였는데, 어느 날 약국 모임에서 만난 여성의 적극적인 표현으로 교제를 시작했다고 하는데요. 그러면서 \"가해자가 본인 약국에서 수면제를 미리 준비했는데, 이는 CCTV에도 담겼다.\n\n가해자는 경찰에 \"나도 죽으려 했다\"고 진술했지만, 유족들은 그 이후 행적들을 보면 전혀 이해가 안 되고 앞뒤 안 맞는 말이라며 분통을 터트렸습니다. 그러면서 \"가해자가 운영하던 약국은 이미 다른 사람에게 팔려 간판이 다 바뀌었더라\"고 전했습니다. 유족은 \"이처럼 극악한 범죄를 저지른 가해자의 신상이 다 공개가 됐으면 좋겠다\"면서 \"24일 검찰에 관련 내용을 제출했다\"고 밝혔습니다.",
+   "press": "JTBC",
+   "source": "JTBC",
+   "link": "https://n.news.naver.com/article/437/0000527324",
    "selection": "경제·시사",
-   "feed": "뉴스 03. [르포]쇼핑몰을 쇼핑 없이 '돌아다니게' 한 부동산업체의 속내\n\nKT에스테이트, 개발 뒤 운영까지…AI 차별화지난 23일 오전 찾은 서울 광진구 구의역 인근 NC이스트폴. 문을 연 지 2년가량 된 이 쇼핑몰은 부동산 디벨로퍼(개발업체) KT에스테이트가 운영하고 있다. 1층에서 시작한 게임은 크리스마스 트리 포토존에서 마지막 숨겨진 미션을 수행하는 것으로 끝났다.\n\n게임에 집중했을 뿐이지만 어떤 식당과 옷가게가 있는지, 전시 공간은 어디에 있는지 자연스레 눈에 들어왔다. QR코드에 접속해 '게임 시작' 버튼을 누르자 쇼핑몰 전체가 거대한 방탈출 공간으로 변했다. KT에스테이트 관계자는 \"예전에는 매장 구성만 잘해도 고객들이 오프라인 매장을 찾았지만 요즘은 고객 경험 강화가 중요하다\"며 \"쇼핑몰 안에서 최대한 많은 것을 체험할 수 있도록 하는 게 최근 트렌드\"라고 말했다.\n\n출처: 비즈워치 / https://n.news.naver.com/article/648/0000053764"
+   "feed": "뉴스 03. \"수면제 먹여 100여 차례 찔렀다\"…'제천 약사 살인' 유족, 신상 공개 요구\n\n파혼을 통보한 남성에게 수면제를 먹인 뒤 흉기로 100여 차례 찔러 숨지게 한 여성이 24일 JTBC '사건반장'을 통해 보도됐습니다. 쉬는 날이면 집에서 시간을 보내며 연애에 별 관심이 없어 보였는데, 어느 날 약국 모임에서 만난 여성의 적극적인 표현으로 교제를 시작했다고 하는데요. 그러면서 \"가해자가 본인 약국에서 수면제를 미리 준비했는데, 이는 CCTV에도 담겼다.\n\n가해자는 경찰에 \"나도 죽으려 했다\"고 진술했지만, 유족들은 그 이후 행적들을 보면 전혀 이해가 안 되고 앞뒤 안 맞는 말이라며 분통을 터트렸습니다. 그러면서 \"가해자가 운영하던 약국은 이미 다른 사람에게 팔려 간판이 다 바뀌었더라\"고 전했습니다. 유족은 \"이처럼 극악한 범죄를 저지른 가해자의 신상이 다 공개가 됐으면 좋겠다\"면서 \"24일 검찰에 관련 내용을 제출했다\"고 밝혔습니다.\n\n출처: JTBC / https://n.news.naver.com/article/437/0000527324"
   },
   {
    "no": 5,
    "kind": "point",
    "label": "뉴스 04",
    "file": "05.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-25/05.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-25/05.png",
-   "pngBytes": 1516464,
-   "title": "\"노무현 대통령 따라가라\" 선 넘은 성대생…신상털이에 \"법적 대응 준비 중\"",
-   "summary": "어제 성균관대학교 연석학생총회 자유발언에서 \"노무현 대통령을 따라가라\"며 선 넘는 발언을 한 재학생 A씨가 '신상털이'에 대한 법적 대응을 예고했습니다. A씨는 자신의…",
-   "summary_long": "어제 성균관대학교 연석학생총회 자유발언에서 \"노무현 대통령을 따라가라\"며 선 넘는 발언을 한 재학생 A씨가 '신상털이'에 대한 법적 대응을 예고했습니다. A씨는 자신의 소셜미디어를 통해 \"허위 정보까지 제 신상인 것처럼 만들어내는 것도 확인됐다\"며 \"개인정보 보호법과 정보통신망법 등을 근거로 법적 대응을 준비하고 있다\"고 밝혔습니다. 어제 성균관대학교 연석학생총회에서 자유발언에 나선 재학생 A씨는 '노무현 정신'을 언급했습니다.\n\n당신들이 외치던 노무현 정신은 존중과 화합을 바탕으로 국민의 목소리를 듣는 노무현 정신입니까? 하지만 해당 발언 이후 민주당을 향한 규탄을 이어가던 A씨는 선 넘는 발언을 내놨습니다. 끝으로 A씨는 \"제 경솔한 발언을 욕할 수 있고, 누구든 불쾌할 수 있다\"며 \"다만 문제를 삼은 건 신상을 털고 허위정보를 유포하는 등의 행위\"라고 덧붙였습니다.",
-   "press": "JTBC",
-   "source": "JTBC",
-   "link": "https://n.news.naver.com/article/437/0000527217",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-26/05.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-26/05.png",
+   "pngBytes": 2122783,
+   "title": "'성탄절 비극' 장흥 화재 삼남매, 장애인 가정...\"오래된 목조주택이 화 키워\"",
+   "summary": "성탄절에 어린 삼남매가 주택 화재로 목숨을 잃는 안타까운 비극이 발생한 가운데, 참변을 당한 일가족이 평소 지자체의 지원을 받아오던 장애인 및 기초생활수급 가정이었던…",
+   "summary_long": "아버지와 숨진 첫째·둘째 장애인 등록...기초수급·자활근로로 생계 이어와. 성탄절에 어린 삼남매가 주택 화재로 목숨을 잃는 안타까운 비극이 발생한 가운데, 참변을 당한 일가족이 평소 지자체의 지원을 받아오던 장애인 및 기초생활수급 가정이었던 것으로 확인돼 안타까움을 더하고 있습니다. 또한 100년 가까이 된 노후 목조주택의 구조적 특성이 불길을 삽시간에 키운 것으로 나타났습니다.\n\n25일 장흥군에 따르면 이날 화재가 발생한 주택에 거주하던 일가족 5명 중 60대 아버지와 숨진 첫째(11), 둘째(8) 등 3명이 장애인으로 등록돼 있었습니다. 이로 인해 화재 발생 당시 지붕과 외벽은 심한 손상이 없었음에도, 불길이 내부 목조를 타고 삽시간에 번지면서 집 안은 본래 형태를 알아볼 수 없을 정도로 잿더미가 됐습니다. 소방 당국은 거센 불길이 순식간에 집 내부를 덮치면서 삼남매가 밖으로 대피하지 못하고 집 안에 하나뿐인 화장실로 몸을 피했다가 변을 당한 것으로 추정하고 있습니다.",
+   "press": "kbc광주방송",
+   "source": "kbc광주방송",
+   "link": "https://n.news.naver.com/article/660/0000124436",
    "selection": "경제·시사",
-   "feed": "뉴스 04. \"노무현 대통령 따라가라\" 선 넘은 성대생…신상털이에 \"법적 대응 준비 중\"\n\n어제 성균관대학교 연석학생총회 자유발언에서 \"노무현 대통령을 따라가라\"며 선 넘는 발언을 한 재학생 A씨가 '신상털이'에 대한 법적 대응을 예고했습니다. A씨는 자신의 소셜미디어를 통해 \"허위 정보까지 제 신상인 것처럼 만들어내는 것도 확인됐다\"며 \"개인정보 보호법과 정보통신망법 등을 근거로 법적 대응을 준비하고 있다\"고 밝혔습니다. 어제 성균관대학교 연석학생총회에서 자유발언에 나선 재학생 A씨는 '노무현 정신'을 언급했습니다.\n\n당신들이 외치던 노무현 정신은 존중과 화합을 바탕으로 국민의 목소리를 듣는 노무현 정신입니까? 하지만 해당 발언 이후 민주당을 향한 규탄을 이어가던 A씨는 선 넘는 발언을 내놨습니다. 끝으로 A씨는 \"제 경솔한 발언을 욕할 수 있고, 누구든 불쾌할 수 있다\"며 \"다만 문제를 삼은 건 신상을 털고 허위정보를 유포하는 등의 행위\"라고 덧붙였습니다.\n\n출처: JTBC / https://n.news.naver.com/article/437/0000527217"
+   "feed": "뉴스 04. '성탄절 비극' 장흥 화재 삼남매, 장애인 가정...\"오래된 목조주택이 화 키워\"\n\n아버지와 숨진 첫째·둘째 장애인 등록...기초수급·자활근로로 생계 이어와. 성탄절에 어린 삼남매가 주택 화재로 목숨을 잃는 안타까운 비극이 발생한 가운데, 참변을 당한 일가족이 평소 지자체의 지원을 받아오던 장애인 및 기초생활수급 가정이었던 것으로 확인돼 안타까움을 더하고 있습니다. 또한 100년 가까이 된 노후 목조주택의 구조적 특성이 불길을 삽시간에 키운 것으로 나타났습니다.\n\n25일 장흥군에 따르면 이날 화재가 발생한 주택에 거주하던 일가족 5명 중 60대 아버지와 숨진 첫째(11), 둘째(8) 등 3명이 장애인으로 등록돼 있었습니다. 이로 인해 화재 발생 당시 지붕과 외벽은 심한 손상이 없었음에도, 불길이 내부 목조를 타고 삽시간에 번지면서 집 안은 본래 형태를 알아볼 수 없을 정도로 잿더미가 됐습니다. 소방 당국은 거센 불길이 순식간에 집 내부를 덮치면서 삼남매가 밖으로 대피하지 못하고 집 안에 하나뿐인 화장실로 몸을 피했다가 변을 당한 것으로 추정하고 있습니다.\n\n출처: kbc광주방송 / https://n.news.naver.com/article/660/0000124436"
   },
   {
    "no": 6,
    "kind": "point",
    "label": "뉴스 05",
    "file": "06.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-25/06.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-25/06.png",
-   "pngBytes": 1469530,
-   "title": "'징계 무효' 승소한 배현진 \"장동혁 지도부 총사퇴해야\"",
-   "summary": "법원, 당원권 정지 1년 징계 무효 판단. 배현진 국민의힘 의원이 당원권 정지 1년 처분을 무효로 해달라며 낸 소송 1심에서 24일 승소했다.",
-   "summary_long": "법원, 당원권 정지 1년 징계 무효 판단. 배현진 국민의힘 의원이 당원권 정지 1년 처분을 무효로 해달라며 낸 소송 1심에서 24일 승소했다. 배 의원은 승소 이후 당 지도부 총사퇴와 한동훈 전 대표에 대한 징계 철회를 요구했다.\n\n배 의원은 이날 법원 선고 직후 국회에서 긴급 기자간담회를 열어 \"법원이 장동혁 지도부가 자행한 정치적 숙청에 첫 번째 사법적 사망선고를 내렸다\"고 말했다. 이어 \"장동혁 지도부는 일괄 사퇴하고, 한동훈 전 대표를 비롯한 당내 인사들에게 가한 정적 제거용 징계를 일괄 철회하라\"고 덧붙였다. 한동훈 무소속 의원도 이날 페이스북에 \"장동혁 대표의 조작 징계와 이재명 대통령의 억지 탄핵은 '사적으로 권한을 남용하는 것'이라는 본질이 똑같다\"고 했다.",
-   "press": "한국경제",
-   "source": "한국경제",
-   "link": "https://n.news.naver.com/article/015/0005369445",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-26/06.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-26/06.png",
+   "pngBytes": 1456204,
+   "title": "'전남대 77학번' 이개호 \"조희대 따위 지키려 나서다니\" 후배 비판",
+   "summary": "이개호 더불어민주당 의원이 모교인 전남대 학생총회에서 조희대 대법원장 탄핵소추 규탄 안건이 통과된 데 대해 \"충격적\"이라며 강한 비판을 쏟아냈습니다. 이 의원은 어제…",
+   "summary_long": "이개호 더불어민주당 의원이 모교인 전남대 학생총회에서 조희대 대법원장 탄핵소추 규탄 안건이 통과된 데 대해 \"충격적\"이라며 강한 비판을 쏟아냈습니다. 이 의원은 어제(24일) 자신의 페이스북을 통해 \"전남대는 민주주의를 지켜낸 자랑스러운 전통을 가진 학교\"라며 \"조희대 따위를 지키기 위해 나선다는 건 전남대 학생답지 못한 일\"이라고 주장했습니다. 이제 전남대도 극우 취급 하실 겁니까?\n\n91%의 찬성으로 조희대 대법원장 탄핵소추 규탄을 공식화한 전남대 학생들. 전남대 77학번인 이개호 민주당 의원은 \"충격적\"이라고 했습니다. 이 의원은 \"조희대 탄핵절차는 반드시 이루어져야 할 일\"이라며 \"역사법정에서 조희대는 나쁜 대법원장으로 판결될 것\"이라고 덧붙였습니다.",
+   "press": "JTBC",
+   "source": "JTBC",
+   "link": "https://n.news.naver.com/article/437/0000527336",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 05. '징계 무효' 승소한 배현진 \"장동혁 지도부 총사퇴해야\"\n\n법원, 당원권 정지 1년 징계 무효 판단. 배현진 국민의힘 의원이 당원권 정지 1년 처분을 무효로 해달라며 낸 소송 1심에서 24일 승소했다. 배 의원은 승소 이후 당 지도부 총사퇴와 한동훈 전 대표에 대한 징계 철회를 요구했다.\n\n배 의원은 이날 법원 선고 직후 국회에서 긴급 기자간담회를 열어 \"법원이 장동혁 지도부가 자행한 정치적 숙청에 첫 번째 사법적 사망선고를 내렸다\"고 말했다. 이어 \"장동혁 지도부는 일괄 사퇴하고, 한동훈 전 대표를 비롯한 당내 인사들에게 가한 정적 제거용 징계를 일괄 철회하라\"고 덧붙였다. 한동훈 무소속 의원도 이날 페이스북에 \"장동혁 대표의 조작 징계와 이재명 대통령의 억지 탄핵은 '사적으로 권한을 남용하는 것'이라는 본질이 똑같다\"고 했다.\n\n출처: 한국경제 / https://n.news.naver.com/article/015/0005369445"
+   "feed": "뉴스 05. '전남대 77학번' 이개호 \"조희대 따위 지키려 나서다니\" 후배 비판\n\n이개호 더불어민주당 의원이 모교인 전남대 학생총회에서 조희대 대법원장 탄핵소추 규탄 안건이 통과된 데 대해 \"충격적\"이라며 강한 비판을 쏟아냈습니다. 이 의원은 어제(24일) 자신의 페이스북을 통해 \"전남대는 민주주의를 지켜낸 자랑스러운 전통을 가진 학교\"라며 \"조희대 따위를 지키기 위해 나선다는 건 전남대 학생답지 못한 일\"이라고 주장했습니다. 이제 전남대도 극우 취급 하실 겁니까?\n\n91%의 찬성으로 조희대 대법원장 탄핵소추 규탄을 공식화한 전남대 학생들. 전남대 77학번인 이개호 민주당 의원은 \"충격적\"이라고 했습니다. 이 의원은 \"조희대 탄핵절차는 반드시 이루어져야 할 일\"이라며 \"역사법정에서 조희대는 나쁜 대법원장으로 판결될 것\"이라고 덧붙였습니다.\n\n출처: JTBC / https://n.news.naver.com/article/437/0000527336"
   },
   {
    "no": 7,
    "kind": "point",
    "label": "뉴스 06",
    "file": "07.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-25/07.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-25/07.png",
-   "pngBytes": 1587181,
-   "title": "이 대통령 “기득권 저항·부당한 압력에 주저 말고 정책 추진”",
-   "summary": "이재명 대통령이 24일 내년도 핵심 국정 목표인 민생 개선과 양극화 완화와 관련해 “합리적인 의견은 충분히 수용하되, 기득권의 저항이나 부당한 압력에 주저하지 말고…",
-   "summary_long": "이재명 대통령이 24일 내년도 핵심 국정 목표인 민생 개선과 양극화 완화와 관련해 “합리적인 의견은 충분히 수용하되, 기득권의 저항이나 부당한 압력에 주저하지 말고 다양하고 창의적인 정책 수단들을 과감하게 발굴해 이를 꿋꿋하게 추진해 나가야겠다”고 말했다. 이 대통령은 이날 청와대에서 주재한 수석보좌관회의에서 “내년도 핵심 국정 목표인 체감 민생 개선과 양극화 완화는 여러 구조적 모순이 중첩된 매우 어려운 과제”라며 “기존의 관행과 틀, 접근법에 갇혀서는 근본적인 해법을 찾기 어렵고, 자칫 근시안적이고 대증적인 처방만 되풀이할 가능성이 크다”며 이렇게 말… 이 대통령은 이어 “역대 정부도 이런 한계에서 쉽게 벗어나지 못했다”며 “그러나 어렵다고 해서 적당히 덮어 두고 넘어가면 더 큰 위기에 봉착할 수밖에 없다”고 덧붙였다.\n\n이재명 대통령이 24일 청와대에서 열린 수석보좌관회의에서 발언을 하고 있다. 이 대통령은 “청와대와 정부는 국정 과제 추진 상황을 다시 한번 점검하고 주요 사업의 이행 계획을 최대한 앞당겨주기를 바란다”며 “국민께서 정책 성과를 체감하시는 데 걸리는 시간을 단 하루라도 줄이겠다는 각오로 국정에 임해야 되겠다”고 말했다. 이 대통령은 또 “주권자 국민을 향한 진실한 마음, 작은 일에도 최선을 다하는 성실한 태도, 반드시 성과를 내겠다는 절실한 각오로 국민의 삶의 환경을 변화시키는 데 전심전력을 다해 주시기를 바란다”고 당부했다.",
-   "press": "한겨레",
-   "source": "한겨레",
-   "link": "https://n.news.naver.com/article/028/0002838404",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-26/07.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-26/07.png",
+   "pngBytes": 1435039,
+   "title": "한동훈, '전남대 답지 못하다' 이개호에 \"어쭙잖게 가르치려 들지 말고 학생들에 배우라\"",
+   "summary": "한동훈 무소속 의원이 24일 조희대 대법원장 탄핵소추 규탄 결의안을 가결한 전남대 학생들을 비판한 이개호 더불어민주당 의원을 향해 \"이제 당신들 시대는 끝났으니…",
+   "summary_long": "한동훈 무소속 의원이 24일 조희대 대법원장 탄핵소추 규탄 결의안을 가결한 전남대 학생들을 비판한 이개호 더불어민주당 의원을 향해 \"이제 당신들 시대는 끝났으니 학생들에게 배우라\"고 말했습니다. 한 의원은 이날 페이스북에 \"이개호 의원이 탄핵 규탄한 전남대 학생들을 비난하고, 헌재가 탄핵 기각해도 조희대 대법원장 '나쁜 대법원장'으로 만드는 게 목표라고 망언했다\"고 비판했습니다. 그러면서 \"민주당은 이개호로 시민과 학생의 용기와 탁견을 막을 수 없다\"며 \"시민과 학생을 어쭙잖게 가르치려들지 말라\"고도 요구했습니다.\n\n전남대 출신인 이 의원은 앞서 페이스북에 \"조희대 탄핵 반대에 전남대까지 나선 건 충격적\"이라고 썼습니다. \"전남대는 민주주의를 지켜낸 자랑스런 전통을 가진 학교\"라며 \"조희대 따위를 지키기 위해 나선다는 건 전남대 학생답지 못한 일\"이라며 후배들을 비판했습니다.",
+   "press": "JTBC",
+   "source": "JTBC",
+   "link": "https://n.news.naver.com/article/437/0000527349",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 06. 이 대통령 “기득권 저항·부당한 압력에 주저 말고 정책 추진”\n\n이재명 대통령이 24일 내년도 핵심 국정 목표인 민생 개선과 양극화 완화와 관련해 “합리적인 의견은 충분히 수용하되, 기득권의 저항이나 부당한 압력에 주저하지 말고 다양하고 창의적인 정책 수단들을 과감하게 발굴해 이를 꿋꿋하게 추진해 나가야겠다”고 말했다. 이 대통령은 이날 청와대에서 주재한 수석보좌관회의에서 “내년도 핵심 국정 목표인 체감 민생 개선과 양극화 완화는 여러 구조적 모순이 중첩된 매우 어려운 과제”라며 “기존의 관행과 틀, 접근법에 갇혀서는 근본적인 해법을 찾기 어렵고, 자칫 근시안적이고 대증적인 처방만 되풀이할 가능성이 크다”며 이렇게 말… 이 대통령은 이어 “역대 정부도 이런 한계에서 쉽게 벗어나지 못했다”며 “그러나 어렵다고 해서 적당히 덮어 두고 넘어가면 더 큰 위기에 봉착할 수밖에 없다”고 덧붙였다.\n\n이재명 대통령이 24일 청와대에서 열린 수석보좌관회의에서 발언을 하고 있다. 이 대통령은 “청와대와 정부는 국정 과제 추진 상황을 다시 한번 점검하고 주요 사업의 이행 계획을 최대한 앞당겨주기를 바란다”며 “국민께서 정책 성과를 체감하시는 데 걸리는 시간을 단 하루라도 줄이겠다는 각오로 국정에 임해야 되겠다”고 말했다. 이 대통령은 또 “주권자 국민을 향한 진실한 마음, 작은 일에도 최선을 다하는 성실한 태도, 반드시 성과를 내겠다는 절실한 각오로 국민의 삶의 환경을 변화시키는 데 전심전력을 다해 주시기를 바란다”고 당부했다.\n\n출처: 한겨레 / https://n.news.naver.com/article/028/0002838404"
+   "feed": "뉴스 06. 한동훈, '전남대 답지 못하다' 이개호에 \"어쭙잖게 가르치려 들지 말고 학생들에 배우라\"\n\n한동훈 무소속 의원이 24일 조희대 대법원장 탄핵소추 규탄 결의안을 가결한 전남대 학생들을 비판한 이개호 더불어민주당 의원을 향해 \"이제 당신들 시대는 끝났으니 학생들에게 배우라\"고 말했습니다. 한 의원은 이날 페이스북에 \"이개호 의원이 탄핵 규탄한 전남대 학생들을 비난하고, 헌재가 탄핵 기각해도 조희대 대법원장 '나쁜 대법원장'으로 만드는 게 목표라고 망언했다\"고 비판했습니다. 그러면서 \"민주당은 이개호로 시민과 학생의 용기와 탁견을 막을 수 없다\"며 \"시민과 학생을 어쭙잖게 가르치려들지 말라\"고도 요구했습니다.\n\n전남대 출신인 이 의원은 앞서 페이스북에 \"조희대 탄핵 반대에 전남대까지 나선 건 충격적\"이라고 썼습니다. \"전남대는 민주주의를 지켜낸 자랑스런 전통을 가진 학교\"라며 \"조희대 따위를 지키기 위해 나선다는 건 전남대 학생답지 못한 일\"이라며 후배들을 비판했습니다.\n\n출처: JTBC / https://n.news.naver.com/article/437/0000527349"
   },
   {
    "no": 8,
    "kind": "point",
    "label": "뉴스 07",
    "file": "08.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-25/08.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-25/08.png",
-   "pngBytes": 1779000,
-   "title": "한동훈 \"장동혁 숙청 징계, 法이 무효화…李 억지 탄핵과 본질 같아\"",
-   "summary": "당원권 정지 1년의 징계를 받은 친한계 배현진 국민의힘 의원이 징계 무효 확인 소송 1심에서 승소하자 한동훈 무소속 의원은 \"장동혁 대표가 한 배현진 의원에 대한 숙청…",
-   "summary_long": "당원권 정지 1년의 징계를 받은 친한(親한동훈)계 배현진 국민의힘 의원이 징계 무효 확인 소송 1심에서 승소하자 한동훈 무소속 의원은 \"장동혁 대표가 한 배현진 의원에 대한 숙청 징계를 법원이 무효화했다\"고 화답했다. 그러면서 \"장 대표의 조작 징계와 이재명 대통령의 억지 탄핵은 본질이 같다\"고 목소리를 높였다. 그는 \"배 의원 징계에 대해 법원은 '이 사건 징계는 헌법과 법률에 중대하게 위반될 정도로 하자가 중대하다.\n\n그는 \"장 대표의 조작 징계와 이재명 대통령의 억지 탄핵은 '사적으로 권한을 남용하는 것'이라는 본질이 똑같다\"며 \"이재명 민주당이 아무리 사적으로 권한 남용해도 민심이 국민의힘으로 온전히 오지 않는 이유는 장 대표가 이 대통령 못지않게 심하게 사적 권한 남용을 계속하고 있기 때문\"이라고 지적했다. 이어 판결문 속 '본연의 목적이 아닌 다른 목적으로의 탄핵은 더 이상 정당화할 수 없다'는 문구를 인용해 \"장 대표와 이 대통령 문제의 본질은 사적 권한 남용으로 똑같기 때문에, 헌법재판소의 대법원장 탄핵 기각 결정문은 오늘 배 의원에 대한 징계 무효 판결문과 주어만 빼고 똑같을 것\"이라고 주장했다. 이후 법원은 이날 배 의원이 국민의힘을 상대로 제기한 징계 무효 확인 소송에서 원고 승소 판결을 했다.",
-   "press": "시사저널",
-   "source": "시사저널",
-   "link": "https://n.news.naver.com/article/586/0000145049",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-26/08.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-26/08.png",
+   "pngBytes": 1614187,
+   "title": "민주, 한은 맹비판…\"지키고자 하는 것이 독립성인가, 소재지인가\"",
+   "summary": "더불어민주당은 오늘 한국은행 노사가 본점의 세종 이전을 두고 반발하는 것과 관련해 \"누구를 향해, 무엇을 지키기 위해 죽창을 들겠다는 것인가\"라고 비판했습니다. 그러면서…",
+   "summary_long": "더불어민주당은 오늘(25일) 한국은행 노사가 본점의 세종 이전을 두고 반발하는 것과 관련해 \"누구를 향해, 무엇을 지키기 위해 죽창을 들겠다는 것인가\"라고 비판했습니다. 박성준 수석대변인은 이날 서면 브리핑에서 \"지키고자 하는 것이 중앙은행의 정책적 독립성인가, 소재지인가\"라며 이같이 반문했습니다. 박 수석대변인은 \"한국은행법이 보장하는 독립성은 통화신용정책의 중립적 수립과 자율적 집행이며, 본점 소재지가 그 요건은 아니다\"라며 \"서울을 떠나면 금리 판단이 어떻게 흔들리는지, 아직 설득력 있는 설명은 나오지 않았다\"고 강조했습니다.\n\n한국은행이 대구, 세종과 어울리느냐는 물음은 지방에 대한 천박한 인식을 드러낸다\"며 \"서울과 지방을 갈라 위아래를 나누는 이분법을 조장하는 것에 불과하다\"고 주장했습니다. 그러면서 \"중앙은행의 독립성은 궁극적으로 국민의 물가와 금융안정을 위한 것이지, 특정 지역에 머물 권리가 아니다\"라며 \"선비의 붓은 논리와 근거로 설득하는 도구이니, 한국은행은 국회와 국민 앞에서 공개 토론에 나서야 한다\"고 덧붙였습니다. 전 원내대변인은 \"한국은행에 대한 국민의 신뢰는 말과 행동이 일치할 때 더욱 두터워진다\"며 \"'전면전 선포', '전쟁이다'와 같은 극단적인 언사는 한국은행이 오랜 기간 쌓아 온 공적 신뢰를 스스로 깎아내릴 뿐\"이라고 했습니다.",
+   "press": "MBN",
+   "source": "MBN",
+   "link": "https://n.news.naver.com/article/057/0001984215",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 07. 한동훈 \"장동혁 숙청 징계, 法이 무효화…李 억지 탄핵과 본질 같아\"\n\n당원권 정지 1년의 징계를 받은 친한(親한동훈)계 배현진 국민의힘 의원이 징계 무효 확인 소송 1심에서 승소하자 한동훈 무소속 의원은 \"장동혁 대표가 한 배현진 의원에 대한 숙청 징계를 법원이 무효화했다\"고 화답했다. 그러면서 \"장 대표의 조작 징계와 이재명 대통령의 억지 탄핵은 본질이 같다\"고 목소리를 높였다. 그는 \"배 의원 징계에 대해 법원은 '이 사건 징계는 헌법과 법률에 중대하게 위반될 정도로 하자가 중대하다.\n\n그는 \"장 대표의 조작 징계와 이재명 대통령의 억지 탄핵은 '사적으로 권한을 남용하는 것'이라는 본질이 똑같다\"며 \"이재명 민주당이 아무리 사적으로 권한 남용해도 민심이 국민의힘으로 온전히 오지 않는 이유는 장 대표가 이 대통령 못지않게 심하게 사적 권한 남용을 계속하고 있기 때문\"이라고 지적했다. 이어 판결문 속 '본연의 목적이 아닌 다른 목적으로의 탄핵은 더 이상 정당화할 수 없다'는 문구를 인용해 \"장 대표와 이 대통령 문제의 본질은 사적 권한 남용으로 똑같기 때문에, 헌법재판소의 대법원장 탄핵 기각 결정문은 오늘 배 의원에 대한 징계 무효 판결문과 주어만 빼고 똑같을 것\"이라고 주장했다. 이후 법원은 이날 배 의원이 국민의힘을 상대로 제기한 징계 무효 확인 소송에서 원고 승소 판결을 했다.\n\n출처: 시사저널 / https://n.news.naver.com/article/586/0000145049"
+   "feed": "뉴스 07. 민주, 한은 맹비판…\"지키고자 하는 것이 독립성인가, 소재지인가\"\n\n더불어민주당은 오늘(25일) 한국은행 노사가 본점의 세종 이전을 두고 반발하는 것과 관련해 \"누구를 향해, 무엇을 지키기 위해 죽창을 들겠다는 것인가\"라고 비판했습니다. 박성준 수석대변인은 이날 서면 브리핑에서 \"지키고자 하는 것이 중앙은행의 정책적 독립성인가, 소재지인가\"라며 이같이 반문했습니다. 박 수석대변인은 \"한국은행법이 보장하는 독립성은 통화신용정책의 중립적 수립과 자율적 집행이며, 본점 소재지가 그 요건은 아니다\"라며 \"서울을 떠나면 금리 판단이 어떻게 흔들리는지, 아직 설득력 있는 설명은 나오지 않았다\"고 강조했습니다.\n\n한국은행이 대구, 세종과 어울리느냐는 물음은 지방에 대한 천박한 인식을 드러낸다\"며 \"서울과 지방을 갈라 위아래를 나누는 이분법을 조장하는 것에 불과하다\"고 주장했습니다. 그러면서 \"중앙은행의 독립성은 궁극적으로 국민의 물가와 금융안정을 위한 것이지, 특정 지역에 머물 권리가 아니다\"라며 \"선비의 붓은 논리와 근거로 설득하는 도구이니, 한국은행은 국회와 국민 앞에서 공개 토론에 나서야 한다\"고 덧붙였습니다. 전 원내대변인은 \"한국은행에 대한 국민의 신뢰는 말과 행동이 일치할 때 더욱 두터워진다\"며 \"'전면전 선포', '전쟁이다'와 같은 극단적인 언사는 한국은행이 오랜 기간 쌓아 온 공적 신뢰를 스스로 깎아내릴 뿐\"이라고 했습니다.\n\n출처: MBN / https://n.news.naver.com/article/057/0001984215"
   },
   {
    "no": 9,
    "kind": "outro",
    "label": "뒷장",
    "file": "09.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-25/09.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-25/09.png",
-   "pngBytes": 1346317
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-26/09.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-26/09.png",
+   "pngBytes": 1345918
   }
  ],
- "caption": "📰 12월 25일 오늘의 뉴스\n\n1. 아이유, SNS 댓글창 폐쇄…'대학생 간식 선결제' 요구 쇄도\n2. 김의겸, 대학생 집회행렬에 “민주당 싫은 정서 축적돼...조희대는 핑계고 빌미”\n3. [르포]쇼핑몰을 쇼핑 없이 '돌아다니게' 한 부동산업체의 속내\n   QR코드에 접속해 '게임 시작' 버튼을 누르자 쇼핑몰 전체가 거대한 방탈출 공간으로 변했다.\n4. \"노무현 대통령 따라가라\" 선 넘은 성대생…신상털이에 \"법적 대응 준비 중\"\n   어제 성균관대학교 연석학생총회 자유발언에서 \"노무현 대통령을 따라가라\"며 선 넘는 발언을 한 재학생 A씨가 '신상털이'에 대한 법적 대응을 예고했습니다. A씨는 자신의…\n5. '징계 무효' 승소한 배현진 \"장동혁 지도부 총사퇴해야\"\n   법원, 당원권 정지 1년 징계 무효 판단. 배현진 국민의힘 의원이 당원권 정지 1년 처분을 무효로 해달라며 낸 소송 1심에서 24일 승소했다.\n6. 이 대통령 “기득권 저항·부당한 압력에 주저 말고 정책 추진”\n   이재명 대통령이 24일 내년도 핵심 국정 목표인 민생 개선과 양극화 완화와 관련해 “합리적인 의견은 충분히 수용하되, 기득권의 저항이나 부당한 압력에 주저하지 말고…\n7. 한동훈 \"장동혁 숙청 징계, 法이 무효화…李 억지 탄핵과 본질 같아\"\n   당원권 정지 1년의 징계를 받은 친한계 배현진 국민의힘 의원이 징계 무효 확인 소송 1심에서 승소하자 한동훈 무소속 의원은 \"장동혁 대표가 한 배현진 의원에 대한 숙청…\n\n🗣 “장동혁 대표의 조작 징계와 이재명 대통령의 억지 탄핵은 '사적으로 권한을 남용하는 것'이라는 본질이 똑같다”\n이 발언을 그대로 실은 보도 10건 · 주간경향 · 한국경제 · 연합뉴스TV · JTBC\n· 주간경향 — ‘당원권 정지 무효’ 1심서 승소한 배현진 “장동혁 사퇴하고, 한동훈 징계 철회해야”\n· 한국경제 — '징계 무효' 승소한 배현진 \"장동혁 지도부 총사퇴해야\"\n· 연합뉴스TV — ’징계 무효’ 배현진 “장동혁 지도부, 일괄 사퇴하라“\n· JTBC — '징계 무효' 배현진 \"장동혁 지도부 일괄 사퇴하라\"…한동훈 \"이 대통령 못지 않게 사적 권한 남용\"\n· 뉴스핌 — 한동훈 \"장동혁 조작 징계·李대통령 억지 탄핵…사적 권한남용 본질 같아\"\n\n자세한 내용은 각 카드에서 확인하세요.\n\n#뉴스 #뉴스요약 #시사 #대학생 #오늘의뉴스 #뉴보대 #한국대학생포럼 #부동산 #대통령실\n\n출처: JTBC, 비즈워치, 시사저널, 연합뉴스TV, 조선일보, 한겨레, 한국경제"
+ "caption": "📰 12월 26일 오늘의 뉴스\n\n1. 김어준 “대학생들, 말도 안 되는 소리에 자기들끼리 박수 쳐”\n   친여 성향의 방송인 김어준씨가 25일 자신의 유튜브에서 최근 조희대 대법원장 탄핵소추를 둘러싼 대학가의 반발에 대해 “말도 안되는 소리인데 자기들끼리 박수 치고 한다”고…\n2. “조희대 비판은 왜 안하나” 대학가에 슬슬 ‘불편한 심기’ 드러내는 민주당\n   대학가에서 조희대 대법원장 탄핵소추 규탄 결의안이 채택된 가운데 전남대에서도 탄핵소추 반대가 공식 입장으로 정해지자 25일 여당 내에선 충격적이라는 분위기가 감지된다.…\n3. \"수면제 먹여 100여 차례 찔렀다\"…'제천 약사 살인' 유족, 신상 공개 요구\n   파혼을 통보한 남성에게 수면제를 먹인 뒤 흉기로 100여 차례 찔러 숨지게 한 여성이 24일 JTBC '사건반장'을 통해 보도됐습니다. 유족은 \"이처럼 극악한 범죄를…\n4. '성탄절 비극' 장흥 화재 삼남매, 장애인 가정...\"오래된 목조주택이 화 키워\"\n   성탄절에 어린 삼남매가 주택 화재로 목숨을 잃는 안타까운 비극이 발생한 가운데, 참변을 당한 일가족이 평소 지자체의 지원을 받아오던 장애인 및 기초생활수급 가정이었던…\n5. '전남대 77학번' 이개호 \"조희대 따위 지키려 나서다니\" 후배 비판\n   이개호 더불어민주당 의원이 모교인 전남대 학생총회에서 조희대 대법원장 탄핵소추 규탄 안건이 통과된 데 대해 \"충격적\"이라며 강한 비판을 쏟아냈습니다. 이 의원은 어제…\n6. 한동훈, '전남대 답지 못하다' 이개호에 \"어쭙잖게 가르치려 들지 말고 학생들에 배우라\"\n   한동훈 무소속 의원이 24일 조희대 대법원장 탄핵소추 규탄 결의안을 가결한 전남대 학생들을 비판한 이개호 더불어민주당 의원을 향해 \"이제 당신들 시대는 끝났으니…\n7. 민주, 한은 맹비판…\"지키고자 하는 것이 독립성인가, 소재지인가\"\n   더불어민주당은 오늘 한국은행 노사가 본점의 세종 이전을 두고 반발하는 것과 관련해 \"누구를 향해, 무엇을 지키기 위해 죽창을 들겠다는 것인가\"라고 비판했습니다. 그러면서…\n\n🗣 “갑자기 조희대가 민주주의자가 돼 있고 국민의힘의 극우 몇몇은 민주주의를 지키는 전사가 돼 있다”\n이 발언을 그대로 실은 보도 10건 · 연합뉴스 · 연합뉴스TV · JTBC · 경기일보\n· 연합뉴스 — 與이개호, 모교 향해 \"曺따위 지키기는 전남대 학생답지 못해\"\n· 연합뉴스TV — 與이개호, 모교 향해 \"조희대 따위 지키기는 전남대 학생 답지 못해\"\n· JTBC — ‘전남대 77학번’ 이개호 \"조희대 따위 지키려 나서다니\" 후배 비판\n· 경기일보 — 전남대 77학번 이개호, “조희대 따위를 지키려고”...모교 전남대 ‘탄핵 규탄’ 결의에 “충격”\n· KBC광주방송 — \"조희대 따위 지키기, 전남대 학생답지 못해\"...이개호 '모교 후배 저격'\n\n자세한 내용은 각 카드에서 확인하세요.\n\n#뉴스 #뉴스요약 #시사 #대학생 #오늘의뉴스 #뉴보대 #한국대학생포럼\n\n출처: JTBC, MBN, kbc광주방송, 경향신문, 국민일보"
 }
