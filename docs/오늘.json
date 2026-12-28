@@ -1,295 +1,160 @@
 {
- "date": "2026-12-27",
- "generated_at": "2026-12-27T11:09:27+09:00",
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T11:34:15+09:00",
  "mode": "daily",
- "window_start": "2026-12-26T00:00:00+09:00",
- "window_end": "2026-12-26T23:59:59+09:00",
+ "window_start": "2026-12-27T00:00:00+09:00",
+ "window_end": "2026-12-27T23:59:59+09:00",
  "outro": true,
  "items": [
   {
-   "title": "이 대통령 “핵추진잠수함 이미 건조절차 시작…자력방위 국가 최소 존립조건”",
-   "source": "KBS",
-   "url": "https://n.news.naver.com/article/056/0012320697",
-   "published_at": "2026-12-26T12:59:51+09:00",
+   "title": "김민석, 당원들에 문자…\"조희대 탄핵, 내란 청산·사법 정의 회복 위한 책무\"",
+   "source": "JTBC",
+   "url": "https://n.news.naver.com/article/437/0000527519",
+   "published_at": "2026-12-27T11:33:58+09:00",
    "section_id": "100",
-   "view_rank": 1,
-   "selection": "정치",
-   "summary": "이재명 대통령은 핵추진잠수함에 대해 “우리 독자 기술로 건조할 수 있고 이미 건조 절차를 시작했다”고 강조했습니다. 이 대통령은 “잠수함 연료용 핵물질 이용 제한은 한미…",
-   "summary_long": "이재명 대통령은 핵추진잠수함에 대해 “우리 독자 기술로 건조할 수 있고 이미 건조 절차를 시작했다”고 강조했습니다. 이 대통령은 오늘(26일) SNS에 정부가 내년도 관련 예산 966억 원을 확보해 핵추진잠수함 상세 설계 등에 나서기로 했다는 내용의 보도를 공유하며 이같이 밝혔습니다. 이 대통령은 “잠수함 연료용 핵물질 이용 제한은 한미 양국 간 양자 합의에 따른 것인데 2025년 10월 한미 정상간 경주합의에 따라 핵물질 잠수함 사용은 용인되었다”고 강조했습니다.\n\n특히 “이 양자 합의의 유효기간도 연장될 수는 있지만 핵잠수함 진수 이전 종료될 예정”이라고 설명했습니다. 다만 “잠수함 원료용 농축 우라늄을 미국에서 도입해야 하기 때문에 핵연료 도입 절차를 협의 중”이라고 덧붙였습니다. 이 대통령은 “국방을 타국에 의지하는 것은 국가 존망을 의지하는 것과 같고 따라서 자력방위는 모든 국가의 최소 존립조건”이라며, 한국의 국방비 지출과 경제력 등을 예시로 들며 자력 방위가 가능하다고 덧붙였습니다.",
-   "quotes": [
-    "잠수함 연료용 핵물질 이용 제한은 한미 양국 간 양자 합의에 따른 것인데 2025년 10월 한미 정상간 경주합의에 따라 핵물질 잠수함 사용은 용인되었다",
-    "국방을 타국에 의지하는 것은 국가 존망을 의지하는 것과 같고 따라서 자력방위는 모든 국가의 최소 존립조건",
-    "잠수함 원료용 농축 우라늄을 미국에서 도입해야 하기 때문에 핵연료 도입 절차를 협의 중"
-   ],
-   "press": "KBS",
-   "photo": "01.jpg",
-   "quoted": {
-    "quote": "잠수함 연료용 핵물질 이용 제한은 한미 양국 간 양자 합의에 따른 것인데 2025년 10월 한미 정상간 경주합의에 따라 핵물질 잠수함 사용은 용인되었다",
-    "n": 10,
-    "verified": 0,
-    "items": [
-     {
-      "press": "KBS 뉴스",
-      "title": "이 대통령 “핵추진잠수함 이미 건조절차 시작…자력방위 국가 최소 존립조건”",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XTnpyOGJZSE9wMG11Q3RkemFHZlVzX0o0ejlIaGRDMDJLZDd0UndNM1prUW16dVlzc3lzcWVvTGlLV1VBeXktSlAzWnF4VG5OM3RkSDB1TmF3R1dXcUNvWUg0NVkzUQ?oc=5"
-     },
-     {
-      "press": "연합뉴스TV",
-      "title": "이 대통령 \"핵추진잠수함 건조절차 이미 시작…美와 핵연료 도입 협의 중\"",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBX0RUWUJ1U0hka0FuVE16Uk9TQVZVdzVncFVueDRBVHkzVHAwS25DUElPdm5ZWS0zcnBIVlFUelJpajNZT0laNkJ4elh5ZjZ3TTNvMVR6eEdjSzRtdGkzaVd2cG1WZmM?oc=5"
-     },
-     {
-      "press": "MBC 뉴스",
-      "title": "이 대통령 \"핵잠 건조절차 이미 시작‥핵연료 도입 협의 중\"",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5tQ0dlendfMWItazJicEEyVkhFQThfakNRZm40MXFaRWFzYVRzNmRDTW1TenRqWDJkSU9mZ0FfN3dfSUI0Q0stMzdJY3NaeWlTVWlLOEZiYWlSUi1HRmQ2bUxjUkF5bnQ0aEZHM3lNX0R5anRVVUdQeUFR0gF6QVVfeXFMT0FHNnlfSXY1d0R3aFdzRDM3MmJQR0I3Mkw4TGp2eVhmQnlCczVUdTN6d1BXVFVQLTJHVlZMNGpnajJPTldMbWI5UVBDMzZmcFhZUF9SaklKZFhKeC1EejRQZzVpYUhQWXE3dzFMNnV3QUFsZEFiQ1lDbHc?oc=5"
-     },
-     {
-      "press": "대구MBC",
-      "title": "'자력 방위 강조' 이재명 대통령…\"핵잠 건조절차 이미 시작\"",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1oanE3dTZsTXRaT2tUMkIxekNERU1iSzBmb0NSZ1NNRzFpVlYwZ3B1eFhzZ28tUnpQS09sVnRDajNKTkFFQTd4T2xCSEI?oc=5"
-     },
-     {
-      "press": "경북도민일보",
-      "title": "이재명 대통령 \"핵잠 독자 건조 시작… 자력방위 시대 열 것\"",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1RGpiRkpmZFQ3QUphb0JjSXJmbDdJLWF4RnJkeHBYM1BtdG9VdjJ4bEwtX3pFWFJrc0tXQk1fRUlGV0JaZEw2SF9ZYXlMVHVvSVJ1MTdQVmloelJrczdTRGNDZXdsZ25QT0E?oc=5"
-     },
-     {
-      "press": "파이낸셜뉴스",
-      "title": "李대통령 \"핵잠수함 이미 건조절차 시작…美와 핵연료 협의 중\"",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42MnNZWENzckhoX0NFMWEwQ2p3MEx5ZlRMcUt1eFVxZE9nUkpqaTZvYXRBSGlvM3pOdzl5ZGkwaUd4Wkc5R2hCdzRTUTY3ZEh3TzJpZTlBaUVvUQ?oc=5"
-     }
-    ]
-   }
-  },
-  {
-   "title": "보수 야권 ‘창당설’ 솔솔…“장동혁 뺀 신당” “한동훈 신당”",
-   "source": "한겨레",
-   "url": "https://n.news.naver.com/article/028/0002838611",
-   "published_at": "2026-12-26T09:02:16+09:00",
-   "section_id": "100",
-   "view_rank": 1,
+   "view_rank": 3,
    "selection": "정치",
    "prep_error": "The read operation timed out"
   },
   {
-   "title": "회계사도 세무사도 시들한데…'박봉' 9급 공무원의 반전 [곽용희의 일자리노트]",
-   "source": "한국경제",
-   "url": "https://n.news.naver.com/article/015/0005369936",
-   "published_at": "2026-12-26T08:01:14+09:00",
-   "section_id": "102",
-   "view_rank": 1,
-   "selection": "경제·시사",
-   "summary": "취업시험을 준비하는 비경제활동 청년 가운데 일반직 공무원 준비생 비중은 22.1%로 1년 새 3.9%포인트 상승했다. 공무원 시험 인기가 되살아난 배경에는 AI발 고용…",
-   "summary_long": "청년 53.9% “5년내 AI가 직무 대체·축소” 불안감. 인공지능(AI)이 일자리를 위협하면서 공무원이 다시 안정적인 직업으로 주목받고 있다. 취업시험을 준비하는 비경제활동 청년 가운데 일반직 공무원 준비생 비중은 22.1%로 1년 새 3.9%포인트 상승했다.\n\n공무원 시험 인기가 되살아난 배경에는 AI발 고용 불안이 자리하고 있다. 저연차 공무원 처우 개선도 시험 인기 회복에 영향을 미쳤다는 분석이다. 공무원 시험 전반의 인기가 회복된 것은 아니다.",
-   "quotes": [
-    "원래 공무원은 경기가 불황이면 인기가 오르는 직업이긴 했는데, 이번엔 AI발 공포까지 겹치니 도전하는 친구들이 늘어난 것 같습니다. 최근 저연차 공무원 처우가 개선된 것도 있습니다",
-    "AI의 영향에서 가장 벗어난 직업이라고 하더라고요. 박봉이라고는 하지만 안정적인 직장이 최고인 것 같습니다",
-    "AI발 공포에 안정적 직업 원해"
-   ],
-   "press": "한국경제",
-   "photo": "03.jpg",
-   "quoted": {
-    "quote": "AI의 영향에서 가장 벗어난 직업이라고 하더라고요. 박봉이라고는 하지만 안정적인 직장이 최고인 것 같습니다",
-    "n": 2,
-    "verified": 0,
-    "items": [
-     {
-      "press": "한국경제",
-      "title": "회계사도 세무사도 시들한데…'박봉' 9급 공무원의 반전 [곽용희의 일자리노트]",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FMGZ5VURXTWVzZHdxblk2Q3kwdWN4cjVsS04taWdncU5vOFBkMHNqdWZYWmY4dUxaTkVsUXoxTVRyOFNnOHU4ZXlzdVR6d0RkcnIwaElGT3dpdw?oc=5"
-     },
-     {
-      "press": "MSN(재배포)",
-      "title": "[속보] 회계사·세무사도 인기 시들한데 '박봉' 9급 공무원의 반전 [곽용희의 일자리노트]",
-      "link": "https://www.msn.com/ko-kr/news/other/%EC%86%8D%EB%B3%B4-%ED%9A%8C%EA%B3%84%EC%82%AC-%EC%84%B8%EB%AC%B4%EC%82%AC%EB%8F%84-%EC%9D%B8%EA%B8%B0-%EC%8B%9C%EB%93%A4%ED%95%9C%EB%8D%B0-%EB%B0%95%EB%B4%89-9%EA%B8%89-%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%9D%98-%EB%B0%98%EC%A0%84-%EA%B3%BD%EC%9A%A9%ED%9D%AC%EC%9D%98-%EC%9D%BC%EC%9E%90%EB%A6%AC%EB%85%B8%ED%8A%B8/ar-AA2klhOZ"
-     }
-    ]
-   }
+   "title": "홍준표 “청년들 계엄도 조희대 탄핵도 반대, 그것도 모르고 가르치려 드니…”",
+   "source": "한겨레",
+   "url": "https://n.news.naver.com/article/028/0002838656",
+   "published_at": "2026-12-27T10:18:08+09:00",
+   "section_id": "100",
+   "view_rank": 3,
+   "selection": "정치",
+   "prep_error": "The read operation timed out"
   },
   {
-   "title": "“5000원에 이 정도?”…‘품절대란’ 다이소 패딩조끼 입어보니[득템기]",
-   "source": "이데일리",
-   "url": "https://n.news.naver.com/article/018/0006430983",
-   "published_at": "2026-12-26T08:06:17+09:00",
+   "title": "내년 더 번다는 삼성전자·SK하이닉스, 목표가는 왜 내렸나",
+   "source": "비즈워치",
+   "url": "https://n.news.naver.com/article/648/0000053814",
+   "published_at": "2026-12-27T10:10:14+09:00",
    "section_id": "101",
    "view_rank": 1,
    "selection": "경제·시사",
-   "summary": "동네 산책부터 가벼운 외출까지…부담 없는 겨울옷 갖고 싶은 건 많고, 지갑은 가벼운 불황형 소비시대. 다이소에서 판매하는 5000원짜리 여성용 패딩조끼를 기자가 직접…",
-   "summary_long": "동네 산책부터 가벼운 외출까지…부담 없는 겨울옷 갖고 싶은 건 많고, 지갑은 가벼운 불황형 소비시대. 다이소에서 판매하는 5000원짜리 여성용 패딩조끼를 기자가 직접 착용한 모습. 그러다 눈에 들어온 것이 다이소의 5000원짜리 패딩조끼.\n\n가로로 들어간 퀼팅에 목까지 올라오는 하이넥 형태로 시중에서 흔히 볼 수 있는 패딩조끼와 크게 다르지 않았다. 다이소에서 5000원에 판매하는 하이넥 패딩조끼의 앞면(왼쪽)과 뒷면. 가벼운 무게와 무난한 디자인, 목까지 올라오는 지퍼와 양쪽 주머니 등 일상복으로서 필요한 요소를 갖췄다는 점에서 높은 점수를 줄 만했다.",
-   "press": "이데일리",
-   "photo": "04.jpg"
+   "prep_error": "The read operation timed out"
   },
   {
-   "title": "한동훈 \"李, 끌려 내려오기 싫으면 曺탄핵 취소하라\"…국회 규탄 집회",
-   "source": "한국일보",
-   "url": "https://n.news.naver.com/article/469/0000973711",
-   "published_at": "2026-12-26T17:48:15+09:00",
+   "title": "반도체 호황에 일감 쌓는 중견 건설사…1.6조 수주",
+   "source": "블로터",
+   "url": "https://n.news.naver.com/article/293/0000095432",
+   "published_at": "2026-12-27T12:00:18+09:00",
+   "section_id": "101",
+   "view_rank": 1,
+   "selection": "경제·시사",
+   "summary": "삼성전자와 SK하이닉스의 생산 시설부터 반도체 후공정 업체의 공장 증축까지 수주가 이어졌다. 반도체 생산 시설과 사업장 내 업무·지원 시설, 전력 공급 시설 등의 공사를…",
+   "summary_long": "반도체 업계의 설비투자 확대에 힘입어 중견·전문 건설사들이 올해 1조6000억원이 넘는 일감을 확보했다. 삼성전자와 SK하이닉스의 생산 시설부터 반도체 후공정 업체의 공장 증축까지 수주가 이어졌다. 27일 금융감독원 전자공시시스템에 따르면 올해 중견·전문 건설사 7곳이 수주한 국내 반도체 관련 공사 10건의 계약 금액은 총 1조6418억원이다.\n\n반도체 생산 시설과 사업장 내 업무·지원 시설, 전력 공급 시설 등의 공사를 합산한 금액이다. 까뮤이앤씨, SK하이닉스 일감 비중 51.7%SK하이닉스가 반도체 생산 시설을 확충하는 경기 용인시와 충북 청주시에서는 전문 건설사들이 시공사인 SK에코플랜트가 발주한 골조·설비 공사를 수주했다. 까뮤이앤씨는 7월 청주 패키징·테스트 공장(P&T7)에서 664억원, 8월 용인 반도체 클러스터 1기 생산 시설에서 1957억원 규모의 프리캐스트 콘크리트(PC) 공사를 따냈다.",
+   "press": "블로터",
+   "photo": "04.png"
+  },
+  {
+   "title": "민주당 \"조희대, 한덕수 대선 출마 맞춰 李 선고일 결정\" 주장",
+   "source": "노컷뉴스",
+   "url": "https://n.news.naver.com/article/079/0004224202",
+   "published_at": "2026-12-27T16:09:06+09:00",
    "section_id": "100",
-   "view_rank": 2,
-   "comment_count": 572,
-   "comment_agree": 190,
-   "comment_disagree": 57,
-   "division_balance": 0.461538,
-   "division_score": 2.544659,
+   "view_rank": 4,
+   "comment_count": 253,
+   "comment_agree": 207,
+   "comment_disagree": 53,
+   "division_balance": 0.407692,
+   "division_score": 2.268612,
    "selection": "찬반 쟁점",
-   "summary": "한동훈 무소속 의원이 26일 서울 여의도 국회 본관 계단에서 사법파괴저지 국민행동 주최로 열린 제2차 시국선언 만민공동회에서 연설을 하고 있다. 한동훈 무소속 의원은…",
-   "summary_long": "친한계 의원 10여명과 만민공동회 참여. 한동훈 무소속 의원이 26일 서울 여의도 국회 본관 계단에서 사법파괴저지 국민행동 주최로 열린 제2차 시국선언 만민공동회에서 연설을 하고 있다. 한동훈 무소속 의원은 26일 이재명 대통령이 직접 조희대 대법원장 탄핵 취소를 이야기해야 한다며 \"이런 식으로 가다간 이 대통령이 끌려내려올 것\"이라고 주장했다.\n\n장동혁 국민의힘 대표가 24일부터 도보 투쟁을 이어가는 가운데, 한 의원은 친한동훈계 의원들과 독자적으로 목소리 내는 모습이다. 한 의원은 이날 오후 국회 본청 앞 계단에서 열린 '민주공화정을 지키는 제2차 시국선언 만민공동회'에 참석해 이같이 밝혔다. 한동훈 의원은 연설에서 \"만민공동회가 열린 이후 130년 동안 민주공화정 헌법 정신은 그 시대 각각의 '동료시민'들에게 헌법에 힘을 불어넣는 임무를 부여했다\"고 말했다.",
-   "quotes": [
-    "헌법정신은 2026년 12월, 40년 전 기득권의 불의에 맞서던 자 중 일부가 탐욕스러운 기득권이 돼 민주공화국을 파괴하자 전국 방방곡곡 학생들이 이곳 여의도로 아름답고 위대한 행진을 하게 했다",
-    "만민공동회가 열린 이후 130년 동안 민주공화정 헌법 정신은 그 시대 각각의 '동료시민'들에게 헌법에 힘을 불어넣는 임무를 부여했다",
-    "학생들은 그 위협을 이겨냈다. 끝까지 들어줬다. 그 장면에서 86운동권 세대의 종말이 드러났다. 이제 26세대가 열렸다"
-   ],
-   "press": "한국일보",
-   "photo": "05.jpg",
-   "quoted": {
-    "quote": "헌법정신은 2026년 12월, 40년 전 기득권의 불의에 맞서던 자 중 일부가 탐욕스러운 기득권이 돼 민주공화국을 파괴하자 전국 방방곡곡 학생들이 이곳 여의도로 아름답고 위대한 행진을 하게 했다",
-    "n": 5,
-    "verified": 0,
-    "items": [
-     {
-      "press": "연합뉴스",
-      "title": "韓 \"李대통령이 탄핵 취소 말해야…이리 가면 끌려내려 올 것\"",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SZXdrWXZadXoyckhWNlFHNHBpUW9sbVRMcmQxeFllVG44SHBTaEQ5RTZOMTJnaU1Ka3FfMEFrRXNzUGtGSkhWS19LbDRyVmk2OGlvLWFMU1RaY0XSAWBBVV95cUxPejhvaEZzUkFENGU4cnJzd085Qmh4Q2gzTWtWMnhTUE9KS0MwR3RDa3lQaktkY2NHN19BNkRtbFFpS1pFTDA2cHNBMEdfOTAxNUkzWnRoblRKbUlVYjBfd3I?oc=5"
-     },
-     {
-      "press": "한국일보",
-      "title": "한동훈 \"李, 끌려 내려오기 싫으면 曺탄핵 취소하라\"…국회 규탄 집회",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ubTZRaXVYX0s5Skt1V0RJekVGamV6YjJzNXNMVk11aTZxZHlzS0doMGxzbGVTNExQVW9zS04xSEVXR3VOei1MT3VtMEtSNF9XWGFubDNza1dzampWU3lsRjN2b3kxWUo1dnRzTDdR0gFzQVVfeXFMUDg0cUdCeXVmZXR4MUhjSWZWV3FHRENHeEN2cXBaOHlwUGxsa3MtWU9scTNFcXU5ZlpBY0plUW5KWnBqdFdvOVNHQUsxNXJtdW8ybVhvdHFaTVAzdGdlSGlCWVJjWVVVQnFteVZZSkpKeVhEYw?oc=5"
-     },
-     {
-      "press": "매일신문",
-      "title": "한동훈 \"표 많이 얻었다고 맘대로 하는 건 독재…李, 탄핵 취소하라\"",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XUFdlN2psc0dMTWtkc2I4R1FmS3BnS1Zldk1JTTFLVDNvWUVBSVRtV2Vral9QVkNsdDJMaHFBTHhYalRXN3Ezd0dLTFpZaTU4eEhGUGVCNVVfOUw4VU1UZFBR?oc=5"
-     },
-     {
-      "press": "매일경제",
-      "title": "“이리 가면 끌려내려 올 것”…李대통령이 탄핵 취소 직접 말하라는 한동훈",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBqQ0tNMjgtNElFdUluLXNKNHpMMy0xZHFEV3MzOGxMN0J1bHhUU3FaVU9hcGpsc1pnRC1KREpXeGQydGhKcXc?oc=5"
-     },
-     {
-      "press": "헤럴드경제",
-      "title": "한동훈 “李대통령이 탄핵 취소 말해야…이리 가면 끌려 내려올 것”",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xaFNJYWVLanNuYmV3Y29mdFhTa3Zoa093OGJlVUhPQk4wa01YRWhOQ0JocjNMU1QyQ3cydWt1ajFNekhDZjRmalRrOHN0UUJGeWY4dEZR?oc=5"
-     }
-    ]
-   }
+   "prep_error": "The read operation timed out"
   },
   {
-   "title": "한동훈 \"이 대통령, 탄핵 결자해지해야…86운동권 종말\"",
+   "title": "장동혁 \"이 대통령 '권한 발언', 하고 싶은 대로 다 하겠다는 ‘독재 선언’\"",
    "source": "연합뉴스TV",
-   "url": "https://n.news.naver.com/article/422/0000939985",
-   "published_at": "2026-12-26T17:21:11+09:00",
+   "url": "https://n.news.naver.com/article/422/0000940070",
+   "published_at": "2026-12-27T09:57:11+09:00",
    "section_id": "100",
    "view_rank": 5,
-   "comment_count": 218,
-   "comment_agree": 147,
-   "comment_disagree": 34,
-   "division_balance": 0.375691,
-   "division_score": 1.955096,
+   "comment_count": 137,
+   "comment_agree": 87,
+   "comment_disagree": 24,
+   "division_balance": 0.432432,
+   "division_score": 2.040432,
    "selection": "찬반 쟁점",
-   "summary": "무소속 한동훈 의원이 조희대 대법원장 탄핵소추는 이재명 대통령 때문에 생긴 일이라며, 직접 탄핵 취소를 말하라고 촉구했습니다. 한 의원은 오늘 국회에서 열린 '제2차…",
-   "summary_long": "무소속 한동훈 의원이 조희대 대법원장 탄핵소추는 이재명 대통령 때문에 생긴 일이라며, 직접 탄핵 취소를 말하라고 촉구했습니다. 한 의원은 오늘(26일) 국회에서 열린 '제2차 시국선언 만민공동회'에 참석한 뒤 기자들과 만나, 탄핵소추가 이 대통령 지시로 이뤄진 일이라고 주장하며 \"결자해지해야 한다\"고 말했습니다. 그러면서 \"이제 기회의 시간이 얼마 남지 않았다\"며, 이런 식으로 가다가는 이 대통령이 끌려 내려오게 될 것이라고 했습니다.\n\n장동혁 대표 사퇴론 등 국민의힘 내부 갈등을 묻는 질문에는 \"당내 권력의 남용이 광범위하게 이뤄지고 있다\"고 답했습니다. 대학생들의 탄핵 규탄 행진은 \"아름답고 위대한 행진\"이라고 평가하며, \"86세대는 끝났다. 한 의원은 어젯(25일)밤 SNS에서도 탄핵 규탄 움직임에 '미국의 공작'을 의심한 김민웅 촛불행동 상임대표를 향해 \"이런 망상까지 하는 걸 보니, 86운동권 정치의 시대는 분명 끝났다\"고 적었습니다.",
+   "summary": "국민의힘 장동혁 대표가 이재명 대통령의 \"위임받은 권한으로 마지막 한순간까지 할 수 있는 최대한의 일을 하고 싶다\"는 X 발언을 겨냥해 \"국민의 의사는 무시하고 하고…",
+   "summary_long": "국민의힘 장동혁 대표가 이재명 대통령의 \"위임받은 권한으로 마지막 한순간까지 할 수 있는 최대한의 일을 하고 싶다\"는 X 발언을 겨냥해 \"국민의 의사는 무시하고 하고 싶은 대로 다 하겠다는 독재 선언\"이라고 비판했습니다. 장 대표는 오늘(27일) 페이스북에 이 대통령의 발언을 두고 \"'마지막 한순간'까지 '최대한' 국민을 짓밟고 '탈옥'을 하겠다는 것\"이라며 이같이 말했습니다. 또 한준호 행정안전부 장관 임명 강행 등을 거론하며 \"의사에 반하여 국민을 강제하는 것은 '권한'이 아니라 '폭력'\"이라고 꼬집었습니다.\n\n최보윤 수석대변인은 논평을 통해 \"권한으로 시작해 권한으로 끝난 글에 ‘헌법’도, ‘공화’도, ‘절제’도 없었다\"며 \"선거는 권한을 맡긴 것이지, 한계를 면제한 것이 아니다\"라고 지적했습니다. 최은석 원내수석대변인도 \"이 대통령의 권력관과 민주주의에 대한 인식이 정녕 이 정도밖에 되지 않는다는 사실에 참담함을 넘어 섬뜩함마저 느낀다\"며 \"국민은 권력의 뜻에 따라 움직여야 할 강제의 대상이 아니다\"라고 날을 세웠습니다.",
    "quotes": [
-    "빨리 그 문제를 해결하고 상식 있는 사람들이 합치고 싸워 이겨야 한다",
-    "이런 망상까지 하는 걸 보니, 86운동권 정치의 시대는 분명 끝났다",
-    "입법·행정·사법까지 장악해서 삼권 통폐합을 하고 있다"
+    "이 대통령의 권력관과 민주주의에 대한 인식이 정녕 이 정도밖에 되지 않는다는 사실에 참담함을 넘어 섬뜩함마저 느낀다",
+    "권한으로 시작해 권한으로 끝난 글에 ‘헌법’도, ‘공화’도, ‘절제’도 없었다",
+    "위임받은 권한으로 마지막 한순간까지 할 수 있는 최대한의 일을 하고 싶다"
    ],
    "press": "연합뉴스TV",
    "photo": "06.jpg",
    "quoted": {
-    "quote": "빨리 그 문제를 해결하고 상식 있는 사람들이 합치고 싸워 이겨야 한다",
-    "n": 6,
+    "quote": "이 대통령의 권력관과 민주주의에 대한 인식이 정녕 이 정도밖에 되지 않는다는 사실에 참담함을 넘어 섬뜩함마저 느낀다",
+    "n": 3,
     "verified": 0,
     "items": [
      {
       "press": "연합뉴스TV",
-      "title": "한동훈 \"이 대통령, 탄핵 결자해지해야…86운동권 종말\"",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4ODlhaXNhYmlSM2tpV3NrUFd3Vm1RVnpzeGREWXhoODlfYXRTdnRxUVIxQ0Y3T0xqZmRIWmFpWVJyZTN0cTFBdXhJVXFvSnhQTUxkU3JSdWhhdFhTd0tTZVJ2cFBRSUk?oc=5"
+      "title": "장동혁 “이 대통령 ’권한 발언’, 하고 싶은 대로 다 하겠다는 ‘독재 선언’“",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NOElrWmtwMnJGM0lKOWlzMlhYd0VtbHJLSHpfbmxlblVoV3ZrZW1KNGVZa0w0RE5UbGE2NTJFNllJdHBLd01JXzdQZWloTVVlZ01tZGZTNEkwbGRiN21SLUI0QTd0ekU?oc=5"
      },
      {
       "press": "연합뉴스",
-      "title": "韓 \"李대통령이 탄핵 취소 말해야…이리 가면 끌려내려 올 것\"",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SZXdrWXZadXoyckhWNlFHNHBpUW9sbVRMcmQxeFllVG44SHBTaEQ5RTZOMTJnaU1Ka3FfMEFrRXNzUGtGSkhWS19LbDRyVmk2OGlvLWFMU1RaY0XSAWBBVV95cUxPejhvaEZzUkFENGU4cnJzd085Qmh4Q2gzTWtWMnhTUE9KS0MwR3RDa3lQaktkY2NHN19BNkRtbFFpS1pFTDA2cHNBMEdfOTAxNUkzWnRoblRKbUlVYjBfd3I?oc=5"
+      "title": "국힘 \"이 대통령 '권한 발언'은 '독재 선언'\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wd245dF9HNndiT1R5VEFiVDJiTERMdmp4YmdUVGFjc01naFdxYkIxa2FiMFE1b0dScFRzMEtsYktSOC1wMXg1VUYwekpidWtsVnFFX0pReXRwRlHSAWBBVV95cUxQUGhORURLdlpDb3NDbTJKeUlfdE9oTXc0cTJidzBOb2h3VWNLVFZrbldsOVFaRU9nWllYMTZ6NzhMamFjbDliaFUwUDkxZ0xOcTJjN0FQemtwdFBuWURySjU?oc=5"
      },
      {
-      "press": "채널A",
-      "title": "한동훈 “표 많이 얻었다고 마음대로 하는 건 독재”",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vbEc1QkpVbkFLaEhYZDR4OUxnYUVZMHFJMWljWXp4N0xMRG9BUHlKTGFsX0RCVlRUWV81cGxFZUEyWUFpRzVFdEozT3laT2c0VW5QRkdQMGp6c3pHS1HSAWNBVV95cUxQUjBzODEwZXYxTjFyQnFqd3NncHJCY0ZrbFF4UlBwMUFQM2NqRGtHRkxIaTB3LUtfTE1RckR0VEhLM21KV3pEYzlMTm5nR3FnN2RfaXpKcGhjQ09iOU81S1FBRms?oc=5"
-     },
-     {
-      "press": "조선일보",
-      "title": "한동훈 \"李대통령이 탄핵 취소 말해야… 이리 가면 끌려내려 올 것\"",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeTlfMEFPdDNYWWNIQlloOWVJaWhWZ1otNkltMUxBRXp0cURUZ1I1Yy1Lc3hYUFZiUzlTS05EN1FSQzhBQllwZzZlYktLTl9POUwxVWgwMkRjY2Yzc0pTeGFncjR3THVIYnpLa2xiZjBBb0YwRDltN2FRZW1SLTI4THVTUGhOUQ?oc=5"
-     },
-     {
-      "press": "매일신문",
-      "title": "한동훈 \"표 많이 얻었다고 맘대로 하는 건 독재…李, 탄핵 취소하라\"",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XUFdlN2psc0dMTWtkc2I4R1FmS3BnS1Zldk1JTTFLVDNvWUVBSVRtV2Vral9QVkNsdDJMaHFBTHhYalRXN3Ezd0dLTFpZaTU4eEhGUGVCNVVfOUw4VU1UZFBR?oc=5"
-     },
-     {
-      "press": "m.news.sbs.co.kr",
-      "title": "한동훈 \"이 대통령이 탄핵 취소 말해야…민주공화정 지키자\"",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc1hENkhPQ2dHS29qaUFSYTQtSWJNVGxmdnVvSUpiUjhRdnZyYUdNQzlCa1VpRWlieTJKMU1wTjB3MmpUZjBXaEpVc0gtVDB2NDlab1hQS015WjZaZjVjS0lNVGVIX0FDa2tWdURwTDBwdkxKTFVrOGVJZEVwWDhvWFAtY1pHbEdMQnlYQWoxZEJ3YkZER3lmTC1lelpHZ29PWDNwRW5VWGtfUy1q?oc=5"
+      "press": "천지일보",
+      "title": "국민의힘 “李, 헌법 허무는 권력 남용… ‘민심 쓰나미’가 권한 거둘 것”",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05ZjJPMEc1VG5URHNWYlNBb0V6SXE5SjdFcEdiQ0pEYkhEQm9xVWhtZmVZVWhRcFZmMndPOUtuSEtfRVBmYVVTOUo4TExhWV9Nbm5GVDJWbWttRW0yRjMxOEdHZzRueFpqb0E?oc=5"
      }
     ]
    }
   },
   {
-   "title": "박주민 \"조희대 탄핵 각하·기각될 일 없다…내란 당시 5시간 침묵\"",
-   "source": "JTBC",
-   "url": "https://n.news.naver.com/article/437/0000527475",
-   "published_at": "2026-12-26T14:53:02+09:00",
+   "title": "[속보] 국힘 강원도당 \"한은 춘천 이전 당 공식 공약 아냐\"…이 대통령 공개질의 반박",
+   "source": "강원도민일보",
+   "url": "https://n.news.naver.com/article/654/0000219142",
+   "published_at": "2026-12-27T11:27:12+09:00",
    "section_id": "100",
-   "view_rank": 1,
-   "comment_count": 800,
-   "comment_agree": 257,
-   "comment_disagree": 48,
-   "division_balance": 0.314754,
-   "division_score": 1.801522,
+   "view_rank": 3,
+   "comment_count": 149,
+   "comment_agree": 174,
+   "comment_disagree": 40,
+   "division_balance": 0.373832,
+   "division_score": 2.007715,
    "selection": "찬반 쟁점",
-   "summary": "\"비선출권력 대법원장, 제청권으로 선출권력 임명권 스스로 파괴\" 국회 탄핵소추단 간사를 맡은 박주민 더불어민주당 의원이 조희대 대법원장 탄핵소추에 대한 헌법재판소의…",
-   "summary_long": "\"비선출권력 대법원장, 제청권으로 선출권력 임명권 스스로 파괴\" 국회 탄핵소추단 간사를 맡은 박주민 더불어민주당 의원이 조희대 대법원장 탄핵소추에 대한 헌법재판소의 결정에 대해 \"각하될 일도, 기각될 일도 없다고 생각한다\"고 말했습니다. 박 의원은 오늘(26일) '전국 9개 민방 공동 특별대담' 방송을 통해 12·3 내란사태 당시 공포된 '계엄 포고령'을 언급하면서 \"포고령에 보면 각종 사안에 대해 '처단한다'고 돼 있다.\n\n\"비선출권력이 제청권으로 선출권력의 임명권 스스로 파괴\" 박 의원은 조 대법원장의 대법관 재제청 거부 논란과 관련해선 \"삼권분립의 핵심은 권력을 나눠만 놓는 게 아니라 나눠 놓은 권력이 서로 견제해야만 된다는 원칙\"이라면서 \"유일하게 사법부만 직접 선출하지 않는다\"는 점을 강조했습니다. 이 때문에 \"(비선출권력인 사법부를) 간접적으로 (선출 권력인) 대통령의 대법원장 임명, 대법관 임명이라는 것으로 국민주권이 관철되는 것\"이라고 설명하면서 \"이런 국민주권 하에서 과연 대법원장의 대법관 제청권이 대통령의 임명권을 어느 정도까지 공격하고 무력화시킬 수 있는가, 이것도 질문을 던져야 할 것… 청와대도 앞서 조 대법원장이 청와대의 대법관 재제청 요구를 거부했을 당시 \"대통령의 대법관 임명권은 대법원장이 특정 후보자를 제청하면 그대로 따라야 하는 형식적 권한이 아니\"라고 설명한 바 있습니다.",
+   "summary": "▲ 국민의힘 강원도당 로고국민의힘 강원도당이 한국은행 본점 이전 문제와 관련해 김진태 강원지사의 2022년 지방선거 당시 공약을 언급한 이재명 대통령을 향해 정부의 이전…",
+   "summary_long": "▲ 국민의힘 강원도당 로고국민의힘 강원도당이 한국은행 본점 이전 문제와 관련해 김진태 강원지사의 2022년 지방선거 당시 공약을 언급한 이재명 대통령을 향해 정부의 이전 추진 타당성부터 설명하라고 촉구했다. 강원도당은 27일 논평을 내고 \"국민의힘은 지역 간 이견과 중앙은행의 독립성 존중 원칙을 고려해, 김진태 후보의 공약을 당의 공식 공약으로 채택한 사실이 없다\"며 \"한은을 강원도 유치 대상에 포함한 것은 민주당 소속 최문순 지사 시절인 2020년부터\"라고 밝혔다. 앞서 이 대통령은 전날 엑스(X·옛 트위터)에 김 지사가 2022년 국민의힘 강원지사 후보 시절 한국은행 본점의 춘천 이전을 공약했다는 내용의 기사를 공유하고 '국민의힘에 드리는 공개질의'라는 제목의 글을 게시했다.\n\n이 대통령은 \"춘천 이전 공약이 대국민 거짓말은 아닐 테니, 춘천 이전은 되고 세종 이전은 안 되는 이유가 궁금하다\"고 말했다. 그러면서 \"국민의힘이 춘천 이전과 세종 이전의 차이, 세종 이전 불가 이유를 납득할 수 있도록 설명하시면 이전을 재검토할 수도 있다\"며 \"국민의힘 지도부에서 공식적으로 반대이유를 제시해 주시기를 정식으로 요청 드린다\"고 했다. 이어 \"국민이 선출한 것은 국정을 책임질 대통령이지, 야당을 공격하는 여당의 SNS 대변인이 아니다\"라며 \"이 대통령은 야당의 옛 공약을 뒤질 시간에, 지금 정부가 한국은행을 옮겨야 하는 이유부터 국민 앞에 설명하길 바란다\"고 덧붙였다.",
    "quotes": [
-    "과연 헌법재판소가 대법원장의 제청권이 최고다, 그분은 국민에 의해서 선출되지 않았지만 자신의 권위의 정당성을 간접적으로 보여준 임명권을 스스로 파괴해도 그래도 제청권이 최고다, 이렇게 할 수 있을까",
-    "포고령에 보면 각종 사안에 대해 '처단한다'고 돼 있다. (그런 상황에서) 대법원이 관할권을 군사법원에 넘기게 되면 포고령 위반은 다 군사법원에서 재판을 받게 된다",
-    "이런 국민주권 하에서 과연 대법원장의 대법관 제청권이 대통령의 임명권을 어느 정도까지 공격하고 무력화시킬 수 있는가, 이것도 질문을 던져야 할 것 같다"
+    "김진태가 공약했든 최문순이 추진했든, 경제적 타당성과 국가적 편익이 입증되지 않으면 추진해서는 안 되며, 춘천이든 세종이든 적용할 원칙은 같다",
+    "국민의힘은 지역 간 이견과 중앙은행의 독립성 존중 원칙을 고려해, 김진태 후보의 공약을 당의 공식 공약으로 채택한 사실이 없다",
+    "국민의힘이 춘천 이전과 세종 이전의 차이, 세종 이전 불가 이유를 납득할 수 있도록 설명하시면 이전을 재검토할 수도 있다"
    ],
-   "press": "JTBC",
-   "photo": "07.jpg",
+   "press": "강원도민일보",
+   "photo": "07.png",
    "quoted": {
-    "quote": "이런 국민주권 하에서 과연 대법원장의 대법관 제청권이 대통령의 임명권을 어느 정도까지 공격하고 무력화시킬 수 있는가, 이것도 질문을 던져야 할 것 같다",
-    "n": 6,
+    "quote": "김진태가 공약했든 최문순이 추진했든, 경제적 타당성과 국가적 편익이 입증되지 않으면 추진해서는 안 되며, 춘천이든 세종이든 적용할 원칙은 같다",
+    "n": 4,
     "verified": 0,
     "items": [
      {
-      "press": "JTBC",
-      "title": "박주민 \"조희대 탄핵 각하·기각될 일 없다…내란 당시 5시간 침묵\"",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vUjVsTHdQUExrVDNjVUNmNTVVUVZYY0JRVkZkYmlCTVY5c2lWcmUzSmNNWEVoSkhRNDVhYW5wMUxrV3VOT29wdkl5aEpzVWxrU21NYQ?oc=5"
+      "press": "연합뉴스",
+      "title": "국힘 강원도당 \"김진태의 '한국은행 춘천 이전' 공식 공약 아냐\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iVFhIa1NJVmRiX1ZuWUhCSmQ0Y0dQX29pQlY0RThDMkhGQXpGd1hjOW5oYng4eWRSSEFmQTAxYXNjZGVSbGlGN1RXOG04QWlkQTYxLXY3YXM3TnfSAWBBVV95cUxOWXhIREZ5dk4wMmVQQkF4cEpYMXh3eGFNSF9MZjFENFliR0ppMk5uTTFEOVJQRkRCQ3cyMWpOb3VBN3BncEtoUkFKVlNaU0hWV2pwc18welp0VHRuaFZ6MWQ?oc=5"
      },
      {
-      "press": "뉴시스",
-      "title": "與 박주민 \"조희대 탄핵 각하·기각될 일 없을 것…탄핵, 형사처벌 아닌 징계\"",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BY1BsczZLUWpKNTVVTkM0bFhTeU1JSW40Rjd0UHBHSGd5QWYtYk1pQlkyQkdneUFQVUpoWm5MUTktaEN0cGVYbF9iVzB6RWIzUGI2TjBOMnBiVk1DcFRUR9IBeEFVX3lxTE9Da1d4U241d2p0dTJqTkZjeWNWTG8zZFhUdi1DSHlZUEtuMmxYZ0RjLW9DaVNFNGZVNU5rZm1ObXdha1E1UC1wa1h2dndGMVhQNjIxNlBJY0M3OGo1ckJqR0ZFSFphOFhIYVM2VEJfU0xiRzVMSFFUNA?oc=5"
+      "press": "강원일보",
+      "title": "李 대통령 “한은 춘천 이전 공약한 국민의힘, 세종 이전 반대 이유 뭔가”…국힘 강원도당 “김진태의 ‘한은 춘천 이전’ 공식 공약 아냐”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ldElQQWZaSmFEalR1M2RxcUxCTUhLQzlzSEx4dUdaaGJVNDNNMDc3RkZQdWdoQzhRYWZPVkRuMFJHSmFxS1ZTRnJPdDN4M1VaT2ZpQzlXR0NRVzA?oc=5"
      },
      {
-      "press": "조선일보",
-      "title": "與 박주민 \"조희대 탄핵 각하·기각될 일 없을 것\"",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVVdteTRNbndCd2swMEJCZHhJV1NnVUFtcjMwNzczRURBUUtpbExHeU10Q0NUbU1rODdncFhybE01QU10ODIyanN3dHZ2cE9Za3pkLTNLTXc0MDJoZmRscTVzV1RCSXhjZEx2TzlPR3llTnVMNk95STQ5T0R0SEVxOVU3VzVsUQ?oc=5"
+      "press": "강원도민일보",
+      "title": "[속보] 국힘 강원도당 “한은 춘천 이전 당 공식 공약 아냐”…이 대통령 공개질의 반박",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45V2g1M01odHJyc2dGeUpmc05iWm5NR0JKMjhDc0FKRGE3YWt6QTJpMjJIYmVURV9JTDFzTlpUbDE2UTVBcTU3YTdIYk1MdmstTG5wYmlhTzRwYUJ3YzZrcEt3YnBPZw?oc=5"
      },
      {
-      "press": "KBC광주방송",
-      "title": "박주민 \"삼권분립도 국민주권 아래...'임명직' 조희대 탄핵, 각하·기각 될 일 없을 것, 자신\"[민방대담]",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ONnVKSmhLZEZ4djM4d1cwZEhJTWtfTUF3dDJFOVM3QS1LUG9SZTNPdHRTbF9feEZLUXJOcGxDNXg5RXhPcFd3UWhYREw0YlBoTXVnVUhhcDNEcF9ZdWFyOA?oc=5"
-     },
-     {
-      "press": "동아일보",
-      "title": "박주민 “조희대 탄핵심판, 각하·기각될 일 없다고 생각해”",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52dGZZMWNEbmdidGtNczB5M0ZodzQ1alJVb3JBcXdvMWJVMGE1SGtTOUZ3elY2TVZoWW9TNkZON2RZX1h6T1J2STQ5ZkgwcHViaGs0ekgySloybEZsS2JzM1FVbE8yOGE0cDVLV000Uzd1YUdpQ3FN0gFmQVVfeXFMTm1FejJFM3dGRjBkMzNIRHNfbHpDTjZuLWY5MElfSzU2aDZLQ3c4T3I0b3VxUDFWNVhEMVNLQzFPZkRiMm1Cck9FMXRCMXJDWnZwME9sb014bThKeVI2b2JrWkZlVjl3?oc=5"
-     },
-     {
-      "press": "한국일보",
-      "title": "조희대 탄핵소추단 \"위법 입증 자료 충분\"...박주민 \"각하·기각될 일 없을 것\"",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BU2RndVVTS2Y0V3puUU9OeWp4TGJCbXFRZFBEcl80d2FQNzRYLW12VUxweGtoVTE5dFRBZzg1VUNkZkdOalZGMmRFNXNYV0FHTjNpT2pRZE1jdlZJQl9KVS1oMUt6ZHg0VlZ0dDBn0gFzQVVfeXFMT2xFR0FTamQ0QXBpVnFPVzVka01qTVYzSUFQb2ppZm1hN0NZMG1kcEF4cHFITEtWN21VZVlPVDFHRTdHbjM1Y003UHRZVTZ1OTlpTlNpX2tXODQ5MUtwVlZ4QWlQaDg1NGVzRVNnX3pZend3aw?oc=5"
+      "press": "연합뉴스",
+      "title": "김진태의 '한국은행 춘천 이전' 공약 두고 강원 여야 공방(종합)",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uVGdCTnNvbUdLdmltMURzQ0RjU2FFWG91RzlGV252V2lqUU1nZGZ6YndFb3JZUGhYYU9lLUlaa0lxa0ZlRWRoaGYtSGZZLS1NLVZqU05nU0Q4Zk3SAWBBVV95cUxONmx3Ujl3aGNQc2xfZVE1WFF6UGZYUVpwcU9rbzZfUXN5V1Y5c3NkRUJ2by1EdlNOQzBjRzFuWF9aZUtuZzdyZlNFdTVwS05jTE1oOUJ6N0NFRjNvaUdPQVU?oc=5"
      }
     ]
    }
@@ -301,139 +166,139 @@
    "kind": "cover",
    "label": "표지",
    "file": "01.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-27/01.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-27/01.png",
-   "pngBytes": 1631355,
-   "feed": "오늘의 뉴스 2026-12-27\n\n· 이 대통령 “핵추진잠수함 이미 건조절차 시작…자력방위 국가 최소 존립조건”\n· 보수 야권 ‘창당설’ 솔솔…“장동혁 뺀 신당” “한동훈 신당”\n· 회계사도 세무사도 시들한데…'박봉' 9급 공무원의 반전 [곽용희의 일자리노트]\n· “5000원에 이 정도?”…‘품절대란’ 다이소 패딩조끼 입어보니[득템기]\n· 한동훈 \"李, 끌려 내려오기 싫으면 曺탄핵 취소하라\"…국회 규탄 집회\n· 한동훈 \"이 대통령, 탄핵 결자해지해야…86운동권 종말\"\n· 박주민 \"조희대 탄핵 각하·기각될 일 없다…내란 당시 5시간 침묵\""
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-28/01.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-28/01.png",
+   "pngBytes": 547190,
+   "feed": "오늘의 뉴스 2026-12-28\n\n· 김민석, 당원들에 문자…\"조희대 탄핵, 내란 청산·사법 정의 회복 위한 책무\"\n· 홍준표 “청년들 계엄도 조희대 탄핵도 반대, 그것도 모르고 가르치려 드니…”\n· 내년 더 번다는 삼성전자·SK하이닉스, 목표가는 왜 내렸나\n· 반도체 호황에 일감 쌓는 중견 건설사…1.6조 수주\n· 민주당 \"조희대, 한덕수 대선 출마 맞춰 李 선고일 결정\" 주장\n· 장동혁 \"이 대통령 '권한 발언', 하고 싶은 대로 다 하겠다는 ‘독재 선언’\"\n· [속보] 국힘 강원도당 \"한은 춘천 이전 당 공식 공약 아냐\"…이 대통령 공개질의 반박"
   },
   {
    "no": 2,
    "kind": "point",
    "label": "뉴스 01",
    "file": "02.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-27/02.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-27/02.png",
-   "pngBytes": 1671612,
-   "title": "이 대통령 “핵추진잠수함 이미 건조절차 시작…자력방위 국가 최소 존립조건”",
-   "summary": "이재명 대통령은 핵추진잠수함에 대해 “우리 독자 기술로 건조할 수 있고 이미 건조 절차를 시작했다”고 강조했습니다. 이 대통령은 “잠수함 연료용 핵물질 이용 제한은 한미…",
-   "summary_long": "이재명 대통령은 핵추진잠수함에 대해 “우리 독자 기술로 건조할 수 있고 이미 건조 절차를 시작했다”고 강조했습니다. 이 대통령은 오늘(26일) SNS에 정부가 내년도 관련 예산 966억 원을 확보해 핵추진잠수함 상세 설계 등에 나서기로 했다는 내용의 보도를 공유하며 이같이 밝혔습니다. 이 대통령은 “잠수함 연료용 핵물질 이용 제한은 한미 양국 간 양자 합의에 따른 것인데 2025년 10월 한미 정상간 경주합의에 따라 핵물질 잠수함 사용은 용인되었다”고 강조했습니다.\n\n특히 “이 양자 합의의 유효기간도 연장될 수는 있지만 핵잠수함 진수 이전 종료될 예정”이라고 설명했습니다. 다만 “잠수함 원료용 농축 우라늄을 미국에서 도입해야 하기 때문에 핵연료 도입 절차를 협의 중”이라고 덧붙였습니다. 이 대통령은 “국방을 타국에 의지하는 것은 국가 존망을 의지하는 것과 같고 따라서 자력방위는 모든 국가의 최소 존립조건”이라며, 한국의 국방비 지출과 경제력 등을 예시로 들며 자력 방위가 가능하다고 덧붙였습니다.",
-   "press": "KBS",
-   "source": "KBS",
-   "link": "https://n.news.naver.com/article/056/0012320697",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-28/02.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-28/02.png",
+   "pngBytes": 595227,
+   "title": "김민석, 당원들에 문자…\"조희대 탄핵, 내란 청산·사법 정의 회복 위한 책무\"",
+   "summary": "",
+   "summary_long": "",
+   "press": "JTBC",
+   "source": "JTBC",
+   "link": "https://n.news.naver.com/article/437/0000527519",
    "selection": "정치",
-   "feed": "뉴스 01. 이 대통령 “핵추진잠수함 이미 건조절차 시작…자력방위 국가 최소 존립조건”\n\n이재명 대통령은 핵추진잠수함에 대해 “우리 독자 기술로 건조할 수 있고 이미 건조 절차를 시작했다”고 강조했습니다. 이 대통령은 오늘(26일) SNS에 정부가 내년도 관련 예산 966억 원을 확보해 핵추진잠수함 상세 설계 등에 나서기로 했다는 내용의 보도를 공유하며 이같이 밝혔습니다. 이 대통령은 “잠수함 연료용 핵물질 이용 제한은 한미 양국 간 양자 합의에 따른 것인데 2025년 10월 한미 정상간 경주합의에 따라 핵물질 잠수함 사용은 용인되었다”고 강조했습니다.\n\n특히 “이 양자 합의의 유효기간도 연장될 수는 있지만 핵잠수함 진수 이전 종료될 예정”이라고 설명했습니다. 다만 “잠수함 원료용 농축 우라늄을 미국에서 도입해야 하기 때문에 핵연료 도입 절차를 협의 중”이라고 덧붙였습니다. 이 대통령은 “국방을 타국에 의지하는 것은 국가 존망을 의지하는 것과 같고 따라서 자력방위는 모든 국가의 최소 존립조건”이라며, 한국의 국방비 지출과 경제력 등을 예시로 들며 자력 방위가 가능하다고 덧붙였습니다.\n\n출처: KBS / https://n.news.naver.com/article/056/0012320697"
+   "feed": "뉴스 01. 김민석, 당원들에 문자…\"조희대 탄핵, 내란 청산·사법 정의 회복 위한 책무\"\n\n\n\n출처: JTBC / https://n.news.naver.com/article/437/0000527519"
   },
   {
    "no": 3,
    "kind": "point",
    "label": "뉴스 02",
    "file": "03.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-27/03.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-27/03.png",
-   "pngBytes": 574309,
-   "title": "보수 야권 ‘창당설’ 솔솔…“장동혁 뺀 신당” “한동훈 신당”",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-28/03.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-28/03.png",
+   "pngBytes": 586665,
+   "title": "홍준표 “청년들 계엄도 조희대 탄핵도 반대, 그것도 모르고 가르치려 드니…”",
    "summary": "",
    "summary_long": "",
    "press": "한겨레",
    "source": "한겨레",
-   "link": "https://n.news.naver.com/article/028/0002838611",
+   "link": "https://n.news.naver.com/article/028/0002838656",
    "selection": "정치",
-   "feed": "뉴스 02. 보수 야권 ‘창당설’ 솔솔…“장동혁 뺀 신당” “한동훈 신당”\n\n\n\n출처: 한겨레 / https://n.news.naver.com/article/028/0002838611"
+   "feed": "뉴스 02. 홍준표 “청년들 계엄도 조희대 탄핵도 반대, 그것도 모르고 가르치려 드니…”\n\n\n\n출처: 한겨레 / https://n.news.naver.com/article/028/0002838656"
   },
   {
    "no": 4,
    "kind": "point",
    "label": "뉴스 03",
    "file": "04.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-27/04.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-27/04.png",
-   "pngBytes": 1665446,
-   "title": "회계사도 세무사도 시들한데…'박봉' 9급 공무원의 반전 [곽용희의 일자리노트]",
-   "summary": "취업시험을 준비하는 비경제활동 청년 가운데 일반직 공무원 준비생 비중은 22.1%로 1년 새 3.9%포인트 상승했다. 공무원 시험 인기가 되살아난 배경에는 AI발 고용…",
-   "summary_long": "청년 53.9% “5년내 AI가 직무 대체·축소” 불안감. 인공지능(AI)이 일자리를 위협하면서 공무원이 다시 안정적인 직업으로 주목받고 있다. 취업시험을 준비하는 비경제활동 청년 가운데 일반직 공무원 준비생 비중은 22.1%로 1년 새 3.9%포인트 상승했다.\n\n공무원 시험 인기가 되살아난 배경에는 AI발 고용 불안이 자리하고 있다. 저연차 공무원 처우 개선도 시험 인기 회복에 영향을 미쳤다는 분석이다. 공무원 시험 전반의 인기가 회복된 것은 아니다.",
-   "press": "한국경제",
-   "source": "한국경제",
-   "link": "https://n.news.naver.com/article/015/0005369936",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-28/04.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-28/04.png",
+   "pngBytes": 569238,
+   "title": "내년 더 번다는 삼성전자·SK하이닉스, 목표가는 왜 내렸나",
+   "summary": "",
+   "summary_long": "",
+   "press": "비즈워치",
+   "source": "비즈워치",
+   "link": "https://n.news.naver.com/article/648/0000053814",
    "selection": "경제·시사",
-   "feed": "뉴스 03. 회계사도 세무사도 시들한데…'박봉' 9급 공무원의 반전 [곽용희의 일자리노트]\n\n청년 53.9% “5년내 AI가 직무 대체·축소” 불안감. 인공지능(AI)이 일자리를 위협하면서 공무원이 다시 안정적인 직업으로 주목받고 있다. 취업시험을 준비하는 비경제활동 청년 가운데 일반직 공무원 준비생 비중은 22.1%로 1년 새 3.9%포인트 상승했다.\n\n공무원 시험 인기가 되살아난 배경에는 AI발 고용 불안이 자리하고 있다. 저연차 공무원 처우 개선도 시험 인기 회복에 영향을 미쳤다는 분석이다. 공무원 시험 전반의 인기가 회복된 것은 아니다.\n\n출처: 한국경제 / https://n.news.naver.com/article/015/0005369936"
+   "feed": "뉴스 03. 내년 더 번다는 삼성전자·SK하이닉스, 목표가는 왜 내렸나\n\n\n\n출처: 비즈워치 / https://n.news.naver.com/article/648/0000053814"
   },
   {
    "no": 5,
    "kind": "point",
    "label": "뉴스 04",
    "file": "05.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-27/05.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-27/05.png",
-   "pngBytes": 1366983,
-   "title": "“5000원에 이 정도?”…‘품절대란’ 다이소 패딩조끼 입어보니[득템기]",
-   "summary": "동네 산책부터 가벼운 외출까지…부담 없는 겨울옷 갖고 싶은 건 많고, 지갑은 가벼운 불황형 소비시대. 다이소에서 판매하는 5000원짜리 여성용 패딩조끼를 기자가 직접…",
-   "summary_long": "동네 산책부터 가벼운 외출까지…부담 없는 겨울옷 갖고 싶은 건 많고, 지갑은 가벼운 불황형 소비시대. 다이소에서 판매하는 5000원짜리 여성용 패딩조끼를 기자가 직접 착용한 모습. 그러다 눈에 들어온 것이 다이소의 5000원짜리 패딩조끼.\n\n가로로 들어간 퀼팅에 목까지 올라오는 하이넥 형태로 시중에서 흔히 볼 수 있는 패딩조끼와 크게 다르지 않았다. 다이소에서 5000원에 판매하는 하이넥 패딩조끼의 앞면(왼쪽)과 뒷면. 가벼운 무게와 무난한 디자인, 목까지 올라오는 지퍼와 양쪽 주머니 등 일상복으로서 필요한 요소를 갖췄다는 점에서 높은 점수를 줄 만했다.",
-   "press": "이데일리",
-   "source": "이데일리",
-   "link": "https://n.news.naver.com/article/018/0006430983",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-28/05.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-28/05.png",
+   "pngBytes": 584137,
+   "title": "반도체 호황에 일감 쌓는 중견 건설사…1.6조 수주",
+   "summary": "삼성전자와 SK하이닉스의 생산 시설부터 반도체 후공정 업체의 공장 증축까지 수주가 이어졌다. 반도체 생산 시설과 사업장 내 업무·지원 시설, 전력 공급 시설 등의 공사를…",
+   "summary_long": "반도체 업계의 설비투자 확대에 힘입어 중견·전문 건설사들이 올해 1조6000억원이 넘는 일감을 확보했다. 삼성전자와 SK하이닉스의 생산 시설부터 반도체 후공정 업체의 공장 증축까지 수주가 이어졌다. 27일 금융감독원 전자공시시스템에 따르면 올해 중견·전문 건설사 7곳이 수주한 국내 반도체 관련 공사 10건의 계약 금액은 총 1조6418억원이다.\n\n반도체 생산 시설과 사업장 내 업무·지원 시설, 전력 공급 시설 등의 공사를 합산한 금액이다. 까뮤이앤씨, SK하이닉스 일감 비중 51.7%SK하이닉스가 반도체 생산 시설을 확충하는 경기 용인시와 충북 청주시에서는 전문 건설사들이 시공사인 SK에코플랜트가 발주한 골조·설비 공사를 수주했다. 까뮤이앤씨는 7월 청주 패키징·테스트 공장(P&T7)에서 664억원, 8월 용인 반도체 클러스터 1기 생산 시설에서 1957억원 규모의 프리캐스트 콘크리트(PC) 공사를 따냈다.",
+   "press": "블로터",
+   "source": "블로터",
+   "link": "https://n.news.naver.com/article/293/0000095432",
    "selection": "경제·시사",
-   "feed": "뉴스 04. “5000원에 이 정도?”…‘품절대란’ 다이소 패딩조끼 입어보니[득템기]\n\n동네 산책부터 가벼운 외출까지…부담 없는 겨울옷 갖고 싶은 건 많고, 지갑은 가벼운 불황형 소비시대. 다이소에서 판매하는 5000원짜리 여성용 패딩조끼를 기자가 직접 착용한 모습. 그러다 눈에 들어온 것이 다이소의 5000원짜리 패딩조끼.\n\n가로로 들어간 퀼팅에 목까지 올라오는 하이넥 형태로 시중에서 흔히 볼 수 있는 패딩조끼와 크게 다르지 않았다. 다이소에서 5000원에 판매하는 하이넥 패딩조끼의 앞면(왼쪽)과 뒷면. 가벼운 무게와 무난한 디자인, 목까지 올라오는 지퍼와 양쪽 주머니 등 일상복으로서 필요한 요소를 갖췄다는 점에서 높은 점수를 줄 만했다.\n\n출처: 이데일리 / https://n.news.naver.com/article/018/0006430983"
+   "feed": "뉴스 04. 반도체 호황에 일감 쌓는 중견 건설사…1.6조 수주\n\n반도체 업계의 설비투자 확대에 힘입어 중견·전문 건설사들이 올해 1조6000억원이 넘는 일감을 확보했다. 삼성전자와 SK하이닉스의 생산 시설부터 반도체 후공정 업체의 공장 증축까지 수주가 이어졌다. 27일 금융감독원 전자공시시스템에 따르면 올해 중견·전문 건설사 7곳이 수주한 국내 반도체 관련 공사 10건의 계약 금액은 총 1조6418억원이다.\n\n반도체 생산 시설과 사업장 내 업무·지원 시설, 전력 공급 시설 등의 공사를 합산한 금액이다. 까뮤이앤씨, SK하이닉스 일감 비중 51.7%SK하이닉스가 반도체 생산 시설을 확충하는 경기 용인시와 충북 청주시에서는 전문 건설사들이 시공사인 SK에코플랜트가 발주한 골조·설비 공사를 수주했다. 까뮤이앤씨는 7월 청주 패키징·테스트 공장(P&T7)에서 664억원, 8월 용인 반도체 클러스터 1기 생산 시설에서 1957억원 규모의 프리캐스트 콘크리트(PC) 공사를 따냈다.\n\n출처: 블로터 / https://n.news.naver.com/article/293/0000095432"
   },
   {
    "no": 6,
    "kind": "point",
    "label": "뉴스 05",
    "file": "06.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-27/06.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-27/06.png",
-   "pngBytes": 1663209,
-   "title": "한동훈 \"李, 끌려 내려오기 싫으면 曺탄핵 취소하라\"…국회 규탄 집회",
-   "summary": "한동훈 무소속 의원이 26일 서울 여의도 국회 본관 계단에서 사법파괴저지 국민행동 주최로 열린 제2차 시국선언 만민공동회에서 연설을 하고 있다. 한동훈 무소속 의원은…",
-   "summary_long": "친한계 의원 10여명과 만민공동회 참여. 한동훈 무소속 의원이 26일 서울 여의도 국회 본관 계단에서 사법파괴저지 국민행동 주최로 열린 제2차 시국선언 만민공동회에서 연설을 하고 있다. 한동훈 무소속 의원은 26일 이재명 대통령이 직접 조희대 대법원장 탄핵 취소를 이야기해야 한다며 \"이런 식으로 가다간 이 대통령이 끌려내려올 것\"이라고 주장했다.\n\n장동혁 국민의힘 대표가 24일부터 도보 투쟁을 이어가는 가운데, 한 의원은 친한동훈계 의원들과 독자적으로 목소리 내는 모습이다. 한 의원은 이날 오후 국회 본청 앞 계단에서 열린 '민주공화정을 지키는 제2차 시국선언 만민공동회'에 참석해 이같이 밝혔다. 한동훈 의원은 연설에서 \"만민공동회가 열린 이후 130년 동안 민주공화정 헌법 정신은 그 시대 각각의 '동료시민'들에게 헌법에 힘을 불어넣는 임무를 부여했다\"고 말했다.",
-   "press": "한국일보",
-   "source": "한국일보",
-   "link": "https://n.news.naver.com/article/469/0000973711",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-28/06.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-28/06.png",
+   "pngBytes": 576327,
+   "title": "민주당 \"조희대, 한덕수 대선 출마 맞춰 李 선고일 결정\" 주장",
+   "summary": "",
+   "summary_long": "",
+   "press": "노컷뉴스",
+   "source": "노컷뉴스",
+   "link": "https://n.news.naver.com/article/079/0004224202",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 05. 한동훈 \"李, 끌려 내려오기 싫으면 曺탄핵 취소하라\"…국회 규탄 집회\n\n친한계 의원 10여명과 만민공동회 참여. 한동훈 무소속 의원이 26일 서울 여의도 국회 본관 계단에서 사법파괴저지 국민행동 주최로 열린 제2차 시국선언 만민공동회에서 연설을 하고 있다. 한동훈 무소속 의원은 26일 이재명 대통령이 직접 조희대 대법원장 탄핵 취소를 이야기해야 한다며 \"이런 식으로 가다간 이 대통령이 끌려내려올 것\"이라고 주장했다.\n\n장동혁 국민의힘 대표가 24일부터 도보 투쟁을 이어가는 가운데, 한 의원은 친한동훈계 의원들과 독자적으로 목소리 내는 모습이다. 한 의원은 이날 오후 국회 본청 앞 계단에서 열린 '민주공화정을 지키는 제2차 시국선언 만민공동회'에 참석해 이같이 밝혔다. 한동훈 의원은 연설에서 \"만민공동회가 열린 이후 130년 동안 민주공화정 헌법 정신은 그 시대 각각의 '동료시민'들에게 헌법에 힘을 불어넣는 임무를 부여했다\"고 말했다.\n\n출처: 한국일보 / https://n.news.naver.com/article/469/0000973711"
+   "feed": "뉴스 05. 민주당 \"조희대, 한덕수 대선 출마 맞춰 李 선고일 결정\" 주장\n\n\n\n출처: 노컷뉴스 / https://n.news.naver.com/article/079/0004224202"
   },
   {
    "no": 7,
    "kind": "point",
    "label": "뉴스 06",
    "file": "07.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-27/07.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-27/07.png",
-   "pngBytes": 1929902,
-   "title": "한동훈 \"이 대통령, 탄핵 결자해지해야…86운동권 종말\"",
-   "summary": "무소속 한동훈 의원이 조희대 대법원장 탄핵소추는 이재명 대통령 때문에 생긴 일이라며, 직접 탄핵 취소를 말하라고 촉구했습니다. 한 의원은 오늘 국회에서 열린 '제2차…",
-   "summary_long": "무소속 한동훈 의원이 조희대 대법원장 탄핵소추는 이재명 대통령 때문에 생긴 일이라며, 직접 탄핵 취소를 말하라고 촉구했습니다. 한 의원은 오늘(26일) 국회에서 열린 '제2차 시국선언 만민공동회'에 참석한 뒤 기자들과 만나, 탄핵소추가 이 대통령 지시로 이뤄진 일이라고 주장하며 \"결자해지해야 한다\"고 말했습니다. 그러면서 \"이제 기회의 시간이 얼마 남지 않았다\"며, 이런 식으로 가다가는 이 대통령이 끌려 내려오게 될 것이라고 했습니다.\n\n장동혁 대표 사퇴론 등 국민의힘 내부 갈등을 묻는 질문에는 \"당내 권력의 남용이 광범위하게 이뤄지고 있다\"고 답했습니다. 대학생들의 탄핵 규탄 행진은 \"아름답고 위대한 행진\"이라고 평가하며, \"86세대는 끝났다. 한 의원은 어젯(25일)밤 SNS에서도 탄핵 규탄 움직임에 '미국의 공작'을 의심한 김민웅 촛불행동 상임대표를 향해 \"이런 망상까지 하는 걸 보니, 86운동권 정치의 시대는 분명 끝났다\"고 적었습니다.",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-28/07.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-28/07.png",
+   "pngBytes": 1859479,
+   "title": "장동혁 \"이 대통령 '권한 발언', 하고 싶은 대로 다 하겠다는 ‘독재 선언’\"",
+   "summary": "국민의힘 장동혁 대표가 이재명 대통령의 \"위임받은 권한으로 마지막 한순간까지 할 수 있는 최대한의 일을 하고 싶다\"는 X 발언을 겨냥해 \"국민의 의사는 무시하고 하고…",
+   "summary_long": "국민의힘 장동혁 대표가 이재명 대통령의 \"위임받은 권한으로 마지막 한순간까지 할 수 있는 최대한의 일을 하고 싶다\"는 X 발언을 겨냥해 \"국민의 의사는 무시하고 하고 싶은 대로 다 하겠다는 독재 선언\"이라고 비판했습니다. 장 대표는 오늘(27일) 페이스북에 이 대통령의 발언을 두고 \"'마지막 한순간'까지 '최대한' 국민을 짓밟고 '탈옥'을 하겠다는 것\"이라며 이같이 말했습니다. 또 한준호 행정안전부 장관 임명 강행 등을 거론하며 \"의사에 반하여 국민을 강제하는 것은 '권한'이 아니라 '폭력'\"이라고 꼬집었습니다.\n\n최보윤 수석대변인은 논평을 통해 \"권한으로 시작해 권한으로 끝난 글에 ‘헌법’도, ‘공화’도, ‘절제’도 없었다\"며 \"선거는 권한을 맡긴 것이지, 한계를 면제한 것이 아니다\"라고 지적했습니다. 최은석 원내수석대변인도 \"이 대통령의 권력관과 민주주의에 대한 인식이 정녕 이 정도밖에 되지 않는다는 사실에 참담함을 넘어 섬뜩함마저 느낀다\"며 \"국민은 권력의 뜻에 따라 움직여야 할 강제의 대상이 아니다\"라고 날을 세웠습니다.",
    "press": "연합뉴스TV",
    "source": "연합뉴스TV",
-   "link": "https://n.news.naver.com/article/422/0000939985",
+   "link": "https://n.news.naver.com/article/422/0000940070",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 06. 한동훈 \"이 대통령, 탄핵 결자해지해야…86운동권 종말\"\n\n무소속 한동훈 의원이 조희대 대법원장 탄핵소추는 이재명 대통령 때문에 생긴 일이라며, 직접 탄핵 취소를 말하라고 촉구했습니다. 한 의원은 오늘(26일) 국회에서 열린 '제2차 시국선언 만민공동회'에 참석한 뒤 기자들과 만나, 탄핵소추가 이 대통령 지시로 이뤄진 일이라고 주장하며 \"결자해지해야 한다\"고 말했습니다. 그러면서 \"이제 기회의 시간이 얼마 남지 않았다\"며, 이런 식으로 가다가는 이 대통령이 끌려 내려오게 될 것이라고 했습니다.\n\n장동혁 대표 사퇴론 등 국민의힘 내부 갈등을 묻는 질문에는 \"당내 권력의 남용이 광범위하게 이뤄지고 있다\"고 답했습니다. 대학생들의 탄핵 규탄 행진은 \"아름답고 위대한 행진\"이라고 평가하며, \"86세대는 끝났다. 한 의원은 어젯(25일)밤 SNS에서도 탄핵 규탄 움직임에 '미국의 공작'을 의심한 김민웅 촛불행동 상임대표를 향해 \"이런 망상까지 하는 걸 보니, 86운동권 정치의 시대는 분명 끝났다\"고 적었습니다.\n\n출처: 연합뉴스TV / https://n.news.naver.com/article/422/0000939985"
+   "feed": "뉴스 06. 장동혁 \"이 대통령 '권한 발언', 하고 싶은 대로 다 하겠다는 ‘독재 선언’\"\n\n국민의힘 장동혁 대표가 이재명 대통령의 \"위임받은 권한으로 마지막 한순간까지 할 수 있는 최대한의 일을 하고 싶다\"는 X 발언을 겨냥해 \"국민의 의사는 무시하고 하고 싶은 대로 다 하겠다는 독재 선언\"이라고 비판했습니다. 장 대표는 오늘(27일) 페이스북에 이 대통령의 발언을 두고 \"'마지막 한순간'까지 '최대한' 국민을 짓밟고 '탈옥'을 하겠다는 것\"이라며 이같이 말했습니다. 또 한준호 행정안전부 장관 임명 강행 등을 거론하며 \"의사에 반하여 국민을 강제하는 것은 '권한'이 아니라 '폭력'\"이라고 꼬집었습니다.\n\n최보윤 수석대변인은 논평을 통해 \"권한으로 시작해 권한으로 끝난 글에 ‘헌법’도, ‘공화’도, ‘절제’도 없었다\"며 \"선거는 권한을 맡긴 것이지, 한계를 면제한 것이 아니다\"라고 지적했습니다. 최은석 원내수석대변인도 \"이 대통령의 권력관과 민주주의에 대한 인식이 정녕 이 정도밖에 되지 않는다는 사실에 참담함을 넘어 섬뜩함마저 느낀다\"며 \"국민은 권력의 뜻에 따라 움직여야 할 강제의 대상이 아니다\"라고 날을 세웠습니다.\n\n출처: 연합뉴스TV / https://n.news.naver.com/article/422/0000940070"
   },
   {
    "no": 8,
    "kind": "point",
    "label": "뉴스 07",
    "file": "08.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-27/08.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-27/08.png",
-   "pngBytes": 1682317,
-   "title": "박주민 \"조희대 탄핵 각하·기각될 일 없다…내란 당시 5시간 침묵\"",
-   "summary": "\"비선출권력 대법원장, 제청권으로 선출권력 임명권 스스로 파괴\" 국회 탄핵소추단 간사를 맡은 박주민 더불어민주당 의원이 조희대 대법원장 탄핵소추에 대한 헌법재판소의…",
-   "summary_long": "\"비선출권력 대법원장, 제청권으로 선출권력 임명권 스스로 파괴\" 국회 탄핵소추단 간사를 맡은 박주민 더불어민주당 의원이 조희대 대법원장 탄핵소추에 대한 헌법재판소의 결정에 대해 \"각하될 일도, 기각될 일도 없다고 생각한다\"고 말했습니다. 박 의원은 오늘(26일) '전국 9개 민방 공동 특별대담' 방송을 통해 12·3 내란사태 당시 공포된 '계엄 포고령'을 언급하면서 \"포고령에 보면 각종 사안에 대해 '처단한다'고 돼 있다.\n\n\"비선출권력이 제청권으로 선출권력의 임명권 스스로 파괴\" 박 의원은 조 대법원장의 대법관 재제청 거부 논란과 관련해선 \"삼권분립의 핵심은 권력을 나눠만 놓는 게 아니라 나눠 놓은 권력이 서로 견제해야만 된다는 원칙\"이라면서 \"유일하게 사법부만 직접 선출하지 않는다\"는 점을 강조했습니다. 이 때문에 \"(비선출권력인 사법부를) 간접적으로 (선출 권력인) 대통령의 대법원장 임명, 대법관 임명이라는 것으로 국민주권이 관철되는 것\"이라고 설명하면서 \"이런 국민주권 하에서 과연 대법원장의 대법관 제청권이 대통령의 임명권을 어느 정도까지 공격하고 무력화시킬 수 있는가, 이것도 질문을 던져야 할 것… 청와대도 앞서 조 대법원장이 청와대의 대법관 재제청 요구를 거부했을 당시 \"대통령의 대법관 임명권은 대법원장이 특정 후보자를 제청하면 그대로 따라야 하는 형식적 권한이 아니\"라고 설명한 바 있습니다.",
-   "press": "JTBC",
-   "source": "JTBC",
-   "link": "https://n.news.naver.com/article/437/0000527475",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-28/08.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-28/08.png",
+   "pngBytes": 908058,
+   "title": "[속보] 국힘 강원도당 \"한은 춘천 이전 당 공식 공약 아냐\"…이 대통령 공개질의 반박",
+   "summary": "▲ 국민의힘 강원도당 로고국민의힘 강원도당이 한국은행 본점 이전 문제와 관련해 김진태 강원지사의 2022년 지방선거 당시 공약을 언급한 이재명 대통령을 향해 정부의 이전…",
+   "summary_long": "▲ 국민의힘 강원도당 로고국민의힘 강원도당이 한국은행 본점 이전 문제와 관련해 김진태 강원지사의 2022년 지방선거 당시 공약을 언급한 이재명 대통령을 향해 정부의 이전 추진 타당성부터 설명하라고 촉구했다. 강원도당은 27일 논평을 내고 \"국민의힘은 지역 간 이견과 중앙은행의 독립성 존중 원칙을 고려해, 김진태 후보의 공약을 당의 공식 공약으로 채택한 사실이 없다\"며 \"한은을 강원도 유치 대상에 포함한 것은 민주당 소속 최문순 지사 시절인 2020년부터\"라고 밝혔다. 앞서 이 대통령은 전날 엑스(X·옛 트위터)에 김 지사가 2022년 국민의힘 강원지사 후보 시절 한국은행 본점의 춘천 이전을 공약했다는 내용의 기사를 공유하고 '국민의힘에 드리는 공개질의'라는 제목의 글을 게시했다.\n\n이 대통령은 \"춘천 이전 공약이 대국민 거짓말은 아닐 테니, 춘천 이전은 되고 세종 이전은 안 되는 이유가 궁금하다\"고 말했다. 그러면서 \"국민의힘이 춘천 이전과 세종 이전의 차이, 세종 이전 불가 이유를 납득할 수 있도록 설명하시면 이전을 재검토할 수도 있다\"며 \"국민의힘 지도부에서 공식적으로 반대이유를 제시해 주시기를 정식으로 요청 드린다\"고 했다. 이어 \"국민이 선출한 것은 국정을 책임질 대통령이지, 야당을 공격하는 여당의 SNS 대변인이 아니다\"라며 \"이 대통령은 야당의 옛 공약을 뒤질 시간에, 지금 정부가 한국은행을 옮겨야 하는 이유부터 국민 앞에 설명하길 바란다\"고 덧붙였다.",
+   "press": "강원도민일보",
+   "source": "강원도민일보",
+   "link": "https://n.news.naver.com/article/654/0000219142",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 07. 박주민 \"조희대 탄핵 각하·기각될 일 없다…내란 당시 5시간 침묵\"\n\n\"비선출권력 대법원장, 제청권으로 선출권력 임명권 스스로 파괴\" 국회 탄핵소추단 간사를 맡은 박주민 더불어민주당 의원이 조희대 대법원장 탄핵소추에 대한 헌법재판소의 결정에 대해 \"각하될 일도, 기각될 일도 없다고 생각한다\"고 말했습니다. 박 의원은 오늘(26일) '전국 9개 민방 공동 특별대담' 방송을 통해 12·3 내란사태 당시 공포된 '계엄 포고령'을 언급하면서 \"포고령에 보면 각종 사안에 대해 '처단한다'고 돼 있다.\n\n\"비선출권력이 제청권으로 선출권력의 임명권 스스로 파괴\" 박 의원은 조 대법원장의 대법관 재제청 거부 논란과 관련해선 \"삼권분립의 핵심은 권력을 나눠만 놓는 게 아니라 나눠 놓은 권력이 서로 견제해야만 된다는 원칙\"이라면서 \"유일하게 사법부만 직접 선출하지 않는다\"는 점을 강조했습니다. 이 때문에 \"(비선출권력인 사법부를) 간접적으로 (선출 권력인) 대통령의 대법원장 임명, 대법관 임명이라는 것으로 국민주권이 관철되는 것\"이라고 설명하면서 \"이런 국민주권 하에서 과연 대법원장의 대법관 제청권이 대통령의 임명권을 어느 정도까지 공격하고 무력화시킬 수 있는가, 이것도 질문을 던져야 할 것… 청와대도 앞서 조 대법원장이 청와대의 대법관 재제청 요구를 거부했을 당시 \"대통령의 대법관 임명권은 대법원장이 특정 후보자를 제청하면 그대로 따라야 하는 형식적 권한이 아니\"라고 설명한 바 있습니다.\n\n출처: JTBC / https://n.news.naver.com/article/437/0000527475"
+   "feed": "뉴스 07. [속보] 국힘 강원도당 \"한은 춘천 이전 당 공식 공약 아냐\"…이 대통령 공개질의 반박\n\n▲ 국민의힘 강원도당 로고국민의힘 강원도당이 한국은행 본점 이전 문제와 관련해 김진태 강원지사의 2022년 지방선거 당시 공약을 언급한 이재명 대통령을 향해 정부의 이전 추진 타당성부터 설명하라고 촉구했다. 강원도당은 27일 논평을 내고 \"국민의힘은 지역 간 이견과 중앙은행의 독립성 존중 원칙을 고려해, 김진태 후보의 공약을 당의 공식 공약으로 채택한 사실이 없다\"며 \"한은을 강원도 유치 대상에 포함한 것은 민주당 소속 최문순 지사 시절인 2020년부터\"라고 밝혔다. 앞서 이 대통령은 전날 엑스(X·옛 트위터)에 김 지사가 2022년 국민의힘 강원지사 후보 시절 한국은행 본점의 춘천 이전을 공약했다는 내용의 기사를 공유하고 '국민의힘에 드리는 공개질의'라는 제목의 글을 게시했다.\n\n이 대통령은 \"춘천 이전 공약이 대국민 거짓말은 아닐 테니, 춘천 이전은 되고 세종 이전은 안 되는 이유가 궁금하다\"고 말했다. 그러면서 \"국민의힘이 춘천 이전과 세종 이전의 차이, 세종 이전 불가 이유를 납득할 수 있도록 설명하시면 이전을 재검토할 수도 있다\"며 \"국민의힘 지도부에서 공식적으로 반대이유를 제시해 주시기를 정식으로 요청 드린다\"고 했다. 이어 \"국민이 선출한 것은 국정을 책임질 대통령이지, 야당을 공격하는 여당의 SNS 대변인이 아니다\"라며 \"이 대통령은 야당의 옛 공약을 뒤질 시간에, 지금 정부가 한국은행을 옮겨야 하는 이유부터 국민 앞에 설명하길 바란다\"고 덧붙였다.\n\n출처: 강원도민일보 / https://n.news.naver.com/article/654/0000219142"
   },
   {
    "no": 9,
    "kind": "outro",
    "label": "뒷장",
    "file": "09.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-27/09.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-27/09.png",
-   "pngBytes": 1346301
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-28/09.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-28/09.png",
+   "pngBytes": 1346455
   }
  ],
- "caption": "📰 12월 27일 오늘의 뉴스\n\n1. 이 대통령 “핵추진잠수함 이미 건조절차 시작…자력방위 국가 최소 존립조건”\n   이재명 대통령은 핵추진잠수함에 대해 “우리 독자 기술로 건조할 수 있고 이미 건조 절차를 시작했다”고 강조했습니다. 이 대통령은 “잠수함 연료용 핵물질 이용 제한은 한미…\n2. 보수 야권 ‘창당설’ 솔솔…“장동혁 뺀 신당” “한동훈 신당”\n3. 회계사도 세무사도 시들한데…'박봉' 9급 공무원의 반전 [곽용희의 일자리노트]\n   취업시험을 준비하는 비경제활동 청년 가운데 일반직 공무원 준비생 비중은 22.1%로 1년 새 3.9%포인트 상승했다. 공무원 시험 인기가 되살아난 배경에는 AI발 고용…\n4. “5000원에 이 정도?”…‘품절대란’ 다이소 패딩조끼 입어보니[득템기]\n   동네 산책부터 가벼운 외출까지…부담 없는 겨울옷 갖고 싶은 건 많고, 지갑은 가벼운 불황형 소비시대. 다이소에서 판매하는 5000원짜리 여성용 패딩조끼를 기자가 직접…\n5. 한동훈 \"李, 끌려 내려오기 싫으면 曺탄핵 취소하라\"…국회 규탄 집회\n   한동훈 무소속 의원이 26일 서울 여의도 국회 본관 계단에서 사법파괴저지 국민행동 주최로 열린 제2차 시국선언 만민공동회에서 연설을 하고 있다. 한동훈 무소속 의원은…\n6. 한동훈 \"이 대통령, 탄핵 결자해지해야…86운동권 종말\"\n   무소속 한동훈 의원이 조희대 대법원장 탄핵소추는 이재명 대통령 때문에 생긴 일이라며, 직접 탄핵 취소를 말하라고 촉구했습니다. 한 의원은 오늘 국회에서 열린 '제2차…\n7. 박주민 \"조희대 탄핵 각하·기각될 일 없다…내란 당시 5시간 침묵\"\n   \"비선출권력 대법원장, 제청권으로 선출권력 임명권 스스로 파괴\" 국회 탄핵소추단 간사를 맡은 박주민 더불어민주당 의원이 조희대 대법원장 탄핵소추에 대한 헌법재판소의…\n\n🗣 “잠수함 연료용 핵물질 이용 제한은 한미 양국 간 양자 합의에 따른 것인데 2025년 10월 한미 정상간 경주합의에 따라 핵물질 잠수함 사용은 용인되었다”\n이 발언을 그대로 실은 보도 10건 · KBS 뉴스 · 연합뉴스TV · MBC 뉴스 · 대구MBC\n· KBS 뉴스 — 이 대통령 “핵추진잠수함 이미 건조절차 시작…자력방위 국가 최소 존립조건”\n· 연합뉴스TV — 이 대통령 \"핵추진잠수함 건조절차 이미 시작…美와 핵연료 도입 협의 중\"\n· MBC 뉴스 — 이 대통령 \"핵잠 건조절차 이미 시작‥핵연료 도입 협의 중\"\n· 대구MBC — '자력 방위 강조' 이재명 대통령…\"핵잠 건조절차 이미 시작\"\n· 경북도민일보 — 이재명 대통령 \"핵잠 독자 건조 시작… 자력방위 시대 열 것\"\n\n자세한 내용은 각 카드에서 확인하세요.\n\n#뉴스 #뉴스요약 #시사 #대학생 #오늘의뉴스 #뉴보대 #한국대학생포럼 #대통령실 #국회\n\n출처: JTBC, KBS, 연합뉴스TV, 이데일리, 한겨레, 한국경제, 한국일보"
+ "caption": "📰 12월 28일 오늘의 뉴스\n\n1. 김민석, 당원들에 문자…\"조희대 탄핵, 내란 청산·사법 정의 회복 위한 책무\"\n2. 홍준표 “청년들 계엄도 조희대 탄핵도 반대, 그것도 모르고 가르치려 드니…”\n3. 내년 더 번다는 삼성전자·SK하이닉스, 목표가는 왜 내렸나\n4. 반도체 호황에 일감 쌓는 중견 건설사…1.6조 수주\n   삼성전자와 SK하이닉스의 생산 시설부터 반도체 후공정 업체의 공장 증축까지 수주가 이어졌다. 반도체 생산 시설과 사업장 내 업무·지원 시설, 전력 공급 시설 등의 공사를…\n5. 민주당 \"조희대, 한덕수 대선 출마 맞춰 李 선고일 결정\" 주장\n6. 장동혁 \"이 대통령 '권한 발언', 하고 싶은 대로 다 하겠다는 ‘독재 선언’\"\n   국민의힘 장동혁 대표가 이재명 대통령의 \"위임받은 권한으로 마지막 한순간까지 할 수 있는 최대한의 일을 하고 싶다\"는 X 발언을 겨냥해 \"국민의 의사는 무시하고 하고…\n7. [속보] 국힘 강원도당 \"한은 춘천 이전 당 공식 공약 아냐\"…이 대통령 공개질의 반박\n   ▲ 국민의힘 강원도당 로고국민의힘 강원도당이 한국은행 본점 이전 문제와 관련해 김진태 강원지사의 2022년 지방선거 당시 공약을 언급한 이재명 대통령을 향해 정부의 이전…\n\n🗣 “김진태가 공약했든 최문순이 추진했든, 경제적 타당성과 국가적 편익이 입증되지 않으면 추진해서는 안 되며, 춘천이든 세종이든 적용할 원칙은 같다”\n이 발언을 그대로 실은 보도 4건 · 연합뉴스 · 강원일보 · 강원도민일보\n· 연합뉴스 — 국힘 강원도당 \"김진태의 '한국은행 춘천 이전' 공식 공약 아냐\"\n· 강원일보 — 李 대통령 “한은 춘천 이전 공약한 국민의힘, 세종 이전 반대 이유 뭔가”…국힘 강원도당 “김진태의 ‘한은 춘천 이전’ 공식 공약 아냐”\n· 강원도민일보 — [속보] 국힘 강원도당 “한은 춘천 이전 당 공식 공약 아냐”…이 대통령 공개질의 반박\n· 연합뉴스 — 김진태의 '한국은행 춘천 이전' 공약 두고 강원 여야 공방(종합)\n\n자세한 내용은 각 카드에서 확인하세요.\n\n#뉴스 #뉴스요약 #시사 #대학생 #오늘의뉴스 #뉴보대 #한국대학생포럼 #반도체 #대통령실\n\n출처: JTBC, 강원도민일보, 노컷뉴스, 블로터, 비즈워치, 연합뉴스TV, 한겨레"
 }
