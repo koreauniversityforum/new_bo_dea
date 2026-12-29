@@ -1,163 +1,295 @@
 {
- "date": "2026-12-28",
- "generated_at": "2026-12-28T11:34:15+09:00",
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T13:31:03+09:00",
  "mode": "daily",
- "window_start": "2026-12-27T00:00:00+09:00",
- "window_end": "2026-12-27T23:59:59+09:00",
+ "window_start": "2026-12-28T00:00:00+09:00",
+ "window_end": "2026-12-28T23:59:59+09:00",
  "outro": true,
  "items": [
   {
-   "title": "김민석, 당원들에 문자…\"조희대 탄핵, 내란 청산·사법 정의 회복 위한 책무\"",
-   "source": "JTBC",
-   "url": "https://n.news.naver.com/article/437/0000527519",
-   "published_at": "2026-12-27T11:33:58+09:00",
+   "title": "한동훈, 李 '권한' 발언에 \"히틀러가 할 얘기\"…창당설엔 \"쳐다보지 않는다\"",
+   "source": "시사저널",
+   "url": "https://n.news.naver.com/article/586/0000145213",
+   "published_at": "2026-12-28T16:24:11+09:00",
    "section_id": "100",
-   "view_rank": 3,
+   "view_rank": 1,
    "selection": "정치",
    "prep_error": "The read operation timed out"
   },
   {
-   "title": "홍준표 “청년들 계엄도 조희대 탄핵도 반대, 그것도 모르고 가르치려 드니…”",
-   "source": "한겨레",
-   "url": "https://n.news.naver.com/article/028/0002838656",
-   "published_at": "2026-12-27T10:18:08+09:00",
+   "title": "김민석 친형 김민웅, 재계 총수 겨냥 ‘曺 탄핵반대 배후설’ 주장",
+   "source": "조선일보",
+   "url": "https://n.news.naver.com/article/023/0004017864",
+   "published_at": "2026-12-28T09:29:07+09:00",
    "section_id": "100",
-   "view_rank": 3,
+   "view_rank": 1,
    "selection": "정치",
-   "prep_error": "The read operation timed out"
-  },
-  {
-   "title": "내년 더 번다는 삼성전자·SK하이닉스, 목표가는 왜 내렸나",
-   "source": "비즈워치",
-   "url": "https://n.news.naver.com/article/648/0000053814",
-   "published_at": "2026-12-27T10:10:14+09:00",
-   "section_id": "101",
-   "view_rank": 1,
-   "selection": "경제·시사",
-   "prep_error": "The read operation timed out"
-  },
-  {
-   "title": "반도체 호황에 일감 쌓는 중견 건설사…1.6조 수주",
-   "source": "블로터",
-   "url": "https://n.news.naver.com/article/293/0000095432",
-   "published_at": "2026-12-27T12:00:18+09:00",
-   "section_id": "101",
-   "view_rank": 1,
-   "selection": "경제·시사",
-   "summary": "삼성전자와 SK하이닉스의 생산 시설부터 반도체 후공정 업체의 공장 증축까지 수주가 이어졌다. 반도체 생산 시설과 사업장 내 업무·지원 시설, 전력 공급 시설 등의 공사를…",
-   "summary_long": "반도체 업계의 설비투자 확대에 힘입어 중견·전문 건설사들이 올해 1조6000억원이 넘는 일감을 확보했다. 삼성전자와 SK하이닉스의 생산 시설부터 반도체 후공정 업체의 공장 증축까지 수주가 이어졌다. 27일 금융감독원 전자공시시스템에 따르면 올해 중견·전문 건설사 7곳이 수주한 국내 반도체 관련 공사 10건의 계약 금액은 총 1조6418억원이다.\n\n반도체 생산 시설과 사업장 내 업무·지원 시설, 전력 공급 시설 등의 공사를 합산한 금액이다. 까뮤이앤씨, SK하이닉스 일감 비중 51.7%SK하이닉스가 반도체 생산 시설을 확충하는 경기 용인시와 충북 청주시에서는 전문 건설사들이 시공사인 SK에코플랜트가 발주한 골조·설비 공사를 수주했다. 까뮤이앤씨는 7월 청주 패키징·테스트 공장(P&T7)에서 664억원, 8월 용인 반도체 클러스터 1기 생산 시설에서 1957억원 규모의 프리캐스트 콘크리트(PC) 공사를 따냈다.",
-   "press": "블로터",
-   "photo": "04.png"
-  },
-  {
-   "title": "민주당 \"조희대, 한덕수 대선 출마 맞춰 李 선고일 결정\" 주장",
-   "source": "노컷뉴스",
-   "url": "https://n.news.naver.com/article/079/0004224202",
-   "published_at": "2026-12-27T16:09:06+09:00",
-   "section_id": "100",
-   "view_rank": 4,
-   "comment_count": 253,
-   "comment_agree": 207,
-   "comment_disagree": 53,
-   "division_balance": 0.407692,
-   "division_score": 2.268612,
-   "selection": "찬반 쟁점",
-   "prep_error": "The read operation timed out"
-  },
-  {
-   "title": "장동혁 \"이 대통령 '권한 발언', 하고 싶은 대로 다 하겠다는 ‘독재 선언’\"",
-   "source": "연합뉴스TV",
-   "url": "https://n.news.naver.com/article/422/0000940070",
-   "published_at": "2026-12-27T09:57:11+09:00",
-   "section_id": "100",
-   "view_rank": 5,
-   "comment_count": 137,
-   "comment_agree": 87,
-   "comment_disagree": 24,
-   "division_balance": 0.432432,
-   "division_score": 2.040432,
-   "selection": "찬반 쟁점",
-   "summary": "국민의힘 장동혁 대표가 이재명 대통령의 \"위임받은 권한으로 마지막 한순간까지 할 수 있는 최대한의 일을 하고 싶다\"는 X 발언을 겨냥해 \"국민의 의사는 무시하고 하고…",
-   "summary_long": "국민의힘 장동혁 대표가 이재명 대통령의 \"위임받은 권한으로 마지막 한순간까지 할 수 있는 최대한의 일을 하고 싶다\"는 X 발언을 겨냥해 \"국민의 의사는 무시하고 하고 싶은 대로 다 하겠다는 독재 선언\"이라고 비판했습니다. 장 대표는 오늘(27일) 페이스북에 이 대통령의 발언을 두고 \"'마지막 한순간'까지 '최대한' 국민을 짓밟고 '탈옥'을 하겠다는 것\"이라며 이같이 말했습니다. 또 한준호 행정안전부 장관 임명 강행 등을 거론하며 \"의사에 반하여 국민을 강제하는 것은 '권한'이 아니라 '폭력'\"이라고 꼬집었습니다.\n\n최보윤 수석대변인은 논평을 통해 \"권한으로 시작해 권한으로 끝난 글에 ‘헌법’도, ‘공화’도, ‘절제’도 없었다\"며 \"선거는 권한을 맡긴 것이지, 한계를 면제한 것이 아니다\"라고 지적했습니다. 최은석 원내수석대변인도 \"이 대통령의 권력관과 민주주의에 대한 인식이 정녕 이 정도밖에 되지 않는다는 사실에 참담함을 넘어 섬뜩함마저 느낀다\"며 \"국민은 권력의 뜻에 따라 움직여야 할 강제의 대상이 아니다\"라고 날을 세웠습니다.",
+   "summary": "김민웅 촛불행동 상임대표가 지난 9월 23일 서울 서초구 대법원 앞에서 열린 조희대 탄핵 촉구 국민탄핵소추 통보 기자회견에서 발언하고 있다. 김민석 더불어민주당 대표의…",
+   "summary_long": "김민웅 촛불행동 상임대표가 지난 9월 23일 서울 서초구 대법원 앞에서 열린 조희대 탄핵 촉구 국민탄핵소추 통보 기자회견에서 발언하고 있다. 김민석 더불어민주당 대표의 친형인 김민웅 촛불행동 상임대표가 최근 대학가에서 확산하는 조희대 대법원장 탄핵 반대 움직임의 배후에 한·미 극우 세력이 있다는 의혹을 제기했다. 김 상임대표는 정용진 신세계그룹 회장이 과거 행사에 영상 축사를 보낸 보수 청년단체 ‘빌드업코리아’ 등을 거론하며 정 회장과 미국 기관의 개입 가능성까지 주장했다.\n\n그러나 정 회장이나 미국 재단이 이번 대학가 탄핵 반대 시국 선언에 관여했다는 구체적인 근거는 제시하지 않았다. 김씨는 27일 페이스북에 “대학가에 침투·출몰한 내란 세력의 뿌리는 한·미 극우 세력의 합작 결과”라며 빌드업코리아와 서울대에서 출범한 보수 성향 단체 ‘트루스포럼’을 지목했다. 김씨는 미국에서 활동하는 박동규 변호사의 조사 내용을 인용해 빌드업코리아가 미국 보수 청년단체 ‘터닝포인트 USA’와 직결돼 있다고 했다.",
    "quotes": [
-    "이 대통령의 권력관과 민주주의에 대한 인식이 정녕 이 정도밖에 되지 않는다는 사실에 참담함을 넘어 섬뜩함마저 느낀다",
-    "권한으로 시작해 권한으로 끝난 글에 ‘헌법’도, ‘공화’도, ‘절제’도 없었다",
-    "위임받은 권한으로 마지막 한순간까지 할 수 있는 최대한의 일을 하고 싶다"
+    "정용진의 신세계그룹이 이 조직을 지원하고 있으며 ‘멸공’이라는 구호도 이들이 공유하는 바",
+    "대학가에 침투·출몰한 내란 세력의 뿌리는 한·미 극우 세력의 합작 결과",
+    "(김민웅씨가 제기한) 해당 주장은 전혀 사실이 아니다"
    ],
-   "press": "연합뉴스TV",
-   "photo": "06.jpg",
+   "press": "조선일보",
+   "photo": "02.jpg",
    "quoted": {
-    "quote": "이 대통령의 권력관과 민주주의에 대한 인식이 정녕 이 정도밖에 되지 않는다는 사실에 참담함을 넘어 섬뜩함마저 느낀다",
-    "n": 3,
+    "quote": "정용진의 신세계그룹이 이 조직을 지원하고 있으며 ‘멸공’이라는 구호도 이들이 공유하는 바",
+    "n": 10,
     "verified": 0,
     "items": [
      {
-      "press": "연합뉴스TV",
-      "title": "장동혁 “이 대통령 ’권한 발언’, 하고 싶은 대로 다 하겠다는 ‘독재 선언’“",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NOElrWmtwMnJGM0lKOWlzMlhYd0VtbHJLSHpfbmxlblVoV3ZrZW1KNGVZa0w0RE5UbGE2NTJFNllJdHBLd01JXzdQZWloTVVlZ01tZGZTNEkwbGRiN21SLUI0QTd0ekU?oc=5"
+      "press": "주간조선",
+      "title": "김민석 친형 김민웅 “대학가 시위는 한·미 극우 합작”…돌연 거론한 재계 총수는?",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16Y2FrMElYcDBpYi05QnpVZzVYcWlyVWFLNF9DNThZb0VWWTVWNEtqbUxVSVJwWk1SVTM2TGUyamNIMHVfZ1pUam1USU9keVJ5ZTRCZjR1TUZyeFd1V1NKTi1ROVc3dUhhNDl3?oc=5"
      },
      {
-      "press": "연합뉴스",
-      "title": "국힘 \"이 대통령 '권한 발언'은 '독재 선언'\"",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wd245dF9HNndiT1R5VEFiVDJiTERMdmp4YmdUVGFjc01naFdxYkIxa2FiMFE1b0dScFRzMEtsYktSOC1wMXg1VUYwekpidWtsVnFFX0pReXRwRlHSAWBBVV95cUxQUGhORURLdlpDb3NDbTJKeUlfdE9oTXc0cTJidzBOb2h3VWNLVFZrbldsOVFaRU9nWllYMTZ6NzhMamFjbDliaFUwUDkxZ0xOcTJjN0FQemtwdFBuWURySjU?oc=5"
+      "press": "한국일보",
+      "title": "김민석 친형 김민웅 \"신세계 그룹, 대학가 曺 탄핵 반대 세력 지원\" 주장",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5OMVhPOG12Q1BmdDAxZmZjWDVVMXhGU01WckhUZ3g3cG9wOUswOXYzZ1UxU25lVmZ3MUxzNzhSMVNCVThxekV5Z25ZMlRDSmpvZm96TU43M0lFY192U3BKRGZveGFCTGRaanIyWW9NZzZ3UTTSAXNBVV95cUxOTjFYTzhtdkNQZnQwMWZmY1g1VTF4RlNNVnJIVGd4N3BvcDlLMDl2M2dVMVNuZVZmdzFMczc4UjFTQlU4cXpFeWduWTJUQ0pqb2Zvek1ONzNJRWNfdlNwSkRmb3hhQkxkWmpyMllvTWc2d1E0?oc=5"
      },
      {
-      "press": "천지일보",
-      "title": "국민의힘 “李, 헌법 허무는 권력 남용… ‘민심 쓰나미’가 권한 거둘 것”",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05ZjJPMEc1VG5URHNWYlNBb0V6SXE5SjdFcEdiQ0pEYkhEQm9xVWhtZmVZVWhRcFZmMndPOUtuSEtfRVBmYVVTOUo4TExhWV9Nbm5GVDJWbWttRW0yRjMxOEdHZzRueFpqb0E?oc=5"
+      "press": "매일신문",
+      "title": "김민석 친형, 대학가 탄핵 반대에 \"한미 극우세력 합작\"…재계 총수까지 거론",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE45LVVESVlEbUJSY05scDVpWk9HLU5UeUdOdWViZG1RWU1WX3l3d09Wa1hncVBwQmc0MXpHVWE0eTBBQUpWRkZKeGNqVmJEMWJPbzZHWjNLVkd6Qm13ZE10ekZ3?oc=5"
+     },
+     {
+      "press": "에너지경제신문",
+      "title": "김민석 친형 김민웅 “조희대 탄핵 반대 배후에 신세계”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LaFFTV1hfR2NTSmNxTHBUc2hBeGFYOThmbVhJandqQ0t2TGlrUFh3dEFfTVlkeEthMUhQcTZ0Y0F6a0s3ZUZHS19tdHJEMmpYQXlGbVI5aElURkU?oc=5"
+     },
+     {
+      "press": "OBC 뉴스",
+      "title": "김민웅이 지목한 정용진…영상 축사는 있었지만 대학가 배후 증거는?",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lTGYwalc4T1RSWVBoYVpRNmtJcVBwTXFBMklNZ1dtelAtMWZPZnlkOXhhakhqNnNnLW5nWnI5NVh2SXBVNU8zRWJiWWYxNDJjV0hpMW14QnNsUEJCN0JhZktuRHFtdG1WbHc?oc=5"
+     },
+     {
+      "press": "경기일보",
+      "title": "김민석 친형 김민웅 “재계 총수 대학가 탄핵 반대 배후 가능성”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jSTRHVVVVaS1OcjdLaUFQV3ByQnRsajNTUFJkejhZb01haVo4bmxzT2s0cnkxbXRMLXR3Q0ZtYnVGZ3NHMlNLVzdNUjkzNkRkMnZPVkVGUkJMWkk?oc=5"
      }
     ]
    }
   },
   {
-   "title": "[속보] 국힘 강원도당 \"한은 춘천 이전 당 공식 공약 아냐\"…이 대통령 공개질의 반박",
-   "source": "강원도민일보",
-   "url": "https://n.news.naver.com/article/654/0000219142",
-   "published_at": "2026-12-27T11:27:12+09:00",
-   "section_id": "100",
-   "view_rank": 3,
-   "comment_count": 149,
-   "comment_agree": 174,
-   "comment_disagree": 40,
-   "division_balance": 0.373832,
-   "division_score": 2.007715,
-   "selection": "찬반 쟁점",
-   "summary": "▲ 국민의힘 강원도당 로고국민의힘 강원도당이 한국은행 본점 이전 문제와 관련해 김진태 강원지사의 2022년 지방선거 당시 공약을 언급한 이재명 대통령을 향해 정부의 이전…",
-   "summary_long": "▲ 국민의힘 강원도당 로고국민의힘 강원도당이 한국은행 본점 이전 문제와 관련해 김진태 강원지사의 2022년 지방선거 당시 공약을 언급한 이재명 대통령을 향해 정부의 이전 추진 타당성부터 설명하라고 촉구했다. 강원도당은 27일 논평을 내고 \"국민의힘은 지역 간 이견과 중앙은행의 독립성 존중 원칙을 고려해, 김진태 후보의 공약을 당의 공식 공약으로 채택한 사실이 없다\"며 \"한은을 강원도 유치 대상에 포함한 것은 민주당 소속 최문순 지사 시절인 2020년부터\"라고 밝혔다. 앞서 이 대통령은 전날 엑스(X·옛 트위터)에 김 지사가 2022년 국민의힘 강원지사 후보 시절 한국은행 본점의 춘천 이전을 공약했다는 내용의 기사를 공유하고 '국민의힘에 드리는 공개질의'라는 제목의 글을 게시했다.\n\n이 대통령은 \"춘천 이전 공약이 대국민 거짓말은 아닐 테니, 춘천 이전은 되고 세종 이전은 안 되는 이유가 궁금하다\"고 말했다. 그러면서 \"국민의힘이 춘천 이전과 세종 이전의 차이, 세종 이전 불가 이유를 납득할 수 있도록 설명하시면 이전을 재검토할 수도 있다\"며 \"국민의힘 지도부에서 공식적으로 반대이유를 제시해 주시기를 정식으로 요청 드린다\"고 했다. 이어 \"국민이 선출한 것은 국정을 책임질 대통령이지, 야당을 공격하는 여당의 SNS 대변인이 아니다\"라며 \"이 대통령은 야당의 옛 공약을 뒤질 시간에, 지금 정부가 한국은행을 옮겨야 하는 이유부터 국민 앞에 설명하길 바란다\"고 덧붙였다.",
+   "title": "\"해외까지 가서 나라 망신\"…거절에도 손 잡아끌더니 한국말로 \"나 일본 사람\"",
+   "source": "아시아경제",
+   "url": "https://n.news.naver.com/article/277/0005861399",
+   "published_at": "2026-12-28T09:58:16+09:00",
+   "section_id": "102",
+   "view_rank": 1,
+   "selection": "경제·시사",
+   "summary": "내국인 해외 범죄에도 국내 형법 적용베트남 다낭의 한 술집에서 한국어를 쓰는 남성이 현지 여성에게 접근했다가 거절당하자 여성의 손을 잡아끄는 모습이 공개돼 논란이 되고…",
+   "summary_long": "내국인 해외 범죄에도 국내 형법 적용베트남 다낭의 한 술집에서 한국어를 쓰는 남성이 현지 여성에게 접근했다가 거절당하자 여성의 손을 잡아끄는 모습이 공개돼 논란이 되고 있다. 베트남 인플루언서 A씨는 지난 25일 자신의 인스타그램에 \"해외에 나간 한국 남자들, 헌팅하는 방법이 남다르다\"라는 글과 함께 42초 분량의 영상을 올렸다. 영상에서 한 남성은 술집에 앉아 있던 A씨의 어깨를 건드리며 한국인이냐고 물었다.\n\nA씨가 \"베트남\"이라고 답한 뒤 남성에게 \"한국 사람이잖아요\"라고 말하자 남성은 한국말로 \"아니, 나 일본 사람\"이라고 답했다. A씨는 게시글에서 해당 남성을 한국인으로 지목했으나 실제 국적은 확인되지 않았다. 노랑풍선이 2026년 12월부터 2027년 1월까지 출발하는 해외여행 예약을 분석한 결과 베트남은 전체 예약의 20.2%를 차지해 일본(30.6%)에 이어 2위에 올랐다.",
    "quotes": [
-    "김진태가 공약했든 최문순이 추진했든, 경제적 타당성과 국가적 편익이 입증되지 않으면 추진해서는 안 되며, 춘천이든 세종이든 적용할 원칙은 같다",
-    "국민의힘은 지역 간 이견과 중앙은행의 독립성 존중 원칙을 고려해, 김진태 후보의 공약을 당의 공식 공약으로 채택한 사실이 없다",
-    "국민의힘이 춘천 이전과 세종 이전의 차이, 세종 이전 불가 이유를 납득할 수 있도록 설명하시면 이전을 재검토할 수도 있다"
+    "해외에 나간 한국 남자들, 헌팅하는 방법이 남다르다",
+    "라고 말하자 남성은 한국말로",
+    "이라고 답한 뒤 남성에게"
    ],
-   "press": "강원도민일보",
-   "photo": "07.png",
+   "press": "아시아경제",
+   "photo": "03.jpg",
    "quoted": {
-    "quote": "김진태가 공약했든 최문순이 추진했든, 경제적 타당성과 국가적 편익이 입증되지 않으면 추진해서는 안 되며, 춘천이든 세종이든 적용할 원칙은 같다",
+    "quote": "해외에 나간 한국 남자들, 헌팅하는 방법이 남다르다",
+    "n": 10,
+    "verified": 0,
+    "items": [
+     {
+      "press": "JTBC",
+      "title": "\"나 일본 사람\" 한국말로 황당 헌팅…거절에도 손까지 덥석",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94S2trdmNEVGRhRUF4MWhyTTJCYTBZcVgxZEJSVmNYUWR6LUZ1X1VJT1JTdkJ3MmNvbFg2NUFIVG12OTUxY1RENXpwOVYxLUJJMnJ4Ug?oc=5"
+     },
+     {
+      "press": "전자신문",
+      "title": "베트남 여성 거절에도 손 잡아끈 男…한국말로 “나 일본 사람”",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ZalJmY05vQTVOT0FUWHNLRUFHYUNXejY4aVkwd2ZWaFFxdHRnVmNTeFhrdEZUT2Q4eFp1akw0QlpJWEE0UUhaa2NYczNyZw?oc=5"
+     },
+     {
+      "press": "한국일보",
+      "title": "한국말로 \"나 일본 사람\"... 베트남 인플루언서 잡아 끈 헌팅男",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2dE1IdmpMNjRNN3A3QVV6d1Q4d1dfc3BxNTZ5ZG5JeElaZEVLc2xWbmNabUJ6anE2RzhPMGJDaUVmZXhhbUh6U1Fkd1VYc21zQi1FZXFISFNrYTBfUFVDR1l2UnJMeUtlLTdPNFNB0gFzQVVfeXFMT3d0OVVGcl84WERPSXE2a1ZXT09NYkJXdkxSTW9oUHFzdFZtdVpuenZheVhIMjNMWmVBMlI3MnFvaHpOQ2hvdDIzcWZVMUtkMXJiR1k3WjJMd1hiTnVZZ05PUDVTT3hjdUxvbi15M2dTMGdVbw?oc=5"
+     },
+     {
+      "press": "한국경제",
+      "title": "한국말로 \"나 일본 사람\"…42초 영상 공개되자 \"나라 망신\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6WDZQUkttOGtnZnJJc0xoaTByMVBDWWlkd3gtTzBzZWNNZXpfeG5DcHhncHhyUnJ0MURBMUVqVXM0MVdXb18waDFNMm45UWNMOHBSTzNqbndUQQ?oc=5"
+     },
+     {
+      "press": "파이낸셜뉴스",
+      "title": "\"한국인 맞죠?\" 묻자 한국어로 \"나 일본 사람\"...다낭 술집 '진상 헌팅' 영상 공분",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IMDZQb0JXbnpiUkM1NUwwcTFVNXNGdWJiZkktVnI4bVpvcXRvd0ZmYjdCQXY1VUdubUFjT3pISEdNbWVRaGZHMXBjYkc5RnNzTmw5TXB6UmUtQQ?oc=5"
+     },
+     {
+      "press": "머니투데이",
+      "title": "베트남 여성에 '나쁜 손' 헌팅한 문신남…한국말로 \"나 일본인\"",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WRlR2M21ORjdyVlJXMndmdnVmUjU3a1RjS3ZEZmJvRlFhMzI3UjVwdWV2WmpNWmd1YktRa2xwMy1WY3RqNFVPOW8wMUNvbWRwVWtMS3pGS2NwZGQtSlg2ZmZSWFpqSlo2XzJZ0gFwQVVfeXFMTm1JSEwyRGwxMDRybzltdFFLcTRucUJOQXRXc0xncHR6Z3U0MmY3MnlUSGRFbmtESXk5dm9yTV9IZFJ0RFF6dm1QWjJLSWZMUjNxR2VMVjlra1piQnk2TldCZUdVTkVCenlYcDJWVXJvRg?oc=5"
+     }
+    ]
+   }
+  },
+  {
+   "title": "[와글와글] 끼어들기 안 받아줬다가‥지하주차장서 3시간 '공포'",
+   "source": "MBC",
+   "url": "https://n.news.naver.com/article/214/0001544709",
+   "published_at": "2026-12-28T06:59:19+09:00",
+   "section_id": "102",
+   "view_rank": 1,
+   "selection": "경제·시사",
+   "summary": "양보를 안 해줬다는 이유로 앞차를 끝까지 추격했다면 이 역시 보복 운전으로 볼 수 있을까요. 이때 좌회전 차선에서 흰색 차량 한 대가 깜빡이를 켜고 끼어들기를 시도합니다.",
+   "summary_long": "인터넷과 SNS에서 화제가 된 소식들 알아보는 <투데이 와글와글>입니다. 양보를 안 해줬다는 이유로 앞차를 끝까지 추격했다면 이 역시 보복 운전으로 볼 수 있을까요. 이때 좌회전 차선에서 흰색 차량 한 대가 깜빡이를 켜고 끼어들기를 시도합니다.\n\n직진 차선 운전자가 끝내 양보하지 않죠. 끼어들기를 시도하던 그 운전자가 양보 안 해준 차를 아파트 지하주차장까지 따라오더니 급기야 차에서 내려서 달려옵니다. 경찰에 신고했지만 경찰은 \"따라온 것만으로 보복 운전이라고 볼 수는 없다\"며 중앙선 침범으로 과태료만 부과했다고 하네요.",
+   "quotes": [
+    "따라온 것만으로 보복 운전이라고 볼 수는 없다",
+    "자신의 잘못을 모르는 것 같다",
+    "올해 본 최고의 공포 영화"
+   ],
+   "press": "MBC",
+   "photo": "04.jpg",
+   "quoted": {
+    "quote": "올해 본 최고의 공포 영화",
     "n": 4,
     "verified": 0,
     "items": [
      {
-      "press": "연합뉴스",
-      "title": "국힘 강원도당 \"김진태의 '한국은행 춘천 이전' 공식 공약 아냐\"",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iVFhIa1NJVmRiX1ZuWUhCSmQ0Y0dQX29pQlY0RThDMkhGQXpGd1hjOW5oYng4eWRSSEFmQTAxYXNjZGVSbGlGN1RXOG04QWlkQTYxLXY3YXM3TnfSAWBBVV95cUxOWXhIREZ5dk4wMmVQQkF4cEpYMXh3eGFNSF9MZjFENFliR0ppMk5uTTFEOVJQRkRCQ3cyMWpOb3VBN3BncEtoUkFKVlNaU0hWV2pwc18welp0VHRuaFZ6MWQ?oc=5"
+      "press": "MBC 뉴스",
+      "title": "[와글와글] 끼어들기 안 받아줬다가‥지하주차장서 3시간 '공포'",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE04TWRMRVc2b0RveDJtbEktd2NkU1VNQkIzcy1VV09zbm9mZU5HYWFnRmxyM3QtUkJkWGZyUXpkU1VwWlNhR3FmU2d0VEs5OTVqUEpBX2VFaDVhdkJkWWJSOC1OV1FvLWREWjJWb2lTRHhEVHpyRFpNQXpKa9IBe0FVX3lxTE1qbDdVMjlFTlZ0bU9jS3FuTTNJalFXbFMyZm5MbTNYcUxvTGN1TmlYaFZwbDExdUNYVkpHbWZrWnJxNFNHY19Ua08xbUtwOFdBR2dIbi1uOGlmWDlZNkE5Q05fdGRfOEJ3VnNJRlNDcUZXSExSdlVmMzh6QQ?oc=5"
      },
      {
-      "press": "강원일보",
-      "title": "李 대통령 “한은 춘천 이전 공약한 국민의힘, 세종 이전 반대 이유 뭔가”…국힘 강원도당 “김진태의 ‘한은 춘천 이전’ 공식 공약 아냐”",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ldElQQWZaSmFEalR1M2RxcUxCTUhLQzlzSEx4dUdaaGJVNDNNMDc3RkZQdWdoQzhRYWZPVkRuMFJHSmFxS1ZTRnJPdDN4M1VaT2ZpQzlXR0NRVzA?oc=5"
+      "press": "로톡뉴스",
+      "title": "끼어들기 안 받아준 차 지하주차장까지 쫓아와⋯달려온 거동만으로도 협박죄 될까",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RNjdoN1ZIMnVQSEJ0Y0ZmOFNPNXlUSUszd2RBYU1WM1Boc0Fhd2dPTklnVFdmYURPSTRxeVBxSWYxeUQtS2ZfMk9SNm1fU2RpSE0yMWpKRVFEdw?oc=5"
      },
      {
-      "press": "강원도민일보",
-      "title": "[속보] 국힘 강원도당 “한은 춘천 이전 당 공식 공약 아냐”…이 대통령 공개질의 반박",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45V2g1M01odHJyc2dGeUpmc05iWm5NR0JKMjhDc0FKRGE3YWt6QTJpMjJIYmVURV9JTDFzTlpUbDE2UTVBcTU3YTdIYk1MdmstTG5wYmlhTzRwYUJ3YzZrcEt3YnBPZw?oc=5"
+      "press": "MSN(재배포)",
+      "title": "\"일본 최고의 공포 영화\"…‘모두의 행복을 위해’ 1월 개봉",
+      "link": "https://www.msn.com/ko-kr/news/other/%EC%9D%BC%EB%B3%B8-%EC%B5%9C%EA%B3%A0%EC%9D%98-%EA%B3%B5%ED%8F%AC-%EC%98%81%ED%99%94-%EB%AA%A8%EB%91%90%EC%9D%98-%ED%96%89%EB%B3%B5%EC%9D%84-%EC%9C%84%ED%95%B4-1%EC%9B%94-%EA%B0%9C%EB%B4%89/ar-AA2kqS6n"
      },
      {
-      "press": "연합뉴스",
-      "title": "김진태의 '한국은행 춘천 이전' 공약 두고 강원 여야 공방(종합)",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uVGdCTnNvbUdLdmltMURzQ0RjU2FFWG91RzlGV252V2lqUU1nZGZ6YndFb3JZUGhYYU9lLUlaa0lxa0ZlRWRoaGYtSGZZLS1NLVZqU05nU0Q4Zk3SAWBBVV95cUxONmx3Ujl3aGNQc2xfZVE1WFF6UGZYUVpwcU9rbzZfUXN5V1Y5c3NkRUJ2by1EdlNOQzBjRzFuWF9aZUtuZzdyZlNFdTVwS05jTE1oOUJ6N0NFRjNvaUdPQVU?oc=5"
+      "press": "디지털타임스",
+      "title": "최고의 공포영화 제작진 뭉쳤다",
+      "link": "https://www.dt.co.kr/article/10586230"
      }
     ]
    }
+  },
+  {
+   "title": "한동훈, 오늘 외신기자 만난다…'조희대 탄핵·복당' 입장 주목",
+   "source": "한국경제",
+   "url": "https://n.news.naver.com/article/015/0005370277",
+   "published_at": "2026-12-28T08:28:18+09:00",
+   "section_id": "100",
+   "view_rank": 2,
+   "comment_count": 323,
+   "comment_agree": 120,
+   "comment_disagree": 19,
+   "division_balance": 0.273381,
+   "division_score": 1.350953,
+   "selection": "찬반 쟁점",
+   "summary": "한동훈 무소속 의원이 28일 외신기자들과 만난다. 조희대 대법원장 탄핵소추를 비롯한 정국 현안과 국민의힘 복당 문제 등에 대해 어떤 입장을 내놓을지 주목된다.",
+   "summary_long": "한동훈 무소속 의원이 28일 외신기자들과 만난다. 조희대 대법원장 탄핵소추를 비롯한 정국 현안과 국민의힘 복당 문제 등에 대해 어떤 입장을 내놓을지 주목된다. 한 의원은 이날 오후 2시10분 서울 중구 한국프레스센터에서 열리는 서울외신기자클럽 초청 기자간담회에 참석한다.\n\n이에 한 의원은 페이스북을 통해 검찰청과 검사의 보완수사권 폐지, 조작기소 특검법 시행, 한준호 의원의 행정안전부 장관 임명, 대법원장 탄핵, 한국은행 지방 이전 추진 등을 열거하며 이 대통령을 비판했다. 지난 1월 국민의힘에서 제명된 한 의원은 복당을 추진했으나 장 대표 등 당 지도부의 반대에 부딪혔다. 한 의원은 징계 관련 소송에 대해 \"저는 사법시스템을 신뢰해 그 절차 안에서 (소송을) 진행할 것\"이라며 \"장 대표 측이 진흙탕 싸움 장외전으로 유도하는 것에 말려들지 않겠다\"고 말했다.",
+   "quotes": [
+    "장 대표 측이 진흙탕 싸움 장외전으로 유도하는 것에 말려들지 않겠다",
+    "(국민으로부터) 권한을 위임받았으니 해야 할 일은 꼭 해내야 한다",
+    "저는 사법시스템을 신뢰해 그 절차 안에서 (소송을) 진행할 것"
+   ],
+   "press": "한국경제",
+   "photo": "05.jpg",
+   "quoted": {
+    "quote": "장 대표 측이 진흙탕 싸움 장외전으로 유도하는 것에 말려들지 않겠다",
+    "n": 10,
+    "verified": 0,
+    "items": [
+     {
+      "press": "JTBC",
+      "title": "\"제명 징계 적절\" 변론 나선 장동혁…한동훈 \"진흙탕 장외전 말려들지 않겠다\" 청와대 앞으로",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tYW9iYVd3bWhQYVQ5NzlZcHhSeHJSTUlwbWpxQTFfOG82VHJVWnA3WGdYM2tsbXdBZzBRbkR2R2ZGRXJVRTl1TllON0lLeXFhOU5ORg?oc=5"
+     },
+     {
+      "press": "조선일보",
+      "title": "법정 간 ‘韓 제명 징계’... 장동혁 직접 출석했다",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY3AtMm5kZzN6TEl5Vmgtd1pZeGpIc1FkUHhrUlJZSVFqUC1ueG94V0RvV0hOTGFOUlpvRzVvajdsVzZHM29qc3RjU0NDTFZHNDA4UXRvU05oQ05UOTE4eE83N2tDS0ZtWUxabG5ucW1nSFJ2RjB1c3JaenVpU2pXLURTdjkyZw?oc=5"
+     },
+     {
+      "press": "부산일보",
+      "title": "원로들 “대통합” 촉구한 다음 날 법정 선 장동혁 “韓 가처분 기각될 것”",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB5ZWhQMFhDX0kyRjdkSFRvU1Z6QWdYSzNPdk96aUhPbG0xT21LLVhURVhrNEtQNkN1cXlSSGIzYzdvNldsUHVXQm5ocmhYODAwbWY4TS02NGllSlozcG0tdFBTV2ZCMW5iaGdIaV83YnFveXJr?oc=5"
+     },
+     {
+      "press": "아시아투데이",
+      "title": "장동혁 ‘韓 징계 가처분’ 법정출석… 인용·기각 결과에 당권구도 요동",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zdXFidzhZNmpsenBkS0VZZ0wybXFNVmQ4RTRaY3ZCSkFDRnJEYkZucGhRWTRBeUNCanJnQzlkMjZKNFYybVNWTF84dElfTnJDMzhuX3k1aGNSejNuOVQ0Z1Q1QUpJMHN5RkRRNGF3?oc=5"
+     },
+     {
+      "press": "뉴시스",
+      "title": "장동혁 \"심각한 범죄 행위\" 한동훈 \"진흙탕 싸움 안 해\"…가처분 1월 중순 결론(종합)",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0d1k4VXJWbUprRDZnMjlQVEFWWlFoQWx3Q0lVQzZmenJud0haOVdlWHVfMjZHMHRPdzZFSl8wRmMtaFJyQ0x5eW1SLXpMb2NVZmR6Q2N5NHFjLWNlNGxyMNIBeEFVX3lxTE5tNmpVN3ppZ3ZPTzJ5UUZuY2lVckpKdTlWemY4YU4tdmVESWZmSS1NWDloc3pBNVJtZExlQlEtWmM3c3VWSERpZC1zTlc3NEY0cFEtWU1QUUZpUHZQMWZaMEwxUjk2T3Z0OGw4cVpkWmMydmVyS1BDaw?oc=5"
+     },
+     {
+      "press": "경기신문",
+      "title": "장동혁 ‘韓 제명 징계’ 법정 가고...한동훈, 청와대 앞 1인 시위",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iQk9yaXppYUlIcklXRERBQnpqOUdYclhsMlBZVVhzWFlwMlN6YWQ2WjA1WllGWXhjLVQtMWQwN3dwMV9fNnM3ckVxVGZCVGxVNkQ5N1RtbVFnc1I3TEJBRzhn?oc=5"
+     }
+    ]
+   }
+  },
+  {
+   "title": "김은혜 \"'어쩌라고요 정권' 李, 과거 자신부터 이겨보라\"",
+   "source": "이데일리",
+   "url": "https://n.news.naver.com/article/018/0006431633",
+   "published_at": "2026-12-28T13:19:09+09:00",
+   "section_id": "100",
+   "view_rank": 4,
+   "comment_count": 109,
+   "comment_agree": 117,
+   "comment_disagree": 17,
+   "division_balance": 0.253731,
+   "division_score": 1.244622,
+   "selection": "찬반 쟁점",
+   "summary": "김은혜 국민의힘 의원이 이재명 대통령을 향해 과거 발언과 현재 행보가 모순된다고 비판했다. 김 의원은 “학생들에게도 답하지 못하고, 과거의 자신에게도 답하지 못하는 이…",
+   "summary_long": "대통령 과거 삼권분립·사법부 수호 발언 발언 소환해. 김은혜 국민의힘 의원이 이재명 대통령을 향해 과거 발언과 현재 행보가 모순된다고 비판했다. 조희대 대법원장 탄핵에 반대하는 학생들의 목소리에 응답하지 않고 있다며 “국민을 이기려 덤비기 전에 과거 자신부터 이겨보시길 바란다”고 촉구했다.\n\n김 의원은 28일 자신의 페이스북에 이 대통령이 지난해 ‘민주공화국 삼권분립 체제가 얼마나 중요합니까. 김 의원은 “학생들에게도 답하지 못하고, 과거의 자신에게도 답하지 못하는 이 대통령의 비겁한 침묵이 보름째 길어지고 있다”며 이어 “국민의 절대 반대를 무시하며 한준호를 임명했고, 대법원장 탄핵 반대를 외치는 학생들의 절규를 외면하며, 오로지 본인이 하고 싶은 말만 하는 이가 오늘의 이 대통령”이라고… 김 의원은 “과거 자신도 이기지 못하는 사람의 끝은 결국 자멸”이라며 “독재다 아니다는 본인이 아닌 국민이 판단한다.",
+   "quotes": [
+    "국민의 절대 반대를 무시하며 한준호를 임명했고, 대법원장 탄핵 반대를 외치는 학생들의 절규를 외면하며, 오로지 본인이 하고 싶은 말만 하는 이가 오늘의 이 대통령",
+    "학생들에게도 답하지 못하고, 과거의 자신에게도 답하지 못하는 이 대통령의 비겁한 침묵이 보름째 길어지고 있다",
+    "이번 정권은 어쩔래 정권이다. ‘너희들이 어떻게 하겠냐’ 이렇게 보인다"
+   ],
+   "press": "이데일리",
+   "photo": "06.jpg",
+   "quoted": {
+    "quote": "국민의 절대 반대를 무시하며 한준호를 임명했고, 대법원장 탄핵 반대를 외치는 학생들의 절규를 외면하며, 오로지 본인이 하고 싶은 말만 하는 이가 오늘의 이 대통령",
+    "n": 3,
+    "verified": 0,
+    "items": [
+     {
+      "press": "뉴스핌",
+      "title": "김은혜, 李대통령 직격...\"독재 여부는 본인 아닌 국민이 판단하는 것\"",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Hd1ptRTJMaGp1aTRraXZwaVhzbjhDWGZzU3lpZmJ6S2xzN2NDYjdqbm5vX1NpSF9yclZoQ0dZVVREVldRbzNrWEtMVnVaZkxENnUycDZrcmhRTlkx?oc=5"
+     },
+     {
+      "press": "이데일리",
+      "title": "김은혜 \"'어쩌라고요 정권' 李, 과거 자신부터 이겨보라\"",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVnBuVEc5Y09QRk9LaWVEc1BCX0tobm85ZE1NQmNZWHNkOE9DSmFKblpmdWNfZTZmSENhazZ1TXRpLTdOdE9OcEVqNzBZYVNRaS1CWERwdUlMZ0dxSHhvYzdGQmE0VEl1QjRrUktMeVlSS1Rzbmk1OE9fRmFWOUtGOQ?oc=5"
+     },
+     {
+      "press": "민주신문",
+      "title": "조희대·한준호 논란에 민심 분노 임계점…범여권 '분열'",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BQUg4R2IyZGozTnc5anBZWlJmVmdFMDlOZ0tHUE51LWZoclhzTU90Y3hhN3NCRlU3SkRlOXRqMkhrSzFwNHlYQ1NoMF9fOVJzOUt5WU1tMjNVYkFxcU9IUXBZaUxNZWxi0gFrQVVfeXFMTXFWVFJlZVZhUlBQVldlMEZIODhlOGx4X2doM1FLSHZNMFUtOTJhLWpkUW8xUUszOEZhc0RaLW52ZjRDSEcxOVlySkhwOVkyRnRtQzI2bWstR1lJNGhxZ0g5WVA3aC1vWVhoRW8?oc=5"
+     }
+    ]
+   }
+  },
+  {
+   "title": "한동훈 \"국민의힘 복당해 당 바꿀 것\"",
+   "source": "한국경제",
+   "url": "https://n.news.naver.com/article/015/0005370504",
+   "published_at": "2026-12-28T17:17:15+09:00",
+   "section_id": "100",
+   "view_rank": 1,
+   "comment_count": 602,
+   "comment_agree": 159,
+   "comment_disagree": 19,
+   "division_balance": 0.213483,
+   "division_score": 1.107419,
+   "selection": "찬반 쟁점",
+   "prep_error": "The read operation timed out"
   }
  ],
  "cards": [
@@ -166,139 +298,139 @@
    "kind": "cover",
    "label": "표지",
    "file": "01.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-28/01.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-28/01.png",
-   "pngBytes": 547190,
-   "feed": "오늘의 뉴스 2026-12-28\n\n· 김민석, 당원들에 문자…\"조희대 탄핵, 내란 청산·사법 정의 회복 위한 책무\"\n· 홍준표 “청년들 계엄도 조희대 탄핵도 반대, 그것도 모르고 가르치려 드니…”\n· 내년 더 번다는 삼성전자·SK하이닉스, 목표가는 왜 내렸나\n· 반도체 호황에 일감 쌓는 중견 건설사…1.6조 수주\n· 민주당 \"조희대, 한덕수 대선 출마 맞춰 李 선고일 결정\" 주장\n· 장동혁 \"이 대통령 '권한 발언', 하고 싶은 대로 다 하겠다는 ‘독재 선언’\"\n· [속보] 국힘 강원도당 \"한은 춘천 이전 당 공식 공약 아냐\"…이 대통령 공개질의 반박"
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-29/01.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-29/01.png",
+   "pngBytes": 1981403,
+   "feed": "오늘의 뉴스 2026-12-29\n\n· 한동훈, 李 '권한' 발언에 \"히틀러가 할 얘기\"…창당설엔 \"쳐다보지 않는다\"\n· 김민석 친형 김민웅, 재계 총수 겨냥 ‘曺 탄핵반대 배후설’ 주장\n· \"해외까지 가서 나라 망신\"…거절에도 손 잡아끌더니 한국말로 \"나 일본 사람\"\n· [와글와글] 끼어들기 안 받아줬다가‥지하주차장서 3시간 '공포'\n· 한동훈, 오늘 외신기자 만난다…'조희대 탄핵·복당' 입장 주목\n· 김은혜 \"'어쩌라고요 정권' 李, 과거 자신부터 이겨보라\"\n· 한동훈 \"국민의힘 복당해 당 바꿀 것\""
   },
   {
    "no": 2,
    "kind": "point",
    "label": "뉴스 01",
    "file": "02.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-28/02.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-28/02.png",
-   "pngBytes": 595227,
-   "title": "김민석, 당원들에 문자…\"조희대 탄핵, 내란 청산·사법 정의 회복 위한 책무\"",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-29/02.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-29/02.png",
+   "pngBytes": 592893,
+   "title": "한동훈, 李 '권한' 발언에 \"히틀러가 할 얘기\"…창당설엔 \"쳐다보지 않는다\"",
    "summary": "",
    "summary_long": "",
-   "press": "JTBC",
-   "source": "JTBC",
-   "link": "https://n.news.naver.com/article/437/0000527519",
+   "press": "시사저널",
+   "source": "시사저널",
+   "link": "https://n.news.naver.com/article/586/0000145213",
    "selection": "정치",
-   "feed": "뉴스 01. 김민석, 당원들에 문자…\"조희대 탄핵, 내란 청산·사법 정의 회복 위한 책무\"\n\n\n\n출처: JTBC / https://n.news.naver.com/article/437/0000527519"
+   "feed": "뉴스 01. 한동훈, 李 '권한' 발언에 \"히틀러가 할 얘기\"…창당설엔 \"쳐다보지 않는다\"\n\n\n\n출처: 시사저널 / https://n.news.naver.com/article/586/0000145213"
   },
   {
    "no": 3,
    "kind": "point",
    "label": "뉴스 02",
    "file": "03.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-28/03.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-28/03.png",
-   "pngBytes": 586665,
-   "title": "홍준표 “청년들 계엄도 조희대 탄핵도 반대, 그것도 모르고 가르치려 드니…”",
-   "summary": "",
-   "summary_long": "",
-   "press": "한겨레",
-   "source": "한겨레",
-   "link": "https://n.news.naver.com/article/028/0002838656",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-29/03.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-29/03.png",
+   "pngBytes": 1979651,
+   "title": "김민석 친형 김민웅, 재계 총수 겨냥 ‘曺 탄핵반대 배후설’ 주장",
+   "summary": "김민웅 촛불행동 상임대표가 지난 9월 23일 서울 서초구 대법원 앞에서 열린 조희대 탄핵 촉구 국민탄핵소추 통보 기자회견에서 발언하고 있다. 김민석 더불어민주당 대표의…",
+   "summary_long": "김민웅 촛불행동 상임대표가 지난 9월 23일 서울 서초구 대법원 앞에서 열린 조희대 탄핵 촉구 국민탄핵소추 통보 기자회견에서 발언하고 있다. 김민석 더불어민주당 대표의 친형인 김민웅 촛불행동 상임대표가 최근 대학가에서 확산하는 조희대 대법원장 탄핵 반대 움직임의 배후에 한·미 극우 세력이 있다는 의혹을 제기했다. 김 상임대표는 정용진 신세계그룹 회장이 과거 행사에 영상 축사를 보낸 보수 청년단체 ‘빌드업코리아’ 등을 거론하며 정 회장과 미국 기관의 개입 가능성까지 주장했다.\n\n그러나 정 회장이나 미국 재단이 이번 대학가 탄핵 반대 시국 선언에 관여했다는 구체적인 근거는 제시하지 않았다. 김씨는 27일 페이스북에 “대학가에 침투·출몰한 내란 세력의 뿌리는 한·미 극우 세력의 합작 결과”라며 빌드업코리아와 서울대에서 출범한 보수 성향 단체 ‘트루스포럼’을 지목했다. 김씨는 미국에서 활동하는 박동규 변호사의 조사 내용을 인용해 빌드업코리아가 미국 보수 청년단체 ‘터닝포인트 USA’와 직결돼 있다고 했다.",
+   "press": "조선일보",
+   "source": "조선일보",
+   "link": "https://n.news.naver.com/article/023/0004017864",
    "selection": "정치",
-   "feed": "뉴스 02. 홍준표 “청년들 계엄도 조희대 탄핵도 반대, 그것도 모르고 가르치려 드니…”\n\n\n\n출처: 한겨레 / https://n.news.naver.com/article/028/0002838656"
+   "feed": "뉴스 02. 김민석 친형 김민웅, 재계 총수 겨냥 ‘曺 탄핵반대 배후설’ 주장\n\n김민웅 촛불행동 상임대표가 지난 9월 23일 서울 서초구 대법원 앞에서 열린 조희대 탄핵 촉구 국민탄핵소추 통보 기자회견에서 발언하고 있다. 김민석 더불어민주당 대표의 친형인 김민웅 촛불행동 상임대표가 최근 대학가에서 확산하는 조희대 대법원장 탄핵 반대 움직임의 배후에 한·미 극우 세력이 있다는 의혹을 제기했다. 김 상임대표는 정용진 신세계그룹 회장이 과거 행사에 영상 축사를 보낸 보수 청년단체 ‘빌드업코리아’ 등을 거론하며 정 회장과 미국 기관의 개입 가능성까지 주장했다.\n\n그러나 정 회장이나 미국 재단이 이번 대학가 탄핵 반대 시국 선언에 관여했다는 구체적인 근거는 제시하지 않았다. 김씨는 27일 페이스북에 “대학가에 침투·출몰한 내란 세력의 뿌리는 한·미 극우 세력의 합작 결과”라며 빌드업코리아와 서울대에서 출범한 보수 성향 단체 ‘트루스포럼’을 지목했다. 김씨는 미국에서 활동하는 박동규 변호사의 조사 내용을 인용해 빌드업코리아가 미국 보수 청년단체 ‘터닝포인트 USA’와 직결돼 있다고 했다.\n\n출처: 조선일보 / https://n.news.naver.com/article/023/0004017864"
   },
   {
    "no": 4,
    "kind": "point",
    "label": "뉴스 03",
    "file": "04.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-28/04.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-28/04.png",
-   "pngBytes": 569238,
-   "title": "내년 더 번다는 삼성전자·SK하이닉스, 목표가는 왜 내렸나",
-   "summary": "",
-   "summary_long": "",
-   "press": "비즈워치",
-   "source": "비즈워치",
-   "link": "https://n.news.naver.com/article/648/0000053814",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-29/04.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-29/04.png",
+   "pngBytes": 1561906,
+   "title": "\"해외까지 가서 나라 망신\"…거절에도 손 잡아끌더니 한국말로 \"나 일본 사람\"",
+   "summary": "내국인 해외 범죄에도 국내 형법 적용베트남 다낭의 한 술집에서 한국어를 쓰는 남성이 현지 여성에게 접근했다가 거절당하자 여성의 손을 잡아끄는 모습이 공개돼 논란이 되고…",
+   "summary_long": "내국인 해외 범죄에도 국내 형법 적용베트남 다낭의 한 술집에서 한국어를 쓰는 남성이 현지 여성에게 접근했다가 거절당하자 여성의 손을 잡아끄는 모습이 공개돼 논란이 되고 있다. 베트남 인플루언서 A씨는 지난 25일 자신의 인스타그램에 \"해외에 나간 한국 남자들, 헌팅하는 방법이 남다르다\"라는 글과 함께 42초 분량의 영상을 올렸다. 영상에서 한 남성은 술집에 앉아 있던 A씨의 어깨를 건드리며 한국인이냐고 물었다.\n\nA씨가 \"베트남\"이라고 답한 뒤 남성에게 \"한국 사람이잖아요\"라고 말하자 남성은 한국말로 \"아니, 나 일본 사람\"이라고 답했다. A씨는 게시글에서 해당 남성을 한국인으로 지목했으나 실제 국적은 확인되지 않았다. 노랑풍선이 2026년 12월부터 2027년 1월까지 출발하는 해외여행 예약을 분석한 결과 베트남은 전체 예약의 20.2%를 차지해 일본(30.6%)에 이어 2위에 올랐다.",
+   "press": "아시아경제",
+   "source": "아시아경제",
+   "link": "https://n.news.naver.com/article/277/0005861399",
    "selection": "경제·시사",
-   "feed": "뉴스 03. 내년 더 번다는 삼성전자·SK하이닉스, 목표가는 왜 내렸나\n\n\n\n출처: 비즈워치 / https://n.news.naver.com/article/648/0000053814"
+   "feed": "뉴스 03. \"해외까지 가서 나라 망신\"…거절에도 손 잡아끌더니 한국말로 \"나 일본 사람\"\n\n내국인 해외 범죄에도 국내 형법 적용베트남 다낭의 한 술집에서 한국어를 쓰는 남성이 현지 여성에게 접근했다가 거절당하자 여성의 손을 잡아끄는 모습이 공개돼 논란이 되고 있다. 베트남 인플루언서 A씨는 지난 25일 자신의 인스타그램에 \"해외에 나간 한국 남자들, 헌팅하는 방법이 남다르다\"라는 글과 함께 42초 분량의 영상을 올렸다. 영상에서 한 남성은 술집에 앉아 있던 A씨의 어깨를 건드리며 한국인이냐고 물었다.\n\nA씨가 \"베트남\"이라고 답한 뒤 남성에게 \"한국 사람이잖아요\"라고 말하자 남성은 한국말로 \"아니, 나 일본 사람\"이라고 답했다. A씨는 게시글에서 해당 남성을 한국인으로 지목했으나 실제 국적은 확인되지 않았다. 노랑풍선이 2026년 12월부터 2027년 1월까지 출발하는 해외여행 예약을 분석한 결과 베트남은 전체 예약의 20.2%를 차지해 일본(30.6%)에 이어 2위에 올랐다.\n\n출처: 아시아경제 / https://n.news.naver.com/article/277/0005861399"
   },
   {
    "no": 5,
    "kind": "point",
    "label": "뉴스 04",
    "file": "05.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-28/05.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-28/05.png",
-   "pngBytes": 584137,
-   "title": "반도체 호황에 일감 쌓는 중견 건설사…1.6조 수주",
-   "summary": "삼성전자와 SK하이닉스의 생산 시설부터 반도체 후공정 업체의 공장 증축까지 수주가 이어졌다. 반도체 생산 시설과 사업장 내 업무·지원 시설, 전력 공급 시설 등의 공사를…",
-   "summary_long": "반도체 업계의 설비투자 확대에 힘입어 중견·전문 건설사들이 올해 1조6000억원이 넘는 일감을 확보했다. 삼성전자와 SK하이닉스의 생산 시설부터 반도체 후공정 업체의 공장 증축까지 수주가 이어졌다. 27일 금융감독원 전자공시시스템에 따르면 올해 중견·전문 건설사 7곳이 수주한 국내 반도체 관련 공사 10건의 계약 금액은 총 1조6418억원이다.\n\n반도체 생산 시설과 사업장 내 업무·지원 시설, 전력 공급 시설 등의 공사를 합산한 금액이다. 까뮤이앤씨, SK하이닉스 일감 비중 51.7%SK하이닉스가 반도체 생산 시설을 확충하는 경기 용인시와 충북 청주시에서는 전문 건설사들이 시공사인 SK에코플랜트가 발주한 골조·설비 공사를 수주했다. 까뮤이앤씨는 7월 청주 패키징·테스트 공장(P&T7)에서 664억원, 8월 용인 반도체 클러스터 1기 생산 시설에서 1957억원 규모의 프리캐스트 콘크리트(PC) 공사를 따냈다.",
-   "press": "블로터",
-   "source": "블로터",
-   "link": "https://n.news.naver.com/article/293/0000095432",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-29/05.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-29/05.png",
+   "pngBytes": 1019553,
+   "title": "[와글와글] 끼어들기 안 받아줬다가‥지하주차장서 3시간 '공포'",
+   "summary": "양보를 안 해줬다는 이유로 앞차를 끝까지 추격했다면 이 역시 보복 운전으로 볼 수 있을까요. 이때 좌회전 차선에서 흰색 차량 한 대가 깜빡이를 켜고 끼어들기를 시도합니다.",
+   "summary_long": "인터넷과 SNS에서 화제가 된 소식들 알아보는 <투데이 와글와글>입니다. 양보를 안 해줬다는 이유로 앞차를 끝까지 추격했다면 이 역시 보복 운전으로 볼 수 있을까요. 이때 좌회전 차선에서 흰색 차량 한 대가 깜빡이를 켜고 끼어들기를 시도합니다.\n\n직진 차선 운전자가 끝내 양보하지 않죠. 끼어들기를 시도하던 그 운전자가 양보 안 해준 차를 아파트 지하주차장까지 따라오더니 급기야 차에서 내려서 달려옵니다. 경찰에 신고했지만 경찰은 \"따라온 것만으로 보복 운전이라고 볼 수는 없다\"며 중앙선 침범으로 과태료만 부과했다고 하네요.",
+   "press": "MBC",
+   "source": "MBC",
+   "link": "https://n.news.naver.com/article/214/0001544709",
    "selection": "경제·시사",
-   "feed": "뉴스 04. 반도체 호황에 일감 쌓는 중견 건설사…1.6조 수주\n\n반도체 업계의 설비투자 확대에 힘입어 중견·전문 건설사들이 올해 1조6000억원이 넘는 일감을 확보했다. 삼성전자와 SK하이닉스의 생산 시설부터 반도체 후공정 업체의 공장 증축까지 수주가 이어졌다. 27일 금융감독원 전자공시시스템에 따르면 올해 중견·전문 건설사 7곳이 수주한 국내 반도체 관련 공사 10건의 계약 금액은 총 1조6418억원이다.\n\n반도체 생산 시설과 사업장 내 업무·지원 시설, 전력 공급 시설 등의 공사를 합산한 금액이다. 까뮤이앤씨, SK하이닉스 일감 비중 51.7%SK하이닉스가 반도체 생산 시설을 확충하는 경기 용인시와 충북 청주시에서는 전문 건설사들이 시공사인 SK에코플랜트가 발주한 골조·설비 공사를 수주했다. 까뮤이앤씨는 7월 청주 패키징·테스트 공장(P&T7)에서 664억원, 8월 용인 반도체 클러스터 1기 생산 시설에서 1957억원 규모의 프리캐스트 콘크리트(PC) 공사를 따냈다.\n\n출처: 블로터 / https://n.news.naver.com/article/293/0000095432"
+   "feed": "뉴스 04. [와글와글] 끼어들기 안 받아줬다가‥지하주차장서 3시간 '공포'\n\n인터넷과 SNS에서 화제가 된 소식들 알아보는 <투데이 와글와글>입니다. 양보를 안 해줬다는 이유로 앞차를 끝까지 추격했다면 이 역시 보복 운전으로 볼 수 있을까요. 이때 좌회전 차선에서 흰색 차량 한 대가 깜빡이를 켜고 끼어들기를 시도합니다.\n\n직진 차선 운전자가 끝내 양보하지 않죠. 끼어들기를 시도하던 그 운전자가 양보 안 해준 차를 아파트 지하주차장까지 따라오더니 급기야 차에서 내려서 달려옵니다. 경찰에 신고했지만 경찰은 \"따라온 것만으로 보복 운전이라고 볼 수는 없다\"며 중앙선 침범으로 과태료만 부과했다고 하네요.\n\n출처: MBC / https://n.news.naver.com/article/214/0001544709"
   },
   {
    "no": 6,
    "kind": "point",
    "label": "뉴스 05",
    "file": "06.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-28/06.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-28/06.png",
-   "pngBytes": 576327,
-   "title": "민주당 \"조희대, 한덕수 대선 출마 맞춰 李 선고일 결정\" 주장",
-   "summary": "",
-   "summary_long": "",
-   "press": "노컷뉴스",
-   "source": "노컷뉴스",
-   "link": "https://n.news.naver.com/article/079/0004224202",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-29/06.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-29/06.png",
+   "pngBytes": 1621075,
+   "title": "한동훈, 오늘 외신기자 만난다…'조희대 탄핵·복당' 입장 주목",
+   "summary": "한동훈 무소속 의원이 28일 외신기자들과 만난다. 조희대 대법원장 탄핵소추를 비롯한 정국 현안과 국민의힘 복당 문제 등에 대해 어떤 입장을 내놓을지 주목된다.",
+   "summary_long": "한동훈 무소속 의원이 28일 외신기자들과 만난다. 조희대 대법원장 탄핵소추를 비롯한 정국 현안과 국민의힘 복당 문제 등에 대해 어떤 입장을 내놓을지 주목된다. 한 의원은 이날 오후 2시10분 서울 중구 한국프레스센터에서 열리는 서울외신기자클럽 초청 기자간담회에 참석한다.\n\n이에 한 의원은 페이스북을 통해 검찰청과 검사의 보완수사권 폐지, 조작기소 특검법 시행, 한준호 의원의 행정안전부 장관 임명, 대법원장 탄핵, 한국은행 지방 이전 추진 등을 열거하며 이 대통령을 비판했다. 지난 1월 국민의힘에서 제명된 한 의원은 복당을 추진했으나 장 대표 등 당 지도부의 반대에 부딪혔다. 한 의원은 징계 관련 소송에 대해 \"저는 사법시스템을 신뢰해 그 절차 안에서 (소송을) 진행할 것\"이라며 \"장 대표 측이 진흙탕 싸움 장외전으로 유도하는 것에 말려들지 않겠다\"고 말했다.",
+   "press": "한국경제",
+   "source": "한국경제",
+   "link": "https://n.news.naver.com/article/015/0005370277",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 05. 민주당 \"조희대, 한덕수 대선 출마 맞춰 李 선고일 결정\" 주장\n\n\n\n출처: 노컷뉴스 / https://n.news.naver.com/article/079/0004224202"
+   "feed": "뉴스 05. 한동훈, 오늘 외신기자 만난다…'조희대 탄핵·복당' 입장 주목\n\n한동훈 무소속 의원이 28일 외신기자들과 만난다. 조희대 대법원장 탄핵소추를 비롯한 정국 현안과 국민의힘 복당 문제 등에 대해 어떤 입장을 내놓을지 주목된다. 한 의원은 이날 오후 2시10분 서울 중구 한국프레스센터에서 열리는 서울외신기자클럽 초청 기자간담회에 참석한다.\n\n이에 한 의원은 페이스북을 통해 검찰청과 검사의 보완수사권 폐지, 조작기소 특검법 시행, 한준호 의원의 행정안전부 장관 임명, 대법원장 탄핵, 한국은행 지방 이전 추진 등을 열거하며 이 대통령을 비판했다. 지난 1월 국민의힘에서 제명된 한 의원은 복당을 추진했으나 장 대표 등 당 지도부의 반대에 부딪혔다. 한 의원은 징계 관련 소송에 대해 \"저는 사법시스템을 신뢰해 그 절차 안에서 (소송을) 진행할 것\"이라며 \"장 대표 측이 진흙탕 싸움 장외전으로 유도하는 것에 말려들지 않겠다\"고 말했다.\n\n출처: 한국경제 / https://n.news.naver.com/article/015/0005370277"
   },
   {
    "no": 7,
    "kind": "point",
    "label": "뉴스 06",
    "file": "07.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-28/07.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-28/07.png",
-   "pngBytes": 1859479,
-   "title": "장동혁 \"이 대통령 '권한 발언', 하고 싶은 대로 다 하겠다는 ‘독재 선언’\"",
-   "summary": "국민의힘 장동혁 대표가 이재명 대통령의 \"위임받은 권한으로 마지막 한순간까지 할 수 있는 최대한의 일을 하고 싶다\"는 X 발언을 겨냥해 \"국민의 의사는 무시하고 하고…",
-   "summary_long": "국민의힘 장동혁 대표가 이재명 대통령의 \"위임받은 권한으로 마지막 한순간까지 할 수 있는 최대한의 일을 하고 싶다\"는 X 발언을 겨냥해 \"국민의 의사는 무시하고 하고 싶은 대로 다 하겠다는 독재 선언\"이라고 비판했습니다. 장 대표는 오늘(27일) 페이스북에 이 대통령의 발언을 두고 \"'마지막 한순간'까지 '최대한' 국민을 짓밟고 '탈옥'을 하겠다는 것\"이라며 이같이 말했습니다. 또 한준호 행정안전부 장관 임명 강행 등을 거론하며 \"의사에 반하여 국민을 강제하는 것은 '권한'이 아니라 '폭력'\"이라고 꼬집었습니다.\n\n최보윤 수석대변인은 논평을 통해 \"권한으로 시작해 권한으로 끝난 글에 ‘헌법’도, ‘공화’도, ‘절제’도 없었다\"며 \"선거는 권한을 맡긴 것이지, 한계를 면제한 것이 아니다\"라고 지적했습니다. 최은석 원내수석대변인도 \"이 대통령의 권력관과 민주주의에 대한 인식이 정녕 이 정도밖에 되지 않는다는 사실에 참담함을 넘어 섬뜩함마저 느낀다\"며 \"국민은 권력의 뜻에 따라 움직여야 할 강제의 대상이 아니다\"라고 날을 세웠습니다.",
-   "press": "연합뉴스TV",
-   "source": "연합뉴스TV",
-   "link": "https://n.news.naver.com/article/422/0000940070",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-29/07.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-29/07.png",
+   "pngBytes": 1303765,
+   "title": "김은혜 \"'어쩌라고요 정권' 李, 과거 자신부터 이겨보라\"",
+   "summary": "김은혜 국민의힘 의원이 이재명 대통령을 향해 과거 발언과 현재 행보가 모순된다고 비판했다. 김 의원은 “학생들에게도 답하지 못하고, 과거의 자신에게도 답하지 못하는 이…",
+   "summary_long": "대통령 과거 삼권분립·사법부 수호 발언 발언 소환해. 김은혜 국민의힘 의원이 이재명 대통령을 향해 과거 발언과 현재 행보가 모순된다고 비판했다. 조희대 대법원장 탄핵에 반대하는 학생들의 목소리에 응답하지 않고 있다며 “국민을 이기려 덤비기 전에 과거 자신부터 이겨보시길 바란다”고 촉구했다.\n\n김 의원은 28일 자신의 페이스북에 이 대통령이 지난해 ‘민주공화국 삼권분립 체제가 얼마나 중요합니까. 김 의원은 “학생들에게도 답하지 못하고, 과거의 자신에게도 답하지 못하는 이 대통령의 비겁한 침묵이 보름째 길어지고 있다”며 이어 “국민의 절대 반대를 무시하며 한준호를 임명했고, 대법원장 탄핵 반대를 외치는 학생들의 절규를 외면하며, 오로지 본인이 하고 싶은 말만 하는 이가 오늘의 이 대통령”이라고… 김 의원은 “과거 자신도 이기지 못하는 사람의 끝은 결국 자멸”이라며 “독재다 아니다는 본인이 아닌 국민이 판단한다.",
+   "press": "이데일리",
+   "source": "이데일리",
+   "link": "https://n.news.naver.com/article/018/0006431633",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 06. 장동혁 \"이 대통령 '권한 발언', 하고 싶은 대로 다 하겠다는 ‘독재 선언’\"\n\n국민의힘 장동혁 대표가 이재명 대통령의 \"위임받은 권한으로 마지막 한순간까지 할 수 있는 최대한의 일을 하고 싶다\"는 X 발언을 겨냥해 \"국민의 의사는 무시하고 하고 싶은 대로 다 하겠다는 독재 선언\"이라고 비판했습니다. 장 대표는 오늘(27일) 페이스북에 이 대통령의 발언을 두고 \"'마지막 한순간'까지 '최대한' 국민을 짓밟고 '탈옥'을 하겠다는 것\"이라며 이같이 말했습니다. 또 한준호 행정안전부 장관 임명 강행 등을 거론하며 \"의사에 반하여 국민을 강제하는 것은 '권한'이 아니라 '폭력'\"이라고 꼬집었습니다.\n\n최보윤 수석대변인은 논평을 통해 \"권한으로 시작해 권한으로 끝난 글에 ‘헌법’도, ‘공화’도, ‘절제’도 없었다\"며 \"선거는 권한을 맡긴 것이지, 한계를 면제한 것이 아니다\"라고 지적했습니다. 최은석 원내수석대변인도 \"이 대통령의 권력관과 민주주의에 대한 인식이 정녕 이 정도밖에 되지 않는다는 사실에 참담함을 넘어 섬뜩함마저 느낀다\"며 \"국민은 권력의 뜻에 따라 움직여야 할 강제의 대상이 아니다\"라고 날을 세웠습니다.\n\n출처: 연합뉴스TV / https://n.news.naver.com/article/422/0000940070"
+   "feed": "뉴스 06. 김은혜 \"'어쩌라고요 정권' 李, 과거 자신부터 이겨보라\"\n\n대통령 과거 삼권분립·사법부 수호 발언 발언 소환해. 김은혜 국민의힘 의원이 이재명 대통령을 향해 과거 발언과 현재 행보가 모순된다고 비판했다. 조희대 대법원장 탄핵에 반대하는 학생들의 목소리에 응답하지 않고 있다며 “국민을 이기려 덤비기 전에 과거 자신부터 이겨보시길 바란다”고 촉구했다.\n\n김 의원은 28일 자신의 페이스북에 이 대통령이 지난해 ‘민주공화국 삼권분립 체제가 얼마나 중요합니까. 김 의원은 “학생들에게도 답하지 못하고, 과거의 자신에게도 답하지 못하는 이 대통령의 비겁한 침묵이 보름째 길어지고 있다”며 이어 “국민의 절대 반대를 무시하며 한준호를 임명했고, 대법원장 탄핵 반대를 외치는 학생들의 절규를 외면하며, 오로지 본인이 하고 싶은 말만 하는 이가 오늘의 이 대통령”이라고… 김 의원은 “과거 자신도 이기지 못하는 사람의 끝은 결국 자멸”이라며 “독재다 아니다는 본인이 아닌 국민이 판단한다.\n\n출처: 이데일리 / https://n.news.naver.com/article/018/0006431633"
   },
   {
    "no": 8,
    "kind": "point",
    "label": "뉴스 07",
    "file": "08.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-28/08.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-28/08.png",
-   "pngBytes": 908058,
-   "title": "[속보] 국힘 강원도당 \"한은 춘천 이전 당 공식 공약 아냐\"…이 대통령 공개질의 반박",
-   "summary": "▲ 국민의힘 강원도당 로고국민의힘 강원도당이 한국은행 본점 이전 문제와 관련해 김진태 강원지사의 2022년 지방선거 당시 공약을 언급한 이재명 대통령을 향해 정부의 이전…",
-   "summary_long": "▲ 국민의힘 강원도당 로고국민의힘 강원도당이 한국은행 본점 이전 문제와 관련해 김진태 강원지사의 2022년 지방선거 당시 공약을 언급한 이재명 대통령을 향해 정부의 이전 추진 타당성부터 설명하라고 촉구했다. 강원도당은 27일 논평을 내고 \"국민의힘은 지역 간 이견과 중앙은행의 독립성 존중 원칙을 고려해, 김진태 후보의 공약을 당의 공식 공약으로 채택한 사실이 없다\"며 \"한은을 강원도 유치 대상에 포함한 것은 민주당 소속 최문순 지사 시절인 2020년부터\"라고 밝혔다. 앞서 이 대통령은 전날 엑스(X·옛 트위터)에 김 지사가 2022년 국민의힘 강원지사 후보 시절 한국은행 본점의 춘천 이전을 공약했다는 내용의 기사를 공유하고 '국민의힘에 드리는 공개질의'라는 제목의 글을 게시했다.\n\n이 대통령은 \"춘천 이전 공약이 대국민 거짓말은 아닐 테니, 춘천 이전은 되고 세종 이전은 안 되는 이유가 궁금하다\"고 말했다. 그러면서 \"국민의힘이 춘천 이전과 세종 이전의 차이, 세종 이전 불가 이유를 납득할 수 있도록 설명하시면 이전을 재검토할 수도 있다\"며 \"국민의힘 지도부에서 공식적으로 반대이유를 제시해 주시기를 정식으로 요청 드린다\"고 했다. 이어 \"국민이 선출한 것은 국정을 책임질 대통령이지, 야당을 공격하는 여당의 SNS 대변인이 아니다\"라며 \"이 대통령은 야당의 옛 공약을 뒤질 시간에, 지금 정부가 한국은행을 옮겨야 하는 이유부터 국민 앞에 설명하길 바란다\"고 덧붙였다.",
-   "press": "강원도민일보",
-   "source": "강원도민일보",
-   "link": "https://n.news.naver.com/article/654/0000219142",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-29/08.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-29/08.png",
+   "pngBytes": 543142,
+   "title": "한동훈 \"국민의힘 복당해 당 바꿀 것\"",
+   "summary": "",
+   "summary_long": "",
+   "press": "한국경제",
+   "source": "한국경제",
+   "link": "https://n.news.naver.com/article/015/0005370504",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 07. [속보] 국힘 강원도당 \"한은 춘천 이전 당 공식 공약 아냐\"…이 대통령 공개질의 반박\n\n▲ 국민의힘 강원도당 로고국민의힘 강원도당이 한국은행 본점 이전 문제와 관련해 김진태 강원지사의 2022년 지방선거 당시 공약을 언급한 이재명 대통령을 향해 정부의 이전 추진 타당성부터 설명하라고 촉구했다. 강원도당은 27일 논평을 내고 \"국민의힘은 지역 간 이견과 중앙은행의 독립성 존중 원칙을 고려해, 김진태 후보의 공약을 당의 공식 공약으로 채택한 사실이 없다\"며 \"한은을 강원도 유치 대상에 포함한 것은 민주당 소속 최문순 지사 시절인 2020년부터\"라고 밝혔다. 앞서 이 대통령은 전날 엑스(X·옛 트위터)에 김 지사가 2022년 국민의힘 강원지사 후보 시절 한국은행 본점의 춘천 이전을 공약했다는 내용의 기사를 공유하고 '국민의힘에 드리는 공개질의'라는 제목의 글을 게시했다.\n\n이 대통령은 \"춘천 이전 공약이 대국민 거짓말은 아닐 테니, 춘천 이전은 되고 세종 이전은 안 되는 이유가 궁금하다\"고 말했다. 그러면서 \"국민의힘이 춘천 이전과 세종 이전의 차이, 세종 이전 불가 이유를 납득할 수 있도록 설명하시면 이전을 재검토할 수도 있다\"며 \"국민의힘 지도부에서 공식적으로 반대이유를 제시해 주시기를 정식으로 요청 드린다\"고 했다. 이어 \"국민이 선출한 것은 국정을 책임질 대통령이지, 야당을 공격하는 여당의 SNS 대변인이 아니다\"라며 \"이 대통령은 야당의 옛 공약을 뒤질 시간에, 지금 정부가 한국은행을 옮겨야 하는 이유부터 국민 앞에 설명하길 바란다\"고 덧붙였다.\n\n출처: 강원도민일보 / https://n.news.naver.com/article/654/0000219142"
+   "feed": "뉴스 07. 한동훈 \"국민의힘 복당해 당 바꿀 것\"\n\n\n\n출처: 한국경제 / https://n.news.naver.com/article/015/0005370504"
   },
   {
    "no": 9,
    "kind": "outro",
    "label": "뒷장",
    "file": "09.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-28/09.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-28/09.png",
-   "pngBytes": 1346455
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-29/09.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-29/09.png",
+   "pngBytes": 1346463
   }
  ],
- "caption": "📰 12월 28일 오늘의 뉴스\n\n1. 김민석, 당원들에 문자…\"조희대 탄핵, 내란 청산·사법 정의 회복 위한 책무\"\n2. 홍준표 “청년들 계엄도 조희대 탄핵도 반대, 그것도 모르고 가르치려 드니…”\n3. 내년 더 번다는 삼성전자·SK하이닉스, 목표가는 왜 내렸나\n4. 반도체 호황에 일감 쌓는 중견 건설사…1.6조 수주\n   삼성전자와 SK하이닉스의 생산 시설부터 반도체 후공정 업체의 공장 증축까지 수주가 이어졌다. 반도체 생산 시설과 사업장 내 업무·지원 시설, 전력 공급 시설 등의 공사를…\n5. 민주당 \"조희대, 한덕수 대선 출마 맞춰 李 선고일 결정\" 주장\n6. 장동혁 \"이 대통령 '권한 발언', 하고 싶은 대로 다 하겠다는 ‘독재 선언’\"\n   국민의힘 장동혁 대표가 이재명 대통령의 \"위임받은 권한으로 마지막 한순간까지 할 수 있는 최대한의 일을 하고 싶다\"는 X 발언을 겨냥해 \"국민의 의사는 무시하고 하고…\n7. [속보] 국힘 강원도당 \"한은 춘천 이전 당 공식 공약 아냐\"…이 대통령 공개질의 반박\n   ▲ 국민의힘 강원도당 로고국민의힘 강원도당이 한국은행 본점 이전 문제와 관련해 김진태 강원지사의 2022년 지방선거 당시 공약을 언급한 이재명 대통령을 향해 정부의 이전…\n\n🗣 “김진태가 공약했든 최문순이 추진했든, 경제적 타당성과 국가적 편익이 입증되지 않으면 추진해서는 안 되며, 춘천이든 세종이든 적용할 원칙은 같다”\n이 발언을 그대로 실은 보도 4건 · 연합뉴스 · 강원일보 · 강원도민일보\n· 연합뉴스 — 국힘 강원도당 \"김진태의 '한국은행 춘천 이전' 공식 공약 아냐\"\n· 강원일보 — 李 대통령 “한은 춘천 이전 공약한 국민의힘, 세종 이전 반대 이유 뭔가”…국힘 강원도당 “김진태의 ‘한은 춘천 이전’ 공식 공약 아냐”\n· 강원도민일보 — [속보] 국힘 강원도당 “한은 춘천 이전 당 공식 공약 아냐”…이 대통령 공개질의 반박\n· 연합뉴스 — 김진태의 '한국은행 춘천 이전' 공약 두고 강원 여야 공방(종합)\n\n자세한 내용은 각 카드에서 확인하세요.\n\n#뉴스 #뉴스요약 #시사 #대학생 #오늘의뉴스 #뉴보대 #한국대학생포럼 #반도체 #대통령실\n\n출처: JTBC, 강원도민일보, 노컷뉴스, 블로터, 비즈워치, 연합뉴스TV, 한겨레"
+ "caption": "📰 12월 29일 오늘의 뉴스\n\n1. 한동훈, 李 '권한' 발언에 \"히틀러가 할 얘기\"…창당설엔 \"쳐다보지 않는다\"\n2. 김민석 친형 김민웅, 재계 총수 겨냥 ‘曺 탄핵반대 배후설’ 주장\n   김민웅 촛불행동 상임대표가 지난 9월 23일 서울 서초구 대법원 앞에서 열린 조희대 탄핵 촉구 국민탄핵소추 통보 기자회견에서 발언하고 있다. 김민석 더불어민주당 대표의…\n3. \"해외까지 가서 나라 망신\"…거절에도 손 잡아끌더니 한국말로 \"나 일본 사람\"\n   내국인 해외 범죄에도 국내 형법 적용베트남 다낭의 한 술집에서 한국어를 쓰는 남성이 현지 여성에게 접근했다가 거절당하자 여성의 손을 잡아끄는 모습이 공개돼 논란이 되고…\n4. [와글와글] 끼어들기 안 받아줬다가‥지하주차장서 3시간 '공포'\n   양보를 안 해줬다는 이유로 앞차를 끝까지 추격했다면 이 역시 보복 운전으로 볼 수 있을까요. 이때 좌회전 차선에서 흰색 차량 한 대가 깜빡이를 켜고 끼어들기를 시도합니다.\n5. 한동훈, 오늘 외신기자 만난다…'조희대 탄핵·복당' 입장 주목\n   한동훈 무소속 의원이 28일 외신기자들과 만난다. 조희대 대법원장 탄핵소추를 비롯한 정국 현안과 국민의힘 복당 문제 등에 대해 어떤 입장을 내놓을지 주목된다.\n6. 김은혜 \"'어쩌라고요 정권' 李, 과거 자신부터 이겨보라\"\n   김은혜 국민의힘 의원이 이재명 대통령을 향해 과거 발언과 현재 행보가 모순된다고 비판했다. 김 의원은 “학생들에게도 답하지 못하고, 과거의 자신에게도 답하지 못하는 이…\n7. 한동훈 \"국민의힘 복당해 당 바꿀 것\"\n\n🗣 “정용진의 신세계그룹이 이 조직을 지원하고 있으며 ‘멸공’이라는 구호도 이들이 공유하는 바”\n이 발언을 그대로 실은 보도 10건 · 주간조선 · 한국일보 · 매일신문 · 에너지경제신문\n· 주간조선 — 김민석 친형 김민웅 “대학가 시위는 한·미 극우 합작”…돌연 거론한 재계 총수는?\n· 한국일보 — 김민석 친형 김민웅 \"신세계 그룹, 대학가 曺 탄핵 반대 세력 지원\" 주장\n· 매일신문 — 김민석 친형, 대학가 탄핵 반대에 \"한미 극우세력 합작\"…재계 총수까지 거론\n· 에너지경제신문 — 김민석 친형 김민웅 “조희대 탄핵 반대 배후에 신세계”\n· OBC 뉴스 — 김민웅이 지목한 정용진…영상 축사는 있었지만 대학가 배후 증거는?\n\n자세한 내용은 각 카드에서 확인하세요.\n\n#뉴스 #뉴스요약 #시사 #대학생 #오늘의뉴스 #뉴보대 #한국대학생포럼\n\n출처: MBC, 시사저널, 아시아경제, 이데일리, 조선일보, 한국경제"
 }
