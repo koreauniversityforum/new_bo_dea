@@ -1,175 +1,276 @@
 {
- "date": "2026-12-30",
- "generated_at": "2026-12-30T12:11:21+09:00",
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T12:17:26+09:00",
  "mode": "daily",
- "window_start": "2026-12-29T00:00:00+09:00",
- "window_end": "2026-12-29T23:59:59+09:00",
+ "window_start": "2026-12-30T00:00:00+09:00",
+ "window_end": "2026-12-30T23:59:59+09:00",
  "outro": true,
  "items": [
   {
-   "title": "靑 \"대학 총장들에게 학생총회 저지 공문? SNS 유포 내용 전혀 사실 아냐\"",
-   "source": "미디어오늘",
-   "url": "https://n.news.naver.com/article/006/0000139495",
-   "published_at": "2026-12-29T11:33:11+09:00",
+   "title": "차기 대통령감 물었더니…오세훈 23.2% 오차범위 밖 선두",
+   "source": "부산일보",
+   "url": "https://n.news.naver.com/article/082/0001414110",
+   "published_at": "2026-12-30T11:17:12+09:00",
    "section_id": "100",
    "view_rank": 1,
    "selection": "정치",
-   "summary": "김성완 청와대 대변인은 29일 청와대 출입기자들에게 보낸 공지에서 \"최근 SNS에서 유포 중인 '대학총장들에게 공문을 보낸 청와대' 등 관련 내용은 전혀 사실이…",
-   "summary_long": "김성완 청와대 대변인은 29일 청와대 출입기자들에게 보낸 공지에서 \"최근 SNS에서 유포 중인 '대학총장들에게 공문을 보낸 청와대' 등 관련 내용은 전혀 사실이 아니다\"라고 밝혔다. 김성완 대변인은 \"청와대는 이같은 가짜뉴스나 허위사실 유포에 대해 수사 의뢰할 예정\"이라며 \"앞으로도 허위정보로 사회 혼란을 야기하는 행위에 대해 엄정 대응할 방침\"이라고 밝혔다. 청와대는 지난 28일에도 \"SNS상이나 유튜브에서 소통 행사와 관련해 왜곡하는 주장이 많이 나오고 있다\"며 \"허위 조작뉴스에 대해 엄중 경고하고 향후 반복될 경우 강력한 법적 검토도 하겠다\"고 경고했다.\n\n앞서 이 대통령은 29일 오전 자신의 엑스(X, 옛 트위터)에 <\"정부 달러 강제 매각·환전 규제\" 가짜뉴스 유포자 등 7명 송치> 뉴시스 기사 이미지를 공유하며 \"고의적인 가짜뉴스는 민주주의를 파괴하는 중범죄\"라며 \"경찰청에 가짜뉴스 전담수사팀을 대폭 보강하고 신속 엄정하게 수사하여 일벌백계하도록 지…",
+   "summary": "차기 대선 후보 적합도 조사에서 오세훈 서울시장이 23.2%, 국민의힘 장동혁 대표가 13.0%, 무소속 한동훈 의원이 12.3%, 더불어민주당 김민석 대표가 9.5%를…",
+   "summary_long": "국민의힘 장동혁 대표와 오세훈 서울시장이 22일 국회도서관에서 열린 서울시당 광역·기초의원 워크숍에서 국기에 경례하고 있다. 차기 대선 후보 적합도 조사에서 오세훈 서울시장이 23.2%, 국민의힘 장동혁 대표가 13.0%, 무소속 한동훈 의원이 12.3%, 더불어민주당 김민석 대표가 9.5%를 기록했다. 여론조사기관 조원씨앤아이가 스트레이트뉴스 의뢰로 지난 26~28일 전국 유권자 2001명을 대상으로 대선 후보로서 적합도를 물었더니 오 시장이 오차범위 밖에서 가장 많은 응답을 받았다.\n\n조국혁신당 조국 혁신정책연구원장은 8.5%, 민주당 송영길 의원은 5.4%, 김부겸 전 국무총리와 정청래 민주당 의원은 각각 3.9%, 이준석 개혁신당 의원은 2.5%로 집계됐다. 오 시장은 지난 11월 28~30일 실시된 동일 조사에서 응답률 18.6%, 12월 12~14일 조사에선 21.0%, 이번 조사에서 23.2%를 기록하며 상승세가 지속되고 있다. 조원씨앤아이 측은 \"오세훈 시장이 보수층과 국민의힘 지지층뿐 아니라 2030세대와 중도층에서도 상대적으로 높은 적합도를 기록하고 있다는 점이 눈에 띈다\"면서도 차기 대선까지 상당한 시간이 남아 있는 만큼 현재의 후보 적합도를 실제 대선 경쟁력으로 해석하기는 이르다고 분석했다.",
    "quotes": [
-    "최근 SNS에서 유포 중인 '대학총장들에게 공문을 보낸 청와대' 등 관련 내용은 전혀 사실이 아니다",
-    "SNS상이나 유튜브에서 마러라고 기자 소통 행사와 관련해 왜곡하는 주장이 많이 나오고 있다",
-    "경찰청에 가짜뉴스 전담수사팀을 대폭 보강하고 신속 엄정하게 수사하여 일벌백계하도록 지시했다"
+    "오세훈 시장이 보수층과 국민의힘 지지층뿐 아니라 2030세대와 중도층에서도 상대적으로 높은 적합도를 기록하고 있다는 점이 눈에 띈다"
    ],
-   "press": "미디어오늘",
+   "press": "부산일보",
    "photo": "01.jpg",
    "quoted": {
-    "quote": "최근 SNS에서 유포 중인 '대학총장들에게 공문을 보낸 청와대' 등 관련 내용은 전혀 사실이 아니다",
-    "n": 10,
+    "quote": "오세훈 시장이 보수층과 국민의힘 지지층뿐 아니라 2030세대와 중도층에서도 상대적으로 높은 적합도를 기록하고 있다는 점이 눈에 띈다",
+    "n": 2,
     "verified": 0,
     "items": [
      {
-      "press": "경향신문",
-      "title": "청와대가 대학생 시위 관련 대학 총장에 공문?…청와대 “전혀 사실 아냐, 수사의뢰하겠다”",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KS1lONVZJZUFidHlrem5zaThGUm9jTV9ZVVBfQ0pwMkJWWS1DZzhWZ0VZSGUyVm5zRHZmZmhYeWJady1qM0IzN3Fmazh6b2piblNXcVhmVm1XQdIBX0FVX3lxTE5yaV9LNHlDd01lVkwwWU5SSTlHWXFodFpzcUoyV0RfTDJMa1JKcFRVT1dzUnpVTTZVUVJhdkJYdDhxOEtZUnFhNzdGcHZtV3Z2OFFVRFZnNHkxMGJXeTV3?oc=5"
+      "press": "부산일보",
+      "title": "차기 대통령감 물었더니…오세훈 23.2% 오차범위 밖 선두",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8weFJDWWRxS1VsQ1ktVXR1dHU3elAtWUUyUDRVSmt6Q2s0ZUxXVjlzWU1GdXlsdUF2SDFDMWg5bjBpV1o2NlFDZUJkYVhfeFJYeFJiN2NIMGQyWXo5U3lLNFZWUW9pazVNR2ROSWVELW1hcVBu?oc=5"
      },
      {
-      "press": "미디어오늘",
-      "title": "靑 “대학 총장들에게 학생총회 저지 공문? SNS 유포 내용 전혀 사실 아냐”",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PdDZWWWh3TE9ma2JrLWNKZDAxVkpVTFJpTzI1Qm1hamdzUGk4akVXN0NtbTVvaEoyeE50UzVOX2tpMHQyVVhiRDZEQmRqZ01BTjRnb2ZmTEZlRmVhU0lPMjA2bXhTQjdYSmItSnhHb0s?oc=5"
-     },
-     {
-      "press": "에듀프레스",
-      "title": "청와대ㆍ교육부 “대학 총장들에 학생총회 저지 공문 발송 사실 아냐”",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MTzN6bm50dG5XVXgzVXFPTEF1M1NJWUZwMzI1dC1UQ21mb3B5dEctWkhSUHcwbExBclVsR01lRDZ1TmJTRmRCOERMNHJqNkFRTnUtTUlHQVp3OWQ5algwWTFMYUQ4OEd4?oc=5"
-     },
-     {
-      "press": "굿모닝충청",
-      "title": "靑 “대학 총장들에게 공문 보냈다고? 전혀 사실 아냐”…수사 의뢰 예고",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zU1M1b0pUM29yZ1luS0tNd2MwMlp0WXl6SERkc2xHWnFCWDF4dFl0ZE51OWVDX1ZKdEc4ajNjbVE3WFVqczRxbTJtQkN0SWVmWDRUNnJWSlIxWFZiX3o0SGx1MTFxcGdUYXpUQ19QRkE?oc=5"
-     },
-     {
-      "press": "미디어스",
-      "title": "청와대 \"'대학총장 학생총회 저지 공문' 받글 수사의뢰\"",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xZ1MxdHR2RHNXZnVLcHdZMXNlWG14MHY1VWZfRDNhSndGRjFSR1hQdnlmU2cwWjJmczhFRGhjTHhlY19jbDE5LTFFUElaVW9RbzFlc0s2aXNxMktRemhBSW9ibzhLZEhKU0g5RQ?oc=5"
-     },
-     {
-      "press": "OBC 뉴스",
-      "title": "靑 “가짜뉴스, 수사 의뢰”...“대학 총장들에 학생총회 막아라” 공문?",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NODh2clI5aWRaNWJ5WWltN051eWs4TWZFOWxhNWFMTzctNlZKY2U2VXVLb3JQVDlpb2pNR2kxLU5HblhOR2c5VXZ2VHo0U2VQX0VpYkNUR3pjUE9qMFBLYlQxRWpINmt2aWc?oc=5"
+      "press": "스트레이트뉴스",
+      "title": "[스트레이트뉴스 여론조사] 차기 대선 적합도 오세훈 23.2%, 2위권과 격차 두 자릿수",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ta283REI1SnQteVlXWjk5MW9ESHJaVmFDWTcwY1VnX3BYWndTYkRmMm14OGxmZXdPVFBhVmd1dXp5Tlpza25ZQ2x4c3RqakY5dEJMUTltTTA2Q3FaZ0ZPNFFnckM3eDhINjF1YnFEZEpBc1XSAXdBVV95cUxQcVhWVFpuWGR0QW9EQXdqbE80OWVObk9XVWcyVjdQWGZOTlhmRm9rOVhkN2NFWjkxNWJyNk5CU2NtVVhGV3hsTEFVaVZTUnA4MzVCZjlaWkpyb0pUUkJ5dkwwNXNjZ1pfS2M4MzVNQXN0MWFDaWZ0UQ?oc=5"
      }
     ]
    }
   },
   {
-   "title": "업무 파악했냐는 李 질문에…한준호 “계곡정비 목표 거의 달성”",
-   "source": "동아일보",
-   "url": "https://n.news.naver.com/article/020/0003773151",
-   "published_at": "2026-12-29T12:25:12+09:00",
+   "title": "나경원 “교복 입고 탄핵 반대 집회 가겠다는 학생까지 경찰과 교육청이 사찰하나”⋯李대통령, 한준호 장관, 도교육감에 해명 요구",
+   "source": "강원일보",
+   "url": "https://n.news.naver.com/article/087/0001241580",
+   "published_at": "2026-12-30T13:16:13+09:00",
    "section_id": "100",
    "view_rank": 1,
    "selection": "정치",
-   "prep_error": "The read operation timed out"
-  },
-  {
-   "title": "가족들이 차려준 생일 축하 자리서 음주 말리는 아내 흉기로 찔러 살해한 60대 구속",
-   "source": "강원일보",
-   "url": "https://n.news.naver.com/article/087/0001241231",
-   "published_at": "2026-12-29T12:39:05+09:00",
-   "section_id": "102",
-   "view_rank": 1,
-   "selection": "경제·시사",
-   "prep_error": "The read operation timed out"
-  },
-  {
-   "title": "“사장님, 폐업하지 마세요”… 무인 문구점 몰래 청소한 12세 초등생 표창",
-   "source": "조선비즈",
-   "url": "https://n.news.naver.com/article/366/0001214618",
-   "published_at": "2026-12-29T14:10:10+09:00",
-   "section_id": "102",
-   "view_rank": 1,
-   "selection": "경제·시사",
-   "prep_error": "The read operation timed out"
-  },
-  {
-   "title": "주호영, 장동혁에 대표직 사퇴 요구…\"비대위로 대동단결\"",
-   "source": "이데일리",
-   "url": "https://n.news.naver.com/article/018/0006432047",
-   "published_at": "2026-12-29T09:06:13+09:00",
-   "section_id": "100",
-   "view_rank": 1,
-   "comment_count": 762,
-   "comment_agree": 193,
-   "comment_disagree": 41,
-   "division_balance": 0.350427,
-   "division_score": 1.913188,
-   "selection": "찬반 쟁점",
-   "summary": "6선 주호영 국민의힘 의원이 장동혁 대표를 향해 당 대표직 사퇴와 비상대책위원회 구성을 요구하고 나섰다. 주 의원은 29일 자신의 페이스북에 ‘장동혁 대표, 광야에서…",
-   "summary_long": "6선 주호영 국민의힘 의원이 장동혁 대표를 향해 당 대표직 사퇴와 비상대책위원회 구성을 요구하고 나섰다. 주 의원은 29일 자신의 페이스북에 ‘장동혁 대표, 광야에서 행군 말고 비대위에서 대동단결(大同團結)합시다!’는 제하 글을 올려 이같이 당부했다. 그는 “국민의힘이 이재명 정권의 폭거를 막지 못하는 것은 의석 부족 때문만은 아니다”라며 “의석보다 더 부족한 것이 하나로 뭉친 힘”이라고 지적했다.\n\n주 의원은 최근 조희대 대법원장 탄핵소추 규탄을 외치는 청년들의 움직임을 거론하며, “장 대표께서 청년들과 함께 걸은 뜻을 모르는 바 아니다”라면서도 “지도자의 일은 함께 걷는 것으로 끝나지 않는다. 주 의원은 2016년 총선 당시 공천권을 둘러싼 대통령과 당 대표의 충돌이 당내 분열과 이후 총선 연패의 출발점이 됐다고 지적했다. 끝으로 “당 대표직을 내려놓고 비대위의 길을 열어달라”며 “그 결단이 당을 살리고 장 대표를 더 큰 정치인으로 만드는 길이다.",
+   "summary": "속보=국민의힘 나경원 의원이 30일 중·고등학생들의 조희대 대법원장 탄핵 반대 집회 참여 의사를 경찰과 도교육청이 파악하고 이를 교육감 등에게 보고했다는 의혹을 제기하며…",
+   "summary_long": "“경찰 정보과, 학생 참여 의사 파악해 도교육감까지 보고” 주장. 속보=국민의힘 나경원 의원이 30일 중·고등학생들의 조희대 대법원장 탄핵 반대 집회 참여 의사를 경찰과 도교육청이 파악하고 이를 교육감 등에게 보고했다는 의혹을 제기하며 경찰과 교육당국을 강하게 비판했다. 나 의원은 이날 사회관계망서비스(SNS)를 통해 강원특별자치도교육청이 의원실에 제출한 단체 대화방 원문을 공개하며, 경찰 정보과가 학생들의 집회 참여 동향을 파악하고 도교육청에 전달한 정황이 드러났다고 주장했다.\n\n문제가 된 대화 내용에는 춘천경찰서 정보과 명의로 “‘조희대 탄핵 반대 청소년 교복 행진’에 강원 학생들이 26일 아침 현재 20~30명 참여 의사를 밝혔다”는 취지의 보고가 담긴 것으로 전해졌다. 나 의원은 “무슨 시국사범 이야기인 줄 알았다”며 “교복을 입고 집회에 가겠다는 중·고등학생들이 언제부터 경찰 정보과의 관심 대상이 됐느냐”고 지적했다. 특히 경찰이 학생들의 집회 참여 의사를 도교육청에 전달한 데 이어 도교육청이 별도 대화방을 개설하고 참여 학생 현황을 파악하도록 했다는 점을 문제 삼았다.",
    "quotes": [
-    "우리 당 당원끼리, 지지자들끼리 멱살잡이 하는 것을 방치하지 말라. 대권, 당권, 권력이 대단해 보여도 지나고 나면 다 한줌에 불과하다",
-    "생각이 다른 사람은 모두 흙탕물인가. 정당은 생수 공장이 아니다. 물을 감별하는 것이 아니라 물줄기를 모아 큰 강을 만드는 것이 정치",
-    "늦어도 내년 봄까지 총선 준비 체제를 갖추고, 당내 갈등을 조정하는 동시에 공정한 공천을 준비할 비상대책위원회를 출범시켜야 한다"
+    "그동안 국무회의에서 경찰청장 등 수사기관 수장들을 앉혀놓고 수첩에 받아 적게 했던 대통령은 왜 지금까지 침묵하고 있느냐",
+    "‘조희대 탄핵 반대 청소년 교복 행진’에 강원 학생들이 26일 아침 현재 20~30명 참여 의사를 밝혔다",
+    "미안해하고 미안해해야 할 어른들이 뒤에서 몇 명이나 가는지 알아보고, 가겠다는 아이를 못 가게 주저앉혔다"
+   ],
+   "press": "강원일보",
+   "photo": "02.jpg",
+   "quoted": {
+    "quote": "그동안 국무회의에서 경찰청장 등 수사기관 수장들을 앉혀놓고 수첩에 받아 적게 했던 대통령은 왜 지금까지 침묵하고 있느냐",
+    "n": 6,
+    "verified": 0,
+    "items": [
+     {
+      "press": "강원일보",
+      "title": "나경원 “교복 입고 탄핵 반대 집회 가겠다는 학생까지 경찰과 교육청이 사찰하나”⋯李대통령, 한준호 장관, 도교육감에 해명 요구",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZMG9sejhIc29oTi1hMXlCdk96bEJuNlB0a1J5QXFCZXVEODVZVkRnQ3hkb0htSC1sSTFPYzgxUW5OZ1pOV0dqRVpNbVk5SHNUdGV2ZGJ4QkJZZTQ?oc=5"
+     },
+     {
+      "press": "뉴시스",
+      "title": "나경원 \"중·고생 교복집회, 교육감에 보고?…학생 사찰, 누가 지시했나\"",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VSmNrVmtaYWMyUk0wT1VzUlk3U0xYSTduWmFDdVdPVDhaWXo4ZEdFMkp6Uk5lVFRCeVFlQUpPSDN0X0lsOC1wNEpZbk1xVlNoVmgzaHZlRTBkWlJhWThEa9IBeEFVX3lxTE1OVXVaMHpIMmFnYkN5VnJVNzkzMUtsS1NzQUpkQTlnMV8zR2FuWjY0OTg0WXN3eUhqVGxlQ0VFNFJhc3NwTnU1a2x6WmtJV1JvWHJPMldvMVRJb3lhaV9ScUVObUtQSEhCa3ZrRDRXSGgzWGpQTTQ5WA?oc=5"
+     },
+     {
+      "press": "에너지경제신문",
+      "title": "경찰 ‘교복집회’ 사찰 의혹…나경원 “한준호 누가 시켰나”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tTEZuVXljZm9jdTJDNEp4YmVDdWRtNDVvanhicG1CMHVtTkVIazZVbzlld2ozMHpvNFhpbkxUdjNRbjV4Yld4b0JrMFZUMDIwVTE1Q3VWRDdVUW8?oc=5"
+     },
+     {
+      "press": "매일신문",
+      "title": "교복행진 하루 전 교육청 대화방엔 \"경찰서에서 연락 와\"…나경원 \"무슨 시국사범 얘긴 줄\"",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE93ZGRra3p5TnloVGRiMkg3bWJlVEt6V21jblFyanBPajlmMGxZTWNxQWV1YnFtV1I0V0pNS3dJX05KS0xoTzJmaXdNMmNaZDBpSFh4bm55TVJrdXBHaVVXeFFB?oc=5"
+     },
+     {
+      "press": "에브리뉴스 EveryNews",
+      "title": "나경원 “강원교육청 ‘민주시민교육’ 담당 장학사, 중·고생 교복집회 참여하겠다는 학생 사찰했다”",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HMjV5S3BMTjhhdmM2Q1l1YWh6R0paZjVsNjQ1c2YyMk5idHpscmhrc2JfclF1NlJIY1dPREtSaXpHNmg2c1dBT19fa0pHMEZ1Vi1rczQwaF9uNWhuRDYyMDNCaF9BVms5SkRDQUp3?oc=5"
+     },
+     {
+      "press": "최보식의언론",
+      "title": "강원교육청 대화방에 드러난 경찰-교육청의 '집회 중고생 사찰 의혹'!",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfNi1Cck1FMm01MHltbFBSdmktLXZjUW5mYlA2Z01kMkNud1pnUWxGcHJ3UVdoVDRwQ2ROaHA1MDBQOGt2NkVqOW1XV3c1UThJSWhFYUVFQ2FwRWQwM3NJMjNHQzfSAWhBVV95cUxPNmIwbmRGNUdhcHhoakRwV0hxd1R5aXA2RVF0bkp2a2hGaHdQRW1icWIzdzJsbk41RDJWZnpLdzN1QUl1OFlvVEpGY1dFNWg3clNBYTFIQWhkNndFNV81NnJRTzl5cktaQw?oc=5"
+     }
+    ]
+   }
+  },
+  {
+   "title": "“경북대 상여자” 환호 터졌다…5000명 붙잡은 그녀의 ‘가오’",
+   "source": "중앙일보",
+   "url": "https://n.news.naver.com/article/025/0003576140",
+   "published_at": "2026-12-30T10:00:53+09:00",
+   "section_id": "102",
+   "view_rank": 1,
+   "selection": "경제·시사",
+   "summary": "경북대 학생들은 지난 29일 조희대 대법원장 탄핵소추안의 국회 가결을 규탄하는 결의안을 압도적인 찬성으로 채택했다. 먼저 허 씨는 “현재 여기 앉아 계시는 모든 분이…",
+   "summary_long": "경북대 학생들은 지난 29일 조희대 대법원장 탄핵소추안의 국회 가결을 규탄하는 결의안을 압도적인 찬성으로 채택했다. 종강과 살을 에는 추위에도 5700여명이 모인 이날 투표를 앞두고 퇴장하려는 학생들에게 참여를 호소한 여대생의 발언이 온라인에서 화제가 되고 있다. 먼저 허 씨는 “현재 여기 앉아 계시는 모든 분이 아시다시피 경북대 총학에서 진행하는 학생총회는 전국 대한민국 모두의 관심을 받고 있다”며 전국 최대 규모의 학생들이 참석한 이 날 총회에 쏠린 관심을 언급했다.\n\n허 씨는 “그래서 나가시는 학우분들은 다시 한 번만 생각해주시고, 실무진이 인원수를 세기 위해 자리를 채워달라고 할 때 조금만 빨리 엉덩이 움직여서 줄을 맞춰달라”고 자리를 떠나려는 학생들에게 당부했다. 28일 오후 대구 북구 경북대 대운동장에서 열린 학생총회에 참석한 학생들이 '대법원장 탄핵소추안 가결 규탄 결의의 건' 등 안건을 거수로 표결하는 것에 대해 손 피켓을 들어 찬성 의사를 밝히고 있다. 한편 이날 경북대 학생총회에는 소집을 시작한 지 50분 만인 오후 7시 20분쯤 이미 정족수인 2000명을 넘겼지만, 입장하려는 학생들의 대기 줄이 길게 이어지면서 실제 개회는 약 2시간 30분 뒤인 오후 10시쯤 이뤄졌다.",
+   "quotes": [
+    "‘5500명 넘게 들어와서 시작했는데 ‘3000 몇 명이 이렇게 투표했습니다. 그렇게 해서 투표율 몇 퍼센트 나왔습니다’ 하면 너무 ‘가오’가 상할 것 같다",
+    "그래서 나가시는 학우분들은 다시 한 번만 생각해주시고, 실무진이 인원수를 세기 위해 자리를 채워달라고 할 때 조금만 빨리 엉덩이 움직여서 줄을 맞춰달라",
+    "현재 여기 앉아 계시는 모든 분이 아시다시피 경북대 총학에서 진행하는 학생총회는 전국 대한민국 모두의 관심을 받고 있다"
+   ],
+   "press": "중앙일보",
+   "photo": "03.jpg",
+   "quoted": {
+    "quote": "그래서 나가시는 학우분들은 다시 한 번만 생각해주시고, 실무진이 인원수를 세기 위해 자리를 채워달라고 할 때 조금만 빨리 엉덩이 움직여서 줄을 맞춰달라",
+    "n": 5,
+    "verified": 0,
+    "items": [
+     {
+      "press": "MSN(재배포)",
+      "title": "경북대 학생총회에 나타난 ‘상여자’…“가오 상하게 하지 맙시다”",
+      "link": "https://www.msn.com/ko-kr/news/other/%EA%B2%BD%EB%B6%81%EB%8C%80-%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C%EC%97%90-%EB%82%98%ED%83%80%EB%82%9C-%EC%83%81%EC%97%AC%EC%9E%90-%EA%B0%80%EC%98%A4-%EC%83%81%ED%95%98%EA%B2%8C-%ED%95%98%EC%A7%80-%EB%A7%99%EC%8B%9C%EB%8B%A4/ar-AA2kCJox"
+     },
+     {
+      "press": "한국경제",
+      "title": "\"가오가 상할 것 같다\"…경북대 총회 달군 24학번 '상여자'",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuMjJxbGZ4WUNxUi1KUWh2d3pGQi1XaHhRblVuZ01pT2JwMFFSaEgyZmZHR3RweTgyUWRVdlpxV1JLWmlyRnA4QmFNMW9GZ0JXbVlYZXBHUGV2QQ?oc=5"
+     },
+     {
+      "press": "매일신문",
+      "title": "\"이러면 너무 가오 상하잖아요\"…경북대 5천여명 발길 잡은 여학생의 한마디",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzdmYtNTdGaVU5MEttSWFqX3dLZFgyb3EtRlNWdlNoQlB0ZEJidWExdi1qa2lhSFFTcU4zUFJBYmlnYmxGcmpKMlVMaE1nLU5VRnRwWVRUYU1vZjZqMGNyd1Vn?oc=5"
+     },
+     {
+      "press": "중앙일보",
+      "title": "“경북대 상여자” 환호 터졌다…5000명 붙잡은 그녀의 ‘가오’",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQYTdjZ0tSVk96cVk3eFV0Ylh5bXRva2Q1QU96R0VRQVNVbFAzNTJBU3JldGxpeWRBS3FDcGFIY3FNajVmdW8wbW9ranpDM2hwNkpfdmZ3?oc=5"
+     },
+     {
+      "press": "문화일보",
+      "title": "“솔직히 가오 상할 것 같다” 경북대 뒤흔든 테토녀의 한 마디",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1MajFoNVNrR0lNeWgzNGRFaTRzY2c5T0RjeTEyMl9DWG8wdC1lVmt0c3dFSEJSWVhYNlBGRXl6TktwWTUxTExSaEl6NDE5NDlL?oc=5"
+     }
+    ]
+   }
+  },
+  {
+   "title": "\"경북대 테토녀\" 학생들 5000명 멈췄다…박수 쏟아진 연설",
+   "source": "이데일리",
+   "url": "https://n.news.naver.com/article/018/0006432769",
+   "published_at": "2026-12-30T13:16:14+09:00",
+   "section_id": "102",
+   "view_rank": 1,
+   "selection": "경제·시사",
+   "summary": "허씨, 퇴장하는 학생들에 \"가오 상할 것 같다\" 경북대 학생들이 조희대 대법원장 탄핵소추안의 국회 가결을 규탄하는 결의안을 찬성으로 채택한 가운데, 학생총회에 모인…",
+   "summary_long": "경북대 학생총회서 '탄핵 규탄 결의' 가결. 허씨, 퇴장하는 학생들에 \"가오 상할 것 같다\" 경북대 학생들이 조희대 대법원장 탄핵소추안의 국회 가결을 규탄하는 결의안을 찬성으로 채택한 가운데, 학생총회에 모인 5000여 명의 학생 앞에서 투표 참여를 호소한 여대생의 발언이 온라인에서 화제가 되고 있다. 이날 허씨는 “현재 여기 앉아계시는 모든 분들이 아시다시피 경북대 총학에서 진행하는 학생총회는 전국 대한민국 모두의 관심을 받고 있다”고 운을 뗐다.\n\n허씨는 “어떻게 고급스럽게 말할지 몰라서 그냥 솔직하게 말하면”이라면서 “5500명 넘게 들어와서 시작했는데 ‘3000 몇 명이 이렇게 투표했습니다. 해당 게시글을 본 누리꾼들은 “경북대 선배로서 후배들이 자랑스럽다”, “힘찬 응원을 보낸다”, “대구여자 맞네”, “학생들의 열정에 나도 뜨거워진다” 등의 반응을 보였다. 한편 대구 거점국립대인 경북대 총학생회는 28일 오후 7시 20분쯤 이미 정족수인 2000명을 넘겼지만, 입장하려는 학생들의 대기 줄이 길게 이어지면서 실제 개회는 약 2시간 30분 뒤인 오후 10시쯤 이뤄졌다.",
+   "quotes": [
+    "5500명 넘게 들어와서 시작했는데 ‘3000 몇 명이 이렇게 투표했습니다. 그렇게 해서 투표율 몇% 나왔습니다’ 하면 너무 가오가 상할 것 같다",
+    "현재 여기 앉아계시는 모든 분들이 아시다시피 경북대 총학에서 진행하는 학생총회는 전국 대한민국 모두의 관심을 받고 있다",
+    "저희 학교 SNS에 올라온 학생총회 출석 인원은 5589명이다. 그런데 지금 많은 분들이 피켓을 들고 퇴장하고 있다"
    ],
    "press": "이데일리",
-   "photo": "05.jpg",
+   "photo": "04.jpg",
    "quoted": {
-    "quote": "생각이 다른 사람은 모두 흙탕물인가. 정당은 생수 공장이 아니다. 물을 감별하는 것이 아니라 물줄기를 모아 큰 강을 만드는 것이 정치",
-    "n": 4,
+    "quote": "5500명 넘게 들어와서 시작했는데 ‘3000 몇 명이 이렇게 투표했습니다. 그렇게 해서 투표율 몇% 나왔습니다’ 하면 너무 가오가 상할 것 같다",
+    "n": 7,
     "verified": 0,
     "items": [
      {
       "press": "이데일리",
-      "title": "주호영, 장동혁에 대표직 사퇴 요구…\"비대위로 대동단결\"",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVFB0Mkc1RzRMY1JDSUY0a2NJVGFvb2o5MVdVYlhBQ3d5ZkVOY3Z3M2tIZDM0bHA0VlRfeGoxX3pRYlFXZDZGaHotY2pOaTczYzYybjBNZmQzNlBNUFlTVENRRTdxM3AyMy1aZDBRNEZtSUI0Z2lqRlNzY2tYWjVyUA?oc=5"
-     },
-     {
-      "press": "www.hidomin.com",
-      "title": "6선 주호영, 장동혁에 공개 사퇴 요구…\"대표직 내려놓고 비대위 길 열어라\"",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01dUpGVFVqcjM0UW1oWXh6TnJ5eWhKbGxNa3BQZEhPT3Vodi0zcU1aT25MUzB6S1lhUEVNU1o2WTUxaWw1RmtnWml0c2dDTUxiWk1rVlNrdUdMc0hOMTIzQ3dJQlp5NVg0dEE?oc=5"
+      "title": "\"경북대 테토녀\" 학생들 5000명 멈췄다…박수 쏟아진 연설",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOay1xWTkzQ1EtamxiT25FUWVBU3l6UWo3UWlmUWQtMGljaHdvOVY5U0lIbUlubjBNOURpQXI0bVR4aTQ1ek03VHlmU3BwdTJKU3VNYUwyUVZEMkFUR3luLXhQTzNqSHVGNU9hZE5LalRCSHNDejczaWlScUxZZ0dCTg?oc=5"
      },
      {
       "press": "시사저널",
-      "title": "주호영, 장동혁에 대표직 사퇴 요구…“비대위의 길 열어달라”",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11VERtakFBeVp5VXdpSGFuaDFmQ09NM2h6emhMVnpqUTV6WUI2OXdhSUpzVk9tM0hqWG1BOVJ1QVVEamNGWVZybVVIUkhGRW4yUVpkWWtHeUxuNmxVb1YzTGRRQ0wyZ095cjJsVnFJb9IBc0FVX3lxTE1xakJrYnVNVTBwTDRmSW9VM2dLSlZwamRXLW5vQWNKSEhEMFdfdlZ0MXo0YlVFMGRZUFhuOElLd3pPcFRjamFubGNBRHFjc1dJc0pONmxpOWhjRFVOMnFmaHZzM2s2aWZUWFZlcFBxWE41SXM?oc=5"
+      "title": "“기득권 지키러 나왔나? 아니지예”…5746명 모인 경북대생들의 외침",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CX2N5NF9KZHNJY000SEF3dktUZlBQY1N0RjZJcHpVc0ljd0VUMjJteTE3VzB0WUZ1SVRnOXJQR25tYUpsc2pxcTRlMm9NNGVESld1ekNUNHFuZTktV3FxRFlyNV9XYkl0SVRJN1hTa9IBc0FVX3lxTE1hb3R3emlGRkN2ZEk5QV9XSG82MFRNcjBvbzZGTE9mcnBOWFp5Vk05R0o3cTVkZnZWb0pqSFlQc1pYVkJFMWZUZFNiVE1tTEloNTVvZVI4Y2tIdXYtYVM3LURVbkc1eHR1YTRzRl91MWpvb28?oc=5"
      },
      {
-      "press": "경기일보",
-      "title": "장동혁에 잇따른 당내 직격탄…김무성 ‘대사면령’, 주호영·배현진 ‘자진 사퇴’",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zMHFLelZoSm9mTnFNdGhLbnFNWTh3N2VMOGRISDNmR1laVzZLa3cyNEVlQmExSmcwbDBPcW82QTNuM1NlRWZKLXhsUENNdUdIRG1ac255dHJlOU0?oc=5"
+      "press": "주간조선",
+      "title": "경북대 학생총회에 나타난 ‘상여자’…“가오 상하게 하지 맙시다”",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEZWV5ZEZfQ244ZHRJRHRfQVJ3dGlyYXl6WWVjUU5jbWxRbFE2VExVZ3NCZU1hODZIZTJMMF96WHNHaDZidkdIZEZLYXh0dS1YQzBvN3hNUkh3bklBS3kzRGtXVWI5X09GbS1r?oc=5"
+     },
+     {
+      "press": "한국경제",
+      "title": "\"가오가 상할 것 같다\"…경북대 총회 달군 24학번 '상여자'",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuMjJxbGZ4WUNxUi1KUWh2d3pGQi1XaHhRblVuZ01pT2JwMFFSaEgyZmZHR3RweTgyUWRVdlpxV1JLWmlyRnA4QmFNMW9GZ0JXbVlYZXBHUGV2QQ?oc=5"
+     },
+     {
+      "press": "파이낸셜뉴스",
+      "title": "\"5500명 왔는데 3000명만 투표하면 가O 상해\"…경북대 '테토녀' 화제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DVlRvSWhtWENkZ243MG01Q05uWWZmVm5idjdWSG5ualhfV1FzM1FodzJLTm5iM1ZwQXpnbUtKOVdFWjlhc25YNEZ3Um9sVDZlOWstWFJGR1ZTQQ?oc=5"
+     },
+     {
+      "press": "문화일보",
+      "title": "“솔직히 가오 상할 것 같다” 경북대 뒤흔든 테토녀의 한 마디",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1MajFoNVNrR0lNeWgzNGRFaTRzY2c5T0RjeTEyMl9DWG8wdC1lVmt0c3dFSEJSWVhYNlBGRXl6TktwWTUxTExSaEl6NDE5NDlL?oc=5"
      }
     ]
    }
   },
   {
-   "title": "張, '사면통한 韓복당' 요구에 \"썩은 말뚝 못받아…죗값 치러야\"",
-   "source": "연합뉴스",
-   "url": "https://n.news.naver.com/article/001/0016525374",
-   "published_at": "2026-12-29T12:00:12+09:00",
+   "title": "\"장동혁, 올해 거짓말 챔피언…한준호 압도\" 조갑제 일침",
+   "source": "TV조선",
+   "url": "https://n.news.naver.com/article/448/0000660561",
+   "published_at": "2026-12-30T11:07:48+09:00",
    "section_id": "100",
-   "view_rank": 2,
-   "comment_count": 957,
-   "comment_agree": 275,
-   "comment_disagree": 33,
-   "division_balance": 0.214286,
-   "division_score": 1.228573,
+   "view_rank": 5,
+   "comment_count": 269,
+   "comment_agree": 190,
+   "comment_disagree": 53,
+   "division_balance": 0.436214,
+   "division_score": 2.397942,
    "selection": "찬반 쟁점",
    "prep_error": "The read operation timed out"
   },
   {
-   "title": "이 대통령 “서울 사무실·집 비라고 공공기관 이전”",
-   "source": "KBS",
-   "url": "https://n.news.naver.com/article/056/0012321909",
-   "published_at": "2026-12-29T08:51:20+09:00",
+   "title": "‘장동혁 사퇴’ 연판장 돌리나…의원들 접촉하는 주호영에 주목",
+   "source": "동아일보",
+   "url": "https://n.news.naver.com/article/020/0003773502",
+   "published_at": "2026-12-30T14:59:11+09:00",
    "section_id": "100",
    "view_rank": 1,
-   "comment_count": 715,
-   "comment_agree": 250,
-   "comment_disagree": 30,
-   "division_balance": 0.214286,
-   "division_score": 1.208219,
+   "comment_count": 1248,
+   "comment_agree": 390,
+   "comment_disagree": 81,
+   "division_balance": 0.343949,
+   "division_score": 2.117687,
    "selection": "찬반 쟁점",
-   "prep_error": "The read operation timed out"
+   "summary": "장동혁 대표, 주호영 의원 국민의힘 내에서 장동혁 대표의 사퇴와 비상대책위원회 전환, 조기 전당대회 개최 등의 요구가 이어지는 가운데, 당내 최다선인 주호영 의원이 장…",
+   "summary_long": "장동혁 대표, 주호영 의원 국민의힘 내에서 장동혁 대표의 사퇴와 비상대책위원회 전환, 조기 전당대회 개최 등의 요구가 이어지는 가운데, 당내 최다선인 주호영 의원이 장 대표 거취와 관련한 개별 의원들의 의사를 파악하고 있는 것으로 알려졌다. 주 의원은 공개적으로 대표의 사퇴를 주장해왔는데, 당 내에서는 주 의원의 의견에 동조하는 현역 의원 숫자가 50명을 넘어설 경우 집단 행동이 본격화할 수 있을 것이란 전망도 나온다. 30일 복수의 국민의힘 관계자에 따르면 주 의원은 개별적으로 의원들에게 접촉해 현재 지도부의 거취 문제에 대한 의견을 청취 중인 것으로 알려졌다.\n\n다른 중진 의원도 “대표가 자리를 유지하려는 의지가 확고하지만, 비영남권 의원들이 나서서 먼저 분위기를 만들면 당의 주류인 영남권에서도 일정 부분 참여가 있고 그것이 지도부에 대한 압력이 될 수 있을 것”이라고 말했다. 당 내 의원들의 의견을 규합하는 과정에서 50~60명 이상의 의원이 총의를 모을 경우 연판장 작성과 같은 장 대표의 사퇴 혹은 비대위 전환을 요구하는 집단행동으로 이어질 수 있다는 관측도 나온다. 다른 중진 의원도 “의원 대다수가 영남권이거나 국민의힘에 유리한 지역구를 갖고 있기 때문에 대표의 거취보다는 본인의 공천 여부를 먼저 생각해서 나서지 않을 것”이라고 했다.",
+   "quotes": [
+    "대표가 자리를 유지하려는 의지가 확고하지만, 비영남권 의원들이 나서서 먼저 분위기를 만들면 당의 주류인 영남권에서도 일정 부분 참여가 있고 그것이 지도부에 대한 압력이 될 수 있을 것",
+    "의원 대다수가 영남권이거나 국민의힘에 유리한 지역구를 갖고 있기 때문에 대표의 거취보다는 본인의 공천 여부를 먼저 생각해서 나서지 않을 것",
+    "다들 눈치 보는 분위기가 아직은 다수라서 연판장이라 하면 누가 움직일 만한 사람이 있겠느냐"
+   ],
+   "press": "동아일보",
+   "photo": "06.jpg",
+   "quoted": {
+    "quote": "다들 눈치 보는 분위기가 아직은 다수라서 연판장이라 하면 누가 움직일 만한 사람이 있겠느냐",
+    "n": 2,
+    "verified": 0,
+    "items": [
+     {
+      "press": "동아일보",
+      "title": "‘장동혁 사퇴’ 연판장 돌리나…의원들 접촉하는 주호영에 주목",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZYmV5OWpYMjdLcUt6ekZfV0NUZHpSeU5VWmtaUzIwUkYwZlBDaUllR0pPVU84b093M19rQ2FnYlYyeDFSUU16SkhiMGJGbHFkc1pINndZOXNZLTBHencwc2VoNURyMFdGeExYV3MzUnJRVjVORzhB0gFmQVVfeXFMT252cWljRm40dmllT3V0eGVQLWxMQU92alIxNy1rZFZJQ2NxeS1pMzFvYWVlU1BneDNsc2NsTUpTMDNacEUwMTRlMThQQ2tvYktvREZqcV9HQlVtNl9CVUdXTTNpZjV3?oc=5"
+     },
+     {
+      "press": "동아일보",
+      "title": "野중진 ‘장동혁 사퇴’ 집단행동 움직임… 동조 의원 60명 넘어설땐 본격화 할듯",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LRWMtOFJvN19pb0NaRGVKdUs3OWVpOVJkUGc5M1Y0bWxfWEJqODFqTFRMNUFualA1NzhzdDEwVVpyZG1aNXIxQWNoZTJpYWhPdkFYcEFrZ1NWQ29zX3JnVnl3STI2QdIBZkFVX3lxTE1LRWMtOFJvN19pb0NaRGVKdUs3OWVpOVJkUGc5M1Y0bWxfWEJqODFqTFRMNUFualA1NzhzdDEwVVpyZG1aNXIxQWNoZTJpYWhPdkFYcEFrZ1NWQ29zX3JnVnl3STI2QQ?oc=5"
+     }
+    ]
+   }
+  },
+  {
+   "title": "‘장동혁 vs 한동훈’ 극한 대치에 오세훈 23.2% 차기 1위 독주 [여론 뒤집기]",
+   "source": "이데일리",
+   "url": "https://n.news.naver.com/article/018/0006432625",
+   "published_at": "2026-12-30T09:41:12+09:00",
+   "section_id": "100",
+   "view_rank": 2,
+   "comment_count": 616,
+   "comment_agree": 160,
+   "comment_disagree": 29,
+   "division_balance": 0.306878,
+   "division_score": 1.610198,
+   "selection": "찬반 쟁점",
+   "summary": "범보수 주자들의 지지율 합계는 50%를 넘어선 반면 범진보 주자들의 경우 10%대 지지율이 아예 없을 만큼 약세 현상이 뚜렷했다. 오세훈·장동혁·한동훈·이준석 등 범보수…",
+   "summary_long": "오세훈 23.2% - 장동혁 13.0% - 한동훈 12.3% - 김민석 9.5% - 조국 8.5% - 송영길 5.4% - 김부겸·정청래 3.9% - 이준석 2.5%(그외 인물 4.3%·없음 10.3%·잘 모르겠다 3.1%). 장동혁 국민의힘 대표와 무소속 한동훈 의원의 극한 충돌에 따른 반사이익을 누리는 모습이다. 이어 장동혁 대표 13.0%, 한동훈 12.3%, 김민석 민주당 대표 9.5%, 조국 조국혁신당 혁신정책연구원장 8.5% 등의 순으로 나타났다.\n\n범보수 주자들의 지지율 합계는 50%를 넘어선 반면 범진보 주자들의 경우 10%대 지지율이 아예 없을 만큼 약세 현상이 뚜렷했다. 여야 차기 주자들의 지지율을 전체적으로 합산하면 범보수의 강세 현상이 뚜렷했다. 오세훈·장동혁·한동훈·이준석 등 범보수 주자들의 차기 적합도 합계는 과반인 51.0%로 나타났다.",
+   "press": "이데일리",
+   "photo": "07.jpg"
   }
  ],
  "cards": [
@@ -178,139 +279,139 @@
    "kind": "cover",
    "label": "표지",
    "file": "01.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-30/01.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-30/01.png",
-   "pngBytes": 2165307,
-   "feed": "오늘의 뉴스 2026-12-30\n\n· 靑 \"대학 총장들에게 학생총회 저지 공문? SNS 유포 내용 전혀 사실 아냐\"\n· 업무 파악했냐는 李 질문에…한준호 “계곡정비 목표 거의 달성”\n· 가족들이 차려준 생일 축하 자리서 음주 말리는 아내 흉기로 찔러 살해한 60대 구속\n· “사장님, 폐업하지 마세요”… 무인 문구점 몰래 청소한 12세 초등생 표창\n· 주호영, 장동혁에 대표직 사퇴 요구…\"비대위로 대동단결\"\n· 張, '사면통한 韓복당' 요구에 \"썩은 말뚝 못받아…죗값 치러야\"\n· 이 대통령 “서울 사무실·집 비라고 공공기관 이전”"
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-31/01.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-31/01.png",
+   "pngBytes": 2014535,
+   "feed": "오늘의 뉴스 2026-12-31\n\n· 차기 대통령감 물었더니…오세훈 23.2% 오차범위 밖 선두\n· 나경원 “교복 입고 탄핵 반대 집회 가겠다는 학생까지 경찰과 교육청이 사찰하나”⋯李대통령, 한준호 장관, 도교육감에 해명 요구\n· “경북대 상여자” 환호 터졌다…5000명 붙잡은 그녀의 ‘가오’\n· \"경북대 테토녀\" 학생들 5000명 멈췄다…박수 쏟아진 연설\n· \"장동혁, 올해 거짓말 챔피언…한준호 압도\" 조갑제 일침\n· ‘장동혁 사퇴’ 연판장 돌리나…의원들 접촉하는 주호영에 주목\n· ‘장동혁 vs 한동훈’ 극한 대치에 오세훈 23.2% 차기 1위 독주 [여론 뒤집기]"
   },
   {
    "no": 2,
    "kind": "point",
    "label": "뉴스 01",
    "file": "02.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-30/02.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-30/02.png",
-   "pngBytes": 2148598,
-   "title": "靑 \"대학 총장들에게 학생총회 저지 공문? SNS 유포 내용 전혀 사실 아냐\"",
-   "summary": "김성완 청와대 대변인은 29일 청와대 출입기자들에게 보낸 공지에서 \"최근 SNS에서 유포 중인 '대학총장들에게 공문을 보낸 청와대' 등 관련 내용은 전혀 사실이…",
-   "summary_long": "김성완 청와대 대변인은 29일 청와대 출입기자들에게 보낸 공지에서 \"최근 SNS에서 유포 중인 '대학총장들에게 공문을 보낸 청와대' 등 관련 내용은 전혀 사실이 아니다\"라고 밝혔다. 김성완 대변인은 \"청와대는 이같은 가짜뉴스나 허위사실 유포에 대해 수사 의뢰할 예정\"이라며 \"앞으로도 허위정보로 사회 혼란을 야기하는 행위에 대해 엄정 대응할 방침\"이라고 밝혔다. 청와대는 지난 28일에도 \"SNS상이나 유튜브에서 소통 행사와 관련해 왜곡하는 주장이 많이 나오고 있다\"며 \"허위 조작뉴스에 대해 엄중 경고하고 향후 반복될 경우 강력한 법적 검토도 하겠다\"고 경고했다.\n\n앞서 이 대통령은 29일 오전 자신의 엑스(X, 옛 트위터)에 <\"정부 달러 강제 매각·환전 규제\" 가짜뉴스 유포자 등 7명 송치> 뉴시스 기사 이미지를 공유하며 \"고의적인 가짜뉴스는 민주주의를 파괴하는 중범죄\"라며 \"경찰청에 가짜뉴스 전담수사팀을 대폭 보강하고 신속 엄정하게 수사하여 일벌백계하도록 지…",
-   "press": "미디어오늘",
-   "source": "미디어오늘",
-   "link": "https://n.news.naver.com/article/006/0000139495",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-31/02.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-31/02.png",
+   "pngBytes": 2007455,
+   "title": "차기 대통령감 물었더니…오세훈 23.2% 오차범위 밖 선두",
+   "summary": "차기 대선 후보 적합도 조사에서 오세훈 서울시장이 23.2%, 국민의힘 장동혁 대표가 13.0%, 무소속 한동훈 의원이 12.3%, 더불어민주당 김민석 대표가 9.5%를…",
+   "summary_long": "국민의힘 장동혁 대표와 오세훈 서울시장이 22일 국회도서관에서 열린 서울시당 광역·기초의원 워크숍에서 국기에 경례하고 있다. 차기 대선 후보 적합도 조사에서 오세훈 서울시장이 23.2%, 국민의힘 장동혁 대표가 13.0%, 무소속 한동훈 의원이 12.3%, 더불어민주당 김민석 대표가 9.5%를 기록했다. 여론조사기관 조원씨앤아이가 스트레이트뉴스 의뢰로 지난 26~28일 전국 유권자 2001명을 대상으로 대선 후보로서 적합도를 물었더니 오 시장이 오차범위 밖에서 가장 많은 응답을 받았다.\n\n조국혁신당 조국 혁신정책연구원장은 8.5%, 민주당 송영길 의원은 5.4%, 김부겸 전 국무총리와 정청래 민주당 의원은 각각 3.9%, 이준석 개혁신당 의원은 2.5%로 집계됐다. 오 시장은 지난 11월 28~30일 실시된 동일 조사에서 응답률 18.6%, 12월 12~14일 조사에선 21.0%, 이번 조사에서 23.2%를 기록하며 상승세가 지속되고 있다. 조원씨앤아이 측은 \"오세훈 시장이 보수층과 국민의힘 지지층뿐 아니라 2030세대와 중도층에서도 상대적으로 높은 적합도를 기록하고 있다는 점이 눈에 띈다\"면서도 차기 대선까지 상당한 시간이 남아 있는 만큼 현재의 후보 적합도를 실제 대선 경쟁력으로 해석하기는 이르다고 분석했다.",
+   "press": "부산일보",
+   "source": "부산일보",
+   "link": "https://n.news.naver.com/article/082/0001414110",
    "selection": "정치",
-   "feed": "뉴스 01. 靑 \"대학 총장들에게 학생총회 저지 공문? SNS 유포 내용 전혀 사실 아냐\"\n\n김성완 청와대 대변인은 29일 청와대 출입기자들에게 보낸 공지에서 \"최근 SNS에서 유포 중인 '대학총장들에게 공문을 보낸 청와대' 등 관련 내용은 전혀 사실이 아니다\"라고 밝혔다. 김성완 대변인은 \"청와대는 이같은 가짜뉴스나 허위사실 유포에 대해 수사 의뢰할 예정\"이라며 \"앞으로도 허위정보로 사회 혼란을 야기하는 행위에 대해 엄정 대응할 방침\"이라고 밝혔다. 청와대는 지난 28일에도 \"SNS상이나 유튜브에서 소통 행사와 관련해 왜곡하는 주장이 많이 나오고 있다\"며 \"허위 조작뉴스에 대해 엄중 경고하고 향후 반복될 경우 강력한 법적 검토도 하겠다\"고 경고했다.\n\n앞서 이 대통령은 29일 오전 자신의 엑스(X, 옛 트위터)에 <\"정부 달러 강제 매각·환전 규제\" 가짜뉴스 유포자 등 7명 송치> 뉴시스 기사 이미지를 공유하며 \"고의적인 가짜뉴스는 민주주의를 파괴하는 중범죄\"라며 \"경찰청에 가짜뉴스 전담수사팀을 대폭 보강하고 신속 엄정하게 수사하여 일벌백계하도록 지…\n\n출처: 미디어오늘 / https://n.news.naver.com/article/006/0000139495"
+   "feed": "뉴스 01. 차기 대통령감 물었더니…오세훈 23.2% 오차범위 밖 선두\n\n국민의힘 장동혁 대표와 오세훈 서울시장이 22일 국회도서관에서 열린 서울시당 광역·기초의원 워크숍에서 국기에 경례하고 있다. 차기 대선 후보 적합도 조사에서 오세훈 서울시장이 23.2%, 국민의힘 장동혁 대표가 13.0%, 무소속 한동훈 의원이 12.3%, 더불어민주당 김민석 대표가 9.5%를 기록했다. 여론조사기관 조원씨앤아이가 스트레이트뉴스 의뢰로 지난 26~28일 전국 유권자 2001명을 대상으로 대선 후보로서 적합도를 물었더니 오 시장이 오차범위 밖에서 가장 많은 응답을 받았다.\n\n조국혁신당 조국 혁신정책연구원장은 8.5%, 민주당 송영길 의원은 5.4%, 김부겸 전 국무총리와 정청래 민주당 의원은 각각 3.9%, 이준석 개혁신당 의원은 2.5%로 집계됐다. 오 시장은 지난 11월 28~30일 실시된 동일 조사에서 응답률 18.6%, 12월 12~14일 조사에선 21.0%, 이번 조사에서 23.2%를 기록하며 상승세가 지속되고 있다. 조원씨앤아이 측은 \"오세훈 시장이 보수층과 국민의힘 지지층뿐 아니라 2030세대와 중도층에서도 상대적으로 높은 적합도를 기록하고 있다는 점이 눈에 띈다\"면서도 차기 대선까지 상당한 시간이 남아 있는 만큼 현재의 후보 적합도를 실제 대선 경쟁력으로 해석하기는 이르다고 분석했다.\n\n출처: 부산일보 / https://n.news.naver.com/article/082/0001414110"
   },
   {
    "no": 3,
    "kind": "point",
    "label": "뉴스 02",
    "file": "03.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-30/03.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-30/03.png",
-   "pngBytes": 575972,
-   "title": "업무 파악했냐는 李 질문에…한준호 “계곡정비 목표 거의 달성”",
-   "summary": "",
-   "summary_long": "",
-   "press": "동아일보",
-   "source": "동아일보",
-   "link": "https://n.news.naver.com/article/020/0003773151",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-31/03.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-31/03.png",
+   "pngBytes": 1684943,
+   "title": "나경원 “교복 입고 탄핵 반대 집회 가겠다는 학생까지 경찰과 교육청이 사찰하나”⋯李대통령, 한준호 장관, 도교육감에 해명 요구",
+   "summary": "속보=국민의힘 나경원 의원이 30일 중·고등학생들의 조희대 대법원장 탄핵 반대 집회 참여 의사를 경찰과 도교육청이 파악하고 이를 교육감 등에게 보고했다는 의혹을 제기하며…",
+   "summary_long": "“경찰 정보과, 학생 참여 의사 파악해 도교육감까지 보고” 주장. 속보=국민의힘 나경원 의원이 30일 중·고등학생들의 조희대 대법원장 탄핵 반대 집회 참여 의사를 경찰과 도교육청이 파악하고 이를 교육감 등에게 보고했다는 의혹을 제기하며 경찰과 교육당국을 강하게 비판했다. 나 의원은 이날 사회관계망서비스(SNS)를 통해 강원특별자치도교육청이 의원실에 제출한 단체 대화방 원문을 공개하며, 경찰 정보과가 학생들의 집회 참여 동향을 파악하고 도교육청에 전달한 정황이 드러났다고 주장했다.\n\n문제가 된 대화 내용에는 춘천경찰서 정보과 명의로 “‘조희대 탄핵 반대 청소년 교복 행진’에 강원 학생들이 26일 아침 현재 20~30명 참여 의사를 밝혔다”는 취지의 보고가 담긴 것으로 전해졌다. 나 의원은 “무슨 시국사범 이야기인 줄 알았다”며 “교복을 입고 집회에 가겠다는 중·고등학생들이 언제부터 경찰 정보과의 관심 대상이 됐느냐”고 지적했다. 특히 경찰이 학생들의 집회 참여 의사를 도교육청에 전달한 데 이어 도교육청이 별도 대화방을 개설하고 참여 학생 현황을 파악하도록 했다는 점을 문제 삼았다.",
+   "press": "강원일보",
+   "source": "강원일보",
+   "link": "https://n.news.naver.com/article/087/0001241580",
    "selection": "정치",
-   "feed": "뉴스 02. 업무 파악했냐는 李 질문에…한준호 “계곡정비 목표 거의 달성”\n\n\n\n출처: 동아일보 / https://n.news.naver.com/article/020/0003773151"
+   "feed": "뉴스 02. 나경원 “교복 입고 탄핵 반대 집회 가겠다는 학생까지 경찰과 교육청이 사찰하나”⋯李대통령, 한준호 장관, 도교육감에 해명 요구\n\n“경찰 정보과, 학생 참여 의사 파악해 도교육감까지 보고” 주장. 속보=국민의힘 나경원 의원이 30일 중·고등학생들의 조희대 대법원장 탄핵 반대 집회 참여 의사를 경찰과 도교육청이 파악하고 이를 교육감 등에게 보고했다는 의혹을 제기하며 경찰과 교육당국을 강하게 비판했다. 나 의원은 이날 사회관계망서비스(SNS)를 통해 강원특별자치도교육청이 의원실에 제출한 단체 대화방 원문을 공개하며, 경찰 정보과가 학생들의 집회 참여 동향을 파악하고 도교육청에 전달한 정황이 드러났다고 주장했다.\n\n문제가 된 대화 내용에는 춘천경찰서 정보과 명의로 “‘조희대 탄핵 반대 청소년 교복 행진’에 강원 학생들이 26일 아침 현재 20~30명 참여 의사를 밝혔다”는 취지의 보고가 담긴 것으로 전해졌다. 나 의원은 “무슨 시국사범 이야기인 줄 알았다”며 “교복을 입고 집회에 가겠다는 중·고등학생들이 언제부터 경찰 정보과의 관심 대상이 됐느냐”고 지적했다. 특히 경찰이 학생들의 집회 참여 의사를 도교육청에 전달한 데 이어 도교육청이 별도 대화방을 개설하고 참여 학생 현황을 파악하도록 했다는 점을 문제 삼았다.\n\n출처: 강원일보 / https://n.news.naver.com/article/087/0001241580"
   },
   {
    "no": 4,
    "kind": "point",
    "label": "뉴스 03",
    "file": "04.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-30/04.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-30/04.png",
-   "pngBytes": 608592,
-   "title": "가족들이 차려준 생일 축하 자리서 음주 말리는 아내 흉기로 찔러 살해한 60대 구속",
-   "summary": "",
-   "summary_long": "",
-   "press": "강원일보",
-   "source": "강원일보",
-   "link": "https://n.news.naver.com/article/087/0001241231",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-31/04.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-31/04.png",
+   "pngBytes": 1417772,
+   "title": "“경북대 상여자” 환호 터졌다…5000명 붙잡은 그녀의 ‘가오’",
+   "summary": "경북대 학생들은 지난 29일 조희대 대법원장 탄핵소추안의 국회 가결을 규탄하는 결의안을 압도적인 찬성으로 채택했다. 먼저 허 씨는 “현재 여기 앉아 계시는 모든 분이…",
+   "summary_long": "경북대 학생들은 지난 29일 조희대 대법원장 탄핵소추안의 국회 가결을 규탄하는 결의안을 압도적인 찬성으로 채택했다. 종강과 살을 에는 추위에도 5700여명이 모인 이날 투표를 앞두고 퇴장하려는 학생들에게 참여를 호소한 여대생의 발언이 온라인에서 화제가 되고 있다. 먼저 허 씨는 “현재 여기 앉아 계시는 모든 분이 아시다시피 경북대 총학에서 진행하는 학생총회는 전국 대한민국 모두의 관심을 받고 있다”며 전국 최대 규모의 학생들이 참석한 이 날 총회에 쏠린 관심을 언급했다.\n\n허 씨는 “그래서 나가시는 학우분들은 다시 한 번만 생각해주시고, 실무진이 인원수를 세기 위해 자리를 채워달라고 할 때 조금만 빨리 엉덩이 움직여서 줄을 맞춰달라”고 자리를 떠나려는 학생들에게 당부했다. 28일 오후 대구 북구 경북대 대운동장에서 열린 학생총회에 참석한 학생들이 '대법원장 탄핵소추안 가결 규탄 결의의 건' 등 안건을 거수로 표결하는 것에 대해 손 피켓을 들어 찬성 의사를 밝히고 있다. 한편 이날 경북대 학생총회에는 소집을 시작한 지 50분 만인 오후 7시 20분쯤 이미 정족수인 2000명을 넘겼지만, 입장하려는 학생들의 대기 줄이 길게 이어지면서 실제 개회는 약 2시간 30분 뒤인 오후 10시쯤 이뤄졌다.",
+   "press": "중앙일보",
+   "source": "중앙일보",
+   "link": "https://n.news.naver.com/article/025/0003576140",
    "selection": "경제·시사",
-   "feed": "뉴스 03. 가족들이 차려준 생일 축하 자리서 음주 말리는 아내 흉기로 찔러 살해한 60대 구속\n\n\n\n출처: 강원일보 / https://n.news.naver.com/article/087/0001241231"
+   "feed": "뉴스 03. “경북대 상여자” 환호 터졌다…5000명 붙잡은 그녀의 ‘가오’\n\n경북대 학생들은 지난 29일 조희대 대법원장 탄핵소추안의 국회 가결을 규탄하는 결의안을 압도적인 찬성으로 채택했다. 종강과 살을 에는 추위에도 5700여명이 모인 이날 투표를 앞두고 퇴장하려는 학생들에게 참여를 호소한 여대생의 발언이 온라인에서 화제가 되고 있다. 먼저 허 씨는 “현재 여기 앉아 계시는 모든 분이 아시다시피 경북대 총학에서 진행하는 학생총회는 전국 대한민국 모두의 관심을 받고 있다”며 전국 최대 규모의 학생들이 참석한 이 날 총회에 쏠린 관심을 언급했다.\n\n허 씨는 “그래서 나가시는 학우분들은 다시 한 번만 생각해주시고, 실무진이 인원수를 세기 위해 자리를 채워달라고 할 때 조금만 빨리 엉덩이 움직여서 줄을 맞춰달라”고 자리를 떠나려는 학생들에게 당부했다. 28일 오후 대구 북구 경북대 대운동장에서 열린 학생총회에 참석한 학생들이 '대법원장 탄핵소추안 가결 규탄 결의의 건' 등 안건을 거수로 표결하는 것에 대해 손 피켓을 들어 찬성 의사를 밝히고 있다. 한편 이날 경북대 학생총회에는 소집을 시작한 지 50분 만인 오후 7시 20분쯤 이미 정족수인 2000명을 넘겼지만, 입장하려는 학생들의 대기 줄이 길게 이어지면서 실제 개회는 약 2시간 30분 뒤인 오후 10시쯤 이뤄졌다.\n\n출처: 중앙일보 / https://n.news.naver.com/article/025/0003576140"
   },
   {
    "no": 5,
    "kind": "point",
    "label": "뉴스 04",
    "file": "05.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-30/05.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-30/05.png",
-   "pngBytes": 591663,
-   "title": "“사장님, 폐업하지 마세요”… 무인 문구점 몰래 청소한 12세 초등생 표창",
-   "summary": "",
-   "summary_long": "",
-   "press": "조선비즈",
-   "source": "조선비즈",
-   "link": "https://n.news.naver.com/article/366/0001214618",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-31/05.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-31/05.png",
+   "pngBytes": 1726189,
+   "title": "\"경북대 테토녀\" 학생들 5000명 멈췄다…박수 쏟아진 연설",
+   "summary": "허씨, 퇴장하는 학생들에 \"가오 상할 것 같다\" 경북대 학생들이 조희대 대법원장 탄핵소추안의 국회 가결을 규탄하는 결의안을 찬성으로 채택한 가운데, 학생총회에 모인…",
+   "summary_long": "경북대 학생총회서 '탄핵 규탄 결의' 가결. 허씨, 퇴장하는 학생들에 \"가오 상할 것 같다\" 경북대 학생들이 조희대 대법원장 탄핵소추안의 국회 가결을 규탄하는 결의안을 찬성으로 채택한 가운데, 학생총회에 모인 5000여 명의 학생 앞에서 투표 참여를 호소한 여대생의 발언이 온라인에서 화제가 되고 있다. 이날 허씨는 “현재 여기 앉아계시는 모든 분들이 아시다시피 경북대 총학에서 진행하는 학생총회는 전국 대한민국 모두의 관심을 받고 있다”고 운을 뗐다.\n\n허씨는 “어떻게 고급스럽게 말할지 몰라서 그냥 솔직하게 말하면”이라면서 “5500명 넘게 들어와서 시작했는데 ‘3000 몇 명이 이렇게 투표했습니다. 해당 게시글을 본 누리꾼들은 “경북대 선배로서 후배들이 자랑스럽다”, “힘찬 응원을 보낸다”, “대구여자 맞네”, “학생들의 열정에 나도 뜨거워진다” 등의 반응을 보였다. 한편 대구 거점국립대인 경북대 총학생회는 28일 오후 7시 20분쯤 이미 정족수인 2000명을 넘겼지만, 입장하려는 학생들의 대기 줄이 길게 이어지면서 실제 개회는 약 2시간 30분 뒤인 오후 10시쯤 이뤄졌다.",
+   "press": "이데일리",
+   "source": "이데일리",
+   "link": "https://n.news.naver.com/article/018/0006432769",
    "selection": "경제·시사",
-   "feed": "뉴스 04. “사장님, 폐업하지 마세요”… 무인 문구점 몰래 청소한 12세 초등생 표창\n\n\n\n출처: 조선비즈 / https://n.news.naver.com/article/366/0001214618"
+   "feed": "뉴스 04. \"경북대 테토녀\" 학생들 5000명 멈췄다…박수 쏟아진 연설\n\n경북대 학생총회서 '탄핵 규탄 결의' 가결. 허씨, 퇴장하는 학생들에 \"가오 상할 것 같다\" 경북대 학생들이 조희대 대법원장 탄핵소추안의 국회 가결을 규탄하는 결의안을 찬성으로 채택한 가운데, 학생총회에 모인 5000여 명의 학생 앞에서 투표 참여를 호소한 여대생의 발언이 온라인에서 화제가 되고 있다. 이날 허씨는 “현재 여기 앉아계시는 모든 분들이 아시다시피 경북대 총학에서 진행하는 학생총회는 전국 대한민국 모두의 관심을 받고 있다”고 운을 뗐다.\n\n허씨는 “어떻게 고급스럽게 말할지 몰라서 그냥 솔직하게 말하면”이라면서 “5500명 넘게 들어와서 시작했는데 ‘3000 몇 명이 이렇게 투표했습니다. 해당 게시글을 본 누리꾼들은 “경북대 선배로서 후배들이 자랑스럽다”, “힘찬 응원을 보낸다”, “대구여자 맞네”, “학생들의 열정에 나도 뜨거워진다” 등의 반응을 보였다. 한편 대구 거점국립대인 경북대 총학생회는 28일 오후 7시 20분쯤 이미 정족수인 2000명을 넘겼지만, 입장하려는 학생들의 대기 줄이 길게 이어지면서 실제 개회는 약 2시간 30분 뒤인 오후 10시쯤 이뤄졌다.\n\n출처: 이데일리 / https://n.news.naver.com/article/018/0006432769"
   },
   {
    "no": 6,
    "kind": "point",
    "label": "뉴스 05",
    "file": "06.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-30/06.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-30/06.png",
-   "pngBytes": 1365958,
-   "title": "주호영, 장동혁에 대표직 사퇴 요구…\"비대위로 대동단결\"",
-   "summary": "6선 주호영 국민의힘 의원이 장동혁 대표를 향해 당 대표직 사퇴와 비상대책위원회 구성을 요구하고 나섰다. 주 의원은 29일 자신의 페이스북에 ‘장동혁 대표, 광야에서…",
-   "summary_long": "6선 주호영 국민의힘 의원이 장동혁 대표를 향해 당 대표직 사퇴와 비상대책위원회 구성을 요구하고 나섰다. 주 의원은 29일 자신의 페이스북에 ‘장동혁 대표, 광야에서 행군 말고 비대위에서 대동단결(大同團結)합시다!’는 제하 글을 올려 이같이 당부했다. 그는 “국민의힘이 이재명 정권의 폭거를 막지 못하는 것은 의석 부족 때문만은 아니다”라며 “의석보다 더 부족한 것이 하나로 뭉친 힘”이라고 지적했다.\n\n주 의원은 최근 조희대 대법원장 탄핵소추 규탄을 외치는 청년들의 움직임을 거론하며, “장 대표께서 청년들과 함께 걸은 뜻을 모르는 바 아니다”라면서도 “지도자의 일은 함께 걷는 것으로 끝나지 않는다. 주 의원은 2016년 총선 당시 공천권을 둘러싼 대통령과 당 대표의 충돌이 당내 분열과 이후 총선 연패의 출발점이 됐다고 지적했다. 끝으로 “당 대표직을 내려놓고 비대위의 길을 열어달라”며 “그 결단이 당을 살리고 장 대표를 더 큰 정치인으로 만드는 길이다.",
-   "press": "이데일리",
-   "source": "이데일리",
-   "link": "https://n.news.naver.com/article/018/0006432047",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-31/06.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-31/06.png",
+   "pngBytes": 571491,
+   "title": "\"장동혁, 올해 거짓말 챔피언…한준호 압도\" 조갑제 일침",
+   "summary": "",
+   "summary_long": "",
+   "press": "TV조선",
+   "source": "TV조선",
+   "link": "https://n.news.naver.com/article/448/0000660561",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 05. 주호영, 장동혁에 대표직 사퇴 요구…\"비대위로 대동단결\"\n\n6선 주호영 국민의힘 의원이 장동혁 대표를 향해 당 대표직 사퇴와 비상대책위원회 구성을 요구하고 나섰다. 주 의원은 29일 자신의 페이스북에 ‘장동혁 대표, 광야에서 행군 말고 비대위에서 대동단결(大同團結)합시다!’는 제하 글을 올려 이같이 당부했다. 그는 “국민의힘이 이재명 정권의 폭거를 막지 못하는 것은 의석 부족 때문만은 아니다”라며 “의석보다 더 부족한 것이 하나로 뭉친 힘”이라고 지적했다.\n\n주 의원은 최근 조희대 대법원장 탄핵소추 규탄을 외치는 청년들의 움직임을 거론하며, “장 대표께서 청년들과 함께 걸은 뜻을 모르는 바 아니다”라면서도 “지도자의 일은 함께 걷는 것으로 끝나지 않는다. 주 의원은 2016년 총선 당시 공천권을 둘러싼 대통령과 당 대표의 충돌이 당내 분열과 이후 총선 연패의 출발점이 됐다고 지적했다. 끝으로 “당 대표직을 내려놓고 비대위의 길을 열어달라”며 “그 결단이 당을 살리고 장 대표를 더 큰 정치인으로 만드는 길이다.\n\n출처: 이데일리 / https://n.news.naver.com/article/018/0006432047"
+   "feed": "뉴스 05. \"장동혁, 올해 거짓말 챔피언…한준호 압도\" 조갑제 일침\n\n\n\n출처: TV조선 / https://n.news.naver.com/article/448/0000660561"
   },
   {
    "no": 7,
    "kind": "point",
    "label": "뉴스 06",
    "file": "07.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-30/07.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-30/07.png",
-   "pngBytes": 575731,
-   "title": "張, '사면통한 韓복당' 요구에 \"썩은 말뚝 못받아…죗값 치러야\"",
-   "summary": "",
-   "summary_long": "",
-   "press": "연합뉴스",
-   "source": "연합뉴스",
-   "link": "https://n.news.naver.com/article/001/0016525374",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-31/07.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-31/07.png",
+   "pngBytes": 1797024,
+   "title": "‘장동혁 사퇴’ 연판장 돌리나…의원들 접촉하는 주호영에 주목",
+   "summary": "장동혁 대표, 주호영 의원 국민의힘 내에서 장동혁 대표의 사퇴와 비상대책위원회 전환, 조기 전당대회 개최 등의 요구가 이어지는 가운데, 당내 최다선인 주호영 의원이 장…",
+   "summary_long": "장동혁 대표, 주호영 의원 국민의힘 내에서 장동혁 대표의 사퇴와 비상대책위원회 전환, 조기 전당대회 개최 등의 요구가 이어지는 가운데, 당내 최다선인 주호영 의원이 장 대표 거취와 관련한 개별 의원들의 의사를 파악하고 있는 것으로 알려졌다. 주 의원은 공개적으로 대표의 사퇴를 주장해왔는데, 당 내에서는 주 의원의 의견에 동조하는 현역 의원 숫자가 50명을 넘어설 경우 집단 행동이 본격화할 수 있을 것이란 전망도 나온다. 30일 복수의 국민의힘 관계자에 따르면 주 의원은 개별적으로 의원들에게 접촉해 현재 지도부의 거취 문제에 대한 의견을 청취 중인 것으로 알려졌다.\n\n다른 중진 의원도 “대표가 자리를 유지하려는 의지가 확고하지만, 비영남권 의원들이 나서서 먼저 분위기를 만들면 당의 주류인 영남권에서도 일정 부분 참여가 있고 그것이 지도부에 대한 압력이 될 수 있을 것”이라고 말했다. 당 내 의원들의 의견을 규합하는 과정에서 50~60명 이상의 의원이 총의를 모을 경우 연판장 작성과 같은 장 대표의 사퇴 혹은 비대위 전환을 요구하는 집단행동으로 이어질 수 있다는 관측도 나온다. 다른 중진 의원도 “의원 대다수가 영남권이거나 국민의힘에 유리한 지역구를 갖고 있기 때문에 대표의 거취보다는 본인의 공천 여부를 먼저 생각해서 나서지 않을 것”이라고 했다.",
+   "press": "동아일보",
+   "source": "동아일보",
+   "link": "https://n.news.naver.com/article/020/0003773502",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 06. 張, '사면통한 韓복당' 요구에 \"썩은 말뚝 못받아…죗값 치러야\"\n\n\n\n출처: 연합뉴스 / https://n.news.naver.com/article/001/0016525374"
+   "feed": "뉴스 06. ‘장동혁 사퇴’ 연판장 돌리나…의원들 접촉하는 주호영에 주목\n\n장동혁 대표, 주호영 의원 국민의힘 내에서 장동혁 대표의 사퇴와 비상대책위원회 전환, 조기 전당대회 개최 등의 요구가 이어지는 가운데, 당내 최다선인 주호영 의원이 장 대표 거취와 관련한 개별 의원들의 의사를 파악하고 있는 것으로 알려졌다. 주 의원은 공개적으로 대표의 사퇴를 주장해왔는데, 당 내에서는 주 의원의 의견에 동조하는 현역 의원 숫자가 50명을 넘어설 경우 집단 행동이 본격화할 수 있을 것이란 전망도 나온다. 30일 복수의 국민의힘 관계자에 따르면 주 의원은 개별적으로 의원들에게 접촉해 현재 지도부의 거취 문제에 대한 의견을 청취 중인 것으로 알려졌다.\n\n다른 중진 의원도 “대표가 자리를 유지하려는 의지가 확고하지만, 비영남권 의원들이 나서서 먼저 분위기를 만들면 당의 주류인 영남권에서도 일정 부분 참여가 있고 그것이 지도부에 대한 압력이 될 수 있을 것”이라고 말했다. 당 내 의원들의 의견을 규합하는 과정에서 50~60명 이상의 의원이 총의를 모을 경우 연판장 작성과 같은 장 대표의 사퇴 혹은 비대위 전환을 요구하는 집단행동으로 이어질 수 있다는 관측도 나온다. 다른 중진 의원도 “의원 대다수가 영남권이거나 국민의힘에 유리한 지역구를 갖고 있기 때문에 대표의 거취보다는 본인의 공천 여부를 먼저 생각해서 나서지 않을 것”이라고 했다.\n\n출처: 동아일보 / https://n.news.naver.com/article/020/0003773502"
   },
   {
    "no": 8,
    "kind": "point",
    "label": "뉴스 07",
    "file": "08.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-30/08.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-30/08.png",
-   "pngBytes": 557876,
-   "title": "이 대통령 “서울 사무실·집 비라고 공공기관 이전”",
-   "summary": "",
-   "summary_long": "",
-   "press": "KBS",
-   "source": "KBS",
-   "link": "https://n.news.naver.com/article/056/0012321909",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-31/08.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-31/08.png",
+   "pngBytes": 1616454,
+   "title": "‘장동혁 vs 한동훈’ 극한 대치에 오세훈 23.2% 차기 1위 독주 [여론 뒤집기]",
+   "summary": "범보수 주자들의 지지율 합계는 50%를 넘어선 반면 범진보 주자들의 경우 10%대 지지율이 아예 없을 만큼 약세 현상이 뚜렷했다. 오세훈·장동혁·한동훈·이준석 등 범보수…",
+   "summary_long": "오세훈 23.2% - 장동혁 13.0% - 한동훈 12.3% - 김민석 9.5% - 조국 8.5% - 송영길 5.4% - 김부겸·정청래 3.9% - 이준석 2.5%(그외 인물 4.3%·없음 10.3%·잘 모르겠다 3.1%). 장동혁 국민의힘 대표와 무소속 한동훈 의원의 극한 충돌에 따른 반사이익을 누리는 모습이다. 이어 장동혁 대표 13.0%, 한동훈 12.3%, 김민석 민주당 대표 9.5%, 조국 조국혁신당 혁신정책연구원장 8.5% 등의 순으로 나타났다.\n\n범보수 주자들의 지지율 합계는 50%를 넘어선 반면 범진보 주자들의 경우 10%대 지지율이 아예 없을 만큼 약세 현상이 뚜렷했다. 여야 차기 주자들의 지지율을 전체적으로 합산하면 범보수의 강세 현상이 뚜렷했다. 오세훈·장동혁·한동훈·이준석 등 범보수 주자들의 차기 적합도 합계는 과반인 51.0%로 나타났다.",
+   "press": "이데일리",
+   "source": "이데일리",
+   "link": "https://n.news.naver.com/article/018/0006432625",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 07. 이 대통령 “서울 사무실·집 비라고 공공기관 이전”\n\n\n\n출처: KBS / https://n.news.naver.com/article/056/0012321909"
+   "feed": "뉴스 07. ‘장동혁 vs 한동훈’ 극한 대치에 오세훈 23.2% 차기 1위 독주 [여론 뒤집기]\n\n오세훈 23.2% - 장동혁 13.0% - 한동훈 12.3% - 김민석 9.5% - 조국 8.5% - 송영길 5.4% - 김부겸·정청래 3.9% - 이준석 2.5%(그외 인물 4.3%·없음 10.3%·잘 모르겠다 3.1%). 장동혁 국민의힘 대표와 무소속 한동훈 의원의 극한 충돌에 따른 반사이익을 누리는 모습이다. 이어 장동혁 대표 13.0%, 한동훈 12.3%, 김민석 민주당 대표 9.5%, 조국 조국혁신당 혁신정책연구원장 8.5% 등의 순으로 나타났다.\n\n범보수 주자들의 지지율 합계는 50%를 넘어선 반면 범진보 주자들의 경우 10%대 지지율이 아예 없을 만큼 약세 현상이 뚜렷했다. 여야 차기 주자들의 지지율을 전체적으로 합산하면 범보수의 강세 현상이 뚜렷했다. 오세훈·장동혁·한동훈·이준석 등 범보수 주자들의 차기 적합도 합계는 과반인 51.0%로 나타났다.\n\n출처: 이데일리 / https://n.news.naver.com/article/018/0006432625"
   },
   {
    "no": 9,
    "kind": "outro",
    "label": "뒷장",
    "file": "09.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-30/09.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-30/09.png",
-   "pngBytes": 1346342
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-31/09.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2026-12-31/09.png",
+   "pngBytes": 1346422
   }
  ],
- "caption": "📰 12월 30일 오늘의 뉴스\n\n1. 靑 \"대학 총장들에게 학생총회 저지 공문? SNS 유포 내용 전혀 사실 아냐\"\n   김성완 청와대 대변인은 29일 청와대 출입기자들에게 보낸 공지에서 \"최근 SNS에서 유포 중인 '대학총장들에게 공문을 보낸 청와대' 등 관련 내용은 전혀 사실이…\n2. 업무 파악했냐는 李 질문에…한준호 “계곡정비 목표 거의 달성”\n3. 가족들이 차려준 생일 축하 자리서 음주 말리는 아내 흉기로 찔러 살해한 60대 구속\n4. “사장님, 폐업하지 마세요”… 무인 문구점 몰래 청소한 12세 초등생 표창\n5. 주호영, 장동혁에 대표직 사퇴 요구…\"비대위로 대동단결\"\n   6선 주호영 국민의힘 의원이 장동혁 대표를 향해 당 대표직 사퇴와 비상대책위원회 구성을 요구하고 나섰다. 주 의원은 29일 자신의 페이스북에 ‘장동혁 대표, 광야에서…\n6. 張, '사면통한 韓복당' 요구에 \"썩은 말뚝 못받아…죗값 치러야\"\n7. 이 대통령 “서울 사무실·집 비라고 공공기관 이전”\n\n🗣 “최근 SNS에서 유포 중인 '대학총장들에게 공문을 보낸 청와대' 등 관련 내용은 전혀 사실이 아니다”\n이 발언을 그대로 실은 보도 10건 · 경향신문 · 미디어오늘 · 에듀프레스 · 굿모닝충청\n· 경향신문 — 청와대가 대학생 시위 관련 대학 총장에 공문?…청와대 “전혀 사실 아냐, 수사의뢰하겠다”\n· 미디어오늘 — 靑 “대학 총장들에게 학생총회 저지 공문? SNS 유포 내용 전혀 사실 아냐”\n· 에듀프레스 — 청와대ㆍ교육부 “대학 총장들에 학생총회 저지 공문 발송 사실 아냐”\n· 굿모닝충청 — 靑 “대학 총장들에게 공문 보냈다고? 전혀 사실 아냐”…수사 의뢰 예고\n· 미디어스 — 청와대 \"'대학총장 학생총회 저지 공문' 받글 수사의뢰\"\n\n자세한 내용은 각 카드에서 확인하세요.\n\n#뉴스 #뉴스요약 #시사 #대학생 #오늘의뉴스 #뉴보대 #한국대학생포럼 #대통령실\n\n출처: KBS, 강원일보, 동아일보, 미디어오늘, 연합뉴스, 이데일리, 조선비즈"
+ "caption": "📰 12월 31일 오늘의 뉴스\n\n1. 차기 대통령감 물었더니…오세훈 23.2% 오차범위 밖 선두\n   차기 대선 후보 적합도 조사에서 오세훈 서울시장이 23.2%, 국민의힘 장동혁 대표가 13.0%, 무소속 한동훈 의원이 12.3%, 더불어민주당 김민석 대표가 9.5%를…\n2. 나경원 “교복 입고 탄핵 반대 집회 가겠다는 학생까지 경찰과 교육청이 사찰하나”⋯李대통령, 한준호 장관, 도교육감에 해명 요구\n   속보=국민의힘 나경원 의원이 30일 중·고등학생들의 조희대 대법원장 탄핵 반대 집회 참여 의사를 경찰과 도교육청이 파악하고 이를 교육감 등에게 보고했다는 의혹을 제기하며…\n3. “경북대 상여자” 환호 터졌다…5000명 붙잡은 그녀의 ‘가오’\n   경북대 학생들은 지난 29일 조희대 대법원장 탄핵소추안의 국회 가결을 규탄하는 결의안을 압도적인 찬성으로 채택했다. 먼저 허 씨는 “현재 여기 앉아 계시는 모든 분이…\n4. \"경북대 테토녀\" 학생들 5000명 멈췄다…박수 쏟아진 연설\n   허씨, 퇴장하는 학생들에 \"가오 상할 것 같다\" 경북대 학생들이 조희대 대법원장 탄핵소추안의 국회 가결을 규탄하는 결의안을 찬성으로 채택한 가운데, 학생총회에 모인…\n5. \"장동혁, 올해 거짓말 챔피언…한준호 압도\" 조갑제 일침\n6. ‘장동혁 사퇴’ 연판장 돌리나…의원들 접촉하는 주호영에 주목\n   장동혁 대표, 주호영 의원 국민의힘 내에서 장동혁 대표의 사퇴와 비상대책위원회 전환, 조기 전당대회 개최 등의 요구가 이어지는 가운데, 당내 최다선인 주호영 의원이 장…\n7. ‘장동혁 vs 한동훈’ 극한 대치에 오세훈 23.2% 차기 1위 독주 [여론 뒤집기]\n   범보수 주자들의 지지율 합계는 50%를 넘어선 반면 범진보 주자들의 경우 10%대 지지율이 아예 없을 만큼 약세 현상이 뚜렷했다. 오세훈·장동혁·한동훈·이준석 등 범보수…\n\n🗣 “5500명 넘게 들어와서 시작했는데 ‘3000 몇 명이 이렇게 투표했습니다. 그렇게 해서 투표율 몇% 나왔습니다’ 하면 너무 가오가 상할 것 같다”\n이 발언을 그대로 실은 보도 7건 · 이데일리 · 시사저널 · 주간조선 · 한국경제\n· 이데일리 — \"경북대 테토녀\" 학생들 5000명 멈췄다…박수 쏟아진 연설\n· 시사저널 — “기득권 지키러 나왔나? 아니지예”…5746명 모인 경북대생들의 외침\n· 주간조선 — 경북대 학생총회에 나타난 ‘상여자’…“가오 상하게 하지 맙시다”\n· 한국경제 — \"가오가 상할 것 같다\"…경북대 총회 달군 24학번 '상여자'\n· 파이낸셜뉴스 — \"5500명 왔는데 3000명만 투표하면 가O 상해\"…경북대 '테토녀' 화제\n\n자세한 내용은 각 카드에서 확인하세요.\n\n#뉴스 #뉴스요약 #시사 #대학생 #오늘의뉴스 #뉴보대 #한국대학생포럼 #대통령실\n\n출처: TV조선, 강원일보, 동아일보, 부산일보, 이데일리, 중앙일보"
 }
