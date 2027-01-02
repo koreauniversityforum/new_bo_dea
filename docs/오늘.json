@@ -1,265 +1,209 @@
 {
- "date": "2027-01-01",
- "generated_at": "2027-01-01T12:26:46+09:00",
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T12:00:56+09:00",
  "mode": "daily",
- "window_start": "2026-12-31T00:00:00+09:00",
- "window_end": "2026-12-31T23:59:59+09:00",
+ "window_start": "2027-01-01T00:00:00+09:00",
+ "window_end": "2027-01-01T23:59:59+09:00",
  "outro": true,
  "items": [
   {
-   "title": "한준호, 필리버스터中 꾸벅꾸벅…국힘은 면전서 \"거짓말 장관\" [여의도.gif]",
-   "source": "매일신문",
-   "url": "https://n.news.naver.com/article/088/0001048804",
-   "published_at": "2026-12-31T10:05:10+09:00",
+   "title": "성균관대 학생회장 출신 박용진 “학생들, 우리가 못한 걸 하고 있구나”",
+   "source": "한겨레",
+   "url": "https://n.news.naver.com/article/028/0002839550",
+   "published_at": "2027-01-01T12:16:12+09:00",
    "section_id": "100",
    "view_rank": 1,
    "selection": "정치",
-   "summary": "한준호 행정안전부 장관이 31일 국회에서 열린 본회의에서 지방세기본법 일부개정법률안에 대한 무제한 토론을 하는 국민의힘 김성원 의원을 지켜보고 있다. 꾸벅꾸벅 조는 장관…",
-   "summary_long": "한준호 행정안전부 장관이 31일 국회에서 열린 본회의에서 지방세기본법 일부개정법률안에 대한 무제한 토론을 하는 국민의힘 김성원 의원을 지켜보고 있다. 꾸벅꾸벅 조는 장관, \"왜 마이크를 끕니까\"라며 고성을 지르는 의원, 때아닌 의원 학력 공방까지. 국민의힘 필리버스터(무제한 토론) 이틀째인 30일 국회 본회의장에서 벌어진 일들이다.\n\n한준호 행정안전부 장관의 학력 부풀리기 논란을 비판하던 국민의힘 의원의 학력까지 도마에 올랐다. 이날 필리버스터 주자로 나선 강명구 국민의힘 의원은 한 장관의 인사청문회 당시 불거진 각종 논란을 조목조목 짚으며 \"국민 세금과 시간을 들여 왜 이런 청문회를 하고 있는지 도저히 납득할 수가 없다. 강 의원은 한 장관을 향해 \"해명은 길었지만, 의혹과 모순은 해소되지 않았다\"며 \"이건 착오나 표현의 문제가 아니다.",
+   "summary": "박 부위원장은 지난 31일 한국방송 라디오 ‘전격시사’와의 인터뷰에서 “탄핵의 찬반에 대한 얘기가 아니라 학생총회를 통해서 보여주고 있는 성숙한 민주주의의 한 단면을…",
+   "summary_long": "박용진 대통령 직속 규제합리화위원회 부위원장은 조희대 대법원장 탄핵안 규탄 관련 대학가 움직임에 대해 “우리보다 낫구나. 박 부위원장은 지난 31일 한국방송(KBS) 라디오 ‘전격시사’와의 인터뷰에서 “탄핵의 찬반에 대한 얘기가 아니라 학생총회를 통해서 보여주고 있는 성숙한 민주주의의 한 단면을 말씀드리는 것”이라고 전제하며 이같이 말했다. 박 부위원장은 “저는 94년도에 성균관대학교 총학생회장을 지냈다”며 “(당시엔) 형식적 민주주의를 완성시키기 위해서 싸웠던 것 같다.\n\n이어 “지금 보면 우리가 애써 만들어놓은 그 형식적 민주주의의 형식 안에 실질적 민주주의를 어떻게 채워야 하는지 우리 학생들이 보여주고 있는 것 같다”며 “형식의 완성 속에서 이 친구들이 (탄핵안에) 찬성하든 반대하든 얘기를 다 들어주고 박수쳐주고 이렇게 하더라”라고 했다. ‘전국 대학 총학생회 공동행동과 민주당 사이 대화가 있긴 있는 거냐, 성사되는 거냐’라는 질문에 박 부위원장은 “하려고 노력한다고 들었다”며 “김민석 대표를 비롯한 당 지도부가 대화를 하고 또 얘기를 많이 들어야 된다고 생각한다”고 했다. 박 부위원장은 “선거 때 그냥 몇 명의 청년들에게 공천을 주고 또 무슨 이벤트가 있으면 청년들을 앞세워서 자리에 앉히는 게 아니라 그들이 대한민국에서 저나 우리 386세대나 민주당 지도부보다 더 오래 살아나갈 사람들”이라면서 “대한민국의 미래를 그들이 만들어나갈 수 있도록 해줘야 된다”고 덧붙였다.",
    "quotes": [
-    "거짓 이력으로 사람들을 속여도 장관이 되는 나라. 대통령이 되면 재판까지 멈출 수 있는 나라. 우리 청년들이 이런 부조리와 불공정을 순순히 받아들일 수 있겠냐",
-    "국민 세금과 시간을 들여 왜 이런 청문회를 하고 있는지 도저히 납득할 수가 없다. 이분은 거짓말 장관",
-    "지금도 안동대 총동창회 나가서 선후배 만나서 얘기도 하고 안동대 발전을 논하기도 한다"
+    "20대 청년들이 지금 더불어민주당을 지지하는 게 매우 낮은데, 더 마음을 열고 이들의 목소리를 듣고 변화를 만들어내려고 노력을 해서 20대에게 흠뻑 지지받았던 민주당을 다시 회복하는 것이 중요한 일이라고 생각하고 저라도 그런 면에서 앞장서려고 한다",
+    "선거 때 그냥 몇 명의 청년들에게 공천을 주고 또 무슨 이벤트가 있으면 청년들을 앞세워서 자리에 앉히는 게 아니라 그들이 대한민국에서 저나 우리 386세대나 민주당 지도부보다 더 오래 살아나갈 사람들",
+    "제가 걱정하는 건 일부에서 학생들의 탄핵 반대에 대한 주장을 가지고 진영 논리화하려고 한다. 정치권이 특히 그렇고 일부 유튜버들도 그런데, 그러지 않았으면 좋겠다"
    ],
-   "press": "매일신문",
-   "photo": "01.png",
+   "press": "한겨레",
+   "photo": "01.jpg",
    "quoted": {
-    "quote": "국민 세금과 시간을 들여 왜 이런 청문회를 하고 있는지 도저히 납득할 수가 없다. 이분은 거짓말 장관",
+    "quote": "20대 청년들이 지금 더불어민주당을 지지하는 게 매우 낮은데, 더 마음을 열고 이들의 목소리를 듣고 변화를 만들어내려고 노력을 해서 20대에게 흠뻑 지지받았던 민주당을 다시 회복하는 것이 중요한 일이라고 생각하고 저라도 그런 면에서 앞장서려고 한다",
     "n": 3,
     "verified": 0,
     "items": [
      {
-      "press": "매일신문",
-      "title": "한준호, 필리버스터中 꾸벅꾸벅…국힘은 면전서 \"거짓말 장관\" [여의도.gif]",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10SDktZm96X1g4NkROdFhkbnVwLTJMUWs0N3R0ckVINEVIenNqOHdONnZiLUJDaGJvaDlQVG54bWJ5d25iUGpiOUF2MnpYbmlBdThpWmxwajFDaGpQUmpvYVJn?oc=5"
+      "press": "주간경향",
+      "title": "성균관대 총학생회장 출신 박용진 “학생들 우리보다 낫구나”",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80Wk9HeUJZTHhKNm5oZ3VrVU5vMmpwMHo2Ums1UmdUenhlYnpMV3hHVzhTYzZZNjRMRGluSXI3WWY1Z3pwc05yUkp0aWxUYlNId1BTTklfbTI1TUpVY2c?oc=5"
      },
      {
-      "press": "위키트리",
-      "title": "한준호가 국민의힘 필리버스터 현장에서 꾸벅꾸벅 조는 모습 (영상)",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93ZGxWUnJXNFY0OUUxc3JWdm0zREUtMHlaSU9CaE5VcFUzNVRxcllCNGVjTmlHeUlBbWN1ZDRfdVdTamRkdC1EUVA2RGNodjh2cm9YN2R3?oc=5"
-     },
-     {
-      "press": "채널A",
-      "title": "앉아도 일어나도…한준호 두고 충돌",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FMXl4dzhNNzFJNWVDWTk1S0t2c0lXU1pEcmRTd3RCTVlfTGdBc3RJeHlmM3BHWFM2N1lFZkZGNVpxbE1DZ0J6UEtkd1VrdHRYWmdmTjk5NzNrRGxTQ1HSAWNBVV95cUxQNUNNTTlJXzgyVEhYYm42aWZEbXl2V0RGcjJXd0dsVnFhdUV2RENDMVZmMXhIOFB2b2tjYjVwTE9VYjRFaW5VcHJVOG1icjF5MVF0QUdzbm0wczI1ajZ4S3RHNWc?oc=5"
-     }
-    ]
-   }
-  },
-  {
-   "title": "161석 믿고 폭주하던 거대 여당, 필버 못 막자 매트 깔고 농성",
-   "source": "중앙일보",
-   "url": "https://n.news.naver.com/article/025/0003576407",
-   "published_at": "2026-12-31T05:00:00+09:00",
-   "section_id": "100",
-   "view_rank": 2,
-   "selection": "정치",
-   "summary": "한병도 더불어민주당 원내대표가 30일 오전 국회 로텐더홀에서 국민의힘의 필리버스터 철회를 촉구하며 농성하고 있다. 정점식 국민의힘 원내대표가 30일 국회 로텐더홀에서…",
-   "summary_long": "한병도 더불어민주당 원내대표(왼쪽 둘째)가 30일 오전 국회 로텐더홀에서 국민의힘의 필리버스터(무제한토론) 철회를 촉구하며 농성하고 있다. 새해를 이틀 앞둔 30일 국회 본회의장에는 그 대신 거대 여당의 책임 회피와 제1야당의 몽니가 빈자리를 채웠다. 더불어민주당 한병도 원내대표는 이날 오전 7시부터 종일 국회 본관 로텐더홀 바닥을 지켰다.\n\n정점식 국민의힘 원내대표가 30일 오전 서울 여의도 국회에서 열린 현안 관련 기자간담회에서 발언을 하고 있다. 한 원내대표는 “국민의힘은 국민과 싸우고 있다”며 “정쟁과 관련 없는 민생 법안마저 정쟁 도구로 삼는 후안무치”라고 날을 세웠다. 지난 12월 29일 국회 본회의에서 국민의힘 이만희 의원이 지방세기본법 일부개정법률안에 대한 무제한 토론(필리버스터)을 하고 있다.",
-   "quotes": [
-    "정부 실정에 대한 저항은 장외 투쟁 등 다른 방식으로도 충분히 할 수 있지 않나. 민생 법안이 정쟁의 소용돌이에 휘말린 데는 국민의힘 책임도 적지 않다",
-    "국민의힘 역시 제1야당으로서 국회를 대화와 타협의 창구로 삼지 않고, 강성 지지층에 기댄 장외 투쟁 등에 의존한 것은 아닌지 되돌아봐야 한다",
-    "새해에도 정치권의 무책임한 정쟁이 되풀이되면, 강성 지지층을 제외한 다수 국민의 정치적 피로감이 커져 정치 혐오로 이어질 것"
-   ],
-   "press": "중앙일보",
-   "photo": "02.jpg",
-   "quoted": {
-    "quote": "새해에도 정치권의 무책임한 정쟁이 되풀이되면, 강성 지지층을 제외한 다수 국민의 정치적 피로감이 커져 정치 혐오로 이어질 것",
-    "n": 2,
-    "verified": 0,
-    "items": [
-     {
-      "press": "중앙일보",
-      "title": "161석 믿고 폭주하던 거대 여당, 필버 못 막자 매트 깔고 농성",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02S0Y3ZU9tZDN2RU5US3AwanR4dDZ0SlhrQkV0cUltZGJaQWRqRHN1WXM3c3B6QU5ublAyQW5pR3lkT1lHRDZzNTVkbG5rMFlKdzR3U2RB?oc=5"
-     },
-     {
-      "press": "뉴스클레임",
-      "title": "22대 국회 필리버스터 39번째… 강명구 '안동대' 설전에 남인순 제지",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93QkQyczVWTVlKQmNFMUFRRVNXb21md2RiYjdValpneFFwbmlMbDFBaXpBS1Z2MTlTVWtsemJPUEZZXzJBNHlhYUluX1dKaEplZnV0bGpydWY1bGNsSXJkSERlVDJkN2ZBbU9VVktCdTLSAXRBVV95cUxNU1JwNzl6ZjVfZnhxUmh3bURBMVZDR3dRc01VNVRvaGdpaTJnemwtZFNwRDZkeVdoUHZRLTNrU09PWmdrUEVTaUp3aTMtU0ZITVdMVEVERjlWUHNlZ2hEV3d0Z3NGXzI5dEY4bm9UeFhBUmFaVg?oc=5"
-     }
-    ]
-   }
-  },
-  {
-   "title": "“조희대 파면하라!” 교사 1930명 서명…전교조는 빠졌다",
-   "source": "중앙일보",
-   "url": "https://n.news.naver.com/article/025/0003576406",
-   "published_at": "2026-12-31T05:00:00+09:00",
-   "section_id": "102",
-   "view_rank": 1,
-   "selection": "경제·시사",
-   "prep_error": "The read operation timed out"
-  },
-  {
-   "title": "\"중1이 어떻게 담배를 사?\"...돌아온 충격적인 답변 [앵커리포트]",
-   "source": "YTN",
-   "url": "https://n.news.naver.com/article/052/0002454244",
-   "published_at": "2026-12-31T08:03:54+09:00",
-   "section_id": "102",
-   "view_rank": 1,
-   "selection": "경제·시사",
-   "summary": "중학교 1학년 여학생이 AI를 이용해 신분증을 조작하고 담배를 구매했다고 밝혀 충격을 주고 있습니다. 중학교 1학년이라고 밝힌 여학생에게 담배를 어떻게 구했는지 물었더니…",
-   "summary_long": "중학교 1학년 여학생이 AI를 이용해 신분증을 조작하고 담배를 구매했다고 밝혀 충격을 주고 있습니다. 영상에는 정신건강의학과 전문의 오은영 박사를 모티브로 한 캐릭터 '육은영쌤'으로 활동하는 개그맨 강승구가 광주 충장로 일대를 돌아다니며 흡연 청소년들을 계도하는 모습이 담겼는데요,. 골목 곳곳에 담배꽁초가 한가득 쌓여 있는 가운데, 대낮부터 길거리에서 버젓이 담배를 피우는 학생들의 모습이 심심찮게 눈에 띄었습니다.\n\n(네) 야, 중학교 1학년이 담배를 길거리에서 피고 있으면 되냐? 중학교 1학년이라고 밝힌 여학생에게 담배를 어떻게 구했는지 물었더니 충격적인 답변이 돌아왔습니다. 여학생은 휴대전화 화면을 통해 조작된 신분증을 보여주며 일부 판매점에서 신분증의 진위 여부를 제대로 확인하지 않았다고 주장했습니다.",
-   "quotes": [
-    "신분증 위조는 범죄인 만큼 강력한 처벌이 필요하다",
-    "어른들이 먼저 본보기가 되고, 교육을 잘해야 한다",
-    "미성년자 흡연 자체를 불법으로 해야 한다"
-   ],
-   "press": "YTN",
-   "photo": "04.jpg",
-   "quoted": {
-    "quote": "어른들이 먼저 본보기가 되고, 교육을 잘해야 한다",
-    "n": 2,
-    "verified": 0,
-    "items": [
-     {
-      "press": "YTN",
-      "title": "\"중1이 어떻게 담배를 사?\"...돌아온 충격적인 답변 [앵커리포트]",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zbXZ3RWpTWVhvNkxMbDJjR1YzRmtCVnpKbFBjR3pYdU9BX0FvSXU5WnV5akZtN21MRmlMZ2VBNFh0ZlgyNnlnWTJtMjhEek81cW5ZWGVneERlYWpCZkQwWmFocjZ1VFhBSFh4U0wwcTIwc1dmc0E?oc=5"
-     },
-     {
-      "press": "YTN",
-      "title": "담배 피다 걸린 여중생...어떻게 구했는지 묻자 돌아온 '충격적 답변' [자막뉴스]",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4SlJoR1FWQW82YlZWRlFwRzJpV3d3T1VQYVl4WjNCNmt6UGpzQUZtczVFblU5RDVNWDFPbXBQd1h2RnAwSGJKcTYxd0d4V01WYUU3aExVOWZ6TEFXNUUyZFRGcXVwSnMzZnRDMU1tVjhacFpweXc?oc=5"
-     }
-    ]
-   }
-  },
-  {
-   "title": "李대통령, 철도 지하화 ‘대구 차별론’에 “평양감사도 제 싫으면 그만”",
-   "source": "세계일보",
-   "url": "https://n.news.naver.com/article/022/0004187139",
-   "published_at": "2026-12-31T09:52:11+09:00",
-   "section_id": "100",
-   "view_rank": 4,
-   "comment_count": 257,
-   "comment_agree": 186,
-   "comment_disagree": 43,
-   "division_balance": 0.375546,
-   "division_score": 2.042248,
-   "selection": "찬반 쟁점",
-   "prep_error": "The read operation timed out"
-  },
-  {
-   "title": "국힘 항소에 배현진 \"장동혁, 당비로 연명쇼\"…내전으로 한 해 마무리",
-   "source": "시사저널",
-   "url": "https://n.news.naver.com/article/586/0000145468",
-   "published_at": "2026-12-31T18:55:10+09:00",
-   "section_id": "100",
-   "view_rank": 1,
-   "comment_count": 714,
-   "comment_agree": 265,
-   "comment_disagree": 55,
-   "division_balance": 0.34375,
-   "division_score": 1.983933,
-   "selection": "찬반 쟁점",
-   "summary": "국민의힘이 올해 마지막 날인 31일 친한계 배현진 의원에 대한 당원권 정지 1년의 징계를 무효로 판단한 법원의 1심 판결에 불복해 항소했다. 국민의힘은 1심 재판부가 배…",
-   "summary_long": "국민의힘이 올해 마지막 날인 31일 친한(親한동훈)계 배현진 의원에 대한 당원권 정지 1년의 징계를 무효로 판단한 법원의 1심 판결에 불복해 항소했다. 이에 배 의원은 장동혁 대표를 겨냥해 \"언제까지 당원들의 당비로 당 대표 연명쇼를 할 생각인가\"라고 직격했다. 장 대표의 거취와 한동훈 무소속 의원의 복당 문제를 둘러싼 당권파와 친한계 간 갈등이 해를 넘겨서도 이어질 전망이다.\n\n국민의힘은 1심 재판부가 배 의원에 대한 징계 사유와 절차의 정당성을 모두 인정하면서도 당원권 정지 1년이라는 징계 수위가 재량권의 범위를 벗어났다고 판단한 점을 문제 삼았다. 국민의힘은 \"정당의 징계에 대해서는 광범위한 재량권이 인정된다는 것이 대법원의 일관된 입장\"이라며 \"1심 판결은 대법원의 입장과 배치되고 정당의 내부결정에 대해 사법부가 과도하게 개입한 것\"이라고 주장했다. 배 의원은 징계 효력정지 가처분 신청과 본안 소송에서 서로 다른 두 재판부가 모두 자신의 손을 들어준 점을 강조하며 \"장 대표가 잘못된 징계를 취소하고 당내 갈등을 봉합할 기회를 스스로 걷어찬 채 또다시 당력을 낭비하는 무책임한 선택을 했다\"고 비판했다.",
-   "quotes": [
-    "장 대표가 잘못된 징계를 취소하고 당내 갈등을 봉합할 기회를 스스로 걷어찬 채 또다시 당력을 낭비하는 무책임한 선택을 했다",
-    "1심 판결은 대법원의 입장과 배치되고 정당의 내부결정에 대해 사법부가 과도하게 개입한 것",
-    "정당의 징계에 대해서는 광범위한 재량권이 인정된다는 것이 대법원의 일관된 입장"
-   ],
-   "press": "시사저널",
-   "photo": "06.png",
-   "quoted": {
-    "quote": "정당의 징계에 대해서는 광범위한 재량권이 인정된다는 것이 대법원의 일관된 입장",
-    "n": 10,
-    "verified": 0,
-    "items": [
-     {
-      "press": "시사저널",
-      "title": "국힘 항소에 배현진 “장동혁, 당비로 연명쇼”…내전으로 한 해 마무리",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LRkdmY1U1bGVGOS16LUFxdzM2WjNwckxadml1aGZHY0prTVFIWHlFanRJMXd3UFRlUERiYlFaWEdsbXNuWVYyR2tIY2lUN2tvU0pKZk9icVE4Vm1PRW0zXzM2blYzS2VOMnBjQUFpa9IBc0FVX3lxTE5uUzNUdWJvb3FwS3F6akotNktDcjBCekctVHAyalBHY3RsNXFjcE1jQU1vM0RYRTZKWFY4eW5XZ3dyc2V0NjBocWJUMjVuWVBVLTlpd2xMQ0RUeHdpMHFxRnNCcm00WGQ4RTBoeXhyVXZsbmM?oc=5"
+      "press": "문화일보",
+      "title": "‘94년 성대 학생회장’ 박용진 “학생들이 우리보다 낫구나”",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tdEJldlVMcHMtdEJnRlQ5R3dWRXdyR1JzVnVUb0MzRXYyaGZudW5kQW41RGtpdXluRUhvMEJIVWRnZlVnbGlCQi1EbmNnOG1l?oc=5"
      },
      {
       "press": "한겨레",
-      "title": "배현진 “당 대표 연명쇼 언제까지”…국힘 ‘징계 무효’ 항소에 일침",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12Z1E4Rl8wVkNQa3JQYm11bWJ1SGgwRnBwMGIyRmhSWXdNaDEtZ0VyRUJtVUhCZmw3T3k5R1dpWk5NZDNldkVGWVV2aGE4bldtVkJva1F4bldRcml6YkVhemNWemJoSTdScXFEVWZSNUh3WTVR?oc=5"
-     },
-     {
-      "press": "연합뉴스",
-      "title": "국힘, 배현진 징계무효 판결에 항소…\"사법부 과도한 개입\"(종합)",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFN1ZtZVRCWnprVUc5SUZfTnhrMWViVTFRWTJKOGE5Z2paS0YwSGVNME5hV0xsYzhoUDFBaEd4Z1VhbVVnS2FkQ1J4bENid2VHVHFEWWxEUHFFRnfSAWBBVV95cUxQemVXMHFQLVgxOWVzSU41Z1BqMWR6MklZM3pGOERvdWM1QmJtYkFDcElhd3dVdkwzWkcza3FZSGdUeUdWNFppNTUzajJTbDhUblJVVDJCZ09BX0xTOXVTeTU?oc=5"
-     },
-     {
-      "press": "JTBC",
-      "title": "국민의힘, ‘징계 무효’ 판결에 항소…배현진 \"장동혁, 거머리 정치로 기억되고픈가\"",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GMXBORnpkOXdhcHFmb0NjLXN1M2l5blNpUU04NzMyZURJT05NNThjR2tmLW93TlVVVTYxRWw2U2d4VVRVYWhZYmdDci1SNUhOaVlBMw?oc=5"
-     },
-     {
-      "press": "부산일보",
-      "title": "징계무효 판결에 항소한 국힘…배현진 \"여태 본적 없는 거머리 정치\"",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1zcTh5VEJHSlFBb1B1YzZRZWxVREI1UkVHN01IZ3BsbTNTU0JPcWhlVjdSZmNlT2FHVWNpazY3eEVUUVpXbGhmV2tGYzRIMzdadG9oQ2JtRmJSaUJvS1VqdnRxR0Jfc2JaSXVBNG1zNEJRRmJ3YjhWQw?oc=5"
-     },
-     {
-      "press": "국제신문",
-      "title": "국힘, 배현진 `당원권 1년 정지 징계` 무효 판결에 항소",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcWJabEZ1aWwtUDFPcTdXVnpGVTVDSk54ZmpHSThEZHQwTHliTGJLZXNYanl2blRRc2RYaGZ5N3RQYU9sV3otMkFaXzVjcV9xWGxja2FfNjBsbWR4d1UyaWN3Rlk1VkpTVHBKSl80alV6bVd1d2lYU3hveEczalhVbmhXd05GZ0VaODJYbHp3?oc=5"
+      "title": "성균관대 학생회장 출신 박용진 “학생들, 우리가 못한 걸 하고 있구나”",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9vbi1uQkR5Y01fWnYyQ2xOVVNOTVNKcGdEVlo5eGQzYWF3bmlvV0Q3OHB0UGZPZUxvX29qbzF3a3Yycm43R2VrV3NKSHZSTGY3MUtfT09qLVl1QUdjRDZDMFEtOFBqNThCS0FPb3ZhTDJCZ2V6?oc=5"
      }
     ]
    }
   },
   {
-   "title": "[속보] 장동혁, 강원 교복행진 사찰 의혹에 \"정권 종말을 불러오는 마지막 퍼즐\"",
-   "source": "강원도민일보",
-   "url": "https://n.news.naver.com/article/654/0000220048",
-   "published_at": "2026-12-31T10:20:18+09:00",
+   "title": "[속보]“돈 준대도 싫어요?” K보너스 반대 66%",
+   "source": "문화일보",
+   "url": "https://n.news.naver.com/article/021/0002843919",
+   "published_at": "2027-01-01T11:56:13+09:00",
    "section_id": "100",
-   "view_rank": 2,
-   "comment_count": 218,
-   "comment_agree": 105,
-   "comment_disagree": 26,
-   "division_balance": 0.396947,
-   "division_score": 1.938211,
-   "selection": "찬반 쟁점",
-   "summary": "연합뉴스강원도교육청을 둘러싼 '청소년 교복행진' 참여 학생 사찰 의혹에 대해 장동혁 국민의힘 대표가 31일 당 차원의 진상 규명을 예고했다. 장 대표는 이날 청와대…",
-   "summary_long": "연합뉴스강원도교육청을 둘러싼 '청소년 교복행진' 참여 학생 사찰 의혹에 대해 장동혁 국민의힘 대표가 31일 당 차원의 진상 규명을 예고했다. 장 대표는 이날 청와대 인근에서 열린 최고위원회의에서 \"이번 불법 사찰, 블랙 리스트 작성은 정권의 종말을 불러오는 마지막 퍼즐이 될 것\"이라고 말했다. 도교육청은 집회에 참석하는 학생들의 안전을 위해 각 학교에 협조를 요청했을 뿐 개인정보를 수집한 사실은 없다고 반박했다.\n\n중·고등학생들의 단체 대화방까지 들여다봤다는 의혹도 제기하며 집회 참여로 학생들이 불이익을 받지 않도록 당 차원에서 보호하겠다고 밝혔다. 나경원 국민의힘 의원은 지난 29일 국회 소통관에서 기자회견을 열고 강원도교육청이 집회에 앞서 참여 학생들을 파악하려 했다는 의혹을 제기하며 관련 지시를 내린 주체와 근거를 공개하라고 요구했다. 도교육청 관계자는 \"강원도교육청은 학생들의 자율적인 의사 표현과 집회의 자유를 존중하며 집회 참여를 이유로 어떠한 불이익도 주지 않음을 밝힌다\"고 말했다.",
+   "view_rank": 1,
+   "selection": "정치",
+   "summary": "이재명 대통령과 더불어민주당의 지지율이 하락하는 가운데 정부·여당이 추진하는 각종 현안에 대해서도 부정적 민심이 높다는 신년 여론조사 결과가 제시됐다. 인사청문회…",
+   "summary_long": "이재명 대통령과 더불어민주당의 지지율이 하락하는 가운데 정부·여당이 추진하는 각종 현안에 대해서도 부정적 민심이 높다는 신년 여론조사 결과가 제시됐다. 1일 여론조사업체 케이스탯리서치가 중앙일보 의뢰로 2026년 12월 27~29일 전국 만 18세 이상 성인 1002명을 대상으로 반도체 호황 등으로 늘어난 초과 세수를 국민 배당이나 민생지원금 형태로 돌려주자며 김민석 민주당 대표가 제안한 ‘K보너스’에 대해 물은 결과 찬성은 27%, 반대는 66%로… 인사청문회 과정에서 ‘거짓말 논란’을 빚은 한준호 행정안전부 장관에 대해서는 ‘여러 논란이 있는 만큼 장관직에서 사퇴해야 한다’는 응답이 65%, ‘이미 임명된 만큼 장관직을 계속 수행해야 한다’는 응답은 28%였다.\n\n전 연령대에서 사퇴 민심이 강했고, 호남만 장관직 계속 수행(47%)과 사퇴(46%) 답변이 비슷했을 뿐 다른 모든 지역에선 사퇴 여론이 높았다. 최근 대학생들이 탄핵 철회 시위를 벌였던 조희대 대법원장 탄핵에 대해서는 찬성한다는 응답이 36%, 반대한다는 응답은 58%였다. 정부가 2차 공공기관 지방 이전 계획에 포함해 발표한 한국은행 본점의 세종시 이전에 대해서도 ‘잘못했다’는 응답이 48%로 ‘잘했다’는 응답 41%보다 7%포인트 높았다.",
+   "press": "문화일보",
+   "photo": "02.png"
+  },
+  {
+   "title": "남궁민, 男배우 첫 지상파 3사 석권…장혁과 KBS 연기대상 공동 수상",
+   "source": "중앙일보",
+   "url": "https://n.news.naver.com/article/025/0003576668",
+   "published_at": "2027-01-01T01:51:00+09:00",
+   "section_id": "102",
+   "view_rank": 1,
+   "selection": "경제·시사",
+   "summary": "배우 남궁민이 2026 KBS 연기대상을 수상했다. 배우 남궁민과 장혁이 ‘2026 KBS 연기대상’에서 공동으로 대상을 수상했다.",
+   "summary_long": "배우 남궁민과 장혁이 ‘2026 KBS 연기대상’에서 공동으로 대상을 수상했다. 남궁민은 2020년 ‘SBS 연기대상’, 2021년과 2023년 ‘MBC 연기대상’을 수상한 바 있다. 이번 ‘KBS 연기대상’으로 지상파 3사 연기대상을 석권한 배우가 됐다.\n\n남성 배우 중 지상파 3사 연기대상을 모두 수상한 건 남궁민이 처음이다. 남궁민은 “‘드라마 잘 보고 있다’는 말을 많이 듣는데 요즘 들어 (그 말이) 저한테 특별하게 느껴진다”며 “연기를 하는 이유가 제 욕심인 건가, 제가 연기를 순수하게 사랑하나, 제 가치를 자신에게 증명하고 싶나 많이 생각했다”고 했다. 배우 장혁은 대하드라마 ‘문무’에서 연개소문 역할로 16년 만에 생애 두 번째 ‘KBS 연기대상’을 수상하게 됐다.",
    "quotes": [
-    "강원도교육청은 학생들의 자율적인 의사 표현과 집회의 자유를 존중하며 집회 참여를 이유로 어떠한 불이익도 주지 않음을 밝힌다",
-    "누가 어떤 방식으로 사찰했는지, 누가 관여돼 있는지, 어디까지 보고됐는지 국민의힘이 진상을 반드시 밝히겠다",
-    "이번 불법 사찰, 블랙 리스트 작성은 정권의 종말을 불러오는 마지막 퍼즐이 될 것"
+    "얼마 전 식당에서 ‘너무 좋은 드라마 만들어주셔서 감사하다’는 말을 들었는데 그 말을 들으니 제가 연기를 얼마나 사랑하는지, 제 연기의 가치가 어느 정도인지 다 중요하지 않은 것 같다",
+    "연기를 하는 이유가 제 욕심인 건가, 제가 연기를 순수하게 사랑하나, 제 가치를 자신에게 증명하고 싶나 많이 생각했다",
+    "누구도 작품에 대해 보장해 주지 않고 스스로 버틸 수밖에 없을 때 버틴 저한테 잘 버텼다고, 고맙다고 말하고 싶다"
    ],
-   "press": "강원도민일보",
-   "photo": "07.jpg",
+   "press": "중앙일보",
+   "photo": "03.jpg",
    "quoted": {
-    "quote": "누가 어떤 방식으로 사찰했는지, 누가 관여돼 있는지, 어디까지 보고됐는지 국민의힘이 진상을 반드시 밝히겠다",
-    "n": 7,
+    "quote": "얼마 전 식당에서 ‘너무 좋은 드라마 만들어주셔서 감사하다’는 말을 들었는데 그 말을 들으니 제가 연기를 얼마나 사랑하는지, 제 연기의 가치가 어느 정도인지 다 중요하지 않은 것 같다",
+    "n": 4,
     "verified": 0,
     "items": [
      {
-      "press": "강원도민일보",
-      "title": "[속보] 장동혁, 강원 교복행진 사찰 의혹에 “정권 종말을 불러오는 마지막 퍼즐”",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XLTNGS3RhWXpLcURnN3k1VWczRDUzcnRYRURLQVdCVXc0REFacGhxbjUxdkxFM0VRUjFjVnhFZW05cHAtUXNFNkVvcndzdFFvU01pTmVzME1IWGEtQndlbkVHSGo4WFU?oc=5"
+      "press": "KBS 뉴스",
+      "title": "KBS 연기대상 남궁민·장혁 공동 수상…“아직 연기가 설렌다는 게 고마워”",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oaHltdWhCSjE5ZnZibDdESGNiOGxQNWNNVHk3V3F0OVZ0cXRNZW5WMVZWcVZjYlcwMWYzLTNiTWJjMEt5dWQ4WFBULUJOZS1zNml0MW9BRFNpRXl5VlV4MUNIbm40dw?oc=5"
      },
      {
-      "press": "연합뉴스",
-      "title": "장동혁 \"李정권, 삼권분립 지키겠다는 청소년들 불법 사찰\"",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80VV85MW0wODVISXlNUDR0OTJGU3ZnM29DcTk3U3lOQl83OEtBMFFHWUtkYjNlTmlkNG5PbWJBTDRrejJ2eWFjNUxVVWZfNUdxT3lTNm0ybG9FU0xGeDF1X9IBYEFVX3lxTE80VV85MW0wODVISXlNUDR0OTJGU3ZnM29DcTk3U3lOQl83OEtBMFFHWUtkYjNlTmlkNG5PbWJBTDRrejJ2eWFjNUxVVWZfNUdxT3lTNm0ybG9FU0xGeDF1Xw?oc=5"
+      "press": "디지털데일리",
+      "title": "남궁민, 지상파 3사 연기대상 석권…장혁·지성도 10여년 만에 대상 영예",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6MG1TZnhIQXVlTHhRXzQzX254dllXTGdIT2d4a3o5RmNjZVFCLWhORUVZcHpsbkJpNHFDaDF2V052bnJ6UGFpaU51SnBKZmJsTE0zMDRfV0ZTWEstR3J5TXZ5ODc?oc=5"
      },
      {
-      "press": "연합뉴스TV",
-      "title": "장동혁 “’탄핵 반대’ 청소년 불법사찰…정권 종말 부를 것“",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGVUxDNUpLUmFzLS04d2MwdU45RGFrZk8yOG5GWEhpSGsxQW5yM3dia1NoaEdPakltR2RjVmN0X1BFY241djVXcWRHRm55WnZyUmdCWmdUQmNkT3hmalQ0NFlvMmxzN00?oc=5"
+      "press": "미주중앙일보",
+      "title": "남궁민, 男배우 첫 지상파 3사 석권…장혁과 KBS 연기대상 공동 수상",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOcGFLekZVd3RFLXhaUW5Rd2Q2RFRlbmo0ZHVnMEZfSF9nUkp4eFVlWld2UUZ0bENrekhLVXNGMG9kdkVoZ0xLTXNCdmtpYzM0c0FXWHpZTWR1NGdKV0lHcDFR?oc=5"
      },
      {
-      "press": "전자신문",
-      "title": "국힘, 올해 마지막 최고위도 장외서 대여 공세…“조희대 탄핵 배후는 李대통령”",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9EcFZLdjZBbXlNbzN2cFNTTkR5cmwxeDBiSXdBM2plZ3FBa3JKSXF5dndVNFQ1eE5tNVlEN3o3R1RCZ0RSeF9JV2NmVTlrUQ?oc=5"
-     },
-     {
-      "press": "시사저널",
-      "title": "장동혁, ‘청소년 사찰’ 의혹에 “경찰이 주도했다면 한준호 작품”",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1raTgydUVrbW10ZGQ3ZzJ4aXBQN2RST2x6N1UwNFNHekJVT1JmaGt2Y2Jha0ZjVmw0elMya1BtaUtQYk9tUFFEMlhVcnZDNGY5TkoxYzRYV0dienJlbDljZGV4VEVqNzFEZ2w1OWxQONIBc0FVX3lxTE1xRUFtMktWQWlYeURMd0FpTG9FZWdWbURTVnNsZFFBTzhuSEt5aXNfeXNNZzZKbTZtZGJiUXFERjNKWlpNQlo2WjlkQ3NSNkFiamZsLUtRTGxra1VUNVZXT3Y1RTVWQmxqQTNLcWZ0b3NmNkU?oc=5"
-     },
-     {
-      "press": "직썰",
-      "title": "장동혁, 청소년 교복행진 사찰 의혹에 “정권 종말 부를 마지막 퍼즐”",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVSTluNGVqUG9CRXhZajhYXzZTUHdEaG9mSG5MUjk5NVFrR0hKU1V5UWZkSkdYQmxSV2VWcUhCN2E1cExqeVBIOUhqZDNqRm00SlJDd2EtZmx6UjdJQlZnZjlkVTZ1UjZa0gFsQVVfeXFMTnVEenFpZ2NsNW5fTGdxZlg4U2txQmVKaFRTYWZaQm1KOEFwOVlTNGxZdUt2ZloweHU5dTE1ZGp3V1hJaENRa3hLOVl4T3RrUEVHOC1ZcDN0eS1XbzJCd0FkckpkYzhfQ1MtNWFu?oc=5"
+      "press": "Korea Times Chicago",
+      "title": "KBS 연기대상에 남궁민·장혁…”연기 특별하고 절실해”",
+      "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxObmFRaHJNVENmeEIzMmprMkxvSjVFaVVDdU03b014UnppRmpYTTZiSmFNNk5SdEd6cHI1Wkpma2Vmc2duRGk5eTd6U2ZONzNzb2dfUDNBVmhYZ0dzQUJqaVFQV1QySnM3cjdwbFVaVzZId04tQUgzTEVYbHNKZTUweDBjZFExSDdNZW5RMjI0M2E2YVdLczhEc2xxZDl4QkljM2dObDNPYjdvUmx4ZXozMlp1eXRFMXUxMF82cGJrSUVYOHRQOWNsTUR0ZGYybVdtM2dTaGpvLWpfaTVsTVJob0YzSGEwWnkwd2xfNUl2T09ORTRsaGllVVh4S29GeDhsdXhlQ09CRnNzQkFTUFl3blJqX1pzV1M5d0NSWGdhajhzMVBCS3dhNXl2dEs1UXJiUzdvOGx0WXhuNFpva0hwaW9xTXdJTnRTUWFfTWpaZDUwMmtrd0ZPNEdnVjFON2FmeV9jQjVEWHByUVNfeWVvWHBoVGRxbVJ0SkpERTgzbkVkSnFOaDEyMkxnemNxS0k?oc=5"
      }
     ]
    }
+  },
+  {
+   "title": "[속보] 중부내륙고속도로 충주 방향서 SUV·1t 화물차 추돌…조수석 동승자 차 밖으로",
+   "source": "디지털타임스",
+   "url": "https://n.news.naver.com/article/029/0003067254",
+   "published_at": "2027-01-01T12:05:59+09:00",
+   "section_id": "102",
+   "view_rank": 1,
+   "selection": "경제·시사",
+   "summary": "사고현장 1일 오전 9시 46분께 경기 여주시 중부내륙고속도로 충주 방향 가남졸음쉼터 부근에서 추돌 사고가 발생했다. 이 과정에서 화물차 조수석에 타고 있던 60대…",
+   "summary_long": "사고현장 1일 오전 9시 46분께 경기 여주시 중부내륙고속도로 충주 방향 가남졸음쉼터 부근에서 추돌 사고가 발생했다. 30대 A씨가 몰던 SUV가 앞서 달리던 60대 B씨의 1t 화물차를 그대로 들이받았다. 충격에 밀려난 화물차는 2차로와 갓길에 걸쳐 멈춰 섰다.\n\n이 과정에서 화물차 조수석에 타고 있던 60대 동승자가 차량 밖으로 튕겨 나가 크게 다쳤다. SUV 운전자 A씨와 동승자 1명, 화물차 운전자 B씨는 다치지 않았다. 사고 직후 구조와 견인 작업이 긴박하게 진행되면서 편도 2차로 도로 가운데 1개 차로가 약 40분간 통제됐다.",
+   "press": "디지털타임스",
+   "photo": "04.png"
+  },
+  {
+   "title": "\"여야 통틀어 유일하게 20% 돌파\"…오세훈 '대권 적합도' 23% 독주, 경쟁자들과 더블스코어 격차",
+   "source": "파이낸셜뉴스",
+   "url": "https://n.news.naver.com/article/014/0005627525",
+   "published_at": "2027-01-01T10:52:10+09:00",
+   "section_id": "100",
+   "view_rank": 3,
+   "comment_count": 160,
+   "comment_agree": 138,
+   "comment_disagree": 32,
+   "division_balance": 0.376471,
+   "division_score": 1.935685,
+   "selection": "찬반 쟁점",
+   "summary": "사상 첫 5선 서울시장에 오른 오세훈 시장이 2027년 새해 신년 여론조사에서 차기 대선 주자 적합도 1위를 꿰차며 대권 가도에 청신호를 켰다. 1일 중앙일보가…",
+   "summary_long": "사상 첫 5선 서울시장에 오른 오세훈 시장이 2027년 새해 신년 여론조사에서 차기 대선 주자 적합도 1위를 꿰차며 대권 가도에 청신호를 켰다. 다만 대법원 최종 판단과 보수 진영 내 주도권 경쟁, 민선 9기 핵심 시정 과제 등 굵직한 시험대도 함께 맞았다. 1일 중앙일보가 케이스탯리서치에 의뢰해 지난 2026년 12월 27~29일 전국 만 18세 이상 남녀 1002명을 대상으로 실시한 차기 대선 주자 적합도 조사에 따르면, 오 시장은 23%를 기록해 여야 주자를 통틀어 유일하게 20% 벽을 돌파하며 선두에 섰다.\n\n한동훈 무소속 의원(10%)과 장동혁 국민의힘 대표(7%)가 뒤를 이었고, 범여권에서는 강훈식 전 대통령비서실장(6%), 조국 조국혁신당 혁신정책연구원장(5%), 김민석 더불어민주당 대표(5%), 정청래 민주당 의원(3%) 순이었다. 김봉신 메타보이스 대표는 \"팬덤 정치에 따른 극단화에 반감이 커지면서 안정성과 중도 확장력을 갖추고 이념 색채가 상대적으로 옅은 주자들이 상위권을 차지했다\"며 \"범여권에 두 자릿수 주자가 없는 점은 진보 진영에 더 치명적\"이라고 분석했다. 지난해 장동혁 대표와의 갈등, 조희대 대법원장 탄핵소추 반대 1인 시위 등 대여 공세에 나섰던 오 시장은 \"보수 진영의 힘을 모으는 데 역할을 해야 한다는 사명감을 느낀다\"며 보수 통합 의지를 밝혔다.",
+   "quotes": [
+    "팬덤 정치에 따른 극단화에 반감이 커지면서 안정성과 중도 확장력을 갖추고 이념 색채가 상대적으로 옅은 주자들이 상위권을 차지했다",
+    "보수 진영의 힘을 모으는 데 역할을 해야 한다는 사명감을 느낀다",
+    "범여권에 두 자릿수 주자가 없는 점은 진보 진영에 더 치명적"
+   ],
+   "press": "파이낸셜뉴스",
+   "photo": "05.jpg",
+   "quoted": {
+    "quote": "보수 진영의 힘을 모으는 데 역할을 해야 한다는 사명감을 느낀다",
+    "n": 5,
+    "verified": 0,
+    "items": [
+     {
+      "press": "파이낸셜뉴스",
+      "title": "\"여야 통틀어 유일하게 20% 돌파\"…오세훈 '대권 적합도' 23% 독주, 경쟁자들과 더블스코어 격차",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WNXZaeEN3Nmh6UW5kTTBnMURBbXBpNEN1WUxWOE0tSEYwdDZYRmxZNnVMRnFaWFFBemJSRzVRNkJCQWw2N25PaEtHRFBYaUl0WWtVdE54YXdxUQ?oc=5"
+     },
+     {
+      "press": "연합뉴스",
+      "title": "대권주자로 주목받는 '5선' 오세훈 시장…새해 정치적 시험대",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaNVQyd3VMQXRlMDdheExlUWlCOVlkNDBQWmNnemo1cXdLQmdQSUhtWHJZaWZVSTByTFcwSDJDay1ncmVKdVBnQjNzOEpsNllBNzVzMXpaSUhQd1nSAWBBVV95cUxQVFpESUlwc01lSkpoeGRST2lUYW1pX0pSbWdDMC00dl9fTXYyTU15WUpPakpTYzJYZGhnTVNTSzg4M1FTR3p2REdJUGhQU28tV1ZoWXpuSXJ4RWVFcDhjX3Y?oc=5"
+     },
+     {
+      "press": "재경일보",
+      "title": "오세훈 차기 대통령감 1위…1002명 조사서 20.3%",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1uSjk3ZlVNNWlVbHNXLWJUY1dKR2hfbURjVWp2RG1nMjJzQXMwb3Z4V1J2Xzdoa2RxLTkyT3lNVjliWGhmRUttRExxYw?oc=5"
+     },
+     {
+      "press": "재경일보",
+      "title": "오세훈 대선 적합도 23.2% 1위…올해 주택 3만호 착공 추진",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9SODRMVFM0OTVsdzBPaG5VMDk4SFJHSjNaUGVyLVFDbmY1ZnQ1UnFMMEtwTXAwWnlNNHRkRjRxNFVPUVVQejhHRktoNA?oc=5"
+     },
+     {
+      "press": "재경일보",
+      "title": "오세훈 차기 대선주자 적합도 23.2%…여야 후보 중 선두",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5QOGFscVFZeENCNGVNdmhJVGdSQ1A5ZVd0OFZFX0ZnOGxBSjZYRWZSMHZONDRmTUpiU0JuY3V3d25aQWVEMTZnSlQ3NA?oc=5"
+     }
+    ]
+   }
+  },
+  {
+   "title": "차기 대선주자, 오세훈 23% 한동훈 10% 장동혁 7% 강훈식 6% [중앙일보 신년 여론조사]",
+   "source": "중앙일보",
+   "url": "https://n.news.naver.com/article/025/0003576684",
+   "published_at": "2027-01-01T06:00:02+09:00",
+   "section_id": "100",
+   "view_rank": 3,
+   "comment_count": 789,
+   "comment_agree": 194,
+   "comment_disagree": 30,
+   "division_balance": 0.267857,
+   "division_score": 1.450741,
+   "selection": "찬반 쟁점",
+   "prep_error": "The read operation timed out"
+  },
+  {
+   "title": "이 대통령 ‘잘한다’ 35%·‘못한다’ 59%…부정평가 이유로 ‘국정운영 방식’ [여론조사]",
+   "source": "KBS",
+   "url": "https://n.news.naver.com/article/056/0012324542",
+   "published_at": "2027-01-01T21:03:55+09:00",
+   "section_id": "100",
+   "view_rank": 3,
+   "comment_count": 697,
+   "comment_agree": 278,
+   "comment_disagree": 39,
+   "division_balance": 0.246057,
+   "division_score": 1.417792,
+   "selection": "찬반 쟁점",
+   "summary": "먼저, 이재명 대통령 국정운영에 대해선 긍정 평가가 35%, 부정이 59%로 나타났습니다. KBS의 석 달 전 추석 여론조사 때보다 긍정 평가는 7%p 떨어졌고, 반면…",
+   "summary_long": "먼저, 이재명 대통령 국정운영에 대해선 긍정 평가가 35%, 부정이 59%로 나타났습니다. '잘하고 있다' 35%, '잘못하고 있다' 59%로 부정 평가가 20%p 넘게 높았습니다. KBS의 석 달 전 추석 여론조사 때보다 긍정 평가는 7%p 떨어졌고, 반면, 부정 평가는 8%p 늘어난 조사 결과입니다.\n\n특히 20대 이하 청년층에선 부정 평가가 긍정의 3배를 웃돌았습니다. 국정운영을 잘못하고 있다고 본 이유를 더 물었더니 '독단, 사법부 압박 등 국정 운영 방식'이라는 답이 42%로 가장 많았고, '물가 등 민생경제 정책', '내각 참모진 인사' 순으로 지적됐습니다. 반면, 이 대통령이 잘하고 있다고 평가를 한 응답자는 '한미일관계 등 외교 통상 정책' '협치, 추진력 등 국정 운영 방식', '민생 경제 정책' 순으로 그 이유를 꼽았습니다.",
+   "press": "KBS",
+   "photo": "07.png"
   }
  ],
  "cards": [
@@ -268,139 +212,139 @@
    "kind": "cover",
    "label": "표지",
    "file": "01.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2027-01-01/01.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2027-01-01/01.png",
-   "pngBytes": 1513254,
-   "feed": "오늘의 뉴스 2027-01-01\n\n· 한준호, 필리버스터中 꾸벅꾸벅…국힘은 면전서 \"거짓말 장관\" [여의도.gif]\n· 161석 믿고 폭주하던 거대 여당, 필버 못 막자 매트 깔고 농성\n· “조희대 파면하라!” 교사 1930명 서명…전교조는 빠졌다\n· \"중1이 어떻게 담배를 사?\"...돌아온 충격적인 답변 [앵커리포트]\n· 李대통령, 철도 지하화 ‘대구 차별론’에 “평양감사도 제 싫으면 그만”\n· 국힘 항소에 배현진 \"장동혁, 당비로 연명쇼\"…내전으로 한 해 마무리\n· [속보] 장동혁, 강원 교복행진 사찰 의혹에 \"정권 종말을 불러오는 마지막 퍼즐\""
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2027-01-02/01.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2027-01-02/01.png",
+   "pngBytes": 1802446,
+   "feed": "오늘의 뉴스 2027-01-02\n\n· 성균관대 학생회장 출신 박용진 “학생들, 우리가 못한 걸 하고 있구나”\n· [속보]“돈 준대도 싫어요?” K보너스 반대 66%\n· 남궁민, 男배우 첫 지상파 3사 석권…장혁과 KBS 연기대상 공동 수상\n· [속보] 중부내륙고속도로 충주 방향서 SUV·1t 화물차 추돌…조수석 동승자 차 밖으로\n· \"여야 통틀어 유일하게 20% 돌파\"…오세훈 '대권 적합도' 23% 독주, 경쟁자들과 더블스코어 격차\n· 차기 대선주자, 오세훈 23% 한동훈 10% 장동혁 7% 강훈식 6% [중앙일보 신년 여론조사]\n· 이 대통령 ‘잘한다’ 35%·‘못한다’ 59%…부정평가 이유로 ‘국정운영 방식’ [여론조사]"
   },
   {
    "no": 2,
    "kind": "point",
    "label": "뉴스 01",
    "file": "02.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2027-01-01/02.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2027-01-01/02.png",
-   "pngBytes": 1549101,
-   "title": "한준호, 필리버스터中 꾸벅꾸벅…국힘은 면전서 \"거짓말 장관\" [여의도.gif]",
-   "summary": "한준호 행정안전부 장관이 31일 국회에서 열린 본회의에서 지방세기본법 일부개정법률안에 대한 무제한 토론을 하는 국민의힘 김성원 의원을 지켜보고 있다. 꾸벅꾸벅 조는 장관…",
-   "summary_long": "한준호 행정안전부 장관이 31일 국회에서 열린 본회의에서 지방세기본법 일부개정법률안에 대한 무제한 토론을 하는 국민의힘 김성원 의원을 지켜보고 있다. 꾸벅꾸벅 조는 장관, \"왜 마이크를 끕니까\"라며 고성을 지르는 의원, 때아닌 의원 학력 공방까지. 국민의힘 필리버스터(무제한 토론) 이틀째인 30일 국회 본회의장에서 벌어진 일들이다.\n\n한준호 행정안전부 장관의 학력 부풀리기 논란을 비판하던 국민의힘 의원의 학력까지 도마에 올랐다. 이날 필리버스터 주자로 나선 강명구 국민의힘 의원은 한 장관의 인사청문회 당시 불거진 각종 논란을 조목조목 짚으며 \"국민 세금과 시간을 들여 왜 이런 청문회를 하고 있는지 도저히 납득할 수가 없다. 강 의원은 한 장관을 향해 \"해명은 길었지만, 의혹과 모순은 해소되지 않았다\"며 \"이건 착오나 표현의 문제가 아니다.",
-   "press": "매일신문",
-   "source": "매일신문",
-   "link": "https://n.news.naver.com/article/088/0001048804",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2027-01-02/02.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2027-01-02/02.png",
+   "pngBytes": 1808199,
+   "title": "성균관대 학생회장 출신 박용진 “학생들, 우리가 못한 걸 하고 있구나”",
+   "summary": "박 부위원장은 지난 31일 한국방송 라디오 ‘전격시사’와의 인터뷰에서 “탄핵의 찬반에 대한 얘기가 아니라 학생총회를 통해서 보여주고 있는 성숙한 민주주의의 한 단면을…",
+   "summary_long": "박용진 대통령 직속 규제합리화위원회 부위원장은 조희대 대법원장 탄핵안 규탄 관련 대학가 움직임에 대해 “우리보다 낫구나. 박 부위원장은 지난 31일 한국방송(KBS) 라디오 ‘전격시사’와의 인터뷰에서 “탄핵의 찬반에 대한 얘기가 아니라 학생총회를 통해서 보여주고 있는 성숙한 민주주의의 한 단면을 말씀드리는 것”이라고 전제하며 이같이 말했다. 박 부위원장은 “저는 94년도에 성균관대학교 총학생회장을 지냈다”며 “(당시엔) 형식적 민주주의를 완성시키기 위해서 싸웠던 것 같다.\n\n이어 “지금 보면 우리가 애써 만들어놓은 그 형식적 민주주의의 형식 안에 실질적 민주주의를 어떻게 채워야 하는지 우리 학생들이 보여주고 있는 것 같다”며 “형식의 완성 속에서 이 친구들이 (탄핵안에) 찬성하든 반대하든 얘기를 다 들어주고 박수쳐주고 이렇게 하더라”라고 했다. ‘전국 대학 총학생회 공동행동과 민주당 사이 대화가 있긴 있는 거냐, 성사되는 거냐’라는 질문에 박 부위원장은 “하려고 노력한다고 들었다”며 “김민석 대표를 비롯한 당 지도부가 대화를 하고 또 얘기를 많이 들어야 된다고 생각한다”고 했다. 박 부위원장은 “선거 때 그냥 몇 명의 청년들에게 공천을 주고 또 무슨 이벤트가 있으면 청년들을 앞세워서 자리에 앉히는 게 아니라 그들이 대한민국에서 저나 우리 386세대나 민주당 지도부보다 더 오래 살아나갈 사람들”이라면서 “대한민국의 미래를 그들이 만들어나갈 수 있도록 해줘야 된다”고 덧붙였다.",
+   "press": "한겨레",
+   "source": "한겨레",
+   "link": "https://n.news.naver.com/article/028/0002839550",
    "selection": "정치",
-   "feed": "뉴스 01. 한준호, 필리버스터中 꾸벅꾸벅…국힘은 면전서 \"거짓말 장관\" [여의도.gif]\n\n한준호 행정안전부 장관이 31일 국회에서 열린 본회의에서 지방세기본법 일부개정법률안에 대한 무제한 토론을 하는 국민의힘 김성원 의원을 지켜보고 있다. 꾸벅꾸벅 조는 장관, \"왜 마이크를 끕니까\"라며 고성을 지르는 의원, 때아닌 의원 학력 공방까지. 국민의힘 필리버스터(무제한 토론) 이틀째인 30일 국회 본회의장에서 벌어진 일들이다.\n\n한준호 행정안전부 장관의 학력 부풀리기 논란을 비판하던 국민의힘 의원의 학력까지 도마에 올랐다. 이날 필리버스터 주자로 나선 강명구 국민의힘 의원은 한 장관의 인사청문회 당시 불거진 각종 논란을 조목조목 짚으며 \"국민 세금과 시간을 들여 왜 이런 청문회를 하고 있는지 도저히 납득할 수가 없다. 강 의원은 한 장관을 향해 \"해명은 길었지만, 의혹과 모순은 해소되지 않았다\"며 \"이건 착오나 표현의 문제가 아니다.\n\n출처: 매일신문 / https://n.news.naver.com/article/088/0001048804"
+   "feed": "뉴스 01. 성균관대 학생회장 출신 박용진 “학생들, 우리가 못한 걸 하고 있구나”\n\n박용진 대통령 직속 규제합리화위원회 부위원장은 조희대 대법원장 탄핵안 규탄 관련 대학가 움직임에 대해 “우리보다 낫구나. 박 부위원장은 지난 31일 한국방송(KBS) 라디오 ‘전격시사’와의 인터뷰에서 “탄핵의 찬반에 대한 얘기가 아니라 학생총회를 통해서 보여주고 있는 성숙한 민주주의의 한 단면을 말씀드리는 것”이라고 전제하며 이같이 말했다. 박 부위원장은 “저는 94년도에 성균관대학교 총학생회장을 지냈다”며 “(당시엔) 형식적 민주주의를 완성시키기 위해서 싸웠던 것 같다.\n\n이어 “지금 보면 우리가 애써 만들어놓은 그 형식적 민주주의의 형식 안에 실질적 민주주의를 어떻게 채워야 하는지 우리 학생들이 보여주고 있는 것 같다”며 “형식의 완성 속에서 이 친구들이 (탄핵안에) 찬성하든 반대하든 얘기를 다 들어주고 박수쳐주고 이렇게 하더라”라고 했다. ‘전국 대학 총학생회 공동행동과 민주당 사이 대화가 있긴 있는 거냐, 성사되는 거냐’라는 질문에 박 부위원장은 “하려고 노력한다고 들었다”며 “김민석 대표를 비롯한 당 지도부가 대화를 하고 또 얘기를 많이 들어야 된다고 생각한다”고 했다. 박 부위원장은 “선거 때 그냥 몇 명의 청년들에게 공천을 주고 또 무슨 이벤트가 있으면 청년들을 앞세워서 자리에 앉히는 게 아니라 그들이 대한민국에서 저나 우리 386세대나 민주당 지도부보다 더 오래 살아나갈 사람들”이라면서 “대한민국의 미래를 그들이 만들어나갈 수 있도록 해줘야 된다”고 덧붙였다.\n\n출처: 한겨레 / https://n.news.naver.com/article/028/0002839550"
   },
   {
    "no": 3,
    "kind": "point",
    "label": "뉴스 02",
    "file": "03.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2027-01-01/03.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2027-01-01/03.png",
-   "pngBytes": 2268264,
-   "title": "161석 믿고 폭주하던 거대 여당, 필버 못 막자 매트 깔고 농성",
-   "summary": "한병도 더불어민주당 원내대표가 30일 오전 국회 로텐더홀에서 국민의힘의 필리버스터 철회를 촉구하며 농성하고 있다. 정점식 국민의힘 원내대표가 30일 국회 로텐더홀에서…",
-   "summary_long": "한병도 더불어민주당 원내대표(왼쪽 둘째)가 30일 오전 국회 로텐더홀에서 국민의힘의 필리버스터(무제한토론) 철회를 촉구하며 농성하고 있다. 새해를 이틀 앞둔 30일 국회 본회의장에는 그 대신 거대 여당의 책임 회피와 제1야당의 몽니가 빈자리를 채웠다. 더불어민주당 한병도 원내대표는 이날 오전 7시부터 종일 국회 본관 로텐더홀 바닥을 지켰다.\n\n정점식 국민의힘 원내대표가 30일 오전 서울 여의도 국회에서 열린 현안 관련 기자간담회에서 발언을 하고 있다. 한 원내대표는 “국민의힘은 국민과 싸우고 있다”며 “정쟁과 관련 없는 민생 법안마저 정쟁 도구로 삼는 후안무치”라고 날을 세웠다. 지난 12월 29일 국회 본회의에서 국민의힘 이만희 의원이 지방세기본법 일부개정법률안에 대한 무제한 토론(필리버스터)을 하고 있다.",
-   "press": "중앙일보",
-   "source": "중앙일보",
-   "link": "https://n.news.naver.com/article/025/0003576407",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2027-01-02/03.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2027-01-02/03.png",
+   "pngBytes": 1578081,
+   "title": "[속보]“돈 준대도 싫어요?” K보너스 반대 66%",
+   "summary": "이재명 대통령과 더불어민주당의 지지율이 하락하는 가운데 정부·여당이 추진하는 각종 현안에 대해서도 부정적 민심이 높다는 신년 여론조사 결과가 제시됐다. 인사청문회…",
+   "summary_long": "이재명 대통령과 더불어민주당의 지지율이 하락하는 가운데 정부·여당이 추진하는 각종 현안에 대해서도 부정적 민심이 높다는 신년 여론조사 결과가 제시됐다. 1일 여론조사업체 케이스탯리서치가 중앙일보 의뢰로 2026년 12월 27~29일 전국 만 18세 이상 성인 1002명을 대상으로 반도체 호황 등으로 늘어난 초과 세수를 국민 배당이나 민생지원금 형태로 돌려주자며 김민석 민주당 대표가 제안한 ‘K보너스’에 대해 물은 결과 찬성은 27%, 반대는 66%로… 인사청문회 과정에서 ‘거짓말 논란’을 빚은 한준호 행정안전부 장관에 대해서는 ‘여러 논란이 있는 만큼 장관직에서 사퇴해야 한다’는 응답이 65%, ‘이미 임명된 만큼 장관직을 계속 수행해야 한다’는 응답은 28%였다.\n\n전 연령대에서 사퇴 민심이 강했고, 호남만 장관직 계속 수행(47%)과 사퇴(46%) 답변이 비슷했을 뿐 다른 모든 지역에선 사퇴 여론이 높았다. 최근 대학생들이 탄핵 철회 시위를 벌였던 조희대 대법원장 탄핵에 대해서는 찬성한다는 응답이 36%, 반대한다는 응답은 58%였다. 정부가 2차 공공기관 지방 이전 계획에 포함해 발표한 한국은행 본점의 세종시 이전에 대해서도 ‘잘못했다’는 응답이 48%로 ‘잘했다’는 응답 41%보다 7%포인트 높았다.",
+   "press": "문화일보",
+   "source": "문화일보",
+   "link": "https://n.news.naver.com/article/021/0002843919",
    "selection": "정치",
-   "feed": "뉴스 02. 161석 믿고 폭주하던 거대 여당, 필버 못 막자 매트 깔고 농성\n\n한병도 더불어민주당 원내대표(왼쪽 둘째)가 30일 오전 국회 로텐더홀에서 국민의힘의 필리버스터(무제한토론) 철회를 촉구하며 농성하고 있다. 새해를 이틀 앞둔 30일 국회 본회의장에는 그 대신 거대 여당의 책임 회피와 제1야당의 몽니가 빈자리를 채웠다. 더불어민주당 한병도 원내대표는 이날 오전 7시부터 종일 국회 본관 로텐더홀 바닥을 지켰다.\n\n정점식 국민의힘 원내대표가 30일 오전 서울 여의도 국회에서 열린 현안 관련 기자간담회에서 발언을 하고 있다. 한 원내대표는 “국민의힘은 국민과 싸우고 있다”며 “정쟁과 관련 없는 민생 법안마저 정쟁 도구로 삼는 후안무치”라고 날을 세웠다. 지난 12월 29일 국회 본회의에서 국민의힘 이만희 의원이 지방세기본법 일부개정법률안에 대한 무제한 토론(필리버스터)을 하고 있다.\n\n출처: 중앙일보 / https://n.news.naver.com/article/025/0003576407"
+   "feed": "뉴스 02. [속보]“돈 준대도 싫어요?” K보너스 반대 66%\n\n이재명 대통령과 더불어민주당의 지지율이 하락하는 가운데 정부·여당이 추진하는 각종 현안에 대해서도 부정적 민심이 높다는 신년 여론조사 결과가 제시됐다. 1일 여론조사업체 케이스탯리서치가 중앙일보 의뢰로 2026년 12월 27~29일 전국 만 18세 이상 성인 1002명을 대상으로 반도체 호황 등으로 늘어난 초과 세수를 국민 배당이나 민생지원금 형태로 돌려주자며 김민석 민주당 대표가 제안한 ‘K보너스’에 대해 물은 결과 찬성은 27%, 반대는 66%로… 인사청문회 과정에서 ‘거짓말 논란’을 빚은 한준호 행정안전부 장관에 대해서는 ‘여러 논란이 있는 만큼 장관직에서 사퇴해야 한다’는 응답이 65%, ‘이미 임명된 만큼 장관직을 계속 수행해야 한다’는 응답은 28%였다.\n\n전 연령대에서 사퇴 민심이 강했고, 호남만 장관직 계속 수행(47%)과 사퇴(46%) 답변이 비슷했을 뿐 다른 모든 지역에선 사퇴 여론이 높았다. 최근 대학생들이 탄핵 철회 시위를 벌였던 조희대 대법원장 탄핵에 대해서는 찬성한다는 응답이 36%, 반대한다는 응답은 58%였다. 정부가 2차 공공기관 지방 이전 계획에 포함해 발표한 한국은행 본점의 세종시 이전에 대해서도 ‘잘못했다’는 응답이 48%로 ‘잘했다’는 응답 41%보다 7%포인트 높았다.\n\n출처: 문화일보 / https://n.news.naver.com/article/021/0002843919"
   },
   {
    "no": 4,
    "kind": "point",
    "label": "뉴스 03",
    "file": "04.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2027-01-01/04.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2027-01-01/04.png",
-   "pngBytes": 571867,
-   "title": "“조희대 파면하라!” 교사 1930명 서명…전교조는 빠졌다",
-   "summary": "",
-   "summary_long": "",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2027-01-02/04.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2027-01-02/04.png",
+   "pngBytes": 1394863,
+   "title": "남궁민, 男배우 첫 지상파 3사 석권…장혁과 KBS 연기대상 공동 수상",
+   "summary": "배우 남궁민이 2026 KBS 연기대상을 수상했다. 배우 남궁민과 장혁이 ‘2026 KBS 연기대상’에서 공동으로 대상을 수상했다.",
+   "summary_long": "배우 남궁민과 장혁이 ‘2026 KBS 연기대상’에서 공동으로 대상을 수상했다. 남궁민은 2020년 ‘SBS 연기대상’, 2021년과 2023년 ‘MBC 연기대상’을 수상한 바 있다. 이번 ‘KBS 연기대상’으로 지상파 3사 연기대상을 석권한 배우가 됐다.\n\n남성 배우 중 지상파 3사 연기대상을 모두 수상한 건 남궁민이 처음이다. 남궁민은 “‘드라마 잘 보고 있다’는 말을 많이 듣는데 요즘 들어 (그 말이) 저한테 특별하게 느껴진다”며 “연기를 하는 이유가 제 욕심인 건가, 제가 연기를 순수하게 사랑하나, 제 가치를 자신에게 증명하고 싶나 많이 생각했다”고 했다. 배우 장혁은 대하드라마 ‘문무’에서 연개소문 역할로 16년 만에 생애 두 번째 ‘KBS 연기대상’을 수상하게 됐다.",
    "press": "중앙일보",
    "source": "중앙일보",
-   "link": "https://n.news.naver.com/article/025/0003576406",
+   "link": "https://n.news.naver.com/article/025/0003576668",
    "selection": "경제·시사",
-   "feed": "뉴스 03. “조희대 파면하라!” 교사 1930명 서명…전교조는 빠졌다\n\n\n\n출처: 중앙일보 / https://n.news.naver.com/article/025/0003576406"
+   "feed": "뉴스 03. 남궁민, 男배우 첫 지상파 3사 석권…장혁과 KBS 연기대상 공동 수상\n\n배우 남궁민과 장혁이 ‘2026 KBS 연기대상’에서 공동으로 대상을 수상했다. 남궁민은 2020년 ‘SBS 연기대상’, 2021년과 2023년 ‘MBC 연기대상’을 수상한 바 있다. 이번 ‘KBS 연기대상’으로 지상파 3사 연기대상을 석권한 배우가 됐다.\n\n남성 배우 중 지상파 3사 연기대상을 모두 수상한 건 남궁민이 처음이다. 남궁민은 “‘드라마 잘 보고 있다’는 말을 많이 듣는데 요즘 들어 (그 말이) 저한테 특별하게 느껴진다”며 “연기를 하는 이유가 제 욕심인 건가, 제가 연기를 순수하게 사랑하나, 제 가치를 자신에게 증명하고 싶나 많이 생각했다”고 했다. 배우 장혁은 대하드라마 ‘문무’에서 연개소문 역할로 16년 만에 생애 두 번째 ‘KBS 연기대상’을 수상하게 됐다.\n\n출처: 중앙일보 / https://n.news.naver.com/article/025/0003576668"
   },
   {
    "no": 5,
    "kind": "point",
    "label": "뉴스 04",
    "file": "05.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2027-01-01/05.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2027-01-01/05.png",
-   "pngBytes": 1382983,
-   "title": "\"중1이 어떻게 담배를 사?\"...돌아온 충격적인 답변 [앵커리포트]",
-   "summary": "중학교 1학년 여학생이 AI를 이용해 신분증을 조작하고 담배를 구매했다고 밝혀 충격을 주고 있습니다. 중학교 1학년이라고 밝힌 여학생에게 담배를 어떻게 구했는지 물었더니…",
-   "summary_long": "중학교 1학년 여학생이 AI를 이용해 신분증을 조작하고 담배를 구매했다고 밝혀 충격을 주고 있습니다. 영상에는 정신건강의학과 전문의 오은영 박사를 모티브로 한 캐릭터 '육은영쌤'으로 활동하는 개그맨 강승구가 광주 충장로 일대를 돌아다니며 흡연 청소년들을 계도하는 모습이 담겼는데요,. 골목 곳곳에 담배꽁초가 한가득 쌓여 있는 가운데, 대낮부터 길거리에서 버젓이 담배를 피우는 학생들의 모습이 심심찮게 눈에 띄었습니다.\n\n(네) 야, 중학교 1학년이 담배를 길거리에서 피고 있으면 되냐? 중학교 1학년이라고 밝힌 여학생에게 담배를 어떻게 구했는지 물었더니 충격적인 답변이 돌아왔습니다. 여학생은 휴대전화 화면을 통해 조작된 신분증을 보여주며 일부 판매점에서 신분증의 진위 여부를 제대로 확인하지 않았다고 주장했습니다.",
-   "press": "YTN",
-   "source": "YTN",
-   "link": "https://n.news.naver.com/article/052/0002454244",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2027-01-02/05.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2027-01-02/05.png",
+   "pngBytes": 1743950,
+   "title": "[속보] 중부내륙고속도로 충주 방향서 SUV·1t 화물차 추돌…조수석 동승자 차 밖으로",
+   "summary": "사고현장 1일 오전 9시 46분께 경기 여주시 중부내륙고속도로 충주 방향 가남졸음쉼터 부근에서 추돌 사고가 발생했다. 이 과정에서 화물차 조수석에 타고 있던 60대…",
+   "summary_long": "사고현장 1일 오전 9시 46분께 경기 여주시 중부내륙고속도로 충주 방향 가남졸음쉼터 부근에서 추돌 사고가 발생했다. 30대 A씨가 몰던 SUV가 앞서 달리던 60대 B씨의 1t 화물차를 그대로 들이받았다. 충격에 밀려난 화물차는 2차로와 갓길에 걸쳐 멈춰 섰다.\n\n이 과정에서 화물차 조수석에 타고 있던 60대 동승자가 차량 밖으로 튕겨 나가 크게 다쳤다. SUV 운전자 A씨와 동승자 1명, 화물차 운전자 B씨는 다치지 않았다. 사고 직후 구조와 견인 작업이 긴박하게 진행되면서 편도 2차로 도로 가운데 1개 차로가 약 40분간 통제됐다.",
+   "press": "디지털타임스",
+   "source": "디지털타임스",
+   "link": "https://n.news.naver.com/article/029/0003067254",
    "selection": "경제·시사",
-   "feed": "뉴스 04. \"중1이 어떻게 담배를 사?\"...돌아온 충격적인 답변 [앵커리포트]\n\n중학교 1학년 여학생이 AI를 이용해 신분증을 조작하고 담배를 구매했다고 밝혀 충격을 주고 있습니다. 영상에는 정신건강의학과 전문의 오은영 박사를 모티브로 한 캐릭터 '육은영쌤'으로 활동하는 개그맨 강승구가 광주 충장로 일대를 돌아다니며 흡연 청소년들을 계도하는 모습이 담겼는데요,. 골목 곳곳에 담배꽁초가 한가득 쌓여 있는 가운데, 대낮부터 길거리에서 버젓이 담배를 피우는 학생들의 모습이 심심찮게 눈에 띄었습니다.\n\n(네) 야, 중학교 1학년이 담배를 길거리에서 피고 있으면 되냐? 중학교 1학년이라고 밝힌 여학생에게 담배를 어떻게 구했는지 물었더니 충격적인 답변이 돌아왔습니다. 여학생은 휴대전화 화면을 통해 조작된 신분증을 보여주며 일부 판매점에서 신분증의 진위 여부를 제대로 확인하지 않았다고 주장했습니다.\n\n출처: YTN / https://n.news.naver.com/article/052/0002454244"
+   "feed": "뉴스 04. [속보] 중부내륙고속도로 충주 방향서 SUV·1t 화물차 추돌…조수석 동승자 차 밖으로\n\n사고현장 1일 오전 9시 46분께 경기 여주시 중부내륙고속도로 충주 방향 가남졸음쉼터 부근에서 추돌 사고가 발생했다. 30대 A씨가 몰던 SUV가 앞서 달리던 60대 B씨의 1t 화물차를 그대로 들이받았다. 충격에 밀려난 화물차는 2차로와 갓길에 걸쳐 멈춰 섰다.\n\n이 과정에서 화물차 조수석에 타고 있던 60대 동승자가 차량 밖으로 튕겨 나가 크게 다쳤다. SUV 운전자 A씨와 동승자 1명, 화물차 운전자 B씨는 다치지 않았다. 사고 직후 구조와 견인 작업이 긴박하게 진행되면서 편도 2차로 도로 가운데 1개 차로가 약 40분간 통제됐다.\n\n출처: 디지털타임스 / https://n.news.naver.com/article/029/0003067254"
   },
   {
    "no": 6,
    "kind": "point",
    "label": "뉴스 05",
    "file": "06.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2027-01-01/06.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2027-01-01/06.png",
-   "pngBytes": 586742,
-   "title": "李대통령, 철도 지하화 ‘대구 차별론’에 “평양감사도 제 싫으면 그만”",
-   "summary": "",
-   "summary_long": "",
-   "press": "세계일보",
-   "source": "세계일보",
-   "link": "https://n.news.naver.com/article/022/0004187139",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2027-01-02/06.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2027-01-02/06.png",
+   "pngBytes": 1632723,
+   "title": "\"여야 통틀어 유일하게 20% 돌파\"…오세훈 '대권 적합도' 23% 독주, 경쟁자들과 더블스코어 격차",
+   "summary": "사상 첫 5선 서울시장에 오른 오세훈 시장이 2027년 새해 신년 여론조사에서 차기 대선 주자 적합도 1위를 꿰차며 대권 가도에 청신호를 켰다. 1일 중앙일보가…",
+   "summary_long": "사상 첫 5선 서울시장에 오른 오세훈 시장이 2027년 새해 신년 여론조사에서 차기 대선 주자 적합도 1위를 꿰차며 대권 가도에 청신호를 켰다. 다만 대법원 최종 판단과 보수 진영 내 주도권 경쟁, 민선 9기 핵심 시정 과제 등 굵직한 시험대도 함께 맞았다. 1일 중앙일보가 케이스탯리서치에 의뢰해 지난 2026년 12월 27~29일 전국 만 18세 이상 남녀 1002명을 대상으로 실시한 차기 대선 주자 적합도 조사에 따르면, 오 시장은 23%를 기록해 여야 주자를 통틀어 유일하게 20% 벽을 돌파하며 선두에 섰다.\n\n한동훈 무소속 의원(10%)과 장동혁 국민의힘 대표(7%)가 뒤를 이었고, 범여권에서는 강훈식 전 대통령비서실장(6%), 조국 조국혁신당 혁신정책연구원장(5%), 김민석 더불어민주당 대표(5%), 정청래 민주당 의원(3%) 순이었다. 김봉신 메타보이스 대표는 \"팬덤 정치에 따른 극단화에 반감이 커지면서 안정성과 중도 확장력을 갖추고 이념 색채가 상대적으로 옅은 주자들이 상위권을 차지했다\"며 \"범여권에 두 자릿수 주자가 없는 점은 진보 진영에 더 치명적\"이라고 분석했다. 지난해 장동혁 대표와의 갈등, 조희대 대법원장 탄핵소추 반대 1인 시위 등 대여 공세에 나섰던 오 시장은 \"보수 진영의 힘을 모으는 데 역할을 해야 한다는 사명감을 느낀다\"며 보수 통합 의지를 밝혔다.",
+   "press": "파이낸셜뉴스",
+   "source": "파이낸셜뉴스",
+   "link": "https://n.news.naver.com/article/014/0005627525",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 05. 李대통령, 철도 지하화 ‘대구 차별론’에 “평양감사도 제 싫으면 그만”\n\n\n\n출처: 세계일보 / https://n.news.naver.com/article/022/0004187139"
+   "feed": "뉴스 05. \"여야 통틀어 유일하게 20% 돌파\"…오세훈 '대권 적합도' 23% 독주, 경쟁자들과 더블스코어 격차\n\n사상 첫 5선 서울시장에 오른 오세훈 시장이 2027년 새해 신년 여론조사에서 차기 대선 주자 적합도 1위를 꿰차며 대권 가도에 청신호를 켰다. 다만 대법원 최종 판단과 보수 진영 내 주도권 경쟁, 민선 9기 핵심 시정 과제 등 굵직한 시험대도 함께 맞았다. 1일 중앙일보가 케이스탯리서치에 의뢰해 지난 2026년 12월 27~29일 전국 만 18세 이상 남녀 1002명을 대상으로 실시한 차기 대선 주자 적합도 조사에 따르면, 오 시장은 23%를 기록해 여야 주자를 통틀어 유일하게 20% 벽을 돌파하며 선두에 섰다.\n\n한동훈 무소속 의원(10%)과 장동혁 국민의힘 대표(7%)가 뒤를 이었고, 범여권에서는 강훈식 전 대통령비서실장(6%), 조국 조국혁신당 혁신정책연구원장(5%), 김민석 더불어민주당 대표(5%), 정청래 민주당 의원(3%) 순이었다. 김봉신 메타보이스 대표는 \"팬덤 정치에 따른 극단화에 반감이 커지면서 안정성과 중도 확장력을 갖추고 이념 색채가 상대적으로 옅은 주자들이 상위권을 차지했다\"며 \"범여권에 두 자릿수 주자가 없는 점은 진보 진영에 더 치명적\"이라고 분석했다. 지난해 장동혁 대표와의 갈등, 조희대 대법원장 탄핵소추 반대 1인 시위 등 대여 공세에 나섰던 오 시장은 \"보수 진영의 힘을 모으는 데 역할을 해야 한다는 사명감을 느낀다\"며 보수 통합 의지를 밝혔다.\n\n출처: 파이낸셜뉴스 / https://n.news.naver.com/article/014/0005627525"
   },
   {
    "no": 7,
    "kind": "point",
    "label": "뉴스 06",
    "file": "07.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2027-01-01/07.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2027-01-01/07.png",
-   "pngBytes": 1775346,
-   "title": "국힘 항소에 배현진 \"장동혁, 당비로 연명쇼\"…내전으로 한 해 마무리",
-   "summary": "국민의힘이 올해 마지막 날인 31일 친한계 배현진 의원에 대한 당원권 정지 1년의 징계를 무효로 판단한 법원의 1심 판결에 불복해 항소했다. 국민의힘은 1심 재판부가 배…",
-   "summary_long": "국민의힘이 올해 마지막 날인 31일 친한(親한동훈)계 배현진 의원에 대한 당원권 정지 1년의 징계를 무효로 판단한 법원의 1심 판결에 불복해 항소했다. 이에 배 의원은 장동혁 대표를 겨냥해 \"언제까지 당원들의 당비로 당 대표 연명쇼를 할 생각인가\"라고 직격했다. 장 대표의 거취와 한동훈 무소속 의원의 복당 문제를 둘러싼 당권파와 친한계 간 갈등이 해를 넘겨서도 이어질 전망이다.\n\n국민의힘은 1심 재판부가 배 의원에 대한 징계 사유와 절차의 정당성을 모두 인정하면서도 당원권 정지 1년이라는 징계 수위가 재량권의 범위를 벗어났다고 판단한 점을 문제 삼았다. 국민의힘은 \"정당의 징계에 대해서는 광범위한 재량권이 인정된다는 것이 대법원의 일관된 입장\"이라며 \"1심 판결은 대법원의 입장과 배치되고 정당의 내부결정에 대해 사법부가 과도하게 개입한 것\"이라고 주장했다. 배 의원은 징계 효력정지 가처분 신청과 본안 소송에서 서로 다른 두 재판부가 모두 자신의 손을 들어준 점을 강조하며 \"장 대표가 잘못된 징계를 취소하고 당내 갈등을 봉합할 기회를 스스로 걷어찬 채 또다시 당력을 낭비하는 무책임한 선택을 했다\"고 비판했다.",
-   "press": "시사저널",
-   "source": "시사저널",
-   "link": "https://n.news.naver.com/article/586/0000145468",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2027-01-02/07.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2027-01-02/07.png",
+   "pngBytes": 630159,
+   "title": "차기 대선주자, 오세훈 23% 한동훈 10% 장동혁 7% 강훈식 6% [중앙일보 신년 여론조사]",
+   "summary": "",
+   "summary_long": "",
+   "press": "중앙일보",
+   "source": "중앙일보",
+   "link": "https://n.news.naver.com/article/025/0003576684",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 06. 국힘 항소에 배현진 \"장동혁, 당비로 연명쇼\"…내전으로 한 해 마무리\n\n국민의힘이 올해 마지막 날인 31일 친한(親한동훈)계 배현진 의원에 대한 당원권 정지 1년의 징계를 무효로 판단한 법원의 1심 판결에 불복해 항소했다. 이에 배 의원은 장동혁 대표를 겨냥해 \"언제까지 당원들의 당비로 당 대표 연명쇼를 할 생각인가\"라고 직격했다. 장 대표의 거취와 한동훈 무소속 의원의 복당 문제를 둘러싼 당권파와 친한계 간 갈등이 해를 넘겨서도 이어질 전망이다.\n\n국민의힘은 1심 재판부가 배 의원에 대한 징계 사유와 절차의 정당성을 모두 인정하면서도 당원권 정지 1년이라는 징계 수위가 재량권의 범위를 벗어났다고 판단한 점을 문제 삼았다. 국민의힘은 \"정당의 징계에 대해서는 광범위한 재량권이 인정된다는 것이 대법원의 일관된 입장\"이라며 \"1심 판결은 대법원의 입장과 배치되고 정당의 내부결정에 대해 사법부가 과도하게 개입한 것\"이라고 주장했다. 배 의원은 징계 효력정지 가처분 신청과 본안 소송에서 서로 다른 두 재판부가 모두 자신의 손을 들어준 점을 강조하며 \"장 대표가 잘못된 징계를 취소하고 당내 갈등을 봉합할 기회를 스스로 걷어찬 채 또다시 당력을 낭비하는 무책임한 선택을 했다\"고 비판했다.\n\n출처: 시사저널 / https://n.news.naver.com/article/586/0000145468"
+   "feed": "뉴스 06. 차기 대선주자, 오세훈 23% 한동훈 10% 장동혁 7% 강훈식 6% [중앙일보 신년 여론조사]\n\n\n\n출처: 중앙일보 / https://n.news.naver.com/article/025/0003576684"
   },
   {
    "no": 8,
    "kind": "point",
    "label": "뉴스 07",
    "file": "08.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2027-01-01/08.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2027-01-01/08.png",
-   "pngBytes": 2505329,
-   "title": "[속보] 장동혁, 강원 교복행진 사찰 의혹에 \"정권 종말을 불러오는 마지막 퍼즐\"",
-   "summary": "연합뉴스강원도교육청을 둘러싼 '청소년 교복행진' 참여 학생 사찰 의혹에 대해 장동혁 국민의힘 대표가 31일 당 차원의 진상 규명을 예고했다. 장 대표는 이날 청와대…",
-   "summary_long": "연합뉴스강원도교육청을 둘러싼 '청소년 교복행진' 참여 학생 사찰 의혹에 대해 장동혁 국민의힘 대표가 31일 당 차원의 진상 규명을 예고했다. 장 대표는 이날 청와대 인근에서 열린 최고위원회의에서 \"이번 불법 사찰, 블랙 리스트 작성은 정권의 종말을 불러오는 마지막 퍼즐이 될 것\"이라고 말했다. 도교육청은 집회에 참석하는 학생들의 안전을 위해 각 학교에 협조를 요청했을 뿐 개인정보를 수집한 사실은 없다고 반박했다.\n\n중·고등학생들의 단체 대화방까지 들여다봤다는 의혹도 제기하며 집회 참여로 학생들이 불이익을 받지 않도록 당 차원에서 보호하겠다고 밝혔다. 나경원 국민의힘 의원은 지난 29일 국회 소통관에서 기자회견을 열고 강원도교육청이 집회에 앞서 참여 학생들을 파악하려 했다는 의혹을 제기하며 관련 지시를 내린 주체와 근거를 공개하라고 요구했다. 도교육청 관계자는 \"강원도교육청은 학생들의 자율적인 의사 표현과 집회의 자유를 존중하며 집회 참여를 이유로 어떠한 불이익도 주지 않음을 밝힌다\"고 말했다.",
-   "press": "강원도민일보",
-   "source": "강원도민일보",
-   "link": "https://n.news.naver.com/article/654/0000220048",
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2027-01-02/08.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2027-01-02/08.png",
+   "pngBytes": 1900359,
+   "title": "이 대통령 ‘잘한다’ 35%·‘못한다’ 59%…부정평가 이유로 ‘국정운영 방식’ [여론조사]",
+   "summary": "먼저, 이재명 대통령 국정운영에 대해선 긍정 평가가 35%, 부정이 59%로 나타났습니다. KBS의 석 달 전 추석 여론조사 때보다 긍정 평가는 7%p 떨어졌고, 반면…",
+   "summary_long": "먼저, 이재명 대통령 국정운영에 대해선 긍정 평가가 35%, 부정이 59%로 나타났습니다. '잘하고 있다' 35%, '잘못하고 있다' 59%로 부정 평가가 20%p 넘게 높았습니다. KBS의 석 달 전 추석 여론조사 때보다 긍정 평가는 7%p 떨어졌고, 반면, 부정 평가는 8%p 늘어난 조사 결과입니다.\n\n특히 20대 이하 청년층에선 부정 평가가 긍정의 3배를 웃돌았습니다. 국정운영을 잘못하고 있다고 본 이유를 더 물었더니 '독단, 사법부 압박 등 국정 운영 방식'이라는 답이 42%로 가장 많았고, '물가 등 민생경제 정책', '내각 참모진 인사' 순으로 지적됐습니다. 반면, 이 대통령이 잘하고 있다고 평가를 한 응답자는 '한미일관계 등 외교 통상 정책' '협치, 추진력 등 국정 운영 방식', '민생 경제 정책' 순으로 그 이유를 꼽았습니다.",
+   "press": "KBS",
+   "source": "KBS",
+   "link": "https://n.news.naver.com/article/056/0012324542",
    "selection": "찬반 쟁점",
-   "feed": "뉴스 07. [속보] 장동혁, 강원 교복행진 사찰 의혹에 \"정권 종말을 불러오는 마지막 퍼즐\"\n\n연합뉴스강원도교육청을 둘러싼 '청소년 교복행진' 참여 학생 사찰 의혹에 대해 장동혁 국민의힘 대표가 31일 당 차원의 진상 규명을 예고했다. 장 대표는 이날 청와대 인근에서 열린 최고위원회의에서 \"이번 불법 사찰, 블랙 리스트 작성은 정권의 종말을 불러오는 마지막 퍼즐이 될 것\"이라고 말했다. 도교육청은 집회에 참석하는 학생들의 안전을 위해 각 학교에 협조를 요청했을 뿐 개인정보를 수집한 사실은 없다고 반박했다.\n\n중·고등학생들의 단체 대화방까지 들여다봤다는 의혹도 제기하며 집회 참여로 학생들이 불이익을 받지 않도록 당 차원에서 보호하겠다고 밝혔다. 나경원 국민의힘 의원은 지난 29일 국회 소통관에서 기자회견을 열고 강원도교육청이 집회에 앞서 참여 학생들을 파악하려 했다는 의혹을 제기하며 관련 지시를 내린 주체와 근거를 공개하라고 요구했다. 도교육청 관계자는 \"강원도교육청은 학생들의 자율적인 의사 표현과 집회의 자유를 존중하며 집회 참여를 이유로 어떠한 불이익도 주지 않음을 밝힌다\"고 말했다.\n\n출처: 강원도민일보 / https://n.news.naver.com/article/654/0000220048"
+   "feed": "뉴스 07. 이 대통령 ‘잘한다’ 35%·‘못한다’ 59%…부정평가 이유로 ‘국정운영 방식’ [여론조사]\n\n먼저, 이재명 대통령 국정운영에 대해선 긍정 평가가 35%, 부정이 59%로 나타났습니다. '잘하고 있다' 35%, '잘못하고 있다' 59%로 부정 평가가 20%p 넘게 높았습니다. KBS의 석 달 전 추석 여론조사 때보다 긍정 평가는 7%p 떨어졌고, 반면, 부정 평가는 8%p 늘어난 조사 결과입니다.\n\n특히 20대 이하 청년층에선 부정 평가가 긍정의 3배를 웃돌았습니다. 국정운영을 잘못하고 있다고 본 이유를 더 물었더니 '독단, 사법부 압박 등 국정 운영 방식'이라는 답이 42%로 가장 많았고, '물가 등 민생경제 정책', '내각 참모진 인사' 순으로 지적됐습니다. 반면, 이 대통령이 잘하고 있다고 평가를 한 응답자는 '한미일관계 등 외교 통상 정책' '협치, 추진력 등 국정 운영 방식', '민생 경제 정책' 순으로 그 이유를 꼽았습니다.\n\n출처: KBS / https://n.news.naver.com/article/056/0012324542"
   },
   {
    "no": 9,
    "kind": "outro",
    "label": "뒷장",
    "file": "09.jpg",
-   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2027-01-01/09.jpg",
-   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2027-01-01/09.png",
-   "pngBytes": 1346018
+   "url": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2027-01-02/09.jpg",
+   "png": "https://raw.githubusercontent.com/koreauniversityforum/new_bo_dea/cards/2027-01-02/09.png",
+   "pngBytes": 1346671
   }
  ],
- "caption": "📰 1월 1일 오늘의 뉴스\n\n1. 한준호, 필리버스터中 꾸벅꾸벅…국힘은 면전서 \"거짓말 장관\" [여의도.gif]\n   한준호 행정안전부 장관이 31일 국회에서 열린 본회의에서 지방세기본법 일부개정법률안에 대한 무제한 토론을 하는 국민의힘 김성원 의원을 지켜보고 있다. 꾸벅꾸벅 조는 장관…\n2. 161석 믿고 폭주하던 거대 여당, 필버 못 막자 매트 깔고 농성\n   한병도 더불어민주당 원내대표가 30일 오전 국회 로텐더홀에서 국민의힘의 필리버스터 철회를 촉구하며 농성하고 있다. 정점식 국민의힘 원내대표가 30일 국회 로텐더홀에서…\n3. “조희대 파면하라!” 교사 1930명 서명…전교조는 빠졌다\n4. \"중1이 어떻게 담배를 사?\"...돌아온 충격적인 답변 [앵커리포트]\n   중학교 1학년 여학생이 AI를 이용해 신분증을 조작하고 담배를 구매했다고 밝혀 충격을 주고 있습니다. 중학교 1학년이라고 밝힌 여학생에게 담배를 어떻게 구했는지 물었더니…\n5. 李대통령, 철도 지하화 ‘대구 차별론’에 “평양감사도 제 싫으면 그만”\n6. 국힘 항소에 배현진 \"장동혁, 당비로 연명쇼\"…내전으로 한 해 마무리\n   국민의힘이 올해 마지막 날인 31일 친한계 배현진 의원에 대한 당원권 정지 1년의 징계를 무효로 판단한 법원의 1심 판결에 불복해 항소했다. 국민의힘은 1심 재판부가 배…\n7. [속보] 장동혁, 강원 교복행진 사찰 의혹에 \"정권 종말을 불러오는 마지막 퍼즐\"\n   연합뉴스강원도교육청을 둘러싼 '청소년 교복행진' 참여 학생 사찰 의혹에 대해 장동혁 국민의힘 대표가 31일 당 차원의 진상 규명을 예고했다. 장 대표는 이날 청와대…\n\n🗣 “정당의 징계에 대해서는 광범위한 재량권이 인정된다는 것이 대법원의 일관된 입장”\n이 발언을 그대로 실은 보도 10건 · 시사저널 · 한겨레 · 연합뉴스 · JTBC\n· 시사저널 — 국힘 항소에 배현진 “장동혁, 당비로 연명쇼”…내전으로 한 해 마무리\n· 한겨레 — 배현진 “당 대표 연명쇼 언제까지”…국힘 ‘징계 무효’ 항소에 일침\n· 연합뉴스 — 국힘, 배현진 징계무효 판결에 항소…\"사법부 과도한 개입\"(종합)\n· JTBC — 국민의힘, ‘징계 무효’ 판결에 항소…배현진 \"장동혁, 거머리 정치로 기억되고픈가\"\n· 부산일보 — 징계무효 판결에 항소한 국힘…배현진 \"여태 본적 없는 거머리 정치\"\n\n자세한 내용은 각 카드에서 확인하세요.\n\n#뉴스 #뉴스요약 #시사 #대학생 #오늘의뉴스 #뉴보대 #한국대학생포럼 #대통령실\n\n출처: YTN, 강원도민일보, 매일신문, 세계일보, 시사저널, 중앙일보"
+ "caption": "📰 1월 2일 오늘의 뉴스\n\n1. 성균관대 학생회장 출신 박용진 “학생들, 우리가 못한 걸 하고 있구나”\n   박 부위원장은 지난 31일 한국방송 라디오 ‘전격시사’와의 인터뷰에서 “탄핵의 찬반에 대한 얘기가 아니라 학생총회를 통해서 보여주고 있는 성숙한 민주주의의 한 단면을…\n2. [속보]“돈 준대도 싫어요?” K보너스 반대 66%\n   이재명 대통령과 더불어민주당의 지지율이 하락하는 가운데 정부·여당이 추진하는 각종 현안에 대해서도 부정적 민심이 높다는 신년 여론조사 결과가 제시됐다. 인사청문회…\n3. 남궁민, 男배우 첫 지상파 3사 석권…장혁과 KBS 연기대상 공동 수상\n   배우 남궁민이 2026 KBS 연기대상을 수상했다. 배우 남궁민과 장혁이 ‘2026 KBS 연기대상’에서 공동으로 대상을 수상했다.\n4. [속보] 중부내륙고속도로 충주 방향서 SUV·1t 화물차 추돌…조수석 동승자 차 밖으로\n   사고현장 1일 오전 9시 46분께 경기 여주시 중부내륙고속도로 충주 방향 가남졸음쉼터 부근에서 추돌 사고가 발생했다. 이 과정에서 화물차 조수석에 타고 있던 60대…\n5. \"여야 통틀어 유일하게 20% 돌파\"…오세훈 '대권 적합도' 23% 독주, 경쟁자들과 더블스코어 격차\n   사상 첫 5선 서울시장에 오른 오세훈 시장이 2027년 새해 신년 여론조사에서 차기 대선 주자 적합도 1위를 꿰차며 대권 가도에 청신호를 켰다. 1일 중앙일보가…\n6. 차기 대선주자, 오세훈 23% 한동훈 10% 장동혁 7% 강훈식 6% [중앙일보 신년 여론조사]\n7. 이 대통령 ‘잘한다’ 35%·‘못한다’ 59%…부정평가 이유로 ‘국정운영 방식’ [여론조사]\n   먼저, 이재명 대통령 국정운영에 대해선 긍정 평가가 35%, 부정이 59%로 나타났습니다. KBS의 석 달 전 추석 여론조사 때보다 긍정 평가는 7%p 떨어졌고, 반면…\n\n🗣 “보수 진영의 힘을 모으는 데 역할을 해야 한다는 사명감을 느낀다”\n이 발언을 그대로 실은 보도 5건 · 파이낸셜뉴스 · 연합뉴스 · 재경일보\n· 파이낸셜뉴스 — \"여야 통틀어 유일하게 20% 돌파\"…오세훈 '대권 적합도' 23% 독주, 경쟁자들과 더블스코어 격차\n· 연합뉴스 — 대권주자로 주목받는 '5선' 오세훈 시장…새해 정치적 시험대\n· 재경일보 — 오세훈 차기 대통령감 1위…1002명 조사서 20.3%\n· 재경일보 — 오세훈 대선 적합도 23.2% 1위…올해 주택 3만호 착공 추진\n· 재경일보 — 오세훈 차기 대선주자 적합도 23.2%…여야 후보 중 선두\n\n자세한 내용은 각 카드에서 확인하세요.\n\n#뉴스 #뉴스요약 #시사 #대학생 #오늘의뉴스 #뉴보대 #한국대학생포럼 #대통령실\n\n출처: KBS, 디지털타임스, 문화일보, 중앙일보, 파이낸셜뉴스, 한겨레"
 }
